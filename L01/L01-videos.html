@@ -4,158 +4,121 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>L01 教學影片｜Moving Forward After a Breakup｜翰林技英 Choice 第四冊</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link data-b4-fonts="1" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600;700&family=Noto+Sans+TC:wght@400;500;700&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet">
 <script src="https://cdn.tailwindcss.com"></script>
+<script>
+  tailwind.config = { theme: { extend: { fontFamily: { sans: ['Inter','Noto Sans TC','sans-serif'], display: ['Plus Jakarta Sans','Noto Sans TC','sans-serif'], mono: ['JetBrains Mono','monospace'] } } } };
+</script>
 </head>
-<body class="bg-slate-100 min-h-screen text-slate-800">
+<body class="bg-slate-50 min-h-screen text-slate-900 font-sans antialiased">
 <div class="max-w-5xl mx-auto p-4 md:p-6">
-    <div class="flex flex-wrap items-center justify-between gap-3 mb-6">
-        <div>
-            <a href="../index.html" class="inline-flex items-center gap-1.5 text-sm font-semibold text-slate-600 hover:text-slate-900 bg-white px-3.5 py-2 rounded-xl shadow-sm border border-slate-200 transition">← 返回首頁總覽</a>
-        </div>
-        <div class="text-sm text-slate-500 font-medium">翰林技英 Choice 第四冊 · 教學影片專區</div>
+    <div class="flex flex-wrap items-center justify-between gap-3 mb-5">
+        <a href="../index.html" class="inline-flex items-center gap-1.5 text-sm font-semibold text-slate-700 hover:text-blue-700 bg-white px-3.5 py-2 rounded-xl border border-slate-300 transition">← 返回首頁總覽</a>
+        <div class="text-xs font-mono text-slate-500">L01 · 教學影片專區</div>
     </div>
 
-    <header class="bg-white rounded-2xl shadow-sm border border-slate-200 p-6 mb-6">
-        <div class="flex flex-wrap items-start justify-between gap-4">
+    <header class="bg-white rounded-2xl border border-slate-200 p-6 mb-5 shadow-sm">
+        <div class="flex flex-wrap items-start justify-between gap-3">
             <div>
-                <span class="inline-block bg-zinc-800 text-white text-xs font-bold px-3 py-1 rounded-full mb-2">L01 教學影片</span>
-                <h1 class="text-2xl md:text-3xl font-extrabold text-slate-800">L01 Moving Forward After a Breakup｜教學影片專區</h1>
-                <p class="text-slate-500 mt-1 text-sm md:text-base">課文動態漫劇（五篇日記×悲傷五階段）＋核心文法微課程（過去完成式、非限定關係子句）</p>
+                <h1 class="font-display text-2xl md:text-3xl font-extrabold tracking-tight text-slate-900">Moving Forward After a Breakup</h1>
+                <p class="text-slate-600 mt-1 text-sm md:text-base">課文動畫漫劇（五篇日記×情緒轉折）與兩大核心文法微課程</p>
             </div>
-            <div class="inline-flex items-center gap-2 bg-amber-50 border border-amber-200 text-amber-800 text-xs font-bold px-3.5 py-2 rounded-xl shrink-0">
-                <span class="w-2 h-2 rounded-full bg-amber-500 animate-pulse"></span>
-                動態漫劇製作中 · Gate 4 &amp; Gate 5
-            </div>
+            <span class="bg-amber-50 border border-amber-200 text-amber-800 text-xs font-bold px-3 py-1.5 rounded-full shrink-0">影片即將上線</span>
         </div>
     </header>
 
-    <div id="tabs" class="flex flex-wrap gap-2.5 mb-5"></div>
+    <div id="tabs" class="flex flex-wrap gap-2 mb-5"></div>
 
-    <section class="bg-white rounded-2xl shadow-sm border border-slate-200 overflow-hidden mb-6">
-        <div id="playerWrap" class="aspect-video bg-slate-950 w-full relative">
+    <section class="bg-white rounded-2xl border border-slate-200 overflow-hidden mb-5 shadow-sm">
+        <div class="aspect-video bg-slate-900 w-full relative">
             <iframe id="ytFrame" class="w-full h-full hidden" src="" title="教學影片播放器" frameborder="0"
                 referrerpolicy="strict-origin-when-cross-origin"
                 allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
                 allowfullscreen></iframe>
-            <div id="ytPlaceholder" class="w-full h-full flex flex-col items-center justify-center text-center px-6 bg-gradient-to-br from-slate-900 via-indigo-950 to-slate-900 text-white">
-                <div class="w-16 h-16 rounded-2xl bg-white/10 border border-white/20 flex items-center justify-center text-3xl mb-4">🎬</div>
-                <span id="phStatus" class="inline-block text-xs font-bold px-3 py-1 rounded-full bg-amber-500/20 text-amber-300 border border-amber-400/30 mb-3">影片剪輯合成中</span>
-                <h3 id="phTitle" class="text-xl md:text-2xl font-extrabold max-w-2xl mb-2"></h3>
+            <div id="ytPlaceholder" class="w-full h-full flex flex-col items-center justify-center text-center px-6 bg-slate-900 text-white">
+                <span id="phStatus" class="inline-block text-xs font-bold px-3 py-1 rounded-full bg-slate-800 text-amber-300 border border-slate-700 mb-3">影片後製中</span>
+                <h3 id="phTitle" class="font-display text-lg md:text-2xl font-extrabold max-w-2xl mb-2"></h3>
                 <p id="phDesc" class="text-slate-300 text-sm md:text-base max-w-xl leading-relaxed"></p>
-                <div class="mt-5 text-xs text-slate-400 bg-white/5 border border-white/10 rounded-lg px-3.5 py-2">
-                    影片上架後，只需在下方 <code>VIDEOS</code> 填入 <code>YOUTUBE_ID</code> 即可啟用嵌入式播放與章節跳轉。
-                </div>
+                <p class="mt-4 text-xs text-slate-400">可先點擊下方章節卡片瀏覽各段劇情與文法重點，或前往字卡與 S+V 句構挑戰預習。</p>
             </div>
         </div>
         <div class="p-5 md:p-6">
-            <div class="flex flex-wrap items-start justify-between gap-3 mb-3">
-                <div>
-                    <span id="vidBadge" class="inline-block text-xs font-bold px-2.5 py-1 rounded-lg bg-amber-100 text-amber-800 mb-2"></span>
-                    <h2 id="vidTitle" class="text-xl font-bold text-slate-800"></h2>
-                </div>
+            <div class="flex flex-wrap items-start justify-between gap-3 mb-2">
+                <h2 id="vidTitle" class="font-display text-lg md:text-xl font-bold text-slate-900"></h2>
                 <a id="ytExtLink" href="#" target="_blank" rel="noopener"
-                    class="hidden inline-flex items-center gap-1.5 text-sm font-bold text-red-600 hover:text-red-700 bg-red-50 hover:bg-red-100 px-3.5 py-2 rounded-xl transition shrink-0">▶ 在 YouTube 開啟 ↗</a>
+                    class="hidden inline-flex items-center gap-1.5 text-sm font-bold text-red-700 hover:bg-red-100 bg-red-50 border border-red-200 px-3.5 py-1.5 rounded-lg transition shrink-0">前往 YouTube 觀看 ↗</a>
             </div>
             <p id="vidSummary" class="text-slate-600 text-sm md:text-base mb-5 leading-relaxed"></p>
 
             <div class="border-t border-slate-100 pt-4">
-                <h3 class="text-sm font-bold text-slate-700 mb-2.5">⏱️ 規劃章節段落（點擊可檢視段落重點／上架後支援直接跳轉）</h3>
+                <h3 class="text-xs font-bold text-slate-500 mb-2.5">章節段落導覽</h3>
                 <div id="chapters" class="flex flex-wrap gap-2"></div>
+                <div id="chapterPreview" class="hidden mt-3 bg-blue-50 border border-blue-200 text-blue-900 text-sm rounded-xl px-4 py-3"></div>
             </div>
         </div>
     </section>
 
-    <section class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-6">
-        <div class="bg-white rounded-2xl shadow-sm border border-slate-200 p-5">
-            <h3 class="font-extrabold text-slate-800 text-base mb-3">🎨 L01 動態漫劇製作進度（OneStack 漫劇工坊）</h3>
-            <p class="text-xs text-slate-500 mb-3">來源專案：<code>output/L1_manga_drama/STATE.md</code>（2026-12-31 更新 · 1080p 30fps）</p>
-            <ul class="space-y-2 text-sm">
-                <li class="flex items-start gap-2.5">
-                    <span class="px-2 py-0.5 rounded bg-emerald-100 text-emerald-800 text-xs font-bold shrink-0">Gate 1</span>
-                    <span>劇本分鏡草稿完成（p.10–12 五篇日記＋Reading Tip）</span>
-                </li>
-                <li class="flex items-start gap-2.5">
-                    <span class="px-2 py-0.5 rounded bg-indigo-100 text-indigo-800 text-xs font-bold shrink-0">Gate 2</span>
-                    <span>四大視覺資產已鎖定（10 張參考圖；Anita＝Bella、Millie＝Jessica）</span>
-                </li>
-                <li class="flex items-start gap-2.5">
-                    <span class="px-2 py-0.5 rounded bg-indigo-100 text-indigo-800 text-xs font-bold shrink-0">Gate 3</span>
-                    <span>全片分鏡預演總表已鎖定（S01–S10 共 10/10 鏡）</span>
-                </li>
-                <li class="flex items-start gap-2.5">
-                    <span class="px-2 py-0.5 rounded bg-amber-100 text-amber-800 text-xs font-bold shrink-0">Gate 4</span>
-                    <span>ElevenLabs 多語種配音製作中</span>
-                </li>
-                <li class="flex items-start gap-2.5">
-                    <span class="px-2 py-0.5 rounded bg-amber-100 text-amber-800 text-xs font-bold shrink-0">Gate 5</span>
-                    <span>HTML/GSAP ＋ FFmpeg 動態合成準備中</span>
-                </li>
-            </ul>
-        </div>
-        <div class="bg-white rounded-2xl shadow-sm border border-slate-200 p-5">
-            <h3 class="font-extrabold text-slate-800 text-base mb-3">📚 配合影片預習與複習工具</h3>
-            <p class="text-sm text-slate-600 mb-4 leading-relaxed">在影片上架前，建議先使用下列互動頁面預習 L01 課文句子結構與兩大必考文法：</p>
-            <div class="grid grid-cols-2 gap-2.5 text-sm font-bold">
-                <a href="L01-flashcards.html" class="px-3.5 py-2.5 rounded-xl bg-blue-50 text-blue-700 hover:bg-blue-100 border border-blue-200 transition text-center">📇 單字片語字卡</a>
-                <a href="L01-SV-challenge.html" class="px-3.5 py-2.5 rounded-xl bg-emerald-50 text-emerald-700 hover:bg-emerald-100 border border-emerald-200 transition text-center">🔍 S+V 句構挑戰</a>
-                <a href="L01-sentence-pattern.html" class="px-3.5 py-2.5 rounded-xl bg-teal-50 text-teal-700 hover:bg-teal-100 border border-teal-200 transition text-center">🧩 句型手冊練習</a>
-                <a href="L01-exercises.html" class="px-3.5 py-2.5 rounded-xl bg-fuchsia-50 text-fuchsia-700 hover:bg-fuchsia-100 border border-fuchsia-200 transition text-center">📝 課本 Exercises</a>
-            </div>
+    <section class="bg-white rounded-2xl border border-slate-200 p-5 md:p-6 shadow-sm">
+        <h3 class="font-display font-bold text-slate-900 text-base mb-3">影片上線前的建議預習順序</h3>
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-2.5 text-sm font-semibold">
+            <a href="L01-flashcards.html" class="px-3.5 py-2.5 rounded-xl bg-blue-600 text-white hover:bg-blue-700 transition text-center">1. 單字字卡</a>
+            <a href="L01-SV-challenge.html" class="px-3.5 py-2.5 rounded-xl bg-blue-50 text-blue-700 hover:bg-blue-100 border border-blue-200 transition text-center">2. S+V 句構挑戰</a>
+            <a href="L01-sentence-pattern.html" class="px-3.5 py-2.5 rounded-xl bg-white text-slate-800 hover:border-blue-600 hover:text-blue-700 border border-slate-300 transition text-center">3. 句型手冊練習</a>
+            <a href="L01-exercises.html" class="px-3.5 py-2.5 rounded-xl bg-white text-slate-800 hover:border-blue-600 hover:text-blue-700 border border-slate-300 transition text-center">4. 課本 Exercises</a>
         </div>
     </section>
 
-    <footer class="text-center text-slate-400 text-xs mt-8 pb-6">
-        翰林技英 Choice 第四冊 · L01 教學影片專區（預留 YouTube 不公開嵌入槽位）
+    <footer class="text-center text-slate-500 text-xs mt-8 pb-6">
+        翰林技英 Choice 第四冊 · L01 教學影片專區
     </footer>
 </div>
 
 <script>
-// 上架後將各筆資料的 id 改為實際 YouTube 影片 ID（例如 "dQw4w9WgXcQ"）即可自動切換為 iframe 播放器
+"use strict";
 const VIDEOS = [
   {
-    id: "", // YOUTUBE_ID: 動態漫劇正片待 Gate 5 合成完成後填入
-    tab: "🎬 課文動態漫劇（五篇日記）",
-    tag: "Animated Manga Drama · 製作中",
+    id: "",
+    tab: "課文動畫漫劇",
     duration: "預估 2:30",
-    status: "Gate 4 & Gate 5 執行中（配音與合成）",
-    title: "【技高英文 B4L1 課文漫劇】Moving Forward After a Breakup｜Anita 的五篇失戀日記",
-    summary: "完整還原課本 p.10–12 五篇日記，對應「悲傷五階段（5 stages of grief）」：從 12/7 否認、12/31 憤怒、1/13 討價還價、2/6 沮喪到 3/4 接受並重新出發，結合 10 鏡關鍵畫格與雙語字幕配音。",
+    status: "影片即將上線",
+    title: "Moving Forward After a Breakup｜Anita 的五篇失戀日記",
+    summary: "完整呈現課本 p.10–12 五篇日記，對應「悲傷五階段」：從 12/7 否認、12/31 憤怒、1/13 討價還價、2/6 沮喪到 3/4 接受並重新出發。",
     chapters: [
-      { sec: 0, time: "Ch.1", label: "Dec 7th｜否認（Denial）— 他只是心情不好" },
-      { sec: 30, time: "Ch.2", label: "Dec 31st｜憤怒（Anger）— 跨年夜的孤單與委屈" },
-      { sec: 60, time: "Ch.3", label: "Jan 13th｜討價還價（Bargaining）— 腦中重播爭吵" },
-      { sec: 90, time: "Ch.4", label: "Feb 6th｜沮喪（Depression）— 冰淇淋店的回憶" },
-      { sec: 120, time: "Ch.5", label: "Mar 4th｜接受（Acceptance）— 繪畫課與重新出發" }
+      { sec: 0, time: "Ch.1", label: "Dec 7th｜否認（Denial）", note: "剛聽聞分手時，Anita 仍深信對方只是心情不好（I bet she’s right）。" },
+      { sec: 30, time: "Ch.2", label: "Dec 31st｜憤怒（Anger）", note: "跨年夜對方仍未聯絡，回顧過去一味迎合（used to / pretended not to be jealous）。" },
+      { sec: 60, time: "Ch.3", label: "Jan 13th｜討價還價（Bargaining）", note: "懊悔沒有多傾聽與保持冷靜，學習使用過去完成式（had been in touch）。" },
+      { sec: 90, time: "Ch.4", label: "Feb 6th｜沮喪（Depression）", note: "處處都是共同回憶，努力讓生活恢復正常（struggling to get back to normal）。" },
+      { sec: 120, time: "Ch.5", label: "Mar 4th｜接受（Acceptance）", note: "報名繪畫課、重返冰淇淋店，意識到自己已經準備好向前邁進。" }
     ]
   },
   {
-    id: "", // YOUTUBE_ID: 過去完成式文法微影片預留槽位
-    tab: "🧩 文法 1：過去完成式",
-    tag: "Grammar Micro-Clip · 規劃中",
+    id: "",
+    tab: "文法 1：過去完成式",
     duration: "預估 1:30",
-    status: "腳本與動態圖解預留槽位",
-    title: "【技高英文 B4L1 文法】過去完成式 Past Perfect（had + Vpp）｜過去的過去一次搞懂",
-    summary: "釐清過去兩個動作的先後順序：先發生的用 S + had + Vpp，後發生的用過去簡單式 S + V-ed，搭配 before / after / when / by the time 高頻考題比較三種完成式時態。",
+    status: "規劃製作中",
+    title: "過去完成式 Past Perfect（had + Vpp）",
+    summary: "釐清過去兩個動作的先後順序：先發生的用 had + Vpp，後發生的用過去簡單式 V-ed，搭配高頻連接詞 before / after / when / by the time。",
     chapters: [
-      { sec: 0, time: "00:00", label: "課文句導入：had always believed / had been in touch" },
-      { sec: 20, time: "00:20", label: "時間軸：先 had + Vpp，後 V-ed" },
-      { sec: 45, time: "00:45", label: "過去 / 現在 / 未來完成式三表比較" },
-      { sec: 70, time: "01:10", label: "統測與課本常見陷阱演練" }
+      { sec: 0, time: "00:00", label: "課文句導入", note: "I had always believed that we were good together." },
+      { sec: 20, time: "00:20", label: "時間軸判讀", note: "「過去的過去」用 had + Vpp，較晚的過去事件用 V-ed。" },
+      { sec: 45, time: "00:45", label: "三種完成式比較", note: "對照現在完成式、過去完成式與未來完成式的時間錨點。" },
+      { sec: 70, time: "01:10", label: "常見陷阱演練", note: "辨識 had + Vpp 後方動詞形態與否定縮寫 hadn’t。" }
     ]
   },
   {
-    id: "", // YOUTUBE_ID: 非限定關係子句文法微影片預留槽位
-    tab: "🧩 文法 2：非限定關係子句",
-    tag: "Grammar Micro-Clip · 規劃中",
+    id: "",
+    tab: "文法 2：非限定關係子句",
     duration: "預估 1:30",
-    status: "腳本與動態圖解預留槽位",
-    title: "【技高英文 B4L1 文法】非限定關係子句（, who / , which）｜逗號與 that 禁令",
-    summary: "用課文 Millie, who knows both of us well 與 spicy food, which is his favorite 秒懂「補述用法」三大原則：對象唯一要加逗號、逗號後禁用 that、關代不可省略，以及修飾整句的 , which。",
+    status: "規劃製作中",
+    title: "非限定關係子句（, who / , which）",
+    summary: "拆解課文 Millie, who knows both of us well 與 spicy food, which is his favorite，掌握逗號補述用法與 that 禁令。",
     chapters: [
-      { sec: 0, time: "00:00", label: "課文例句拆解：Millie 與 spicy food" },
-      { sec: 25, time: "00:25", label: "限定 vs. 非限定：加不加逗號差很多" },
-      { sec: 50, time: "00:50", label: "替代整句話的 , which 用法" },
-      { sec: 70, time: "01:10", label: "統測 114 / 115 年實戰題速解" }
+      { sec: 0, time: "00:00", label: "課文例句拆解", note: "先行詞為人名或已明確對象時，用逗號引導補充說明。" },
+      { sec: 25, time: "00:25", label: "限定 vs. 非限定", note: "加不加逗號會改變語意範圍，並決定是否可用 that。" },
+      { sec: 50, time: "00:50", label: "修飾整句的 , which", note: "which 也可以代替前面整句發生的事件。" },
+      { sec: 70, time: "01:10", label: "實戰速解", note: "統測高頻判斷：逗號後禁用 that、不可省略關係代名詞。" }
     ]
   }
 ];
@@ -163,77 +126,76 @@ const VIDEOS = [
 let currentIdx = 0;
 
 function renderTabs() {
-    const tabsEl = document.getElementById('tabs');
-    tabsEl.innerHTML = '';
-    VIDEOS.forEach((v, i) => {
-        const btn = document.createElement('button');
-        btn.type = 'button';
-        const active = i === currentIdx;
-        btn.className = active
-            ? 'px-4 py-2.5 rounded-xl font-bold text-sm bg-zinc-800 text-white shadow transition cursor-pointer'
-            : 'px-4 py-2.5 rounded-xl font-bold text-sm bg-white text-slate-700 border border-slate-200 hover:bg-slate-50 transition cursor-pointer';
-        btn.textContent = v.tab + '（' + v.duration + '）';
-        btn.addEventListener('click', () => selectVideo(i, 0, false));
-        tabsEl.appendChild(btn);
-    });
+  const tabsEl = document.getElementById('tabs');
+  tabsEl.innerHTML = '';
+  VIDEOS.forEach((v, i) => {
+    const btn = document.createElement('button');
+    btn.type = 'button';
+    btn.className = (i === currentIdx)
+      ? 'px-4 py-2 rounded-xl font-bold text-sm bg-slate-900 text-white transition cursor-pointer'
+      : 'px-4 py-2 rounded-xl font-semibold text-sm bg-white text-slate-700 border border-slate-300 hover:border-blue-600 transition cursor-pointer';
+    btn.textContent = v.tab + '（' + v.duration + '）';
+    btn.addEventListener('click', () => selectVideo(i, 0, false));
+    tabsEl.appendChild(btn);
+  });
 }
 
 function buildEmbedUrl(id, startSec, autoplay) {
-    const params = new URLSearchParams({ rel: '0', playsinline: '1' });
-    if (startSec > 0) params.set('start', String(startSec));
-    if (autoplay) params.set('autoplay', '1');
-    return 'https://www.youtube.com/embed/' + id + '?' + params.toString();
+  const params = new URLSearchParams({ rel: '0', playsinline: '1' });
+  if (startSec > 0) params.set('start', String(startSec));
+  if (autoplay) params.set('autoplay', '1');
+  return 'https://www.youtube.com/embed/' + id + '?' + params.toString();
 }
 
 function selectVideo(idx, startSec, autoplay) {
-    currentIdx = idx;
-    const v = VIDEOS[idx];
-    renderTabs();
+  currentIdx = idx;
+  const v = VIDEOS[idx];
+  renderTabs();
+  document.getElementById('vidTitle').textContent = v.title;
+  document.getElementById('vidSummary').textContent = v.summary;
+  const frame = document.getElementById('ytFrame');
+  const ph = document.getElementById('ytPlaceholder');
+  const ext = document.getElementById('ytExtLink');
+  const preview = document.getElementById('chapterPreview');
+  preview.classList.add('hidden');
 
-    const frame = document.getElementById('ytFrame');
-    const ph = document.getElementById('ytPlaceholder');
-    const ext = document.getElementById('ytExtLink');
+  if (v.id) {
+    frame.classList.remove('hidden');
+    ph.classList.add('hidden');
+    ext.classList.remove('hidden');
+    frame.src = buildEmbedUrl(v.id, startSec, autoplay);
+    ext.href = 'https://www.youtube.com/watch?v=' + v.id + (startSec > 0 ? '&t=' + startSec + 's' : '');
+  } else {
+    frame.classList.add('hidden');
+    ph.classList.remove('hidden');
+    ext.classList.add('hidden');
+    document.getElementById('phStatus').textContent = v.status;
+    document.getElementById('phTitle').textContent = v.title;
+    document.getElementById('phDesc').textContent = v.summary;
+  }
 
-    if (v.id && v.id.trim() !== '') {
-        frame.src = buildEmbedUrl(v.id.trim(), startSec || 0, autoplay);
-        frame.classList.remove('hidden');
-        ph.classList.add('hidden');
-        const watchUrl = startSec > 0
-            ? 'https://youtu.be/' + v.id.trim() + '?t=' + startSec
-            : 'https://youtu.be/' + v.id.trim();
-        ext.href = watchUrl;
-        ext.classList.remove('hidden');
-    } else {
-        frame.src = '';
-        frame.classList.add('hidden');
-        ph.classList.remove('hidden');
-        document.getElementById('phStatus').textContent = v.status || '即將上線';
-        document.getElementById('phTitle').textContent = v.title;
-        document.getElementById('phDesc').textContent = v.summary;
-        ext.classList.add('hidden');
-    }
-
-    document.getElementById('vidBadge').textContent = v.tag + ' · ' + v.duration;
-    document.getElementById('vidTitle').textContent = v.title;
-    document.getElementById('vidSummary').textContent = v.summary;
-
-    const chEl = document.getElementById('chapters');
-    chEl.innerHTML = '';
-    v.chapters.forEach((ch) => {
-        const b = document.createElement('button');
-        b.type = 'button';
-        const isCurrent = (startSec || 0) === ch.sec && autoplay && v.id;
-        b.className = isCurrent
-            ? 'px-3 py-1.5 rounded-lg text-xs md:text-sm font-bold bg-amber-500 text-white shadow-sm transition cursor-pointer'
-            : 'px-3 py-1.5 rounded-lg text-xs md:text-sm font-semibold bg-slate-100 text-slate-700 hover:bg-amber-100 hover:text-amber-900 transition cursor-pointer';
-        b.textContent = ch.time + ' ' + ch.label;
-        b.addEventListener('click', () => {
-            if (v.id && v.id.trim() !== '') {
-                selectVideo(idx, ch.sec, true);
-            }
+  const chEl = document.getElementById('chapters');
+  chEl.innerHTML = '';
+  v.chapters.forEach((ch, ci) => {
+    const b = document.createElement('button');
+    b.type = 'button';
+    b.className = 'px-3 py-1.5 rounded-lg text-xs md:text-sm font-semibold bg-slate-100 hover:bg-blue-50 hover:text-blue-700 text-slate-700 border border-slate-200 transition cursor-pointer';
+    b.innerHTML = '<span class="font-mono text-slate-500 mr-1.5">' + ch.time + '</span>' + ch.label;
+    b.addEventListener('click', () => {
+      if (v.id) {
+        selectVideo(idx, ch.sec, true);
+      } else {
+        chEl.querySelectorAll('button').forEach((x, xi) => {
+          x.className = xi === ci
+            ? 'px-3 py-1.5 rounded-lg text-xs md:text-sm font-bold bg-blue-600 text-white border border-blue-600 transition cursor-pointer'
+            : 'px-3 py-1.5 rounded-lg text-xs md:text-sm font-semibold bg-slate-100 hover:bg-blue-50 hover:text-blue-700 text-slate-700 border border-slate-200 transition cursor-pointer';
         });
-        chEl.appendChild(b);
+        preview.textContent = ch.time + ' ' + ch.label + '：' + (ch.note || '');
+        preview.classList.remove('hidden');
+      }
     });
+    chEl.appendChild(b);
+  });
 }
 
 selectVideo(0, 0, false);
