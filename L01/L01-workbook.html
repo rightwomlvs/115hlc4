@@ -1,0 +1,668 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>L01 Moving Forward After a Breakup｜習作互動練習（翰林技英 Choice 第四冊）</title>
+<link rel="stylesheet" href="../assets/exam-engine.css">
+</head>
+<body>
+<div id="exam-root"></div>
+<script>
+"use strict";
+window.EXAM_META = {
+  unit: "L01",
+  unitEn: "Moving Forward After a Breakup",
+  unitZh: "習作 Workbook（p.3–9）｜文意字彙、語法、克漏字、對話、閱讀、填充與句型練習（100 分）",
+  badge: "Lesson 1｜115下 技高英文 Choice 版（四）習作",
+  theme: "amber",
+  mode: "standard",
+  gateKey: null,
+  homeUrl: "../index.html",
+  configUrl: "../config.json",
+  sourceNote: "題目來源：翰林出版 115 下技高英文 Choice 版（四）習作 Lesson 1（p.3–9）。本頁面為互動教學練習教材，僅供課堂使用。"
+};
+
+window.DATA = {
+  num: 1,
+  en: "Moving Forward After a Breakup",
+  zh: "習作 Workbook（p.3–9）",
+  sections: [
+    {
+      id: "wb1a",
+      shortTitle: "字彙填空",
+      title: "I. 文意字彙（第 1–4 題）",
+      subtitle: "依文意與首尾字母提示填入最適當的字（每題 3 分，共 12 分）",
+      type: "word",
+      points: 12,
+      questions: [
+        {
+          id: "wb_w1", no: 1,
+          sent: "Jackson felt <span class='hint'>j s</span> when one of his classmates got a new tablet.",
+          answer: "jealous", accept: ["jealous"], pts: 3,
+          ex: {
+            clue: "看到同學買新平板而感到「嫉妒／羨慕」，首尾字母 j、s。",
+            words: "jealous [ˋdʒɛləs] adj. 吃醋的，嫉妒的（SYN envious）；tablet n. 平板電腦",
+            grammar: "連綴動詞 felt 後接形容詞 jealous。",
+            trans: "當他其中一位同學拿到新平板時，Jackson 感到很嫉妒。"
+          }
+        },
+        {
+          id: "wb_w2", no: 2,
+          sent: "My little brothers <span class='hint'>p ded</span> a large box was a spaceship.",
+          answer: "pretended", accept: ["pretended"], pts: 3,
+          ex: {
+            clue: "弟弟們把大紙箱「假裝」成太空船，後接過去式 was，須用過去式 pretended。",
+            words: "pretend [prɪˋtɛnd] v. 假裝；spaceship n. 太空船",
+            grammar: "pretend (that) + 子句；時態須與 was 一致使用過去式。",
+            trans: "我的弟弟們假裝一個大紙箱是太空船。"
+          }
+        },
+        {
+          id: "wb_w3", no: 3,
+          sent: "Tessa <span class='hint'>s ed</span> to reach her glasses behind the sofa.",
+          answer: "struggled", accept: ["struggled"], pts: 3,
+          ex: {
+            clue: "眼鏡掉在沙發後面，Tessa「費力／掙扎」伸手去拿，過去式提示字尾 ed。",
+            words: "struggle [ˋstrʌgḷ] vi. 努力，掙扎；reach v. 伸手拿到",
+            grammar: "struggle to + VR（努力／費力去做某事）。",
+            trans: "Tessa 費力伸手去拿掉在沙發後面的眼鏡。"
+          }
+        },
+        {
+          id: "wb_w4", no: 4,
+          sent: "For a bus driver, passenger safety should take <span class='hint'>p y</span> over everything else.",
+          answer: "priority", accept: ["priority"], pts: 3,
+          ex: {
+            clue: "乘客安全應「優先」於其他一切，固定片語 take priority over。",
+            words: "priority [praɪˋɔrətɪ] n. [C, U] 優先事項；passenger safety 乘客安全",
+            grammar: "take priority over sth.（優先於某事物）。",
+            trans: "對公車司機來說，乘客安全應該優先於其他所有事情。"
+          }
+        }
+      ]
+    },
+    {
+      id: "wb1b",
+      shortTitle: "字彙選擇",
+      title: "I. 文意字彙（第 5–10 題）",
+      subtitle: "5–8 題選最適答案；9–10 題選最接近畫底線字詞的意思（每題 3 分，共 18 分）",
+      type: "choice",
+      points: 18,
+      questions: [
+        {
+          id: "wb_w5", no: 5,
+          stem: "Hannah had a(n) ___ with a teammate, and then she left angrily.",
+          options: ["platform", "opinion", "contest", "argument"],
+          ans: 3, answer: "argument", pts: 3,
+          ex: {
+            clue: "後文提到 she left angrily（生氣離開），表示她和隊友發生了「爭吵」。",
+            words: "argument n. 爭吵；teammate n. 隊友；angrily adv. 生氣地",
+            grammar: "have an argument with sb.（與某人爭吵）。",
+            opts_trans: ["平台；月台", "意見", "比賽", "爭吵（正確）"],
+            why: "唯有「爭吵」符合後面生氣離開的情境。",
+            trans: "Hannah 和一位隊友發生了爭吵，然後生氣地離開了。"
+          }
+        },
+        {
+          id: "wb_w6", no: 6,
+          stem: "It’s embarrassing that there was a hole in the back of my shirt! I ___ everyone saw it.",
+          options: ["tend", "bet", "contain", "admire"],
+          ans: 1, answer: "bet", pts: 3,
+          ex: {
+            clue: "襯衫背後有個破洞真尷尬，「我敢說」大家都看到了。",
+            words: "bet v. 斷定，敢說；embarrassing adj. 令人尷尬的；hole n. 破洞",
+            grammar: "I bet (that) + 子句：我敢保證／斷定……。",
+            opts_trans: ["傾向於", "斷定；敢說（正確）", "包含", "欽佩"],
+            why: "I bet 為本課高頻口語，表達很有把握的推測。",
+            trans: "我襯衫後面有個破洞真尷尬！我敢說大家都看到了。"
+          }
+        },
+        {
+          id: "wb_w7", no: 7,
+          stem: "With treatment, the patient’s body temperature returned to ___.",
+          options: ["normal", "option", "behavior", "intelligence"],
+          ans: 0, answer: "normal", pts: 3,
+          ex: {
+            clue: "接受治療後，病人體溫恢復「正常」，固定片語 return to normal。",
+            words: "treatment n. 治療；patient n. 病人；temperature n. 體溫；normal n. 正常狀況",
+            grammar: "return to normal / get back to normal（恢復正常）。",
+            opts_trans: ["正常狀況（正確）", "選項", "行為", "智力"],
+            why: "治療使體溫回到正常，只有 normal 搭配 return to 正確。",
+            trans: "經過治療後，病人的體溫恢復正常了。"
+          }
+        },
+        {
+          id: "wb_w8", no: 8,
+          stem: "Brian does not eat anything ___ because it makes his stomach hurt.",
+          options: ["tender", "peaceful", "spicy", "recent"],
+          ans: 2, answer: "spicy", pts: 3,
+          ex: {
+            clue: "會讓胃痛的食物通常是「辛辣的」。",
+            words: "spicy adj. 辛辣的；stomach n. 胃；hurt v. 疼痛",
+            grammar: "形容詞後置修飾不定代名詞 anything（anything spicy）。",
+            opts_trans: ["溫柔的；軟嫩的", "和平的", "辛辣的（正確）", "最近的"],
+            why: "辛辣食物容易刺激胃部引起不適，選 spicy。",
+            trans: "Brian 不吃任何辣的東西，因為那會讓他的胃痛。"
+          }
+        },
+        {
+          id: "wb_w9", no: 9,
+          stem: "Ernie suddenly had the <u>weird</u> idea of mixing cola with milk.",
+          options: ["clear", "strange", "favorite", "kind"],
+          ans: 1, answer: "strange", pts: 3,
+          ex: {
+            clue: "把可樂混牛奶是很「怪異的」點子，weird 同義詞為 strange / odd。",
+            words: "weird adj. 奇怪的（SYN strange, odd；ANT normal）",
+            grammar: "同義字替換題。",
+            opts_trans: ["清楚的", "奇怪的（正確）", "最喜愛的", "善良的"],
+            why: "clear（清楚）、favorite（最愛）、kind（親切）皆與 weird 無關。",
+            trans: "Ernie 突然有了一個把可樂和牛奶混在一起的怪點子。"
+          }
+        },
+        {
+          id: "wb_w10", no: 10,
+          stem: "Many trains got canceled because of the typhoon, and the station was <u>a mess</u>.",
+          options: ["survival", "guilt", "growth", "chaos"],
+          ans: 3, answer: "chaos", pts: 3,
+          ex: {
+            clue: "颱風讓很多班火車停駛，車站陷入「一團混亂」，mess 同義詞為 chaos。",
+            words: "mess n. [sing.] 混亂（SYN chaos）；cancel v. 取消；typhoon n. 颱風",
+            grammar: "be a mess = be in chaos（一團混亂）。",
+            opts_trans: ["生存", "愧疚", "成長", "混亂（正確）"],
+            why: "只有 chaos 與「車站一團亂」同義。",
+            trans: "因為颱風許多火車取消，車站陷入一片混亂。"
+          }
+        }
+      ]
+    },
+    {
+      id: "wb2",
+      shortTitle: "語法測驗",
+      title: "II. 語法測驗",
+      subtitle: "選出一個最適當的答案（每題 2 分，共 10 分）",
+      type: "choice",
+      points: 10,
+      questions: [
+        {
+          id: "wb_g1", no: 1,
+          stem: "We ___ that Bill was going to get married before he told us himself.",
+          options: ["will hear", "hear", "had heard", "have heard"],
+          ans: 2, answer: "had heard", pts: 2,
+          ex: {
+            clue: "在「他親自告訴我們（told，過去式）」之前，我們就已經「聽說了（had heard）」。",
+            words: "get married 結婚；hear that + 子句 聽說……",
+            grammar: "過去完成式 had heard（先）+ before + 過去簡單式 told（後）。",
+            opts_trans: ["未來式", "現在簡單式", "過去完成式（正確）", "現在完成式"],
+            why: "told 為過去式，較早發生的過去事件須用 had heard。",
+            trans: "在 Bill 親自告訴我們之前，我們就已經聽說他要結婚了。"
+          }
+        },
+        {
+          id: "wb_g2", no: 2,
+          stem: "Stephen Hawking ___ many people respected for his research, was one of the greatest scientists in history.",
+          options: ["what", ", whom", "that", ", which"],
+          ans: 1, answer: ", whom", pts: 2,
+          ex: {
+            clue: "專有名詞人名 Stephen Hawking 後已有右逗號，且關係子句中 people respected (him) 缺「受詞」，須選 , whom。",
+            words: "respect v. 敬重；research n. 研究；scientist n. 科學家",
+            grammar: "非限定關係子句：人名 + , whom + S + V,（不可用 that）。",
+            opts_trans: ["what（不可有先行詞）", ", whom（含逗號，指人受格，正確）", "that（不可用於非限定）", ", which（指事物）"],
+            why: "先刪去無逗號及指物的選項，人名受格加逗號唯有 , whom 正確。",
+            trans: "許多人因他的研究而敬重的史蒂芬・霍金，是史上最偉大的科學家之一。"
+          }
+        },
+        {
+          id: "wb_g3", no: 3,
+          stem: "Rita had never wanted a pet before she ___ that cute kitten.",
+          options: ["is noticing", "has noticed", "notices", "noticed"],
+          ans: 3, answer: "noticed", pts: 2,
+          ex: {
+            clue: "主句用過去完成式 had never wanted，before 引導較晚發生的動作使用過去簡單式 noticed。",
+            words: "kitten n. 小貓；notice v. 注意到",
+            grammar: "過去完成式（先）+ before + 過去簡單式（後）。",
+            opts_trans: ["現在進行式", "現在完成式", "現在簡單式", "過去簡單式（正確）"],
+            why: "主句為過去完成式基準，before 子句須搭配過去簡單式 noticed。",
+            trans: "在注意到那隻可愛的小貓之前，Rita 從來沒想過要養寵物。"
+          }
+        },
+        {
+          id: "wb_g4", no: 4,
+          stem: "A new cultural center ___ includes a big concert hall will open next year.",
+          options: ["that", ", who", "it", ", whom"],
+          ans: 0, answer: "that", pts: 2,
+          ex: {
+            clue: "先行詞 A new cultural center 是事物且不加逗號（限定關係子句），故用 that 或 which。",
+            words: "cultural center 文化中心；concert hall 音樂廳；include v. 包含",
+            grammar: "限定關係子句修飾事物：N + that/which + V。",
+            opts_trans: ["that（指事物，正確）", ", who（指人且誤加逗號）", "it（缺關代）", ", whom（指人受格）"],
+            why: "文化中心是事物，不可用 who/whom，也不可用代名詞 it 直接接動詞。",
+            trans: "一座包含大型音樂廳的新文化中心將於明年開幕。"
+          }
+        },
+        {
+          id: "wb_g5", no: 5,
+          stem: "Alisa used to ___ the water park a lot when she was little.",
+          options: ["visited", "visit", "visiting", "visits"],
+          ans: 1, answer: "visit", pts: 2,
+          ex: {
+            clue: "used to 表「過去常常」，後面必須接原形動詞 VR。",
+            words: "used to + VR 過去常常；water park 水上樂園",
+            grammar: "used to + 原形動詞（visit）。",
+            opts_trans: ["過去式", "原形動詞（正確）", "動名詞／現在分詞", "第三人稱單數"],
+            why: "不同於 be used to + V-ing（習慣於），這裡沒有 be 動詞，後接原形 visit。",
+            trans: "Alisa 小時候以前常常去那座水上樂園。"
+          }
+        }
+      ]
+    },
+    {
+      id: "wb3",
+      shortTitle: "綜合測驗",
+      title: "III. 綜合測驗",
+      subtitle: "根據文意選出一個最適當的答案（每題 2 分，共 10 分）",
+      type: "cloze",
+      points: 10,
+      passages: [
+        {
+          id: "wbp3",
+          title: "習作綜合測驗（p.4–5）",
+          text: "Breakups are painful, and moving forward can take a long time. After a breakup, many people may try to __1__ what went wrong. They may even regret not __2__ harder to save the relationship, but blaming themselves all the time won’t make things better. What they need to do is to focus on other things. Spending time on a relaxing hobby can help them __3__ for a while. Talking to parents or friends, __4__ can provide emotional support, is also a way to cope with sadness. __5__ it is not easy to let go of the past, anyone can start a new life if they give themselves enough time. Little by little, they may discover that being single can also be enjoyable.",
+          questions: [
+            {
+              id: "wb_c1", no: 1,
+              options: ["stir up", "argue with", "stop by", "figure out"],
+              ans: 3, answer: "figure out", pts: 2,
+              ex: {
+                clue: "分手後很多人會試著「搞懂／弄明白」哪裡出了問題（what went wrong）。",
+                words: "figure out 搞懂，弄明白；stir up 挑起；argue with 爭吵；stop by 順道停留",
+                grammar: "try to + VR + 間接問句受詞（what went wrong）。",
+                opts_trans: ["挑起，煽動", "與……爭吵", "順道停留", "搞懂，弄明白（正確）"],
+                why: "搭配疑問句 what went wrong 表找尋原因，選 figure out。",
+                trans: "分手後，許多人可能會試圖搞清楚哪裡出了問題。"
+              }
+            },
+            {
+              id: "wb_c2", no: 2,
+              options: ["try", "trying", "tried", "to try"],
+              ans: 1, answer: "trying", pts: 2,
+              ex: {
+                clue: "表達「後悔沒有更努力」使用 regret not + V-ing。",
+                words: "regret v. 後悔；save the relationship 挽救感情",
+                grammar: "regret + (not) + 動名詞 V-ing。",
+                opts_trans: ["原形動詞", "動名詞（正確）", "過去式／分詞", "不定詞"],
+                why: "regret 後接過去未做的遺憾行為須用動名詞 trying。",
+                trans: "他們甚至可能會後悔沒有更努力挽救這段感情。"
+              }
+            },
+            {
+              id: "wb_c3", no: 3,
+              options: ["keep in touch", "show their trust", "stay chill", "become cruel"],
+              ans: 2, answer: "stay chill", pts: 2,
+              ex: {
+                clue: "花時間在令人放鬆的嗜好上，可以幫助他們暫時「保持冷靜放鬆」。",
+                words: "stay chill 保持從容放鬆；relaxing hobby 令人放鬆的嗜好",
+                grammar: "help + O + (to) + 原形動詞。",
+                opts_trans: ["保持聯絡", "展現信任", "保持放鬆從容（正確）", "變得殘忍"],
+                why: "呼應 relaxing hobby（放鬆嗜好），唯有 stay chill 符合語意。",
+                trans: "花時間在令人放鬆的嗜好上，可以幫助他們暫時放鬆下來。"
+              }
+            },
+            {
+              id: "wb_c4", no: 4,
+              options: ["whom", "which", "who", "that"],
+              ans: 2, answer: "who", pts: 2,
+              ex: {
+                clue: "逗號後面為非限定關係子句，先行詞 parents or friends 指人，且後面 can provide 缺主詞，故選 who。",
+                words: "emotional support 情緒支持；provide v. 提供",
+                grammar: "逗號後指人主格用 who（禁用 that，也不可用受格 whom）。",
+                opts_trans: ["受格（錯誤）", "指事物", "指人主格（正確）", "不可用於逗號後"],
+                why: "子句缺主詞且先行詞是人、前面有逗號，唯一正確答案為 who。",
+                trans: "和能提供情緒支持的父母或朋友聊聊，也是面對悲傷的方法。"
+              }
+            },
+            {
+              id: "wb_c5", no: 5,
+              options: ["Even though", "So that", "As well as", "As soon as"],
+              ans: 0, answer: "Even though", pts: 2,
+              ex: {
+                clue: "「放下過去不容易」與「任何人都能開啟新生活」語意轉折，應填「雖然」。",
+                words: "even though 雖然；let go of 放下；enjoyable adj. 令人愉快的",
+                grammar: "Even though 引導讓步副詞子句，主句不加 but。",
+                opts_trans: ["雖然（正確）", "以便，為了", "以及", "一……就……"],
+                why: "前後句意形成對比讓步關係，故選 Even though。",
+                trans: "雖然放下過去並不容易，但只要給自己足夠的時間，任何人都能開啟新生活。"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      id: "wb4",
+      shortTitle: "對話練習",
+      title: "IV. 對話",
+      subtitle: "根據對話內容選出一個最適當的答案（每題 4 分，共 12 分）",
+      type: "choice",
+      points: 12,
+      questions: [
+        {
+          id: "wb_d1", no: 1,
+          stem: "Kelsey: Flora has been in a good mood all day. Do you know why?<br>Viola: I heard she met a new guy at school and can’t stop talking about him.<br>Kelsey: ___ That might explain it.",
+          options: [
+            "Maybe she is in love.",
+            "Maybe she’s already seeing someone else.",
+            "Maybe it wasn’t worth a shot.",
+            "Maybe she didn’t feel the same way."
+          ],
+          ans: 0, answer: "Maybe she is in love.", pts: 4,
+          ex: {
+            clue: "Flora 一整天心情都很好，而且一直談論在學校認識的新男生 → 合理推論「她可能談戀愛了」。",
+            words: "in a good mood 心情好；can’t stop V-ing 不停地……；in love 戀愛中",
+            grammar: "That might explain it.（這或許就能解釋了）。",
+            opts_trans: ["也許她戀愛了（正確）", "也許她已經有別的對象了", "也許不值得一試", "也許她沒有同樣的感覺"],
+            why: "後接 That might explain it，說明她好心情的原因是「戀愛了」。",
+            trans: "Kelsey：Flora 一整天心情都超好，你知道為什麼嗎？Viola：我聽說她在學校認識一個新男生，一直聊不停。Kelsey：也許她戀愛了，那大概可以解釋原因。"
+          }
+        },
+        {
+          id: "wb_d2", no: 2,
+          stem: "Louise: You look nervous. Are you OK?<br>Andrew: Um ... actually, there’s something I want to tell you. I have feelings for you. Would you like to go out with me?<br>Louise: It’s really nice of you to ask. You’re a great guy, but ___.",
+          options: [
+            "I want us to be more than just friends",
+            "I like you just as a friend",
+            "I have a crush on you",
+            "I’d love to get to know you better"
+          ],
+          ans: 1, answer: "I like you just as a friend", pts: 4,
+          ex: {
+            clue: "Andrew 告白後，Louise 用「You’re a great guy, but ...」婉拒（好人卡語氣）。",
+            words: "have feelings for sb. 對某人有好感；go out with sb. 和某人約會；have a crush on 暗戀",
+            grammar: "轉折語氣 but 引導婉拒理由。",
+            opts_trans: ["我想當不只是朋友", "我只是把你當朋友（正確）", "我暗戀你", "我想更了解你"],
+            why: "but 之後應接與告白期待相反的答覆，故選「只把你當朋友」。",
+            trans: "Louise：謝謝你開口，你是個很好的男生，但我只是把你當朋友。"
+          }
+        },
+        {
+          id: "wb_d3", no: 3,
+          stem: "Charlie: Why are you deleting all the photos of you and Joey?<br>Barbara: We just broke up, and the photos remind me of him every time I see them. ___<br>Charlie: I understand. Hope you feel better soon.",
+          options: [
+            "He just overthinks it.",
+            "It’s better to turn him down.",
+            "He’s not my type.",
+            "I’m trying to move on."
+          ],
+          ans: 3, answer: "I’m trying to move on.", pts: 4,
+          ex: {
+            clue: "剛分手而且看到照片會想起對方，所以刪照片是因為「正在試著往前走」。",
+            words: "delete v. 刪除；remind sb. of sth. 使想起；move on 向前邁進；turn down 拒絕",
+            grammar: "現在進行式表當下的努力方向。",
+            opts_trans: ["他只是想太多", "最好拒絕他", "他不是我的菜", "我正試著往前走（正確）"],
+            why: "刪照片避免睹物思人，正符合本課主題 move on。",
+            trans: "Barbara：我們剛分手，每次看到照片就會想起他，我正試著往前走。"
+          }
+        }
+      ]
+    },
+    {
+      id: "wb5",
+      shortTitle: "閱讀測驗",
+      title: "V. 閱讀測驗（一）＆（二）",
+      subtitle: "根據文本內容選出一個最適當的答案（每題 3 分，共 18 分）",
+      type: "cloze",
+      points: 18,
+      passages: [
+        {
+          id: "wbr1",
+          title: "（一）心理學家演講筆記（p.6–7）",
+          text: "While listening to a talk by a psychologist (心理學家), Amelia wrote down some notes. 1. Active Listening — Description: Listen to your partner and their feelings without interrupting (打斷) or trying to win the fight. Key Point: The goal of a discussion is to understand the other person, not to prove that they are wrong. 2. Using “I” Statements — Description: Say “I feel hurt when this happens” instead of “You always make me angry.” Key Point: Focusing on your own feelings avoids making the other person feel attacked. 3. Taking a Time-Out — Description: When emotions are too strong, agree to stop talking and cool down for a short time. Key Point: Taking a short break can prevent people from saying things they will regret later.",
+          questions: [
+            {
+              id: "wb_r1", no: 1,
+              stem: "What is the talk mainly about?",
+              options: [
+                "Tips for ending a relationship safely.",
+                "Healthy ways to cope with relationship problems.",
+                "Common reasons why couples have arguments.",
+                "Warning signs of a breakup people often miss."
+              ],
+              ans: 1, answer: "Healthy ways to cope with relationship problems.", pts: 3,
+              ex: {
+                clue: "筆記列出 Active Listening（積極傾聽）、Using “I” Statements（使用我訊息）、Taking a Time-Out（暫停冷靜）三種正向溝通方法。",
+                words: "cope with 應對，處理；relationship problems 感情問題；warning sign 警訊",
+                grammar: "主旨題：綜合三點皆為「如何健康處理伴侶衝突」。",
+                opts_trans: ["安全分手的技巧", "健康處理感情問題的方法（正確）", "情侶吵架的常見原因", "常被忽略的分手警訊"],
+                why: "全文聚焦於健康溝通與冷靜方法，而非分手或原因。",
+                trans: "這場演講的主旨是什麼？→ 健康處理感情問題的方法。"
+              }
+            },
+            {
+              id: "wb_r2", no: 2,
+              stem: "According to the notes, what should people do during a discussion?",
+              options: [
+                "Let their partner win the fight.",
+                "Get a result as soon as possible.",
+                "Respect their partners’ feelings.",
+                "Avoid using the word “I.”"
+              ],
+              ans: 2, answer: "Respect their partners’ feelings.", pts: 3,
+              ex: {
+                clue: "第 1 點明確指出：Listen to your partner and their feelings without interrupting，目標是理解對方。",
+                words: "respect v. 尊重；interrupt v. 打斷；avoid v. 避免",
+                grammar: "細節題：對照第 1 點 Key Point。",
+                opts_trans: ["讓伴侶贏得吵架", "盡快得出結果", "尊重伴侶的感受（正確）", "避免使用「我」這個字"],
+                why: "筆記建議使用「I」開頭表達感受（與 D 相反），也不求輸贏（A 錯誤）。",
+                trans: "根據筆記，人們在討論時應該怎麼做？→ 尊重伴侶的感受。"
+              }
+            },
+            {
+              id: "wb_r3", no: 3,
+              stem: "In which of the following situations is “Taking a Time-Out” most helpful?",
+              options: [
+                "When a couple are fighting over how to spend their money.",
+                "When someone keeps lying or breaking his or her promises.",
+                "When people feel lonely and need their partners to stay with them.",
+                "When people are too busy to text their partners back."
+              ],
+              ans: 0, answer: "When a couple are fighting over how to spend their money.", pts: 3,
+              ex: {
+                clue: "第 3 點 Taking a Time-Out 適用於「情緒過於強烈（When emotions are too strong）」時先暫停冷靜，以免說出後悔的話。",
+                words: "cool down 冷靜；fight over 為……爭吵；break promises 違背諾言",
+                grammar: "推論應用題。",
+                opts_trans: ["當情侶為了如何花錢吵架時（正確）", "當有人不斷說謊或爽約時", "當人們感到寂寞需要陪伴時", "當太忙沒空回訊息時"],
+                why: "爭執情緒高漲時最需要暫停冷靜（Time-Out）。",
+                trans: "以下哪種情況最適合使用「暫停冷靜」？→ 當情侶為了如何花錢爭吵時。"
+              }
+            }
+          ]
+        },
+        {
+          id: "wbr2",
+          title: "（二）分手後的情緒階段與尋求協助（p.7–8）",
+          text: "After a breakup, people may go through different stages of sadness. Some may at first feel shocked or refuse to believe that the relationship has ended. Later, they may feel angry, lonely, or even blame themselves. Some may keep thinking about the past and wishing things were different. These feelings are natural, but they do not always happen in the same order. People may experience several of them at the same time or may not experience all of them. As time passes, most people can gradually accept the breakup and begin to move forward. They may return to their usual activities or try something new. However, some people still feel sad or have trouble with daily life. If these problems continue, it may be time to seek professional help. Professional help often begins with talking to someone who is trained to listen and offer support. This includes counselors, psychologists, and doctors. They work in places such as schools, hospitals, clinics, and counseling centers. Asking for help can help people understand their feelings and build healthier relationships in the future.",
+          questions: [
+            {
+              id: "wb_r4", no: 4,
+              stem: "What is the second paragraph mainly about?",
+              options: [
+                "How to start a new life and when to ask for help.",
+                "How to start a new relationship after a breakup.",
+                "Why it is not easy to end a relationship.",
+                "Why some people cannot accept a breakup."
+              ],
+              ans: 0, answer: "How to start a new life and when to ask for help.", pts: 3,
+              ex: {
+                clue: "第二段（As time passes ...）談到接受分手、恢復活動或嘗試新事物（展開新生活），以及若問題持續何時應尋求專業協助。",
+                words: "gradually adv. 逐漸地；seek professional help 尋求專業協助",
+                grammar: "段落大意題。",
+                opts_trans: ["如何開始新生活及何時尋求幫助（正確）", "分手後如何開始新戀情", "為何分手不容易", "為何有人無法接受分手"],
+                why: "段落同時涵蓋「自我調適展開新生活」與「持續低落時尋求協助」。",
+                trans: "第二段的主旨是什麼？→ 如何開始新生活及何時尋求幫助。"
+              }
+            },
+            {
+              id: "wb_r5", no: 5,
+              stem: "According to the passage, which of the following is true about people’s feelings after a breakup?",
+              options: [
+                "They are neither normal nor common.",
+                "They always appear in the same order.",
+                "Everyone experiences all the stages of sadness.",
+                "Several feelings may come at the same time."
+              ],
+              ans: 3, answer: "Several feelings may come at the same time.", pts: 3,
+              ex: {
+                clue: "第一段原文：People may experience several of them at the same time or may not experience all of them。",
+                words: "at the same time 同時；in the same order 按相同順序",
+                grammar: "細節比對題。",
+                opts_trans: ["它們既不正常也不常見", "它們總是照相同順序出現", "每個人都會經歷所有悲傷階段", "好幾種情緒可能同時出現（正確）"],
+                why: "A、B、C 皆與第一段原文敘述相反。",
+                trans: "根據文章，關於分手後情緒何者正確？→ 數種情緒可能同時出現。"
+              }
+            },
+            {
+              id: "wb_r6", no: 6,
+              stem: "What does “counselor” mean in the last paragraph?",
+              options: [
+                "A program to help people meet new friends or dates.",
+                "A place to protect people from harm in a relationship.",
+                "A person who gives advice and support.",
+                "A way to repair a broken relationship."
+              ],
+              ans: 2, answer: "A person who gives advice and support.", pts: 3,
+              ex: {
+                clue: "第三段原文：someone who is trained to listen and offer support. This includes counselors, psychologists, and doctors。",
+                words: "counselor n. 諮商師，輔導老師；offer support 提供支持",
+                grammar: "字義猜測題（依上下文定義）。",
+                opts_trans: ["交新朋友的課程", "保護人們的場所", "提供建議與支持的人（正確）", "修復破裂關係的方法"],
+                why: "上句明確定義 counselor 是受過訓練、提供傾聽與支持的「人」。",
+                trans: "最後一段中的 counselor 是什麼意思？→ 提供建議與支持的人。"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      id: "wb6",
+      shortTitle: "片語填充",
+      title: "VI. 填充",
+      subtitle: "依中文與字首提示填入本課片語（每格 2 分，共 8 分）",
+      type: "fill",
+      points: 8,
+      questions: [
+        {
+          id: "wb_f1", no: 1,
+          cn: "面試前我很緊張，所以我深呼吸讓自己冷靜下來。",
+          en: "I was very nervous before the interview, so I took some deep breaths to ((0)) ((1)).",
+          blanks: [
+            { label: "(c)", ans: "calm", accept: ["calm"] },
+            { label: "", ans: "down", accept: ["down"] }
+          ],
+          pts: 2,
+          ex: {
+            clue: "「冷靜下來」對應本課片語 calm down（字首提示 c）。",
+            words: "calm down 冷靜；take deep breaths 深呼吸；interview n. 面試",
+            grammar: "表目的之不定詞 to + 原形片語 calm down。",
+            trans: "面試前我很緊張，所以我深呼吸讓自己冷靜下來。"
+          }
+        },
+        {
+          id: "wb_f2", no: 2,
+          cn: "男孩說他不是故意破壞那座雕像的。",
+          en: "The boy said he didn’t break the statue ((0)) ((1)).",
+          blanks: [
+            { label: "", ans: "on", accept: ["on"] },
+            { label: "(p)", ans: "purpose", accept: ["purpose"] }
+          ],
+          pts: 2,
+          ex: {
+            clue: "「故意地」對應本課片語 on purpose（字首提示 p）。",
+            words: "on purpose 故意地（ANT by accident）；statue n. 雕像",
+            grammar: "介系詞片語 on purpose 修飾動詞 break。",
+            trans: "男孩說他不是故意打破那座雕像的。"
+          }
+        }
+      ]
+    },
+    {
+      id: "wb7",
+      shortTitle: "句型練習",
+      title: "VII. 句型練習",
+      subtitle: "句子重組、合併與中譯英（每題 3 分，共 12 分）",
+      type: "sentence",
+      points: 12,
+      questions: [
+        {
+          id: "wb_s1", no: 1,
+          task: "【句子重組】to go surfing last weekend, / Tommy had / was too bad / planned / but the weather",
+          answer: "Tommy had planned to go surfing last weekend, but the weather was too bad.",
+          accept: [
+            "Tommy had planned to go surfing last weekend, but the weather was too bad."
+          ],
+          pts: 3,
+          ex: {
+            clue: "前半句「原本計畫去衝浪」用過去完成式 Tommy had planned to go surfing last weekend,，後半接 but the weather was too bad。",
+            words: "plan to + VR 計畫做某事；go surfing 去衝浪",
+            grammar: "過去完成式 had planned 表示在過去天候轉差前就已經計畫好。",
+            trans: "Tommy 上週末原本計畫去衝浪，但天氣太糟糕了。"
+          }
+        },
+        {
+          id: "wb_s2", no: 2,
+          task: "【句子重組】sells, / which / These spring rolls, / a food stand / are served with a special sauce",
+          answer: "These spring rolls, which a food stand sells, are served with a special sauce.",
+          accept: [
+            "These spring rolls, which a food stand sells, are served with a special sauce."
+          ],
+          pts: 3,
+          ex: {
+            clue: "主詞 These spring rolls, 插入非限定關係子句 which a food stand sells,，主要動詞為 are served with a special sauce。",
+            words: "spring roll n. 春捲；food stand 食物攤；be served with 搭配……供應；special sauce 特製醬汁",
+            grammar: "非限定關係子句插入主詞與動詞之間，前後須加逗號。",
+            trans: "這些由某個食物攤販售的春捲，會搭配特製醬汁一起供應。"
+          }
+        },
+        {
+          id: "wb_s3", no: 3,
+          task: "【合併句子】用提示字 before 和過去完成式 had + p.p. 合併：The empty cans piled up at the street corner for days. / The empty cans were taken away yesterday.",
+          answer: "The empty cans had piled up at the street corner for days before they were taken away yesterday.",
+          accept: [
+            "The empty cans had piled up at the street corner for days before they were taken away yesterday.",
+            "The empty cans had piled up at the street corner for days before the empty cans were taken away yesterday."
+          ],
+          pts: 3,
+          ex: {
+            clue: "「空罐子堆積好幾天」先發生（had piled up），「昨天被收走」後發生（before they were taken away yesterday）。",
+            words: "pile up 堆積；street corner 街角；be taken away 被清走",
+            grammar: "S + had + Vpp + before + 過去簡單被動式子句。",
+            trans: "那些空罐子昨天被清走之前，已經在街角堆積好幾天了。"
+          }
+        },
+        {
+          id: "wb_s4", no: 4,
+          task: "【中譯英】已剛從一個交換計畫回來的 Maria 將要分享她的經驗。（關係子句）",
+          answer: "Maria, who has just returned from an exchange program, is going to share her experiences.",
+          accept: [
+            "Maria, who has just returned from an exchange program, is going to share her experiences.",
+            "Maria, who has just returned from an exchange program, will share her experiences.",
+            "Maria, who has just returned from an exchange program, is going to/will share her experiences.",
+            "Maria, who just returned from an exchange program, is going to share her experiences.",
+            "Maria, who just returned from an exchange program, will share her experiences."
+          ],
+          pts: 3,
+          ex: {
+            clue: "人名 Maria 為專有名詞，須用「逗號＋who」插入非限定關係子句：has just returned from an exchange program。",
+            words: "return from 從……返回；exchange program 交換計畫；share experiences 分享經驗",
+            grammar: "非限定關係子句：Maria, who + 現在完成式, is going to / will + VR。",
+            trans: "剛從交換計畫回來的 Maria 將要分享她的經驗。"
+          }
+        }
+      ]
+    }
+  ]
+};
+</script>
+<script src="../assets/exam-engine.js"></script>
+</body>
+</html>
