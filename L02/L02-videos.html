@@ -1,0 +1,540 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>L02 教學影片｜Real, Fake, or AI?｜翰林技英 Choice 第四冊</title>
+<script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-slate-100 min-h-screen text-slate-800">
+<div class="max-w-5xl mx-auto p-4 md:p-6">
+    <div class="flex flex-wrap items-center justify-between gap-3 mb-6">
+        <div>
+            <a href="../index.html" class="inline-flex items-center gap-1.5 text-sm font-semibold text-slate-600 hover:text-slate-900 bg-white px-3.5 py-2 rounded-xl shadow-sm border border-slate-200 transition">← 返回首頁總覽</a>
+        </div>
+        <div class="text-sm text-slate-500 font-medium">翰林技英 Choice 第四冊 · 教學影片專區</div>
+    </div>
+
+    <header class="bg-white rounded-2xl shadow-sm border border-slate-200 p-6 mb-6">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+            <div>
+                <span class="inline-block bg-zinc-800 text-white text-xs font-bold px-3 py-1 rounded-full mb-2">L02 教學影片 · Vox Paper</span>
+                <h1 class="text-2xl md:text-3xl font-extrabold text-slate-800">L02 Real, Fake, or AI?｜教學影片專區</h1>
+                <p class="text-slate-500 mt-1 text-sm md:text-base">中英雙語課文動畫導讀：Reading p.36–38 ＋ Reading Tip（Identifying Sources）</p>
+            </div>
+        </div>
+    </header>
+
+    <div id="tabs" class="flex flex-wrap gap-2.5 mb-5"></div>
+
+    <section class="bg-white rounded-2xl shadow-sm border border-slate-200 overflow-hidden mb-6">
+        <div id="playerArea" class="aspect-video bg-slate-950 w-full relative"></div>
+        <div class="p-5 md:p-6">
+            <div class="flex flex-wrap items-start justify-between gap-3 mb-3">
+                <div>
+                    <span id="vidBadge" class="inline-block text-xs font-bold px-2.5 py-1 rounded-lg bg-amber-100 text-amber-800 mb-2"></span>
+                    <h2 id="vidTitle" class="text-xl font-bold text-slate-800"></h2>
+                </div>
+                <a id="ytExtLink" href="#" target="_blank" rel="noopener"
+                    class="hidden inline-flex items-center gap-1.5 text-sm font-bold text-red-600 hover:text-red-700 bg-red-50 hover:bg-red-100 px-3.5 py-2 rounded-xl transition shrink-0">▶ 在 YouTube 開啟 ↗</a>
+                <span id="modeChip" class="inline-flex items-center gap-1.5 text-xs font-bold px-3 py-1.5 rounded-xl bg-slate-100 text-slate-600 shrink-0"></span>
+            </div>
+            <p id="vidSummary" class="text-slate-600 text-sm md:text-base mb-5 leading-relaxed"></p>
+
+            <div class="border-t border-slate-100 pt-4">
+                <h3 class="text-sm font-bold text-slate-700 mb-2.5">⏱️ 點擊章節快速跳轉（直接從該段落開始播放）</h3>
+                <div id="chapters" class="flex flex-wrap gap-2"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Collapsible Full Bilingual Transcript -->
+    <section class="bg-white rounded-2xl shadow-sm border border-slate-200 overflow-hidden mb-6">
+        <button id="transcriptToggle" type="button"
+            class="w-full flex items-center justify-between px-6 py-4 text-left hover:bg-slate-50 transition cursor-pointer">
+            <div>
+                <h3 class="text-base md:text-lg font-bold text-slate-800">📜 完整中英雙語逐字稿（47 句）</h3>
+                <p class="text-xs md:text-sm text-slate-500 mt-0.5">點擊展開對照英文與繁中字幕；本機播放或 YouTube 模式下點擊時間碼可直接跳轉</p>
+            </div>
+            <span id="transcriptArrow" class="text-slate-500 font-bold text-lg transition-transform">▾</span>
+        </button>
+        <div id="transcriptBody" class="hidden border-t border-slate-100 divide-y divide-slate-100 max-h-[600px] overflow-y-auto"></div>
+    </section>
+
+    <!-- Sources & Production Specs -->
+    <section class="bg-white rounded-2xl shadow-sm border border-slate-200 p-5 md:p-6">
+        <h3 class="text-sm font-bold text-slate-700 mb-3">📚 影片規格、資料來源與授權出處</h3>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-3 text-xs md:text-sm text-slate-600 leading-relaxed">
+            <div class="bg-slate-50 rounded-xl p-3.5 border border-slate-100">
+                <div class="font-bold text-slate-800 mb-1">影片技術規格</div>
+                <ul class="space-y-1 list-disc list-inside">
+                    <li>範圍：Reading p.36–38 ＋ Reading Tip（Identifying Sources）</li>
+                    <li>規格：1920×1080｜30fps｜2 分 49.8 秒｜中英雙語字幕</li>
+                    <li>風格：Vox Paper（紙張拼貼動畫）</li>
+                    <li>配音：ElevenLabs（Daniel · eleven_multilingual_v2）</li>
+                    <li>配樂：程式合成輕快和弦（bgm.py）</li>
+                </ul>
+            </div>
+            <div class="bg-slate-50 rounded-xl p-3.5 border border-slate-100">
+                <div class="font-bold text-slate-800 mb-1">事實查核與引用出處</div>
+                <ul class="space-y-1 list-disc list-inside">
+                    <li>教材依據：翰林技高英文 Choice 版第四冊 L2（僅作教學改寫）</li>
+                    <li>數據查核：Columbia Journalism School / Tow Center for Digital Journalism（8 款 AI、1,600 次引述測試，整體超過 60% 歸因錯誤）</li>
+                    <li>查核工具：<a href="https://tfc-taiwan.org.tw/" target="_blank" rel="noopener" class="text-blue-600 hover:underline">Taiwan FactCheck Center 台灣事實查核中心</a>、Google Reverse Image Search</li>
+                    <li>字型：Noto Serif TC、Noto Sans TC、JetBrains Mono、Iansui（SIL OFL）</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <footer class="text-center text-slate-400 text-xs mt-8 pb-6">
+        翰林技英 Choice 第四冊 · L02 教學影片專區
+    </footer>
+</div>
+
+<script>
+"use strict";
+
+/* 上傳 YouTube 後，將影片 ID（例如 "dQw4w9WgXcQ"）填入下方即可自動切換為 YouTube 嵌入播放器 */
+const YOUTUBE_ID = "";
+
+const LOCAL_VIDEO_PATH = "../../L2_edu_motion/final.mp4";
+const IS_LOCAL = location.protocol === "file:" || location.hostname === "localhost" || location.hostname === "127.0.0.1";
+
+const VIDEOS = [
+  {
+    id: YOUTUBE_ID,
+    tab: "🎬 課文導讀：Real, Fake, or AI?",
+    tag: "Vox Paper Explainer",
+    duration: "2:49.8",
+    title: "【技高英文 B4L2 導讀】Real, Fake, or AI?｜Reading Tip ＋ 六段課文雙語動畫",
+    summary: "以紙張拼貼（Vox Paper）視覺拆解 Reading Tip「識別資訊來源（Identifying Sources）」與課文全部 6 段重點，搭配東京老師作業案例、哥倫比亞大學新聞學院 60% 研究數據、長眉毛貓修圖實驗與台灣事實查核工具。",
+    chapters: [
+      { sec: 0, time: "00:00", label: "Reading Tip: Identifying Sources（識別資訊來源）" },
+      { sec: 16, time: "00:16", label: "Paragraph 1: How Reliable Is It?" },
+      { sec: 31, time: "00:31", label: "Paragraph 2: Tokyo Teacher & AI Homework" },
+      { sec: 60, time: "01:00", label: "Paragraph 3: Columbia Journalism School (60%)" },
+      { sec: 84, time: "01:24", label: "Paragraph 4: Fake Pictures — Cat Eyebrows" },
+      { sec: 118, time: "01:58", label: "Paragraph 5: What If False Videos Spread?" },
+      { sec: 142, time: "02:22", label: "Paragraph 6: Stay Alert & Fact-Checking Tools" }
+    ]
+  }
+];
+
+const RAW_SRT = `1
+00:00:00,496 --> 00:00:03,393
+Reading tip: Identifying sources.
+閱讀技巧：識別資訊來源。
+
+2
+00:00:03,712 --> 00:00:07,875
+Pay attention to phrases like "according to," "based on,"
+留意「根據……」、「基於……」，
+
+3
+00:00:08,240 --> 00:00:11,021
+"in the words of," and "as reported by."
+以及「用……的話說」與「據……報導」。
+
+4
+00:00:11,654 --> 00:00:15,154
+They help you spot where information really comes from.
+這些線索能幫你辨識資訊的真實來源。
+
+5
+00:00:16,515 --> 00:00:18,773
+There’s a lot of information on the Internet,
+網路上有大量資訊，
+
+6
+00:00:19,127 --> 00:00:21,223
+but how much of it is reliable?
+但到底有多少是可靠的？
+
+7
+00:00:21,763 --> 00:00:25,228
+In particular, can we always trust AI tools
+尤其是，我們能永遠信任 AI 工具，
+
+8
+00:00:25,327 --> 00:00:27,132
+or all the images we see?
+或是我們看見的所有圖片嗎？
+
+9
+00:00:27,452 --> 00:00:30,279
+To find out, let’s look at some examples.
+想找出答案，我們來看看幾個例子。
+
+10
+00:00:31,640 --> 00:00:34,200
+Many people use AI as an assistant,
+許多人把 AI 當作助手，
+
+11
+00:00:34,577 --> 00:00:37,776
+but not everyone fact-checks the content it generates.
+但並非人人都會查核它生成的內容。
+
+12
+00:00:38,211 --> 00:00:40,458
+As reported by a local newspaper,
+據當地一家報紙報導，
+
+13
+00:00:40,777 --> 00:00:45,218
+a schoolteacher in Tokyo found that over half of his students
+東京一名老師發現超過半數的學生，
+
+14
+00:00:45,363 --> 00:00:48,968
+had the same wrong answer on their science homework.
+自然科作業都寫了同一個錯誤答案。
+
+15
+00:00:49,542 --> 00:00:52,567
+It turned out that they had gotten it from an AI tool.
+結果發現，他們都是從 AI 工具得來的。
+
+16
+00:00:53,049 --> 00:00:55,377
+The teacher didn’t criticize the students
+老師沒有批評學生，
+
+17
+00:00:55,580 --> 00:00:59,231
+but instead taught them how to check information properly.
+而是教他們如何正確查證資訊。
+
+18
+00:01:00,488 --> 00:01:02,688
+If AI were always accurate,
+如果 AI 永遠準確，
+
+19
+00:01:02,914 --> 00:01:05,672
+researchers wouldn’t need to warn us about the risks.
+研究者就不必警告我們其中的風險。
+
+20
+00:01:06,177 --> 00:01:08,447
+According to Columbia Journalism School,
+根據哥倫比亞大學新聞學院的研究，
+
+21
+00:01:08,650 --> 00:01:12,580
+around 60% of the answers that are offered by AI tools
+由 AI 工具提供的回答中，約有 60%
+
+22
+00:01:12,678 --> 00:01:16,632
+such as ChatGPT and Gemini are inaccurate.
+（如 ChatGPT 與 Gemini）並不準確。
+
+23
+00:01:16,951 --> 00:01:21,253
+Therefore, if you "outsource" an assignment to such programs,
+因此，如果你把作業「外包」給這類程式，
+
+24
+00:01:21,514 --> 00:01:23,598
+make sure they don’t get you into trouble.
+務必小心別讓它們惹麻煩。
+
+25
+00:01:24,854 --> 00:01:28,645
+Fake pictures: seeing is not believing.
+假照片：眼見不一定為憑。
+
+26
+00:01:29,150 --> 00:01:31,257
+Because of new photo editing tools,
+因為新的修圖工具，
+
+27
+00:01:31,448 --> 00:01:34,844
+even photographs are no longer a guarantee of truth.
+連照片都不再是真實的保證。
+
+28
+00:01:35,442 --> 00:01:38,188
+Here are two photos of the same cat.
+這裡有同一隻貓的兩張照片。
+
+29
+00:01:38,670 --> 00:01:41,288
+One has eyebrows, but the other doesn’t.
+一張有眉毛，另一張沒有。
+
+30
+00:01:41,862 --> 00:01:45,119
+Can you spot which photo has been digitally changed?
+你能看出哪張經過數位修改嗎？
+
+31
+00:01:45,310 --> 00:01:48,381
+In fact, the cat does have that cute mustache,
+其實這隻貓真的有可愛的白鬍子，
+
+32
+00:01:48,654 --> 00:01:50,750
+but the eyebrows were added.
+但眉毛是後來加上去的。
+
+33
+00:01:51,197 --> 00:01:53,315
+Yet, when the picture first appeared,
+然而，當照片剛出現時，
+
+34
+00:01:53,635 --> 00:01:57,321
+many people believed the cat with the eyebrows actually existed.
+許多人相信有眉毛的貓真的存在。
+
+35
+00:01:58,612 --> 00:02:01,718
+Sharing a fun picture like this may not be a big deal,
+分享這種有趣圖片也許沒什麼大不了，
+
+36
+00:02:02,037 --> 00:02:07,128
+but what if a photo or video misleads people with false information?
+但萬一照片或影片以假資訊誤導大眾呢？
+
+37
+00:02:07,610 --> 00:02:10,391
+For example, fake disaster scenes
+例如，假災難現場
+
+38
+00:02:10,489 --> 00:02:15,430
+and realistic AI-generated videos are spreading on social media.
+和逼真的 AI 生成影片正在社群瘋傳。
+
+39
+00:02:15,969 --> 00:02:17,670
+If people start to believe them,
+如果人們開始相信這些假畫面，
+
+40
+00:02:17,989 --> 00:02:21,234
+they could cause a panic or hurt a person’s good name.
+就可能引起恐慌，或傷害他人名譽。
+
+41
+00:02:22,514 --> 00:02:25,667
+In a world where information is not always what it seems,
+在資訊未必如表面所見的世界裡，
+
+42
+00:02:25,963 --> 00:02:28,383
+staying alert is very important.
+保持警覺非常重要。
+
+43
+00:02:28,958 --> 00:02:31,797
+One tip is to use fact-checking tools
+秘訣一是使用事實查核工具，
+
+44
+00:02:32,127 --> 00:02:36,731
+like Taiwan FactCheck Center or Google Reverse Image Search.
+如台灣事實查核中心或 Google 反向圖片搜尋。
+
+45
+00:02:37,422 --> 00:02:40,632
+Another is to give all information a careful look.
+秘訣二是仔細檢視所有資訊。
+
+46
+00:02:41,230 --> 00:02:44,115
+After all, technology can only help us
+畢竟，科技只有在我們
+
+47
+00:02:44,318 --> 00:02:46,623
+if we keep our eyes open for the truth.
+睜大雙眼追尋真相時，才能真正幫到我們。`;
+
+function parseSrt(raw) {
+  return raw.trim().split(/\n\s*\n/).map(function (block) {
+    const lines = block.trim().split(/\n/);
+    if (lines.length < 3) return null;
+    const m = lines[1].match(/(\d{2}):(\d{2}):(\d{2}),(\d{3})/);
+    const sec = m ? (+m[1]) * 3600 + (+m[2]) * 60 + (+m[3]) + (+m[4]) / 1000 : 0;
+    const disp = m ? m[2] + ":" + m[3] : "00:00";
+    return {
+      idx: parseInt(lines[0], 10),
+      sec: sec,
+      time: disp,
+      en: lines[2] || "",
+      zh: lines[3] || ""
+    };
+  }).filter(Boolean);
+}
+
+const TRANSCRIPT = parseSrt(RAW_SRT);
+let currentIdx = 0;
+let currentStartSec = 0;
+
+function buildEmbedUrl(id, startSec, autoplay) {
+  const params = new URLSearchParams({ rel: "0", playsinline: "1" });
+  if (startSec > 0) params.set("start", String(Math.floor(startSec)));
+  if (autoplay) params.set("autoplay", "1");
+  return "https://www.youtube.com/embed/" + id + "?" + params.toString();
+}
+
+function renderPlayer(v, startSec, autoplay) {
+  const area = document.getElementById("playerArea");
+  const extLink = document.getElementById("ytExtLink");
+  const modeChip = document.getElementById("modeChip");
+
+  if (v.id) {
+    modeChip.textContent = "YouTube 嵌入播放";
+    extLink.classList.remove("hidden");
+    extLink.href = startSec > 0
+      ? "https://youtu.be/" + v.id + "?t=" + Math.floor(startSec)
+      : "https://youtu.be/" + v.id;
+    area.innerHTML = "";
+    const iframe = document.createElement("iframe");
+    iframe.id = "ytFrame";
+    iframe.className = "w-full h-full";
+    iframe.src = buildEmbedUrl(v.id, startSec, autoplay);
+    iframe.title = "教學影片播放器";
+    iframe.frameBorder = "0";
+    iframe.referrerPolicy = "strict-origin-when-cross-origin";
+    iframe.allow = "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";
+    iframe.allowFullscreen = true;
+    area.appendChild(iframe);
+  } else if (IS_LOCAL) {
+    modeChip.textContent = "💻 本機影片播放器";
+    extLink.classList.add("hidden");
+    let vidEl = document.getElementById("localVideo");
+    if (!vidEl) {
+      area.innerHTML = "";
+      vidEl = document.createElement("video");
+      vidEl.id = "localVideo";
+      vidEl.className = "w-full h-full bg-black";
+      vidEl.controls = true;
+      vidEl.preload = "metadata";
+      vidEl.src = LOCAL_VIDEO_PATH;
+      area.appendChild(vidEl);
+    }
+    if (typeof startSec === "number" && (startSec > 0 || autoplay)) {
+      const seekAndPlay = function () {
+        vidEl.currentTime = startSec;
+        if (autoplay) vidEl.play().catch(function () {});
+      };
+      if (vidEl.readyState >= 1) seekAndPlay();
+      else vidEl.addEventListener("loadedmetadata", seekAndPlay, { once: true });
+    }
+  } else {
+    modeChip.textContent = "☁️ 雲端待機（尚未填入 YouTube ID）";
+    extLink.classList.add("hidden");
+    area.className = "bg-gradient-to-br from-slate-900 via-slate-800 to-zinc-900 w-full p-6 md:p-10 flex items-center justify-center";
+    area.innerHTML =
+      '<div class="max-w-xl text-center text-white">' +
+        '<div class="inline-flex items-center justify-center w-14 h-14 rounded-2xl bg-amber-500/20 border border-amber-400/40 text-3xl mb-4">🎬</div>' +
+        '<h3 class="text-xl md:text-2xl font-extrabold mb-2">影片已完成製作，即將上架 YouTube</h3>' +
+        '<p class="text-slate-300 text-sm md:text-base leading-relaxed mb-4">上傳至 YouTube 後，只要在原始碼將 <code class="bg-white/10 px-2 py-0.5 rounded text-amber-300">YOUTUBE_ID</code> 填入影片代碼，此區塊即自動切換為嵌入播放器與章節跳轉。</p>' +
+        '<div class="flex flex-wrap justify-center gap-2 text-xs font-semibold">' +
+          '<span class="px-3 py-1 rounded-full bg-white/10 text-slate-200">1920×1080 · 30fps</span>' +
+          '<span class="px-3 py-1 rounded-full bg-white/10 text-slate-200">片長 2:49.8</span>' +
+          '<span class="px-3 py-1 rounded-full bg-white/10 text-slate-200">Vox Paper 紙張拼貼</span>' +
+          '<span class="px-3 py-1 rounded-full bg-white/10 text-slate-200">中英雙語字幕</span>' +
+        '</div>' +
+      '</div>';
+  }
+}
+
+function renderTabs() {
+  const tabsEl = document.getElementById("tabs");
+  tabsEl.innerHTML = "";
+  VIDEOS.forEach(function (v, i) {
+    const btn = document.createElement("button");
+    btn.type = "button";
+    const active = i === currentIdx;
+    btn.className = active
+      ? "px-4 py-2.5 rounded-xl font-bold text-sm bg-zinc-800 text-white shadow transition cursor-pointer"
+      : "px-4 py-2.5 rounded-xl font-bold text-sm bg-white text-slate-700 border border-slate-200 hover:bg-slate-50 transition cursor-pointer";
+    btn.textContent = v.tab + "（" + v.duration + "）";
+    btn.addEventListener("click", function () { selectVideo(i, 0, false); });
+    tabsEl.appendChild(btn);
+  });
+}
+
+function renderChapters(v, activeSec, isActiveJump) {
+  const chEl = document.getElementById("chapters");
+  chEl.innerHTML = "";
+  v.chapters.forEach(function (ch) {
+    const b = document.createElement("button");
+    b.type = "button";
+    const isCurrent = Math.floor(activeSec || 0) === ch.sec && isActiveJump;
+    b.className = isCurrent
+      ? "px-3 py-1.5 rounded-lg text-xs md:text-sm font-bold bg-amber-500 text-white shadow-sm transition cursor-pointer"
+      : "px-3 py-1.5 rounded-lg text-xs md:text-sm font-semibold bg-slate-100 text-slate-700 hover:bg-amber-100 hover:text-amber-900 transition cursor-pointer";
+    b.textContent = ch.time + " " + ch.label;
+    b.addEventListener("click", function () { selectVideo(currentIdx, ch.sec, true); });
+    chEl.appendChild(b);
+  });
+}
+
+function selectVideo(idx, startSec, autoplay) {
+  currentIdx = idx;
+  currentStartSec = startSec || 0;
+  const v = VIDEOS[idx];
+  renderTabs();
+  document.getElementById("vidBadge").textContent = v.tag + " · 片長 " + v.duration;
+  document.getElementById("vidTitle").textContent = v.title;
+  document.getElementById("vidSummary").textContent = v.summary;
+  renderPlayer(v, currentStartSec, !!autoplay);
+  renderChapters(v, currentStartSec, !!autoplay);
+}
+
+function renderTranscript() {
+  const body = document.getElementById("transcriptBody");
+  body.innerHTML = "";
+  TRANSCRIPT.forEach(function (item) {
+    const row = document.createElement("div");
+    row.className = "flex items-start gap-3 px-5 py-3 hover:bg-amber-50/50 transition";
+
+    const btn = document.createElement("button");
+    btn.type = "button";
+    btn.className = "shrink-0 font-mono text-xs font-bold px-2.5 py-1 rounded-md bg-slate-100 text-slate-700 hover:bg-amber-500 hover:text-white transition cursor-pointer mt-0.5";
+    btn.textContent = item.time;
+    btn.title = "跳轉至 " + item.time;
+    btn.addEventListener("click", function () {
+      selectVideo(currentIdx, item.sec, true);
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+
+    const textWrap = document.createElement("div");
+    textWrap.className = "flex-1 min-w-0";
+    const enEl = document.createElement("div");
+    enEl.className = "text-sm md:text-base font-semibold text-slate-800 leading-snug";
+    enEl.textContent = item.en;
+    const zhEl = document.createElement("div");
+    zhEl.className = "text-xs md:text-sm text-slate-500 mt-0.5 leading-snug";
+    zhEl.textContent = item.zh;
+    textWrap.appendChild(enEl);
+    textWrap.appendChild(zhEl);
+
+    row.appendChild(btn);
+    row.appendChild(textWrap);
+    body.appendChild(row);
+  });
+}
+
+document.getElementById("transcriptToggle").addEventListener("click", function () {
+  const body = document.getElementById("transcriptBody");
+  const arrow = document.getElementById("transcriptArrow");
+  const opening = body.classList.contains("hidden");
+  body.classList.toggle("hidden");
+  arrow.style.transform = opening ? "rotate(180deg)" : "";
+});
+
+renderTranscript();
+selectVideo(0, 0, false);
+</script>
+</body>
+</html>
