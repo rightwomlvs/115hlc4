@@ -1,0 +1,694 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>L02 Real, Fake, or AI?｜學習評量卷（G4K）互動測驗（翰林技英 Choice 第四冊）</title>
+<link rel="stylesheet" href="../assets/exam-engine.css">
+</head>
+<body>
+<div id="exam-root"></div>
+<script>
+"use strict";
+window.EXAM_META = {
+  unit: "L02",
+  unitEn: "Real, Fake, or AI?",
+  unitZh: "G4K 學習評量卷｜完整互動練習：字彙、語法、綜合測驗、對話、圖表閱讀與句型",
+  badge: "Lesson 2｜技術型高中 G4K 學習評量卷－英文（4）C 版",
+  theme: "teal",
+  mode: "standard",
+  gateKey: "assessments",
+  homeUrl: "../index.html",
+  configUrl: "../config.json",
+  sourceNote: "題目來源：翰林出版 技術型高中 G4K 學習評量卷－英文（4）C 版 第 2 課。閱讀測驗圖表數據依原卷 2025 Taiwan Internet Report 重製為無障礙 HTML/CSS 長條圖。"
+};
+
+window.DATA = {
+  num: 2,
+  en: "Real, Fake, or AI?",
+  zh: "G4K 學習評量卷（完整 100 分）",
+  sections: [
+    {
+      id: "sec1a",
+      shortTitle: "文意字彙(填)",
+      title: "一、文意字彙（第 1～4 題：填入適當的字彙）",
+      subtitle: "每題 2 分，共 8 分（依首尾字母提示作答）",
+      type: "word",
+      points: 8,
+      questions: [
+        {
+          id: "a1", no: 1,
+          sent: "Instead of <span class='hint'>c zing</span> my idea, please give me some useful advice.",
+          answer: "criticizing", accept: ["criticizing"], pts: 2,
+          ex: {
+            clue: "介系詞片語 Instead of（而不是）後面須接動名詞 V-ing，語意為「批評」。",
+            words: "criticize [ˋkrɪtə͵saɪz] vt. 批評；instead of 而不是；useful advice 有用的建議",
+            grammar: "instead of + V-ing / N，動詞 criticize 去 e 加 ing → criticizing。",
+            trans: "請給我一些有用的建議，而不是只會批評我的想法。"
+          }
+        },
+        {
+          id: "a2", no: 2,
+          sent: "Dinosaurs <span class='hint'>e ted</span> from about 230 million to 66 million years ago.",
+          answer: "existed", accept: ["existed"], pts: 2,
+          ex: {
+            clue: "恐龍「存在」於數千萬年前（years ago），動詞須使用過去式 existed。",
+            words: "exist [ɪgˋzɪst] vi. 存在；dinosaur n. 恐龍",
+            grammar: "ago 表示過去明確時間，搭配過去簡單式 existed。",
+            trans: "恐龍存在於大約兩億三千萬年前至六千六百萬年前。"
+          }
+        },
+        {
+          id: "a3", no: 3,
+          sent: "The loud thunder (雷聲) caused great <span class='hint'>p c</span> among the children.",
+          answer: "panic", accept: ["panic"], pts: 2,
+          ex: {
+            clue: "響亮的雷聲在孩子們之間引起了極大的「恐慌」，great 後接名詞 panic。",
+            words: "panic [ˋpænɪk] n. [U, sing.] 恐慌；vt. vi. 使恐慌；thunder n. 雷聲",
+            grammar: "cause (a) panic 引起恐慌。",
+            trans: "巨大的雷聲在孩子們之間引起了極大的恐慌。"
+          }
+        },
+        {
+          id: "a4", no: 4,
+          sent: "The law firm has hired several <span class='hint'>a ts</span> to handle documents.",
+          answer: "assistants", accept: ["assistants"], pts: 2,
+          ex: {
+            clue: "several（數名）後須接可數複數名詞，律師事務所雇用了幾位「助理」。",
+            words: "assistant [əˋsɪstənt] n. [C] 助理；law firm 律師事務所；hire vt. 雇用；document n. 文件",
+            grammar: "several + 複數名詞 assistants。",
+            trans: "這間律師事務所雇用了幾名助理來處理文件。"
+          }
+        }
+      ]
+    },
+    {
+      id: "sec1b",
+      shortTitle: "文意字彙(選)",
+      title: "一、文意字彙（第 5～10 題：單選與同義字）",
+      subtitle: "每題 2 分，共 12 分（第 9～10 題選與畫底線字意思最接近的答案）",
+      type: "choice",
+      points: 12,
+      questions: [
+        {
+          id: "a5", no: 5,
+          stem: "Advertisements should not ___ customers by hiding extra costs.",
+          options: ["contain", "mislead", "fit", "apologize"],
+          ans: 1, answer: "mislead", pts: 2,
+          ex: {
+            clue: "廣告不應該透過隱藏額外費用來「誤導」消費者。",
+            words: "mislead [mɪsˋlid] vt. 誤導；advertisement n. 廣告；extra cost 額外費用",
+            grammar: "should not + 原形動詞 mislead + 受詞 customers。",
+            opts_trans: ["包含", "誤導", "適合，符合", "道歉"],
+            why: "隱藏費用是欺騙與「誤導」消費者的行為，故選 mislead。",
+            trans: "廣告不應該透過隱藏額外費用來誤導消費者。"
+          }
+        },
+        {
+          id: "a6", no: 6,
+          stem: "It is important for scientists to use ___ data in their research.",
+          options: ["accurate", "addicted", "attractive", "anxious"],
+          ans: 0, answer: "accurate", pts: 2,
+          ex: {
+            clue: "科學家在研究中使用「準確的」數據是非常重要的。",
+            words: "accurate [ˋækjərət] adj. 準確的；data n. 數據，資料；research n. 研究",
+            grammar: "It is important for sb. to + VR（對某人而言做……很重要）。",
+            opts_trans: ["準確的", "上癮的", "有吸引力的", "焦慮的"],
+            why: "科學研究最重視資料的準確性，故選 accurate。",
+            trans: "對科學家而言，在研究中使用準確的數據很重要。"
+          }
+        },
+        {
+          id: "a7", no: 7,
+          stem: "This new app makes photo ___ easy and fun for smartphone users.",
+          options: ["spot", "mess", "alert", "editing"],
+          ans: 3, answer: "editing", pts: 2,
+          ex: {
+            clue: "這款新 App 讓智慧型手機使用者覺得照片「編輯／修圖」既簡單又有趣。",
+            words: "photo editing 照片編輯，修圖；smartphone user 智慧型手機使用者",
+            grammar: "make + 受詞 (photo editing) + 受詞補語 (easy and fun)。",
+            opts_trans: ["地點／斑點", "混亂", "警示", "編輯"],
+            why: "固定名詞詞組 photo editing（修圖），故選 editing。",
+            trans: "這款新的應用程式讓智慧型手機使用者的修圖變得簡單又有趣。"
+          }
+        },
+        {
+          id: "a8", no: 8,
+          stem: "The computer store ___ to repair a laptop within three days.",
+          options: ["assigns", "spreads", "grabs", "guarantees"],
+          ans: 3, answer: "guarantees", pts: 2,
+          ex: {
+            clue: "這間電腦商店「保證」在三天內修好筆記型電腦。",
+            words: "guarantee [͵gærənˋti] vt. 保證；repair vt. 修理；laptop n. 筆記型電腦；within prep. 在……之內",
+            grammar: "guarantee to + VR：保證做某事。",
+            opts_trans: ["指派", "傳播", "抓取", "保證"],
+            why: "唯一能搭配 to repair 且符合商店承諾語意的是 guarantees。",
+            trans: "這間電腦商店保證會在三天內修好筆電。"
+          }
+        },
+        {
+          id: "a9", no: 9,
+          stem: "This movie contains very <u>realistic</u> scenes of space travel.",
+          options: ["tender", "fake", "Lifelike", "patient"],
+          ans: 2, answer: "Lifelike", pts: 2,
+          ex: {
+            clue: "畫底線字 realistic 意為「逼真的，栩栩如生的」，同義字為 lifelike。",
+            words: "realistic adj. 逼真的（SYN lifelike）；scene n. 場景；space travel 太空旅行",
+            grammar: "contain vt. 包含；題幹為原卷大小寫選項 Lifelike。",
+            opts_trans: ["溫柔的", "假的", "栩栩如生的，逼真的", "有耐心的"],
+            why: "與 realistic 意思最接近的是 Lifelike。",
+            trans: "這部電影包含非常逼真的太空旅行場景。"
+          }
+        },
+        {
+          id: "a10", no: 10,
+          stem: "To protect your head, please wear your helmet (安全帽) <u>properly</u>.",
+          options: ["recently", "correctly", "similarly", "physically"],
+          ans: 1, answer: "correctly", pts: 2,
+          ex: {
+            clue: "畫底線字 properly 意為「適當地，正確地」，同義字為 correctly。",
+            words: "properly adv. 適當地，正確地（SYN correctly）；helmet n. 安全帽；protect vt. 保護",
+            grammar: "副詞修饰動詞 wear。",
+            opts_trans: ["最近", "正確地", "相似地", "身體上／物理上"],
+            why: "配戴安全帽要「正確地」戴，與 properly 同義的是 correctly。",
+            trans: "為了保護你的頭部，請正確配戴安全帽。"
+          }
+        }
+      ]
+    },
+    {
+      id: "sec2",
+      shortTitle: "語法測驗",
+      title: "二、語法測驗",
+      subtitle: "每題 2 分，共 16 分（假設語氣與 one/another/the other）",
+      type: "choice",
+      points: 16,
+      questions: [
+        {
+          id: "g11", no: 11,
+          stem: "Emma has three brothers; one is a doctor, another is a teacher, and ___ is a chef.",
+          options: ["the others", "other", "others", "the other"],
+          ans: 3, answer: "the other", pts: 2,
+          ex: {
+            clue: "共有三位兄弟，依序為 one ..., another ..., and the other ...（最後剩下的那一位）。",
+            words: "chef n. 主廚",
+            grammar: "三者列舉句型，最後一位為特定單數，使用 the other。",
+            opts_trans: ["其餘全部（複數）", "其他的（形容詞）", "其他人／物（複數）", "剩下的一個（單數）"],
+            why: "範圍為 3 且後面動詞是單數 is，故選 the other。",
+            trans: "Emma 有三個兄弟；一個是醫生，另一個是老師，剩下一個是主廚。"
+          }
+        },
+        {
+          id: "g12", no: 12,
+          stem: "I would go swimming with you if I ___ need to do my homework now.",
+          options: ["shouldn’t", "didn’t", "wouldn’t", "won’t"],
+          ans: 1, answer: "didn’t", pts: 2,
+          ex: {
+            clue: "主要子句是 would go，加上 now 提示為「與現在事實相反的假設語氣」，if 子句否定用 didn’t + VR。",
+            words: "go swimming 去游泳；need to + VR 需要……",
+            grammar: "S + would + VR + if + S + didn’t + VR。",
+            opts_trans: ["不應該", "過去式助動詞否定", "will 的過去式否定", "未來式否定"],
+            why: "if 子句中不放 would/will，過去式一般動詞否定須用 didn’t。",
+            trans: "如果我現在不需要寫作業，我就會跟你去游泳。"
+          }
+        },
+        {
+          id: "g13", no: 13,
+          stem: "If John ___ here, he might know how to fix this car.",
+          options: ["is", "would be", "are", "were"],
+          ans: 3, answer: "were", pts: 2,
+          ex: {
+            clue: "主要子句出現 might know，為與現在事實相反的假設語氣，if 子句中 be 動詞一律用 were。",
+            words: "fix vt. 修理",
+            grammar: "If + S + were ..., S + might + VR。",
+            opts_trans: ["現在式", "不可放於 if 條件子句", "複數現在式", "假設語氣過去式"],
+            why: "假設語氣 be 動詞不分單複數人稱一律用 were。",
+            trans: "如果 John 在這裡，他或許會知道怎麼修這輛車。"
+          }
+        },
+        {
+          id: "g14", no: 14,
+          stem: "One of my eyes hurts, but ___ is totally fine.",
+          options: ["the other", "another", "other", "the others"],
+          ans: 0, answer: "the other", pts: 2,
+          ex: {
+            clue: "人類的眼睛明顯只有兩隻，因此一隻用 one，剩下的另一隻用 the other。",
+            words: "hurt vi. 疼痛；totally adv. 完全地",
+            grammar: "兩者中「一個……，另一個……」：one ..., the other ...。",
+            opts_trans: ["兩者中的另一個", "（不限定的）另一個", "其他的（形容詞）", "其餘全部（複數）"],
+            why: "總數限定為 2 隻眼睛，剩下特定 1 隻故選 the other。",
+            trans: "我的一隻眼睛很痛，但另一隻完全沒事。"
+          }
+        },
+        {
+          id: "g15", no: 15,
+          stem: "If David ___ Grace’s phone number, he could call her right now.",
+          options: ["know", "knows", "knew", "will know"],
+          ans: 2, answer: "knew", pts: 2,
+          ex: {
+            clue: "主句用 could call 搭配 right now，判斷為與現在事實相反的假設，if 子句用過去式 knew。",
+            words: "phone number 電話號碼",
+            grammar: "If + S + V-ed ..., S + could + VR。",
+            opts_trans: ["原形動詞", "第三人稱單數現在式", "過去式", "未來式"],
+            why: "配合假設語氣結構，if 子句須使用過去式 knew。",
+            trans: "如果 David 知道 Grace 的電話號碼，他現在就可以打給她了。"
+          }
+        },
+        {
+          id: "g16", no: 16,
+          stem: "Those cookies were tasty. After finishing one, Tommy reached for ___.",
+          options: ["one", "another", "the other", "other"],
+          ans: 1, answer: "another", pts: 2,
+          ex: {
+            clue: "餅乾數量很多（those cookies），吃完一片後再拿「任意另一片」，使用 another。",
+            words: "tasty adj. 美味的；reach for 伸手去拿",
+            grammar: "範圍不限定（多於二）時，「另一個」用 another。",
+            opts_trans: ["一個", "（多者中任意）另一個", "兩者中剩下那個", "其他的（形容詞）"],
+            why: "未說明總共只有兩片餅乾，故選 another。",
+            trans: "那些餅乾真好吃。吃完一片後，Tommy 又伸手拿了另一片。"
+          }
+        },
+        {
+          id: "g17", no: 17,
+          stem: "If my house were bigger, I ___ have my own bedroom.",
+          options: ["can", "will", "may", "could"],
+          ans: 3, answer: "could", pts: 2,
+          ex: {
+            clue: "if 子句用 were bigger 表與現在事實相反的假設，主要子句須使用過去式助動詞 could。",
+            words: "my own bedroom 我自己的臥室",
+            grammar: "If + S + were ..., S + would/could/might + VR。",
+            opts_trans: ["現在式", "未來式", "現在式", "過去式（假設語氣）"],
+            why: "只有 could 為過去式助動詞，符合假設語氣。",
+            trans: "如果我的房子更大一點，我就可以擁有自己的臥室了。"
+          }
+        },
+        {
+          id: "g18", no: 18,
+          stem: "Mary held a book in one hand and a cup of coffee in ___.",
+          options: ["other", "others", "the other", "another"],
+          ans: 2, answer: "the other", pts: 2,
+          ex: {
+            clue: "人有兩隻手，一手（one hand）拿書，另一手（特定唯一剩餘的那隻）用 the other。",
+            words: "hold vt. 拿，握（過去式 held）",
+            grammar: "one ..., and the other ...（省略重複名詞 hand）。",
+            opts_trans: ["其他的（形容詞）", "其他人／物", "兩者中另一個", "（不限定的）另一個"],
+            why: "手只有兩隻，對應 one hand 必選 the other。",
+            trans: "Mary 一手拿著一本書，另一手拿著一杯咖啡。"
+          }
+        }
+      ]
+    },
+    {
+      id: "sec3",
+      shortTitle: "綜合測驗",
+      title: "三、綜合測驗",
+      subtitle: "每題 3 分，共 15 分（點擊文章數字標籤跳轉詳解）",
+      type: "cloze",
+      points: 15,
+      passages: [
+        {
+          id: "g4k_p1",
+          title: "綜合測驗短文",
+          text: "Recently, a girl in Taiwan accidentally hit and hurt a police officer with her motorcycle. Someone edited a video of the accident to make her __19__ selfish. Many angry viewers believed the edited video, and the girl was bullied both online and in real life. This case shows how easily __20__ can hurt someone. If people were more careful about what they saw online, they __21__ less likely to be misled. There are two useful ways to check online information. One is to use Google Reverse Image Search, and __22__ is to visit the Taiwan FactCheck Center website. __23__, the same thing could happen to anyone. Checking before believing or sharing can prevent unnecessary harm.",
+          questions: [
+            {
+              id: "k19", no: 19,
+              options: ["look", "looking", "looked", "looks"],
+              ans: 0, answer: "look", pts: 3,
+              ex: {
+                clue: "使役動詞 make + 受詞 (her) + 原形動詞 (look)。",
+                words: "accidentally adv. 意外地；selfish adj. 自私的；bully vt. 霸凌",
+                grammar: "make + O + VR（讓……看起來……）。",
+                opts_trans: ["原形動詞", "現在分詞", "過去式／分詞", "單數現在式"],
+                why: "主動使役動詞 make 後面應接原形動詞 look。",
+                trans: "有人剪輯了這場車禍的影片，讓她看起來很自私。"
+              }
+            },
+            {
+              id: "k20", no: 20,
+              options: ["digital tools", "false information", "web content", "social media"],
+              ans: 1, answer: "false information", pts: 3,
+              ex: {
+                clue: "整段在講剪輯過的假影片導致女孩遭霸凌，顯示「假資訊」多麼容易傷害人。",
+                words: "false information 假資訊；case n. 案例",
+                grammar: "名詞片語作 how easily ... 子句的主詞。",
+                opts_trans: ["數位工具", "假資訊", "網頁內容", "社群媒體"],
+                why: "直接呼應前文「被剪輯誤導人的影片」，選 false information。",
+                trans: "這個案例顯示出假資訊是多麼容易傷害一個人。"
+              }
+            },
+            {
+              id: "k21", no: 21,
+              options: ["will be", "are", "were", "would be"],
+              ans: 3, answer: "would be", pts: 3,
+              ex: {
+                clue: "從 if 條件句的 were more careful 可判斷是與現在事實相反的假設，主要子句用 would be。",
+                words: "be likely to + VR 有可能……；be misled 被誤導",
+                grammar: "If + S + were ..., S + would be ...",
+                opts_trans: ["未來式", "現在式", "過去式（缺 would）", "假設語氣過去式助動詞 + be"],
+                why: "配合 if 子句 were，主要子句必選 would be。",
+                trans: "如果人們對網路上看到的內容更謹慎，他們就比較不容易被誤導。"
+              }
+            },
+            {
+              id: "k22", no: 22,
+              options: ["another", "other", "the other", "others"],
+              ans: 2, answer: "the other", pts: 3,
+              ex: {
+                clue: "前句已說明共有「兩種（two useful ways）」方法，第一種用 One，第二種用 the other。",
+                words: "Google Reverse Image Search 谷歌反向圖片搜尋；Taiwan FactCheck Center 臺灣事實查核中心",
+                grammar: "限定總數為 2：One is ..., and the other is ...。",
+                opts_trans: ["（不限定的）另一個", "其他的（形容詞）", "兩者中另一個", "其他（複數）"],
+                why: "總數明確為 two，故第二種必選 the other。",
+                trans: "一種是使用 Google 以圖搜圖，另一種是造訪臺灣事實查核中心網站。"
+              }
+            },
+            {
+              id: "k23", no: 23,
+              options: ["After all", "What if", "No wonder", "Even though"],
+              ans: 0, answer: "After all", pts: 3,
+              ex: {
+                clue: "提醒大家為何要學會查核工具：「畢竟」，同樣的事情也可能發生在任何人身上。",
+                words: "after all 畢竟；prevent vt. 預防；unnecessary harm 不必要的傷害",
+                grammar: "After all, 放句首引出理由。",
+                opts_trans: ["畢竟", "如果……怎麼辦", "難怪", "雖然"],
+                why: "只有 After all 符合提醒與總結理由的語氣。",
+                trans: "畢竟，同樣的事情也可能發生在任何人身上。"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      id: "sec4",
+      shortTitle: "對話",
+      title: "四、對話",
+      subtitle: "每題 3 分，共 15 分",
+      type: "choice",
+      points: 15,
+      questions: [
+        {
+          id: "d24", no: 24,
+          stem: "Lucy: Ta-da! Here’s the poster I made for the school fair. What do you think?<br>Andy: ___, but the colors may be too bright. The text is a little hard to read.<br>Lucy: Oh, I didn’t think of that. I’ll make some changes to them.<br>Andy: Good idea.",
+          options: ["You need to fact-check it", "Thanks for inviting me", "I couldn’t agree more", "No offense"],
+          ans: 3, answer: "No offense", pts: 3,
+          ex: {
+            clue: "Andy 要提出較直接的批評（顏色太亮、字很難讀），禮貌上會先說「無意冒犯，但……」。",
+            words: "no offense 無意冒犯；poster n. 海報；school fair 校慶園遊會",
+            grammar: "No offense, but + 婉轉批評建議。",
+            opts_trans: ["你需要查核事實", "謝謝你邀請我", "我完全同意", "無意冒犯"],
+            why: "給他人建議或指出缺點前的禮貌開場白是 No offense。",
+            trans: "無意冒犯，但顏色可能太亮了，文字有點難閱讀。"
+          }
+        },
+        {
+          id: "d25", no: 25,
+          stem: "Ian: Have you seen my phone? I can’t find it anywhere.<br>Ben: ___, but maybe you left it in the lab.<br>Ian: Oh, that’s possible. I remember taking pictures while I was using the equipment there.<br>Ben: Hurry up, or the lab will be locked!",
+          options: ["It’s just a guess", "I know where it is", "I’m leaving now", "You can make it"],
+          ans: 0, answer: "It’s just a guess", pts: 3,
+          ex: {
+            clue: "後面接 maybe（也許）表示 Ben 並不確定，只是提出一個猜測：「這只是我的猜測」。",
+            words: "lab n. 實驗室；equipment n. [U] 設備；be locked 被鎖上",
+            grammar: "It’s just a guess, but maybe + 推測子句。",
+            opts_trans: ["這只是猜測", "我知道它在哪裡", "我現在要走了", "你可以做到的"],
+            why: "語意搭配 maybe 表不確定的推測，故選 It’s just a guess。",
+            trans: "這只是猜測，但也許你把它忘在實驗室裡了。"
+          }
+        },
+        {
+          id: "d26", no: 26,
+          stem: "Mandy: Look at this photo from my trip to Paris. Too bad there’s a stranger standing right behind me.<br>Patrick: Don’t worry! ___<br>Mandy: Let me try ... Hey, the person is gone!<br>Patrick: See? Now your photo looks perfect.",
+          options: ["You can ask that stranger to go away.", "You can search for that stranger’s email address.", "You can find out who the person is.", "You can use this AI tool to remove that stranger."],
+          ans: 3, answer: "You can use this AI tool to remove that stranger.", pts: 3,
+          ex: {
+            clue: "Mandy 說「讓我試試……嘿，那個人不見了！」，表示 Patrick 推薦了一個能「移除路人」的 AI 工具。",
+            words: "stranger n. 陌生人，路人；remove vt. 移除",
+            grammar: "use + 工具 + to + VR（使用某工具來做……）。",
+            opts_trans: ["你可以請那位陌生人走開。", "你可以搜尋他的電子郵件。", "你可以找出那個人是誰。", "你可以用這個 AI 工具把那個路人移除。"],
+            why: "只有 (D) 能接上「試試看後照片裡的路人就消失了」。",
+            trans: "你可以用這個 AI 工具把那個陌生人移除掉。"
+          }
+        },
+        {
+          id: "d27", no: 27,
+          stem: "Chloe: Look! I met this guy on social media. He said he’s going to visit me next week.<br>Elly: Wait. He looks familiar. ___ Let me reverse search (反向搜尋) this photo ... See? This is actually a photo of a Korean model!<br>Chloe: What? He told me he’s working in Kaohsiung.<br>Elly: It looks like you’ve been talking to a scammer with a fake profile.",
+          options: ["You need to stop daydreaming.", "Why don’t you try meeting other guys too?", "I think I’ve seen him before.", "Where are you going next week?"],
+          ans: 2, answer: "I think I’ve seen him before.", pts: 3,
+          ex: {
+            clue: "Elly 說「他看起來很眼熟」，接著提議用反向搜尋，最自然的承接句是「我覺得我以前看過他」。",
+            words: "familiar adj. 熟悉的，眼熟的；scammer n. 詐騙犯；fake profile 假帳號／假檔案",
+            grammar: "現在完成式 I’ve seen him before 表過去到現在的經驗。",
+            opts_trans: ["你需要停止做白日夢了。", "你何不也試著認識其他男生呢？", "我覺得我以前見過他。", "你下週要去哪裡？"],
+            why: "呼應 He looks familiar.，只有 (C) 合理。",
+            trans: "等等，他看起來很眼熟。我想我以前見過他。"
+          }
+        },
+        {
+          id: "d28", no: 28,
+          stem: "Max: Check out this video of a cat playing the piano!<br>Dan: I could be wrong, but ___<br>Max: What makes you say that? That cat seems pretty normal to me.<br>Dan: Look closely at its paws (爪子) — they have seven toes.",
+          options: ["I think this video was made by AI.", "I don’t like cats and dogs.", "my cats can do better than that.", "can you send me the link?"],
+          ans: 0, answer: "I think this video was made by AI.", pts: 3,
+          ex: {
+            clue: "Dan 說「我可能會錯，但……」，接著指出「貓的爪子有七根腳趾」這個 AI 破綻。",
+            words: "I could be wrong 我可能是錯的；paw n. 爪子；toe n. 腳趾",
+            grammar: "was made by AI（被動語態：由 AI 製作）。",
+            opts_trans: ["我覺得這支影片是 AI 做的。", "我不喜歡貓和狗。", "我的貓做得比那樣還好。", "你可以傳連結給我嗎？"],
+            why: "後文觀察七根腳趾正是在舉證影片是 AI 生成的破綻。",
+            trans: "我可能是錯的，但我覺得這支影片是 AI 製作的。"
+          }
+        }
+      ]
+    },
+    {
+      id: "sec5",
+      shortTitle: "閱讀測驗",
+      title: "五、閱讀測驗",
+      subtitle: "每題 3 分，共 18 分（A 篇含 2025 調查統計長條圖，B 篇為科普新聞閱讀）",
+      type: "cloze",
+      points: 18,
+      passages: [
+        {
+          id: "g4k_ra",
+          title: "A. 統計圖表閱讀（2025 Taiwan Internet Report）",
+          text: "According to the 2025 Taiwan Internet Report, over 2,000 people were surveyed about online news. Look at the bar charts below and answer the questions.<div style='margin-top:12px;display:grid;gap:14px'><div style='background:#ffffff;border:1px solid #cbd5e1;border-radius:10px;padding:14px'><div style='text-align:center;font-weight:700;font-size:14px;color:#0f172a;margin-bottom:10px'>Chart 1: People’s Confidence in Spotting Fake News</div><div style='display:grid;grid-template-columns:repeat(6,1fr);gap:8px;align-items:end;height:170px;border-bottom:2px solid #94a3b8;padding:0 6px'><div style='display:flex;flex-direction:column;align-items:center;justify-content:end;height:100%'><span style='font-size:11px;font-weight:700;color:#334155;margin-bottom:3px'>7&#46;67%</span><div style='width:68%;height:19%;background:#64748b;border-radius:4px 4px 0 0'></div></div><div style='display:flex;flex-direction:column;align-items:center;justify-content:end;height:100%'><span style='font-size:11px;font-weight:700;color:#334155;margin-bottom:3px'>23&#46;95%</span><div style='width:68%;height:58%;background:#64748b;border-radius:4px 4px 0 0'></div></div><div style='display:flex;flex-direction:column;align-items:center;justify-content:end;height:100%'><span style='font-size:11px;font-weight:700;color:#334155;margin-bottom:3px'>5&#46;87%</span><div style='width:68%;height:14%;background:#64748b;border-radius:4px 4px 0 0'></div></div><div style='display:flex;flex-direction:column;align-items:center;justify-content:end;height:100%'><span style='font-size:11px;font-weight:700;color:#0f766e;margin-bottom:3px'>40&#46;95%</span><div style='width:68%;height:96%;background:#0d9488;border-radius:4px 4px 0 0'></div></div><div style='display:flex;flex-direction:column;align-items:center;justify-content:end;height:100%'><span style='font-size:11px;font-weight:700;color:#334155;margin-bottom:3px'>16&#46;16%</span><div style='width:68%;height:39%;background:#64748b;border-radius:4px 4px 0 0'></div></div><div style='display:flex;flex-direction:column;align-items:center;justify-content:end;height:100%'><span style='font-size:11px;font-weight:700;color:#334155;margin-bottom:3px'>5&#46;40%</span><div style='width:68%;height:13%;background:#94a3b8;border-radius:4px 4px 0 0'></div></div></div><div style='display:grid;grid-template-columns:repeat(6,1fr);gap:8px;text-align:center;font-size:11px;line-height:13px;font-weight:600;color:#334155;margin-top:6px'><div>Not confident at all</div><div>A little confident</div><div>Average</div><div>Confident</div><div>Extremely confident</div><div>Not sure</div></div></div><div style='background:#ffffff;border:1px solid #cbd5e1;border-radius:10px;padding:14px'><div style='text-align:center;font-weight:700;font-size:14px;color:#0f172a;margin-bottom:10px'>Chart 2: How Often People Fact-Check Online News</div><div style='display:grid;grid-template-columns:repeat(6,1fr);gap:8px;align-items:end;height:170px;border-bottom:2px solid #94a3b8;padding:0 6px'><div style='display:flex;flex-direction:column;align-items:center;justify-content:end;height:100%'><span style='font-size:11px;font-weight:700;color:#0f766e;margin-bottom:3px'>40&#46;83%</span><div style='width:68%;height:96%;background:#0d9488;border-radius:4px 4px 0 0'></div></div><div style='display:flex;flex-direction:column;align-items:center;justify-content:end;height:100%'><span style='font-size:11px;font-weight:700;color:#334155;margin-bottom:3px'>25&#46;08%</span><div style='width:68%;height:61%;background:#64748b;border-radius:4px 4px 0 0'></div></div><div style='display:flex;flex-direction:column;align-items:center;justify-content:end;height:100%'><span style='font-size:11px;font-weight:700;color:#334155;margin-bottom:3px'>19&#46;90%</span><div style='width:68%;height:49%;background:#64748b;border-radius:4px 4px 0 0'></div></div><div style='display:flex;flex-direction:column;align-items:center;justify-content:end;height:100%'><span style='font-size:11px;font-weight:700;color:#334155;margin-bottom:3px'>9&#46;63%</span><div style='width:68%;height:24%;background:#64748b;border-radius:4px 4px 0 0'></div></div><div style='display:flex;flex-direction:column;align-items:center;justify-content:end;height:100%'><span style='font-size:11px;font-weight:700;color:#334155;margin-bottom:3px'>3&#46;97%</span><div style='width:68%;height:10%;background:#64748b;border-radius:4px 4px 0 0'></div></div><div style='display:flex;flex-direction:column;align-items:center;justify-content:end;height:100%'><span style='font-size:11px;font-weight:700;color:#334155;margin-bottom:3px'>0&#46;59%</span><div style='width:68%;height:3%;background:#94a3b8;border-radius:4px 4px 0 0'></div></div></div><div style='display:grid;grid-template-columns:repeat(6,1fr);gap:8px;text-align:center;font-size:11px;line-height:13px;font-weight:600;color:#334155;margin-top:6px'><div>Never</div><div>Seldom</div><div>Sometimes</div><div>Often</div><div>Always</div><div>Not sure</div></div><div style='text-align:right;font-size:11px;color:#64748b;margin-top:8px'>source: Taiwan Network Information Center</div></div></div>",
+          questions: [
+            {
+              id: "r29", no: 29,
+              stem: "What are these two charts mainly about?",
+              speakText: "What are these two charts mainly about?",
+              options: [
+                "How to spot fake images on social media.",
+                "People’s confidence and habits in coping with fake news.",
+                "How AI tools help Taiwanese people do their jobs.",
+                "The most popular fact-checking tools in Taiwan."
+              ],
+              ans: 1, answer: "People’s confidence and habits in coping with fake news.", pts: 3,
+              ex: {
+                clue: "圖 1 標題為辨識假新聞的信心（Confidence），圖 2 標題為查核網路新聞的頻率（How Often / habits）。",
+                words: "confidence n. 信心；habit n. 習慣；cope with 應對，處理",
+                grammar: "be mainly about... 主要關於……。",
+                opts_trans: ["如何在社群媒體辨識假圖。", "人們應對假新聞的信心與習慣。", "AI 工具如何幫助台灣人工作。", "台灣最受歡迎的事實查核工具。"],
+                why: "合併兩張圖表標題來看，正好對應「信心與習慣」。",
+                trans: "這兩張圖表主要是關於什麼？→ 人們應對假新聞的信心與習慣。"
+              }
+            },
+            {
+              id: "r30", no: 30,
+              stem: "Which of the following statements is true based on the two charts?",
+              speakText: "Which of the following statements is true based on the two charts?",
+              options: [
+                "Less than 10% of the people surveyed have low confidence in spotting fake news.",
+                "Most of the people surveyed reported having no confidence at all in spotting fake news.",
+                "Over 40% of the people surveyed never check if online news is real.",
+                "More than half of the people surveyed always or often fact-check news."
+              ],
+              ans: 2, answer: "Over 40% of the people surveyed never check if online news is real.", pts: 3,
+              ex: {
+                clue: "圖 2 中 Never（從不查核）佔了 40.83%，正好超過 40%。",
+                words: "survey v. 調查；statement n. 敘述；low confidence 低信心",
+                grammar: "Over 40% + 複數名詞 people + 複數動詞 check。",
+                opts_trans: ["低於 10% 受訪者信心偏低（實為 7.67%+23.95%=31.62%）。", "多數受訪者完全沒信心（實為 7.67%）。", "超過 40% 受訪者從不查核網路新聞（正確：40.83%）。", "過半受訪者總是或經常查核（實為 3.97%+9.63%=13.60%）。"],
+                why: "只有 (C) 的數據 40.83% 符合 Over 40% 的敘述。",
+                trans: "根據這兩張圖表，下列哪一項敘述為真？→ 超過 40% 的受訪者從不檢查網路新聞是否屬實。"
+              }
+            },
+            {
+              id: "r31", no: 31,
+              stem: "What can we learn from the data shown in both charts?",
+              speakText: "What can we learn from the data shown in both charts?",
+              options: [
+                "Many people feel confident, but fact-checking is uncommon.",
+                "Most people often read fake news in their daily lives.",
+                "People can spot fake news without using any tools.",
+                "The average Taiwanese person spends at least two hours a day checking news."
+              ],
+              ans: 0, answer: "Many people feel confident, but fact-checking is uncommon.", pts: 3,
+              ex: {
+                clue: "圖 1 中有信心＋非常有信心佔 40.95%+16.16%=57.11%；圖 2 中從不＋很少查核高達 40.83%+25.08%=65.91%。",
+                words: "uncommon adj. 不常見的；data n. 數據",
+                grammar: "對比兩張圖表的綜合推論題。",
+                opts_trans: ["許多人感到有信心，但事實查核並不常見。", "多數人日常生活中常讀假新聞。", "人們不用工具就能辨識假新聞。", "平均每個台灣人每天花兩小時查核新聞。"],
+                why: "超過半數自認有信心，卻有超過六成五很少或從未查核，與 (A) 完全吻合。",
+                trans: "我們可以從兩張圖表的數據中學到什麼？→ 許多人感到有信心，但事實查核並不常見。"
+              }
+            }
+          ]
+        },
+        {
+          id: "g4k_rb",
+          title: "B. 閱讀測驗（假影片與俄烏戰爭）",
+          text: "During the ongoing war between Russia and Ukraine, fake videos have become dangerous digital weapons. According to Sensity AI, a well-known IT security company, these videos often show fake soldiers complaining about the dangers of life on the front line to weaken people’s trust and confidence. These misleading clips harm brave front-line soldiers, ordinary citizens, and international supporters. They usually start on TikTok and spread quickly to other social media platforms like Telegram. Today, advanced generative AI tools make fake videos much more realistic and harder to spot. Even small details in human faces and voices can seem completely real. These deceptive videos are used not only in war, but also in daily life to spread fear and trick people out of money or sensitive personal information. Therefore, checking the truth online is key to keeping us safe, and we must learn to examine online videos carefully before believing what we see.",
+          questions: [
+            {
+              id: "r32", no: 32,
+              stem: "What is the main idea of this passage?",
+              speakText: "What is the main idea of this passage?",
+              options: [
+                "Social media plays a key role in modern wars.",
+                "IT security companies are losing money today.",
+                "Fake AI videos are used to mislead people.",
+                "TikTok has become the most popular social platform in Europe."
+              ],
+              ans: 2, answer: "Fake AI videos are used to mislead people.", pts: 3,
+              ex: {
+                clue: "第一段講戰爭中的假影片削弱信心，第二段講生成式 AI 假影片也用於日常生活散播恐懼與詐騙。",
+                words: "weapon n. 武器；complain v. 抱怨；clip n. 短影片；deceptive adj. 騙人的；sensitive adj. 敏感的",
+                grammar: "be used to + VR 被用來……。",
+                opts_trans: ["社群媒體在現代戰爭中扮演關鍵角色。", "資安公司現今正在虧錢。", "假 AI 影片被用來誤導民眾。", "TikTok 成為歐洲最受歡迎的平台。"],
+                why: "全文主旨涵蓋戰爭與日常兩類場景，(C) 最全面精準。",
+                trans: "這篇文章的主旨是什麼？→ 假的 AI 影片被用來誤導人們。"
+              }
+            },
+            {
+              id: "r33", no: 33,
+              stem: "What can we infer about the fake videos created about the Russia-Ukraine war?",
+              speakText: "What can we infer about the fake videos created about the Russia-Ukraine war?",
+              options: [
+                "They are mostly created to trick people out of money.",
+                "They are usually made to help soldiers feel less lonely.",
+                "They can be stopped if soldiers stop using TikTok.",
+                "They are created to make people lose confidence in soldiers."
+              ],
+              ans: 3, answer: "They are created to make people lose confidence in soldiers.", pts: 3,
+              ex: {
+                clue: "第一段提到假影片讓假士兵抱怨前線危險，目的在於 to weaken people’s trust and confidence。",
+                words: "infer vt. 推論；weaken vt. 削弱；front line 前線",
+                grammar: "make + sb. + lose confidence in... 使某人對……失去信心。",
+                opts_trans: ["它們大多是為了騙錢。", "它們是為了讓士兵不那麼寂寞。", "只要士兵不用 TikTok 就能阻止。", "它們是為了讓人們對士兵失去信心。"],
+                why: "直接對應第一段第二句 weaken people’s trust and confidence。",
+                trans: "關於俄烏戰爭的假影片，我們可以推論出什麼？→ 它們被製作來讓人們對士兵失去信心。"
+              }
+            },
+            {
+              id: "r34", no: 34,
+              stem: "In paragraph 1, what does the phrase “front line” most likely mean?",
+              speakText: "In paragraph 1, what does the phrase front line most likely mean?",
+              options: [
+                "The area where fighting happens in a war.",
+                "The leader of an IT security company.",
+                "The safest place during an attack.",
+                "The content of the fake videos."
+              ],
+              ans: 0, answer: "The area where fighting happens in a war.", pts: 3,
+              ex: {
+                clue: "上下文提及 soldiers complaining about the dangers of life on the front line，可知 front line 是充滿危險的戰爭前線。",
+                words: "front-line adj. 前線的；citizen n. 公民；supporter n. 支持者",
+                grammar: "The area where... 關係副詞 where 修飾地點 area。",
+                opts_trans: ["戰爭中發生戰鬥的區域。", "資安公司的領導人。", "攻擊期間最安全的地方。", "假影片的內容。"],
+                why: "戰爭中士兵駐守且充滿危險之處正是前線（作戰區域）。",
+                trans: "在第一段中，片語 front line 最可能的意思是什麼？→ 戰爭中發生戰鬥的區域。"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      id: "sec6",
+      shortTitle: "填充",
+      title: "六、填充",
+      subtitle: "每格 2 分，共 8 分",
+      type: "fill",
+      points: 8,
+      questions: [
+        {
+          id: "f35", no: 35,
+          cn: "我最好的朋友不再住在臺灣，她們全家上個月搬到加拿大了。",
+          en: "My best friend ((0)) ((1)) lives in Taiwan; her family moved to Canada last month.",
+          blanks: [
+            {label: "", ans: "no", accept: ["no"]},
+            {label: "", ans: "longer", accept: ["longer"]}
+          ],
+          pts: 2,
+          ex: {
+            clue: "「不再……」用副詞片語 no longer，位於一般動詞 lives 之前。",
+            words: "no longer 不再；move to 搬到",
+            grammar: "主詞 My best friend + no longer + 動詞 lives。",
+            trans: "我最好的朋友不再住在臺灣了；她全家上個月搬去加拿大了。"
+          }
+        },
+        {
+          id: "f36", no: 36,
+          cn: "整支隊伍都表現得很好，不過尤其是 Peter 表現得非常出色。",
+          en: "The whole team played well, but Peter ((0)) ((1)) did a great job.",
+          blanks: [
+            {label: "", ans: "in", accept: ["in"]},
+            {label: "", ans: "particular", accept: ["particular"]}
+          ],
+          pts: 2,
+          ex: {
+            clue: "「尤其是，特別是」用片語 in particular。",
+            words: "in particular 尤其，特別；do a great job 表現出色",
+            grammar: "Peter in particular（尤其是 Peter），用來強調特定對象。",
+            trans: "整支隊伍都表現得很好，但尤其是 Peter 表現特別出色。"
+          }
+        }
+      ]
+    },
+    {
+      id: "sec7",
+      shortTitle: "句子重組",
+      title: "七、句子重組",
+      subtitle: "每題 4 分，共 8 分",
+      type: "sentence",
+      points: 8,
+      questions: [
+        {
+          id: "s37", no: 37,
+          task: "I / If I / a free airport pickup / would offer my guests / were the host of this B&B,（句子重組）",
+          answer: "If I were the host of this B&B, I would offer my guests a free airport pickup.",
+          accept: [
+            "If I were the host of this B&B, I would offer my guests a free airport pickup."
+          ],
+          pts: 4,
+          ex: {
+            clue: "If I 引導假設條件子句（句尾有逗號），再接主句 I would offer my guests a free airport pickup.。",
+            words: "host n. 主人，房東；B&B 民宿（Bed and Breakfast）；airport pickup 機場接送",
+            grammar: "與現在事實相反：If I were ..., I would + VR；offer + 人 + 物。",
+            trans: "如果我是這間民宿的主人，我會提供房客免費的機場接送服務。"
+          }
+        },
+        {
+          id: "s38", no: 38,
+          task: "the missing keys / It / that / were under the sofa / turned out（句子重組）",
+          answer: "It turned out that the missing keys were under the sofa.",
+          accept: [
+            "It turned out that the missing keys were under the sofa."
+          ],
+          pts: 4,
+          ex: {
+            clue: "套用句型 It turned out that + S + V（結果發現……）。",
+            words: "turn out 結果是；missing adj. 遺失的，不見的",
+            grammar: "虛主詞 It + turned out + that 名詞子句（the missing keys were under the sofa）。",
+            trans: "結果那串不見的鑰匙竟然在沙發底下。"
+          }
+        }
+      ]
+    }
+  ]
+};
+</script>
+<script src="../assets/exam-engine.js"></script>
+</body>
+</html>
