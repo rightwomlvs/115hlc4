@@ -1,5 +1,15 @@
 "use strict";
 (function(){
+  /* Inject Google Fonts per DESIGN.md if not already present */
+  var FONTS_HREF = "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600;700&family=Noto+Sans+TC:wght@400;500;700&family=Plus+Jakarta+Sans:wght@700;800&display=swap";
+  if(!document.querySelector('link[data-b4-fonts]')){
+    var fl = document.createElement("link");
+    fl.rel = "stylesheet";
+    fl.href = FONTS_HREF;
+    fl.setAttribute("data-b4-fonts", "1");
+    document.head.appendChild(fl);
+  }
+
   var META = window.EXAM_META || {};
   var DATA = window.DATA || {sections: []};
 
@@ -17,14 +27,12 @@
     return e;
   }
 
-  /* Apply theme class */
   var theme = META.theme || "violet";
   document.body.classList.add("theme-" + theme);
 
-  /* State */
   var score = 0;
   var total = 0;
-  var results = {}; // qid -> {ok: bool, pts: number}
+  var results = {};
   var streak = 0;
   var bestStreak = 0;
   var timerId = null;
@@ -34,7 +42,34 @@
   var isSpeed = (META.mode === "speed");
   var totalGradableQuestions = 0;
 
-  /* Build Shell (Print Header + Sticky Top + Main + Footer) */
+  /* Pre-render Gate Lock UI */
+  function renderLoadingShell(){
+    var root = document.getElementById("exam-root") || document.body;
+    root.innerHTML =
+      "<div class='gate-shell'>" +
+        "<div class='gate-loading-card'>" +
+          "<p style='margin:0;font-weight:600'>正在確認考卷開放狀態…</p>" +
+        "</div>" +
+      "</div>";
+  }
+
+  function renderLockedShell(){
+    /* Clear question data reference so nothing leaks in DOM or window.print() */
+    window.DATA = {sections: []};
+    DATA = {sections: []};
+    var root = document.getElementById("exam-root") || document.body;
+    root.innerHTML =
+      "<div class='gate-shell'>" +
+        "<div class='gate-locked-card' role='alert'>" +
+          "<div class='gate-icon' aria-hidden='true'>🔒</div>" +
+          "<h1>本測驗尚未開放</h1>" +
+          "<p>請等待老師於課堂或管理後台開放後，再重新進入作答。字卡、S+V 挑戰與課本配套練習維持常駐開放。</p>" +
+          "<a class='gate-home-btn' href='" + (META.homeUrl || "../index.html") + "'>← 返回課程總覽</a>" +
+        "</div>" +
+      "</div>";
+  }
+
+  /* Main Exam Shell: Natural Hero + 52px Compact Sticky HUD */
   function buildShell(){
     var printHdr = el("div", "print-only print-header");
     printHdr.id = "printHeader";
@@ -43,30 +78,37 @@
       "<div class='pm-sub'>" + (META.badge || "翰林技英 Choice 第四冊") + " · " + (META.unitZh || DATA.zh || "") + "</div>" +
       "<div class='pm-info'><span>班級：________</span><span>座號：______</span><span>姓名：____________</span><span>日期：__________</span><span>得分：______ / <span id='printTotal'>0</span></span></div>";
 
-    var header = el("header", "top");
-    var speedHtml = isSpeed
-      ? "<span class='speed-chip' id='timerChip' title='累計作答時間'>⏱️ 00:00</span>" +
-        "<span class='speed-chip' id='streakChip' title='連續答對次數'>🔥 連對 0</span>"
-      : "";
-
-    header.innerHTML =
+    var hero = el("header", "exam-hero");
+    hero.innerHTML =
       "<div class='wrap'>" +
-        "<div class='top-nav'>" +
+        "<div class='hero-nav'>" +
           "<a class='back-link' href='" + (META.homeUrl || "../index.html") + "'>← 返回首頁總覽</a>" +
           "<span class='badge'>" + (META.badge || "翰林技英 Choice 第四冊") + "</span>" +
         "</div>" +
         "<h1>" + (META.unitEn || DATA.en || "") + "</h1>" +
         "<p class='zh'>" + (META.unitZh || DATA.zh || "") + "</p>" +
-        "<div class='scorebar'>" +
-          "<div class='score'>得分 <b id='score'>0</b> / <span id='total'>0</span></div>" +
-          speedHtml +
-          "<div class='progress'><div id='pbar'></div></div>" +
-          "<div class='toolbar-btns'>" +
-            "<button class='sb-btn' id='reset' type='button'>重新作答</button>" +
-            "<button class='sb-btn' id='revealAll' type='button'>全部顯示答案</button>" +
-            "<button class='sb-btn' id='printWrongBtn' type='button'>🖨️ 錯題訂正單</button>" +
-            "<button class='sb-btn' id='printBlankBtn' type='button'>🖨️ 空白卷</button>" +
-          "</div>" +
+        "<div class='hero-actions'>" +
+          "<button class='action-btn' id='reset' type='button'>重新作答</button>" +
+          "<button class='action-btn' id='revealAll' type='button'>全部顯示答案</button>" +
+          "<button class='action-btn' id='printWrongBtn' type='button'>錯題訂正單</button>" +
+          "<button class='action-btn' id='printBlankBtn' type='button'>列印空白卷</button>" +
+        "</div>" +
+      "</div>";
+
+    var speedHtml = isSpeed
+      ? "<span class='speed-chip' id='timerChip' title='累計作答時間'>00:00</span>" +
+        "<span class='speed-chip streak' id='streakChip' title='連續答對次數'>🔥 <span class='streak-label'>連對 </span>0</span>"
+      : "";
+
+    var hud = el("div", "sticky-hud");
+    hud.innerHTML =
+      "<div class='wrap hud-inner'>" +
+        "<div class='score-pill'><b id='score'>0</b> / <span id='total'>0</span></div>" +
+        speedHtml +
+        "<div class='progress' aria-label='得分進度'><div id='pbar'></div></div>" +
+        "<button class='jump-btn' id='jumpToggleBtn' type='button' aria-expanded='false' aria-controls='secchipsDrawer'>大題 ▾</button>" +
+        "<div class='secchips-drawer' id='secchipsDrawer'>" +
+          "<div class='drawer-title'>點擊大題快速跳轉</div>" +
           "<div class='secchips' id='secchips'></div>" +
         "</div>" +
       "</div>";
@@ -79,7 +121,8 @@
     var root = document.getElementById("exam-root") || document.body;
     root.innerHTML = "";
     root.appendChild(printHdr);
-    root.appendChild(header);
+    root.appendChild(hero);
+    root.appendChild(hud);
     root.appendChild(main);
     root.appendChild(footer);
   }
@@ -96,7 +139,7 @@
     timerId = setInterval(function(){
       elapsedSec = Math.floor((Date.now() - startMs) / 1000);
       var tc = document.getElementById("timerChip");
-      if(tc) tc.textContent = "⏱️ " + fmtTime(elapsedSec);
+      if(tc) tc.textContent = fmtTime(elapsedSec);
     }, 500);
   }
   function stopTimer(){
@@ -108,7 +151,7 @@
     startMs = null;
     timerDone = false;
     var tc = document.getElementById("timerChip");
-    if(tc) tc.textContent = "⏱️ 00:00";
+    if(tc) tc.textContent = "00:00";
   }
   function updateStreak(ok){
     if(!isSpeed) return;
@@ -116,7 +159,8 @@
     else { streak = 0; }
     var sc = document.getElementById("streakChip");
     if(sc){
-      sc.textContent = "🔥 連對 " + streak + (bestStreak >= 3 ? " (最高 " + bestStreak + ")" : "");
+      sc.innerHTML = "🔥 <span class='streak-label'>連對 </span>" + streak;
+      sc.title = "目前連對 " + streak + "（最高 " + bestStreak + "）";
       if(ok){
         sc.classList.remove("pop");
         void sc.offsetWidth;
@@ -256,7 +300,7 @@
     box.scrollIntoView({behavior: "smooth", block: "start"});
     expandEx(box);
     box.classList.add("jump-hl");
-    setTimeout(function(){ box.classList.remove("jump-hl"); }, 1500);
+    setTimeout(function(){ box.classList.remove("jump-hl"); }, 1400);
   }
   function highlightSentence(box, no){
     var card = box.parentElement;
@@ -327,7 +371,6 @@
     if(ex && !ex.classList.contains("show")) ex.classList.add("show");
     if(tg) tg.textContent = "收合詳解 ▴";
   }
-
   function showResult(rbox, ok, msg){
     rbox.className = "qresult show " + (ok ? "good" : "bad");
     rbox.innerHTML = msg;
@@ -349,9 +392,9 @@
     if(!already) updateStreak(ok);
     updateScore();
     if(ok){
-      showResult(rbox, true, "✅ 答對了！得 " + earned + " 分。");
+      showResult(rbox, true, "答對了，得 " + earned + " 分。");
     } else {
-      showResult(rbox, false, "❌ 答錯了。正確答案：" + (ansText || q.answer));
+      showResult(rbox, false, "答錯了。正確答案：" + (ansText || q.answer));
     }
     expandEx(box);
     if(isSpeed && Object.keys(results).length >= totalGradableQuestions && totalGradableQuestions > 0){
@@ -363,7 +406,7 @@
   function renderWordBank(bank){
     if(!bank || !bank.length) return null;
     var wb = el("div", "wordbank");
-    wb.appendChild(el("div", "wordbank-title", "📦 參考字詞庫（Word Bank）"));
+    wb.appendChild(el("div", "wordbank-title", "參考字詞庫（Word Bank）"));
     var grid = el("div", "wb-grid");
     bank.forEach(function(item){
       var pill = el("span", "wb-item");
@@ -459,11 +502,7 @@
       var mChk = el("button", "btn btn-check", "檢查答案");
       mChk.type = "button";
       mChk.onclick = function(){
-        if(mSel < 0){
-          showInfo(rbox, "尚未選擇代號，請先點選選項。");
-          expandEx(box);
-          return;
-        }
+        if(mSel < 0){ showInfo(rbox, "尚未選擇代號，請先點選選項。"); expandEx(box); return; }
         var chosenCode = bank[mSel].code || String.fromCharCode(65 + mSel);
         var ok = (norm(chosenCode) === norm(q.code));
         speak(q.answer || "");
@@ -518,11 +557,7 @@
       vchk.type = "button";
       vchk.onclick = function(){
         var v = vinp.value.trim();
-        if(!v){
-          showInfo(rbox, "尚未輸入答案。可先查看詳解，作答後即可計分。");
-          expandEx(box);
-          return;
-        }
+        if(!v){ showInfo(rbox, "尚未輸入答案。可先查看詳解，作答後即可計分。"); expandEx(box); return; }
         speak(q.word);
         var ok = hasAny(v, [q.word].concat(q.accept_en || []));
         vinp.style.borderColor = ok ? "#16a34a" : "#dc2626";
@@ -553,11 +588,7 @@
       wchk.type = "button";
       wchk.onclick = function(){
         var v = winp.value.trim();
-        if(!v){
-          showInfo(rbox, "尚未輸入答案。可先查看詳解，作答後即可計分。");
-          expandEx(box);
-          return;
-        }
+        if(!v){ showInfo(rbox, "尚未輸入答案。可先查看詳解，作答後即可計分。"); expandEx(box); return; }
         speak(fullSentence(q));
         var ok = hasAny(v, q.accept || [q.answer]);
         winp.style.borderColor = ok ? "#16a34a" : "#dc2626";
@@ -585,7 +616,7 @@
         var inp = el("input", "inline-in");
         inp.type = "text";
         inp.placeholder = b.label ? b.label.replace(/[()]/g, "") + "..." : "";
-        inp.style.width = Math.min(210, Math.max(92, (b.ans || "").length * 13)) + "px";
+        inp.style.width = Math.min(200, Math.max(88, (b.ans || "").length * 13)) + "px";
         inp.setAttribute("data-blank", String(n));
         abox.appendChild(inp);
       });
@@ -596,11 +627,7 @@
         var ins = abox.querySelectorAll("input[data-blank]");
         var emptyAll = true;
         ins.forEach(function(ip){ if(ip.value.trim()) emptyAll = false; });
-        if(emptyAll){
-          showInfo(rbox, "尚未輸入答案。可先查看詳解，再作答計分。");
-          expandEx(box);
-          return;
-        }
+        if(emptyAll){ showInfo(rbox, "尚未輸入答案。可先查看詳解，再作答計分。"); expandEx(box); return; }
         speak(fullSentence(q));
         var nOk = 0;
         ins.forEach(function(ip){
@@ -627,11 +654,7 @@
       schk.type = "button";
       schk.onclick = function(){
         var v = ta.value.trim();
-        if(!v){
-          showInfo(rbox, "尚未寫下句子。可先查看詳解，再作答計分。");
-          expandEx(box);
-          return;
-        }
+        if(!v){ showInfo(rbox, "尚未寫下句子。可先查看詳解，再作答計分。"); expandEx(box); return; }
         speak(q.answer);
         var ok = hasAny(v, q.accept || [q.answer]);
         if(ok){
@@ -656,7 +679,6 @@
       ctrl.appendChild(schk);
     }
 
-    /* TTS button */
     var ttsBtn = el("button", "btn btn-tts", "🔊 朗讀");
     ttsBtn.type = "button";
     ttsBtn.onclick = function(){ speak(fullSentence(q)); };
@@ -667,10 +689,8 @@
     box.appendChild(rbox);
     box.appendChild(exPanel(q));
 
-    /* Print-only correction lines */
-    var corr = el("div", "correction-lines", "<div>✏️ 訂正與筆記：</div><div class='corr-line'></div><div class='corr-line'></div>");
+    var corr = el("div", "correction-lines", "<div>訂正與筆記：</div><div class='corr-line'></div><div class='corr-line'></div>");
     box.appendChild(corr);
-
     return box;
   }
 
@@ -694,12 +714,9 @@
     var found = null;
     DATA.sections.forEach(function(sec){
       if(sec.type === "readaloud") return;
-      var list = [];
-      if(sec.type === "cloze"){
-        (sec.passages || []).forEach(function(p){ list = list.concat(p.questions || []); });
-      } else {
-        list = sec.questions || [];
-      }
+      var list = sec.type === "cloze"
+        ? (sec.passages || []).reduce(function(acc, p){ return acc.concat(p.questions || []); }, [])
+        : (sec.questions || []);
       list.forEach(function(q){ if(q.id === qid) found = q; });
     });
     return found;
@@ -726,11 +743,19 @@
       if(sNode) sNode.textContent = ss;
       var chip = document.getElementById("chip-" + sec.id);
       if(chip){
-        chip.textContent = (sec.shortTitle || sec.title) + " " + ss + "/" + sec.points;
+        var scoreSpan = chip.querySelector(".chip-sc");
+        if(scoreSpan) scoreSpan.textContent = ss + "/" + sec.points;
         if(ss >= sec.points && sec.points > 0) chip.classList.add("ok");
         else chip.classList.remove("ok");
       }
     });
+  }
+
+  function closeDrawer(){
+    var dr = document.getElementById("secchipsDrawer");
+    var jb = document.getElementById("jumpToggleBtn");
+    if(dr) dr.classList.remove("open");
+    if(jb) jb.setAttribute("aria-expanded", "false");
   }
 
   function buildChips(){
@@ -738,13 +763,17 @@
     if(!c) return;
     c.innerHTML = "";
     DATA.sections.forEach(function(sec){
-      var lbl = sec.type === "readaloud"
-        ? (sec.shortTitle || sec.title)
-        : ((sec.shortTitle || sec.title) + " 0/" + sec.points);
-      var ch = el("button", "chip", lbl);
+      var ch = el("button", "chip");
       ch.type = "button";
       ch.id = "chip-" + sec.id;
+      var label = sec.shortTitle || sec.title;
+      if(sec.type === "readaloud"){
+        ch.innerHTML = "<span>" + label + "</span><span class='chip-sc' style='opacity:.7'>朗讀</span>";
+      } else {
+        ch.innerHTML = "<span>" + label + "</span><span class='chip-sc'>0/" + sec.points + "</span>";
+      }
       ch.onclick = function(){
+        closeDrawer();
         var target = document.getElementById(sec.id);
         if(target) target.scrollIntoView({behavior: "smooth", block: "start"});
       };
@@ -758,7 +787,7 @@
       var target = document.getElementById(sec.id);
       var ch = document.getElementById("chip-" + sec.id);
       if(!target || !ch) return;
-      if(target.getBoundingClientRect().top <= 200) mark = ch;
+      if(target.getBoundingClientRect().top <= 110) mark = ch;
     });
     document.querySelectorAll("#secchips .chip").forEach(function(ch){
       if(ch === mark) ch.classList.add("on");
@@ -778,7 +807,7 @@
       head.appendChild(el("h2", null, sec.title));
       if(sec.subtitle) head.appendChild(el("p", "sub", sec.subtitle));
       if(sec.type !== "readaloud"){
-        head.appendChild(el("span", "sec-score", "本節得分 <b id='ss-" + sec.id + "'>0</b> / " + sec.points));
+        head.appendChild(el("span", "sec-score", "得分 <b id='ss-" + sec.id + "'>0</b>/" + sec.points));
         total += (sec.points || 0);
       }
       card.appendChild(head);
@@ -822,7 +851,6 @@
           totalGradableQuestions++;
         });
       }
-
       app.appendChild(card);
     });
 
@@ -848,9 +876,7 @@
       }
       else if(q.type === "sentence"){ if(ins[0]) ins[0].value = q.answer; }
       else if(q.type === "choice" || q.type === "cloze"){
-        box.querySelectorAll(".opt").forEach(function(o, i){
-          if(i === q.ans) o.classList.add("correct");
-        });
+        box.querySelectorAll(".opt").forEach(function(o, i){ if(i === q.ans) o.classList.add("correct"); });
       }
       else if(q.type === "match"){
         box.querySelectorAll(".opt").forEach(function(o){
@@ -872,7 +898,7 @@
     bestStreak = 0;
     resetTimer();
     var sc = document.getElementById("streakChip");
-    if(sc) sc.textContent = "🔥 連對 0";
+    if(sc) sc.innerHTML = "🔥 <span class='streak-label'>連對 </span>0";
     document.querySelectorAll("#app .q").forEach(function(box){
       box.dataset.graded = "";
       box.querySelectorAll("input[type=text], textarea").forEach(function(i){ i.value = ""; i.style.borderColor = ""; });
@@ -887,13 +913,13 @@
     updateScore();
   }
 
-  /* A4 Print helpers */
   function cleanupPrintClasses(){
     document.body.classList.remove("print-blank", "print-wrong");
     document.querySelectorAll(".print-hide").forEach(function(n){ n.classList.remove("print-hide"); });
   }
   function printBlank(){
     cleanupPrintClasses();
+    closeDrawer();
     document.getElementById("printModeTitle").textContent = "空白練習卷";
     document.body.classList.add("print-blank");
     window.print();
@@ -901,10 +927,10 @@
   }
   function printWrongOnly(){
     cleanupPrintClasses();
+    closeDrawer();
     var anyWrong = false;
     var anyGraded = Object.keys(results).length > 0;
     Object.keys(results).forEach(function(k){ if(!results[k].ok) anyWrong = true; });
-
     document.getElementById("printModeTitle").textContent = anyWrong ? "錯題訂正單（含四類詳解）" : "待作答／訂正練習單（含四類詳解）";
     document.body.classList.add("print-wrong");
 
@@ -932,42 +958,53 @@
       }
       document.getElementById("printModeTitle").textContent = "未作答題目練習單（已答題目全數正確）";
     }
-
     window.print();
     setTimeout(cleanupPrintClasses, 500);
   }
 
-  /* Gate lock */
-  function installGateLock(){
-    if(!META.gateKey || !META.unit) return;
-    var ov = document.createElement("div");
-    ov.id = "gate-lock";
-    ov.style.cssText = "position:fixed;inset:0;z-index:99999;background:#f4f6fb;display:none;align-items:center;justify-content:center;";
-    ov.innerHTML = "<div style='text-align:center;font-family:sans-serif;color:#334155;padding:24px'>" +
-      "<div style='font-size:52px'>🔒</div>" +
-      "<h1 style='font-size:22px;margin:10px 0 4px'>本單元尚未開放</h1>" +
-      "<p style='color:#64748b;margin:0 0 18px'>請等待老師於管理後台開放後，再重新進入。</p>" +
-      "<a href='" + (META.homeUrl || "../index.html") + "' style='display:inline-block;background:#4f46e5;color:#fff;text-decoration:none;padding:10px 22px;border-radius:10px;font-weight:700'>返回課程總覽</a></div>";
-    document.body.appendChild(ov);
+  function mountExam(){
+    buildShell();
+    renderApp();
+    updateScore();
+    document.getElementById("reset").onclick = resetAll;
+    document.getElementById("revealAll").onclick = revealAll;
+    document.getElementById("printBlankBtn").onclick = printBlank;
+    document.getElementById("printWrongBtn").onclick = printWrongOnly;
+
+    var jb = document.getElementById("jumpToggleBtn");
+    var dr = document.getElementById("secchipsDrawer");
+    jb.addEventListener("click", function(e){
+      e.stopPropagation();
+      var open = dr.classList.toggle("open");
+      jb.setAttribute("aria-expanded", open ? "true" : "false");
+    });
+    document.addEventListener("click", function(e){
+      if(dr.classList.contains("open") && !dr.contains(e.target) && e.target !== jb){
+        closeDrawer();
+      }
+    });
+
+    window.addEventListener("scroll", updateChipActive, {passive: true});
+    window.addEventListener("afterprint", cleanupPrintClasses);
+  }
+
+  /* Boot: Pre-render Gate Lock Check! */
+  if(META.gateKey && META.unit){
+    renderLoadingShell();
     fetch(META.configUrl || "../config.json", {cache: "no-store"}).then(function(r){
       if(!r.ok) return null;
       return r.json();
     }).then(function(cfg){
       if(cfg && cfg[META.gateKey] && cfg[META.gateKey][META.unit] === false){
-        ov.style.display = "flex";
+        renderLockedShell();
+      } else {
+        mountExam();
       }
-    }).catch(function(){});
+    }).catch(function(){
+      /* Local file:// preview fallback */
+      mountExam();
+    });
+  } else {
+    mountExam();
   }
-
-  /* Boot */
-  buildShell();
-  renderApp();
-  updateScore();
-  document.getElementById("reset").onclick = resetAll;
-  document.getElementById("revealAll").onclick = revealAll;
-  document.getElementById("printBlankBtn").onclick = printBlank;
-  document.getElementById("printWrongBtn").onclick = printWrongOnly;
-  window.addEventListener("scroll", updateChipActive, {passive: true});
-  window.addEventListener("afterprint", cleanupPrintClasses);
-  installGateLock();
 })();
