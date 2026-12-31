@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>L02 課本習題｜Real, Fake, or AI?｜翰林技英 Choice 第四冊</title>
+<link rel="stylesheet" href="../assets/exam-engine.css">
+<style>
+  .sec-head .sub.rc-wrap { flex-basis: 100%; order: 3; margin-top: 8px; }
+  .rc-card { display: block; background: #fff; border: 1.5px solid var(--accent-border); border-radius: 12px; padding: 14px 16px; color: #1e293b; font-size: 14px; line-height: 1.65; }
+  .rc-title { display: block; font-size: 16px; font-weight: 800; color: var(--accent-dark); margin-bottom: 8px; }
+  .rc-legend { display: flex; flex-wrap: wrap; gap: 8px; margin: 8px 0 12px; }
+  .rc-pill { display: inline-flex; align-items: center; gap: 5px; background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 999px; padding: 3px 10px; font-size: 12.5px; font-weight: 700; color: #334155; }
+  .rc-stmt { display: block; background: #f0f9ff; border: 1px solid #bae6fd; border-radius: 10px; padding: 10px 12px; margin-bottom: 8px; }
+  .rc-stmt:last-child { margin-bottom: 0; }
+  .rc-stmt strong { color: #0369a1; }
+  .rc-src { display: block; text-align: right; font-size: 12px; color: #64748b; margin-top: 8px; font-style: italic; }
+</style>
+</head>
+<body>
+<div id="exam-root"></div>
+<script>
+"use strict";
+window.EXAM_META = {
+  unit: "L02",
+  unitEn: "Real, Fake, or AI?",
+  unitZh: "媒體素養與 AI 資訊辨偽｜課本 Exercises 互動練習（含四類詳解與 A4 列印）",
+  badge: "Lesson 2｜115下 技高英文 Choice 版（四）課本習題 p.55–57",
+  theme: "fuchsia",
+  mode: "standard",
+  gateKey: null,
+  homeUrl: "../index.html",
+  configUrl: "../config.json",
+  sourceNote: "題目來源：翰林出版 115 下技高英文 Choice 版（四）課本 Exercises p.55–57。本頁面為互動教學練習教材，僅供課堂使用。"
+};
+
+window.DATA = {
+  num: 2,
+  en: "Real, Fake, or AI?",
+  zh: "課本習題 Exercises",
+  sections: [
+    {
+      id: "sec1a",
+      shortTitle: "字彙 1–5",
+      title: "1. Vocabulary（第 1–5 題）",
+      subtitle: "依文意與首尾字母提示填入最適當的單字（每題 5 分，共 25 分；與第 6 題合佔 30%）",
+      type: "word",
+      points: 25,
+      questions: [
+        {
+          id: "v1", no: 1,
+          sent: "Some people don’t think ghosts <span class='hint'>e t</span> because they have never seen one.",
+          answer: "exist", accept: ["exist"], pts: 5,
+          ex: {
+            clue: "因為從未見過，有些人認為鬼魂不「存在」，首尾字母 e、t，前有助動詞 don’t think ghosts + 原形動詞。",
+            words: "exist [ɪgˋzɪst] vi. 存在（不及物，無被動）；existence n. [U] 存在；ghost n. 鬼魂",
+            grammar: "think (that) + S + V；複數主詞 ghosts 搭配現在簡單式原形動詞 exist。",
+            trans: "有些人不認為鬼魂存在，因為他們從未見過。"
+          }
+        },
+        {
+          id: "v2", no: 2,
+          sent: "The government was strongly <span class='hint'>c zed</span> for raising taxes.",
+          answer: "criticized", accept: ["criticized"], pts: 5,
+          ex: {
+            clue: "政府因為調高稅率而遭到強烈「批評」，句中有 was 構成被動語態，填入過去分詞 criticized。",
+            words: "criticize [ˋkrɪtə͵saɪz] vt. vi. 批評；criticism n. 批評；raise taxes 增稅；government n. 政府",
+            grammar: "be criticized for + V-ing / N：因……而受到批評。",
+            trans: "政府因為增稅而受到強烈的批評。"
+          }
+        },
+        {
+          id: "v3", no: 3,
+          sent: "For our English <span class='hint'>a t</span>, we have to write a movie review.",
+          answer: "assignment", accept: ["assignment"], pts: 5,
+          ex: {
+            clue: "要寫一篇電影評論，是英文課的「作業／任務」，首尾字母 a、t。",
+            words: "assignment [əˋsaɪnmənt] n. [C] 作業，任務（SYN task）；movie review 影評",
+            grammar: "assign vt. 指派；注意字母 g 不發音。For our English assignment 作句首介系詞片語。",
+            trans: "我們的英文作業是要寫一篇電影評論。"
+          }
+        },
+        {
+          id: "v4", no: 4,
+          sent: "Don’t worry. The shop gave us a <span class='hint'>g e</span> that our furniture will arrive on time.",
+          answer: "guarantee", accept: ["guarantee"], pts: 5,
+          ex: {
+            clue: "商店給了我們一個「保證」，說家具會準時送達，前有不定冠詞 a，需填單數名詞。",
+            words: "guarantee [͵gærənˋti] n. [C, U] / vt. 保證；furniture n. [U] 家具；on time 準時",
+            grammar: "a guarantee that + 完整子句（that 為同位語連接詞，說明保證的內容）。",
+            trans: "別擔心。這家商店向我們保證家具會準時送達。"
+          }
+        },
+        {
+          id: "v5", no: 5,
+          sent: "Can you <span class='hint'>s t</span> the difference between these two pictures?",
+          answer: "spot", accept: ["spot"], pts: 5,
+          ex: {
+            clue: "你能「看出／注意到」這兩張圖片之間的差異嗎？助動詞 Can 後接原形動詞。",
+            words: "spot [spɑt] vt. 注意到，看見（SYN notice）；difference n. 差異",
+            grammar: "spot the difference between A and B：找出 A 與 B 之間的差異。",
+            trans: "你能看出這兩張圖片之間的差異嗎？"
+          }
+        }
+      ]
+    },
+    {
+      id: "sec1b",
+      shortTitle: "字彙 6",
+      title: "1. Vocabulary（第 6 題）",
+      subtitle: "選出最接近底線字義的選項（5 分）",
+      type: "choice",
+      points: 5,
+      questions: [
+        {
+          id: "v6", no: 6,
+          stem: "These numbers are not <u>accurate</u> and need to be checked again.",
+          options: ["sure", "useful", "wrong", "correct"],
+          ans: 3, answer: "correct", pts: 5,
+          ex: {
+            clue: "後文說 need to be checked again（需要重新核對），表示這些數字並不「準確／正確」。",
+            words: "accurate [ˋækjərət] adj. 準確的，精確的（SYN correct, exact；ANT inaccurate）",
+            grammar: "be accurate（形容詞作主詞補語）；need to be + Vpp（需要被……）。",
+            opts_trans: ["確定的", "有用的", "錯誤的", "正確的"],
+            why: "題目問與 accurate「最接近」的字義，即 correct（正確的）；wrong 是反義字。",
+            trans: "這些數字並不準確，需要再檢查一次。"
+          }
+        }
+      ]
+    },
+    {
+      id: "sec2",
+      shortTitle: "語法測驗",
+      title: "2. Grammar 語法測驗",
+      subtitle: "選擇最適合填入空格的答案（每題 4 分，共 20 分）",
+      type: "choice",
+      points: 20,
+      questions: [
+        {
+          id: "g1", no: 1,
+          stem: "Cindy has two good friends. One likes studying in the library, but ___ prefers studying at home.",
+          options: ["the other", "another", "others", "the others"],
+          ans: 0, answer: "the other", pts: 4,
+          ex: {
+            clue: "前句限定數量為 two（兩位），第一位用 One，剩下的那一位明確指定用 the other。",
+            words: "prefer + V-ing 偏好做……；library n. 圖書館",
+            grammar: "數量為二時的固定配對：One ..., (and/but) the other ...（一個……，另一個……）。",
+            opts_trans: ["剩下的那一個（單數）", "任意另一個（三者以上）", "其他人／物（複數，無限定）", "剩下的全部人／物（複數）"],
+            why: "總數為 2，扣掉 One 後只剩 1 位且指向明確，必選 the other。",
+            trans: "Cindy 有兩個好朋友。一個喜歡在圖書館讀書，但另一個偏好在家讀書。"
+          }
+        },
+        {
+          id: "g2", no: 2,
+          stem: "If we ___ a car, we could drive to the beach instead of taking the bus.",
+          options: ["have", "had", "would have", "have had"],
+          ans: 1, answer: "had", pts: 4,
+          ex: {
+            clue: "主要子句出現 could drive（與現在事實相反的假設語氣），if 條件子句動詞須用過去式。",
+            words: "instead of + V-ing 而不是……；take the bus 搭公車",
+            grammar: "與現在事實相反的假設語氣：If + S + V-ed / were, S + would/could/might/should + VR。",
+            opts_trans: ["現在式", "過去式", "不可放在 if 子句內", "現在完成式"],
+            why: "與現在事實相反時，if 子句退回過去式（had），不可用 would have。",
+            trans: "如果我們有車，我們就可以開車去海邊，而不是搭公車了。"
+          }
+        },
+        {
+          id: "g3", no: 3,
+          stem: "There are several books on the desk. One is about history. ___ is a dictionary.",
+          options: ["The other", "Other", "Another", "The others"],
+          ans: 2, answer: "Another", pts: 4,
+          ex: {
+            clue: "several books 表示「好幾本書」（三本以上且數量不確定），提到其中第一本用 One，任意另一本用 Another。",
+            words: "several adj. 幾個，數個；history n. 歷史；dictionary n. 字典",
+            grammar: "數量為三以上且不確切時：One ..., and another ...（一個……，另一個……）。",
+            opts_trans: ["剩下的最後一本（僅兩本時）", "其他的（形容詞，不可單獨當主詞）", "任意另一本（單數）", "剩下的全部（複數，不搭 is）"],
+            why: "數量為 several 且空格後動詞為單數 is，因此選 Another。",
+            trans: "桌上有好幾本書。一本是關於歷史的。另一本是字典。"
+          }
+        },
+        {
+          id: "g4", no: 4,
+          stem: "If Rita practiced more, she ___ a great dancer.",
+          options: ["can become", "becomes", "has become", "could become"],
+          ans: 3, answer: "could become", pts: 4,
+          ex: {
+            clue: "if 條件句用過去式 practiced，判斷為與現在事實相反的假設語氣；主要子句須用過去式助動詞＋VR。",
+            words: "practice v. 練習；dancer n. 舞者",
+            grammar: "If + S + V-ed, S + would/could/might/should + VR。",
+            opts_trans: ["現在式助動詞", "現在簡單式", "現在完成式", "過去式助動詞＋原形動詞"],
+            why: "時態需前後呼應（退回過去式），只有 could become 符合第二類條件句。",
+            trans: "如果 Rita 多練習一點，她就能成為一位很棒的舞者了。"
+          }
+        },
+        {
+          id: "g5", no: 5,
+          stem: "If I ___ you, I’d take the MRT to avoid the heavy traffic.",
+          options: ["were", "am", "are", "be"],
+          ans: 0, answer: "were", pts: 4,
+          ex: {
+            clue: "後句為 I’d (= I would) take，且「如果我是你」必為與現在事實相反的假設語氣，be 動詞一律用 were。",
+            words: "avoid v. 避免；heavy traffic 交通擁塞",
+            grammar: "If I were you, I would + VR（如果我是你，我就會……）。",
+            opts_trans: ["假設語氣專用 were", "現在式（不合假設）", "不搭主詞 I", "原形 be"],
+            why: "與現在事實相反的假設語氣中，無論主詞人稱單複數，be 動詞皆用 were。",
+            trans: "如果我是你，我會搭捷運以避開塞車。"
+          }
+        }
+      ]
+    },
+    {
+      id: "sec3",
+      shortTitle: "綜合測驗",
+      title: "3. Cloze 綜合測驗",
+      subtitle: "依照短文文意選出最適當的答案（每題 4 分，共 20 分；點擊文章數字標籤跳轉詳解）",
+      type: "cloze",
+      points: 20,
+      passages: [
+        {
+          id: "p1",
+          title: "Staying Cautious Online",
+          text: "Online content and AI results are not always correct. If false information were easy to identify, no one __1__ tricked by it. We receive lots of information every day, so __2__ is very important. One way is to use fact-checking websites. __3__ is to try reverse image searches. Sometimes, it __4__ that images or videos are not real. If we all do this, false information will not __5__ so quickly. Staying cautious online helps protect everyone from misinformation.",
+          questions: [
+            {
+              id: "c1", no: 1,
+              options: ["are", "would be", "will be", "has been"],
+              ans: 1, answer: "would be", pts: 4,
+              ex: {
+                clue: "前句為 If false information were easy to identify，屬於與現在事實相反的假設語氣，主句須用 would + VR。",
+                words: "identify v. 辨識；be tricked by 被……欺騙",
+                grammar: "If + S + were ..., S + would/could/might/should + VR（tricked 為過去分詞，故用 would be tricked）。",
+                opts_trans: ["現在式", "過去式助動詞＋be（符合假設語氣）", "未來式", "現在完成式"],
+                why: "條件句使用 were，主要子句必須搭配 would be。",
+                trans: "如果假資訊很容易辨識，就不會有人被它騙到了。"
+              }
+            },
+            {
+              id: "c2", no: 2,
+              options: ["staying alert", "assisting people", "misleading people", "editing photos"],
+              ans: 0, answer: "staying alert", pts: 4,
+              ex: {
+                clue: "每天收到大量資訊且並非都正確，因此「保持警覺」非常重要。",
+                words: "stay alert 保持警覺；assist v. 協助；mislead v. 誤導；edit v. 編輯",
+                grammar: "動名詞片語 staying alert 當主詞，搭配單數動詞 is。",
+                opts_trans: ["保持警覺", "協助他人", "誤導他人", "修圖／編輯照片"],
+                why: "由後文講事實查核與反向搜尋可知，核心態度是 staying alert。",
+                trans: "我們每天接收大量資訊，因此保持警覺非常重要。"
+              }
+            },
+            {
+              id: "c3", no: 3,
+              options: ["One", "Other", "The other", "Another"],
+              ans: 3, answer: "Another", pts: 4,
+              ex: {
+                clue: "文中未限定查核方法只有兩種，前一句說 One way is ...，這裡舉出「另一個」方法用 Another。",
+                words: "reverse image search 反向圖片搜尋；fact-checking website 事實查核網站",
+                grammar: "One ..., Another ...（未限定總數時，表示「一個……，另一個……」）。",
+                opts_trans: ["一個（前已用過）", "其他的（形容詞）", "剩下的最後一個（限總數為二）", "另一個（不限定總數）"],
+                why: "查核方法不只兩種，故選 Another（任意另一種方法）。",
+                trans: "另一種方法是嘗試使用反向圖片搜尋。"
+              }
+            },
+            {
+              id: "c4", no: 4,
+              options: ["backs down", "uses up", "pretends to", "turns out"],
+              ans: 3, answer: "turns out", pts: 4,
+              ex: {
+                clue: "後面接 that images or videos are not real，搭配虛主詞 it 表「結果發現……」。",
+                words: "turn out 結果是；back down 讓步；use up 用光；pretend to 假裝",
+                grammar: "It turns out that + 完整子句：結果發現……。",
+                opts_trans: ["退讓，屈服", "用光，耗盡", "假裝", "結果是，原來"],
+                why: "固定句型 It turns out that ...，其餘片語不接 that 子句且語意不合。",
+                trans: "有時，結果會發現那些圖片或影片並不是真的。"
+              }
+            },
+            {
+              id: "c5", no: 5,
+              options: ["regret", "include", "spread", "assist"],
+              ans: 2, answer: "spread", pts: 4,
+              ex: {
+                clue: "大家一起查核的話，假資訊就不會「散播」得這麼快。",
+                words: "spread [sprɛd] vi. 散播；misinformation n. 錯誤資訊；cautious adj. 謹慎的",
+                grammar: "will not + 原形動詞 spread（搭配副詞片語 so quickly）。",
+                opts_trans: ["後悔", "包含", "散播", "協助"],
+                why: "修飾 false information 的動作「散播」只有 spread 符合語意。",
+                trans: "如果我們都這樣做，假資訊就不會散播得那麼快。"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      id: "sec4a",
+      shortTitle: "句型填充",
+      title: "4. Sentences — Guided Translation（填充）",
+      subtitle: "依中文與字母提示完成片語（每格 3 分，共 12 分）",
+      type: "fill",
+      points: 12,
+      questions: [
+        {
+          id: "f1", no: 1,
+          cn: "要善待他人，畢竟每個人都有自己的難處。",
+          en: "Be kind to others. ((0)) ((1)), everyone has their own struggles.",
+          blanks: [
+            {label: "(A)", ans: "After", accept: ["after", "After"]},
+            {label: "", ans: "all", accept: ["all"]}
+          ],
+          pts: 3,
+          ex: {
+            clue: "句首大寫 A，表示「畢竟，終究」的本課片語是 After all。",
+            words: "after all 畢竟，終究；be kind to sb. 善待某人；struggle n. 難處，掙扎",
+            grammar: "After all 放句首並加逗號，用來補充支持前句主張的事實或原因。",
+            trans: "要善待他人。畢竟，每個人都有自己的難處。"
+          }
+        },
+        {
+          id: "f2", no: 2,
+          cn: "這部電影很棒，尤其演技更是完美。",
+          en: "The movie was great. ((0)) ((1)), the acting was perfect.",
+          blanks: [
+            {label: "", ans: "In", accept: ["in", "In"]},
+            {label: "(p)", ans: "particular", accept: ["particular"]}
+          ],
+          pts: 3,
+          ex: {
+            clue: "表示「特別是，尤其是」的本課片語是 in particular，位於句首需大寫 In。",
+            words: "in particular 特別是，尤其是（SYN particularly）；acting n. 演技",
+            grammar: "In particular 放在句首加逗號，強調接下來的細節（the acting）。",
+            trans: "這部電影很棒。尤其是演技非常完美。"
+          }
+        }
+      ]
+    },
+    {
+      id: "sec4b",
+      shortTitle: "重組翻譯",
+      title: "4. Sentences — Reordering & Translation",
+      subtitle: "句子重組與中譯英（每題 5 分，共 10 分）",
+      type: "sentence",
+      points: 10,
+      questions: [
+        {
+          id: "s1", no: 1,
+          task: "【句子重組】If / more time, / finish / the task today / I would / I had（Hint：判斷哪一個是條件句）",
+          answer: "If I had more time, I would finish the task today.",
+          accept: [
+            "If I had more time, I would finish the task today.",
+            "I would finish the task today if I had more time."
+          ],
+          pts: 5,
+          ex: {
+            clue: "條件句有逗號放句首：If I had more time,，主要子句放後面：I would finish the task today.。",
+            words: "task n. 任務；finish the task 完成任務",
+            grammar: "與現在事實相反的假設語氣：If + S + V-ed, S + would + VR。",
+            trans: "如果我有更多時間，我今天就能完成這項任務了。"
+          }
+        },
+        {
+          id: "s2", no: 2,
+          task: "【中譯英】我有三隻寵物貓。一隻喜歡睡覺，另一隻愛吃，剩下那隻整天都在玩。（Hint：數量為三時，「一……另一……剩下……」的固定寫法）",
+          answer: "I have three pet cats. One likes sleeping, another loves eating, and the other plays all day.",
+          accept: [
+            "I have three pet cats. One likes sleeping, another loves eating, and the other plays all day.",
+            "I have three pet cats. One likes to sleep, another loves to eat, and the other plays all day.",
+            "I have three pet cats. One likes sleeping, another likes eating, and the other plays all day.",
+            "I have three pet cats. One likes to sleep, another likes to eat, and the other plays all day."
+          ],
+          pts: 5,
+          ex: {
+            clue: "數量明確為三隻時，依序使用 One ..., another ..., and the other ...。",
+            words: "pet cat 寵物貓；all day 整天",
+            grammar: "one / another / the other 皆為單數代名詞，動詞須加 -s（likes / loves / plays）。",
+            trans: "我有三隻寵物貓。一隻喜歡睡覺，另一隻愛吃，剩下那隻整天都在玩。"
+          }
+        }
+      ]
+    },
+    {
+      id: "sec5a",
+      shortTitle: "閱讀 1",
+      title: "5. Reading Challenge（第 1 題）",
+      subtitle: "<span class='rc-wrap'><span class='rc-card'><span class='rc-title'>Fake News of the Month 🔍</span>The Taiwan FactCheck Center is an independent organization that helps the public identify reliable information. It classifies information as:<span class='rc-legend'><span class='rc-pill'>✅ true</span><span class='rc-pill'>❌ false</span><span class='rc-pill'>△ partly wrong</span><span class='rc-pill'>📄 further explanation needed</span></span><span class='rc-stmt'><strong>___ Statement 1</strong> Hot lemonade can kill cancer.<br>→ According to doctors and experts, no scientific research supports this information at all.</span><span class='rc-stmt'><strong>___ Statement 2</strong> Watch out for unknown video calls. Your Face ID can be stolen when you answer a video call from an unknown number.<br>→ Being careful with unknown calls is right. However, a short video phone call is not enough to copy your Face ID.</span><span class='rc-stmt'><strong>📄 Statement 3</strong> On rainy days, you should avoid stepping on the white paint on the crosswalk.<br>→ On rainy days, the government advises people to be cautious, as white lines on the crosswalk can be slippery.</span><span class='rc-src'>source: Taiwan FactCheck Center</span></span></span>根據圖表選出正確的敘述（4 分；與第 2 題合佔 8%）",
+      type: "choice",
+      points: 4,
+      questions: [
+        {
+          id: "r1", no: 1,
+          stem: "Which of the following statements is true?",
+          options: [
+            "Taiwan FactCheck Center is owned by the government.",
+            "The risk of answering a strange call is losing your Face ID.",
+            "According to the government, crosswalks are not always safe.",
+            "The Taiwan FactCheck Center identifies news only as true or false."
+          ],
+          ans: 2, answer: "According to the government, crosswalks are not always safe.", pts: 4,
+          ex: {
+            clue: "比對 Statement 3 的說明：On rainy days, the government advises people to be cautious, as white lines on the crosswalk can be slippery。",
+            words: "independent adj. 獨立的；classify v. 分類；crosswalk n. 斑馬線；slippery adj. 滑的；cautious adj. 謹慎的",
+            grammar: "not always（並非總是，部分否定）；According to + 來源（識別資訊來源）。",
+            opts_trans: ["由政府擁有（錯，為獨立組織）", "接陌生來電會失去 Face ID（錯，短暫視訊不足以複製）", "根據政府說法，斑馬線並非總是安全（對，雨天標線會滑）", "只分類為真或假（錯，共有四類）"],
+            why: "唯有 (C) 符合 Statement 3 政府提醒雨天斑馬線白線濕滑、需多加小心的內容。",
+            trans: "下列哪一項敘述是正確的？→ (C) 根據政府說法，斑馬線並非總是安全的。"
+          }
+        }
+      ]
+    },
+    {
+      id: "sec5b",
+      shortTitle: "閱讀 2",
+      title: "5. Reading Challenge（第 2 題）",
+      subtitle: "依上方圖表四種標籤（true / false / partly wrong / further explanation needed），填入 Statement 1 與 Statement 2 對應的分類（每格 2 分，共 4 分）",
+      type: "fill",
+      points: 4,
+      questions: [
+        {
+          id: "r2", no: 2,
+          cn: "What symbols match Statements 1 and 2?（可輸入英文分類名稱或符號：✅ true / ❌ false / △ partly wrong / 📄 further explanation needed）",
+          en: "Statement 1: ((0)) &nbsp;&nbsp;&nbsp; Statement 2: ((1))",
+          blanks: [
+            {label: "(f)", ans: "false", accept: ["false", "x", "✕", "✖", "❌", "錯誤", "假"]},
+            {label: "(p)", ans: "partly wrong", accept: ["partly wrong", "partlywrong", "△", "▲", "⚠️", "⚠", "部分錯誤"]}
+          ],
+          pts: 2,
+          ex: {
+            clue: "Statement 1 完全無科學證據支持 → false（❌）；Statement 2 小心陌生來電是對的，但短暫通話無法複製 Face ID → partly wrong（△）。",
+            words: "false adj. 錯誤的；partly wrong 部分錯誤；further explanation needed 需進一步說明",
+            grammar: "no ... at all（完全沒有……）；However, ...（然而，表達轉折）。",
+            trans: "敘述 1 對應 ❌ false（錯誤）；敘述 2 對應 △ partly wrong（部分錯誤）。"
+          }
+        }
+      ]
+    }
+  ]
+};
+</script>
+<script src="../assets/exam-engine.js"></script>
+</body>
+</html>
