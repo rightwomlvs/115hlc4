@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>課程管理｜翰林技英 Choice 第四冊</title>
+<script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-slate-100 min-h-screen">
+<div class="max-w-4xl mx-auto p-6">
+    <header class="mb-8">
+        <a href="index.html" class="text-sm text-slate-500 hover:text-slate-700">← 返回課程總覽</a>
+        <h1 class="text-3xl font-extrabold text-slate-800 mt-2">🔧 課程管理（第四冊）</h1>
+        <p class="text-slate-500 mt-1 text-sm leading-relaxed">
+            僅控管<b>考卷</b>（📝 隨堂測驗、⚡ 考速快刷、📘 學習評量、📗 進階評量）的開放／關閉。<br>
+            關閉時，首頁該課對應按鈕改為<b>上鎖狀態（🔒 尚未開放）</b>，直接輸入網址也會被擋下；
+            <b>字卡、S+V 挑戰、課本 Exercises、句型手冊、習作、英文易開罐與職場商英專區皆常駐開放。</b>
+        </p>
+    </header>
+
+    <section class="bg-white rounded-2xl shadow p-6 mb-6">
+        <h2 class="text-lg font-bold text-slate-700 mb-1">1. 設定管理金鑰（GitHub Token）</h2>
+        <p class="text-sm text-slate-500 mb-4">Token 只儲存在<b>你這台瀏覽器</b>（不會寫進網站程式碼）。請建立一組<b>只限本 repo（rightwomlvs/115hlc4）</b>的 Fine-grained Personal Access Token：</p>
+        <ol class="text-sm text-slate-600 list-decimal list-inside bg-slate-50 border border-slate-200 rounded-xl p-4 mb-4 space-y-1">
+            <li>到 <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener" class="text-blue-600 underline">github.com/settings/personal-access-tokens/new</a> 建立新 token</li>
+            <li>Repository access：<b>Only select repositories</b> → 勾選 <code class="bg-slate-200 rounded px-1">rightwomlvs/115hlc4</code></li>
+            <li>Permissions → Repository permissions → <b>Contents：Read and write</b></li>
+            <li>複製產生的 <code class="bg-slate-200 rounded px-1">github_pat_...</code> 貼到下方</li>
+        </ol>
+        <input id="tok" type="password" placeholder="貼上 GitHub Token（github_pat_…）" autocomplete="off"
+               class="w-full border border-slate-300 rounded-xl px-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-blue-400 mb-3">
+        <div class="flex flex-wrap gap-3">
+            <button id="saveTok" class="bg-blue-600 text-white font-bold px-6 py-2.5 rounded-xl hover:bg-blue-700 transition">儲存並驗證金鑰</button>
+            <button id="clearTok" class="border border-slate-300 rounded-xl px-5 py-2.5 text-sm hover:bg-slate-50 transition">清除金鑰</button>
+        </div>
+        <p id="tokStatus" class="text-sm mt-3"></p>
+    </section>
+
+    <section class="bg-white rounded-2xl shadow p-6 mb-6">
+        <h2 class="text-lg font-bold text-slate-700 mb-1">2. 📌 目前授課進度置頂</h2>
+        <p class="text-sm text-slate-500 mb-4">點選要置頂的單元（可單選、多選或不選）。首頁會自動將選中的卡片複製置頂於最上方並高亮提示，不需手動修改 HTML。</p>
+        <div id="pinnedGrid" class="flex flex-wrap gap-2"></div>
+    </section>
+
+    <section class="bg-white rounded-2xl shadow p-6 mb-6">
+        <div class="flex flex-wrap items-center justify-between gap-3 mb-2">
+            <h2 class="text-lg font-bold text-slate-700">3. 🔒 考卷開放狀態控管</h2>
+            <div class="flex flex-wrap gap-2">
+                <button type="button" data-batch="closeAll" class="text-xs font-semibold px-3 py-1.5 rounded-lg border border-slate-300 text-slate-600 hover:bg-slate-100 transition">全部考卷關閉</button>
+                <button type="button" data-batch="exam1" class="text-xs font-semibold px-3 py-1.5 rounded-lg bg-indigo-50 text-indigo-700 border border-indigo-200 hover:bg-indigo-100 transition">第一次段考(L1-L2)全開</button>
+                <button type="button" data-batch="exam2" class="text-xs font-semibold px-3 py-1.5 rounded-lg bg-emerald-50 text-emerald-700 border border-emerald-200 hover:bg-emerald-100 transition">第二次段考(L3-L4)全開</button>
+                <button type="button" data-batch="exam3" class="text-xs font-semibold px-3 py-1.5 rounded-lg bg-amber-50 text-amber-800 border border-amber-200 hover:bg-amber-100 transition">期末考(L5-L6)全開</button>
+            </div>
+        </div>
+        <p id="cfgMeta" class="text-sm text-slate-500 mb-4">請先在上方輸入金鑰（或按「載入目前設定」預覽）。</p>
+        <div id="toggles" class="space-y-3"></div>
+        <div class="mt-6 pt-4 border-t border-slate-100 flex flex-wrap items-center gap-3">
+            <button id="save" class="bg-blue-600 text-white font-bold px-6 py-3 rounded-xl hover:bg-blue-700 transition disabled:opacity-40 disabled:cursor-not-allowed">💾 儲存並發布</button>
+            <button id="reload" class="border border-slate-300 rounded-xl px-5 py-3 text-sm hover:bg-slate-50 transition">重新載入</button>
+            <span id="saveStatus" class="text-sm"></span>
+        </div>
+    </section>
+
+    <footer class="text-center text-slate-400 text-xs mt-8">
+        翰林技英 Choice 第四冊 · 課程開放管理（GitHub Contents API 寫回 config.json，約 1 分鐘內生效）
+    </footer>
+</div>
+
+<script>
+"use strict";
+var API = "https://api.github.com/repos/rightwomlvs/115hlc4/contents/config.json";
+var TOK_KEY = "hlc4_admin_token";
+
+var LESSONS = [
+  {id: "L01", en: "Moving Forward After a Breakup", group: "exam1"},
+  {id: "L02", en: "Real, Fake, or AI?", group: "exam1"},
+  {id: "L03", en: "Your Job, Your Choice: No Gender Limits", group: "exam2"},
+  {id: "L04", en: "Science in the Kitchen", group: "exam2"},
+  {id: "L05", en: "The Supermarket War", group: "exam3"},
+  {id: "L06", en: "My Comic-Con Adventures", group: "exam3"}
+];
+
+var REVIEWS = [
+  {id: "R12", en: "複習卷｜第 1～2 課", group: "exam1"},
+  {id: "R34", en: "複習卷｜第 3～4 課", group: "exam2"},
+  {id: "R56", en: "複習卷｜第 5～6 課", group: "exam3"},
+  {id: "R16", en: "總複習卷｜第 1～6 課", group: "exam3"}
+];
+
+var state = {token: "", sha: null, config: null};
+
+function $(id){ return document.getElementById(id); }
+
+function b64enc(str){
+  var bytes = new TextEncoder().encode(str);
+  var bin = "";
+  for(var i = 0; i < bytes.length; i++) bin += String.fromCharCode(bytes[i]);
+  return btoa(bin);
+}
+
+function b64dec(b64){
+  var bin = atob(b64.replace(/\s+/g, ""));
+  var bytes = new Uint8Array(bin.length);
+  for(var i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
+  return new TextDecoder("utf-8").decode(bytes);
+}
+
+function setStatus(el, msg, ok){
+  el.textContent = msg;
+  el.className = "text-sm mt-3 " + (ok ? "text-green-600" : "text-red-600");
+}
+
+function authHeaders(extra){
+  var h = {
+    Authorization: "Bearer " + state.token,
+    Accept: "application/vnd.github+json",
+    "X-GitHub-Api-Version": "2022-11-28"
+  };
+  if(extra){ for(var k in extra) h[k] = extra[k]; }
+  return h;
+}
+
+function defaultConfig(){
+  var q = {}, sq = {}, a = {}, aa = {};
+  LESSONS.forEach(function(L){
+    q[L.id] = false;
+    sq[L.id] = false;
+    a[L.id] = false;
+    aa[L.id] = false;
+  });
+  REVIEWS.forEach(function(R){
+    a[R.id] = false;
+    aa[R.id] = false;
+  });
+  return {
+    updated: new Date().toISOString(),
+    pinned: ["L01"],
+    quizzes: q,
+    speed_quizzes: sq,
+    assessments: a,
+    assessments_adv: aa
+  };
+}
+
+function normalizeConfig(raw){
+  var cfg = raw || defaultConfig();
+  cfg.pinned = Array.isArray(cfg.pinned) ? cfg.pinned : [];
+  cfg.quizzes = cfg.quizzes || {};
+  cfg.speed_quizzes = cfg.speed_quizzes || {};
+  cfg.assessments = cfg.assessments || {};
+  cfg.assessments_adv = cfg.assessments_adv || {};
+  return cfg;
+}
+
+function loadConfig(){
+  return fetch(API, {headers: authHeaders(), cache: "no-store"}).then(function(r){
+    if(r.status === 404) return null;
+    if(!r.ok){
+      throw new Error("GitHub API 錯誤 " + r.status + "：" + (
+        r.status === 401 ? "Token 無效或已過期" :
+        r.status === 403 ? "權限不足（需 Contents 讀寫權限）" : r.statusText
+      ));
+    }
+    return r.json();
+  }).then(function(obj){
+    if(obj){
+      state.sha = obj.sha;
+      state.config = normalizeConfig(JSON.parse(b64dec(obj.content)));
+    } else {
+      state.sha = null;
+      state.config = defaultConfig();
+    }
+    renderAll();
+  });
+}
+
+function makeSwitch(on, onclk, label, onColor){
+  var sw = document.createElement("button");
+  sw.type = "button";
+  sw.setAttribute("aria-label", label + " 開放狀態");
+  sw.setAttribute("aria-pressed", on ? "true" : "false");
+  sw.className = "w-12 h-7 rounded-full transition relative shrink-0 " + (on ? (onColor || "bg-green-500") : "bg-slate-300");
+  sw.innerHTML = "<span class='absolute top-1 left-1 w-5 h-5 bg-white rounded-full shadow transition-transform transform " + (on ? "translate-x-5" : "") + "'></span>";
+  sw.onclick = onclk;
+  return sw;
+}
+
+function renderPinned(){
+  var grid = $("pinnedGrid");
+  grid.innerHTML = "";
+  var list = LESSONS.concat(REVIEWS);
+  var pinned = state.config.pinned || [];
+  list.forEach(function(item){
+    var active = pinned.indexOf(item.id) >= 0;
+    var btn = document.createElement("button");
+    btn.type = "button";
+    btn.className = active
+      ? "px-3.5 py-2 rounded-xl text-sm font-bold bg-amber-500 text-white shadow-sm hover:bg-amber-600 transition"
+      : "px-3.5 py-2 rounded-xl text-sm font-semibold bg-slate-100 text-slate-600 border border-slate-200 hover:bg-slate-200 transition";
+    btn.textContent = (active ? "📌 " : "") + item.id;
+    btn.title = item.en;
+    btn.onclick = function(){
+      var idx = state.config.pinned.indexOf(item.id);
+      if(idx >= 0) state.config.pinned.splice(idx, 1);
+      else state.config.pinned.push(item.id);
+      renderPinned();
+    };
+    grid.appendChild(btn);
+  });
+}
+
+function renderToggles(){
+  var box = $("toggles");
+  box.innerHTML = "";
+  var openQ = 0, openSQ = 0, openA = 0, openAdv = 0;
+
+  LESSONS.forEach(function(L){
+    var onQ = state.config.quizzes[L.id] !== false;
+    var onSQ = state.config.speed_quizzes[L.id] !== false;
+    var onA = state.config.assessments[L.id] !== false;
+    var onAdv = state.config.assessments_adv[L.id] !== false;
+    if(onQ) openQ++;
+    if(onSQ) openSQ++;
+    if(onA) openA++;
+    if(onAdv) openAdv++;
+
+    var row = document.createElement("div");
+    row.className = "bg-slate-50 border border-slate-200 rounded-xl px-4 py-3 space-y-2.5";
+    var top = document.createElement("div");
+    top.innerHTML = "<div class='font-bold text-slate-800'>" + L.id + " ｜ " + L.en + "</div>"
+      + "<div class='text-xs text-slate-500 mt-0.5'>隨堂 " + (onQ ? "●" : "○")
+      + " ／ 考速 " + (onSQ ? "●" : "○")
+      + " ／ 學習評量 " + (onA ? "●" : "○")
+      + " ／ 進階評量 " + (onAdv ? "●" : "○") + "</div>";
+
+    var swRow = document.createElement("div");
+    swRow.className = "flex flex-wrap items-center gap-x-5 gap-y-2";
+
+    function addToggle(emojiLabel, isOn, color, onToggle){
+      var wrap = document.createElement("div");
+      wrap.className = "flex items-center gap-2 text-sm text-slate-700";
+      var span = document.createElement("span");
+      span.textContent = emojiLabel;
+      wrap.appendChild(span);
+      wrap.appendChild(makeSwitch(isOn, onToggle, L.id + " " + emojiLabel, color));
+      swRow.appendChild(wrap);
+    }
+
+    addToggle("📝 隨堂測驗", onQ, "bg-violet-600", function(){
+      state.config.quizzes[L.id] = !(state.config.quizzes[L.id] !== false);
+      renderToggles();
+    });
+    addToggle("⚡ 考速快刷", onSQ, "bg-amber-500", function(){
+      state.config.speed_quizzes[L.id] = !(state.config.speed_quizzes[L.id] !== false);
+      renderToggles();
+    });
+    addToggle("📘 學習評量", onA, "bg-teal-600", function(){
+      state.config.assessments[L.id] = !(state.config.assessments[L.id] !== false);
+      renderToggles();
+    });
+    addToggle("📗 進階評量", onAdv, "bg-fuchsia-600", function(){
+      state.config.assessments_adv[L.id] = !(state.config.assessments_adv[L.id] !== false);
+      renderToggles();
+    });
+
+    row.appendChild(top);
+    row.appendChild(swRow);
+    box.appendChild(row);
+  });
+
+  var divider = document.createElement("div");
+  divider.className = "pt-3 pb-1 text-xs font-bold uppercase tracking-wider text-slate-400";
+  divider.textContent = "複習卷與總複習卷";
+  box.appendChild(divider);
+
+  REVIEWS.forEach(function(R){
+    var onA = state.config.assessments[R.id] !== false;
+    var onAdv = state.config.assessments_adv[R.id] !== false;
+    if(onA) openA++;
+    if(onAdv) openAdv++;
+
+    var row = document.createElement("div");
+    row.className = "flex flex-wrap items-center justify-between gap-3 bg-amber-50/60 border border-amber-200 rounded-xl px-4 py-3";
+    var name = document.createElement("div");
+    name.innerHTML = "<div class='font-bold text-slate-800'>" + R.id + " ｜ " + R.en + "</div>"
+      + "<div class='text-xs text-slate-500 mt-0.5'>學習評量 " + (onA ? "● 開放中" : "○ 已關閉")
+      + " ／ 進階評量 " + (onAdv ? "● 開放中" : "○ 已關閉") + "</div>";
+
+    var swRow = document.createElement("div");
+    swRow.className = "flex flex-wrap items-center gap-5";
+    var aLbl = document.createElement("div");
+    aLbl.className = "flex items-center gap-2 text-sm text-slate-700";
+    aLbl.innerHTML = "<span>📘 學習評量</span>";
+    aLbl.appendChild(makeSwitch(onA, function(){
+      state.config.assessments[R.id] = !(state.config.assessments[R.id] !== false);
+      renderToggles();
+    }, R.id + " 學習評量", "bg-teal-600"));
+
+    var advLbl = document.createElement("div");
+    advLbl.className = "flex items-center gap-2 text-sm text-slate-700";
+    advLbl.innerHTML = "<span>📗 進階評量</span>";
+    advLbl.appendChild(makeSwitch(onAdv, function(){
+      state.config.assessments_adv[R.id] = !(state.config.assessments_adv[R.id] !== false);
+      renderToggles();
+    }, R.id + " 進階評量", "bg-fuchsia-600"));
+
+    swRow.appendChild(aLbl);
+    swRow.appendChild(advLbl);
+    row.appendChild(name);
+    row.appendChild(swRow);
+    box.appendChild(row);
+  });
+
+  var meta = "共 " + LESSONS.length + " 課＋" + REVIEWS.length + " 複習卷 ｜ 隨堂開放 " + openQ
+    + " ／ 考速開放 " + openSQ + " ／ 學習評量開放 " + openA + " ／ 進階評量開放 " + openAdv;
+  if(state.config.updated){
+    meta += " ｜ 上次更新：" + new Date(state.config.updated).toLocaleString("zh-TW", {hour12: false});
+  }
+  $("cfgMeta").textContent = meta;
+}
+
+function renderAll(){
+  renderPinned();
+  renderToggles();
+}
+
+function applyBatch(mode){
+  if(!state.config) state.config = defaultConfig();
+  if(mode === "closeAll"){
+    LESSONS.forEach(function(L){
+      state.config.quizzes[L.id] = false;
+      state.config.speed_quizzes[L.id] = false;
+      state.config.assessments[L.id] = false;
+      state.config.assessments_adv[L.id] = false;
+    });
+    REVIEWS.forEach(function(R){
+      state.config.assessments[R.id] = false;
+      state.config.assessments_adv[R.id] = false;
+    });
+  } else {
+    LESSONS.forEach(function(L){
+      if(L.group === mode){
+        state.config.quizzes[L.id] = true;
+        state.config.speed_quizzes[L.id] = true;
+        state.config.assessments[L.id] = true;
+        state.config.assessments_adv[L.id] = true;
+      }
+    });
+    REVIEWS.forEach(function(R){
+      if(R.group === mode){
+        state.config.assessments[R.id] = true;
+        state.config.assessments_adv[R.id] = true;
+      }
+    });
+  }
+  renderToggles();
+}
+
+function buildFinalConfig(){
+  var q = {}, sq = {}, a = {}, aa = {};
+  LESSONS.forEach(function(L){
+    q[L.id] = state.config.quizzes[L.id] !== false;
+    sq[L.id] = state.config.speed_quizzes[L.id] !== false;
+    a[L.id] = state.config.assessments[L.id] !== false;
+    aa[L.id] = state.config.assessments_adv[L.id] !== false;
+  });
+  REVIEWS.forEach(function(R){
+    a[R.id] = state.config.assessments[R.id] !== false;
+    aa[R.id] = state.config.assessments_adv[R.id] !== false;
+  });
+  var out = {
+    updated: new Date().toISOString(),
+    pinned: (state.config.pinned || []).slice(),
+    quizzes: q,
+    speed_quizzes: sq,
+    assessments: a,
+    assessments_adv: aa
+  };
+  if(state.config.escapeRooms){ out.escapeRooms = state.config.escapeRooms; }
+  return out;
+}
+
+function saveConfig(){
+  var cfg = buildFinalConfig();
+  var body = {
+    message: "課程開放狀態與置頂進度更新（管理頁）",
+    content: b64enc(JSON.stringify(cfg, null, 2) + "\n")
+  };
+  if(state.sha) body.sha = state.sha;
+  return fetch(API, {
+    method: "PUT",
+    headers: authHeaders({"Content-Type": "application/json"}),
+    body: JSON.stringify(body)
+  }).then(function(r){
+    if(!r.ok){
+      return r.json().then(function(e){
+        throw new Error("儲存失敗 " + r.status + "：" + ((e && e.message) || r.statusText));
+      });
+    }
+    return r.json();
+  }).then(function(obj){
+    state.sha = obj.content.sha;
+    state.config = cfg;
+    renderAll();
+    $("saveStatus").textContent = "✅ 已儲存並發布，約 1 分鐘內生效（" + new Date().toLocaleTimeString("zh-TW", {hour12: false}) + "）";
+    $("saveStatus").className = "text-sm text-green-600";
+  });
+}
+
+function loadLocalPreview(){
+  return fetch("config.json", {cache: "no-store"}).then(function(r){
+    if(!r.ok) return null;
+    return r.json();
+  }).then(function(cfg){
+    state.config = normalizeConfig(cfg);
+    renderAll();
+  }).catch(function(){
+    state.config = defaultConfig();
+    renderAll();
+  });
+}
+
+function init(){
+  document.querySelectorAll("[data-batch]").forEach(function(btn){
+    btn.onclick = function(){ applyBatch(btn.getAttribute("data-batch")); };
+  });
+
+  state.token = localStorage.getItem(TOK_KEY) || "";
+  $("tok").value = state.token;
+
+  $("saveTok").onclick = function(){
+    state.token = $("tok").value.trim();
+    if(!state.token){ setStatus($("tokStatus"), "請先貼上 Token。", false); return; }
+    localStorage.setItem(TOK_KEY, state.token);
+    setStatus($("tokStatus"), "正在驗證金鑰…", true);
+    loadConfig().then(function(){
+      setStatus($("tokStatus"), "✅ 金鑰有效，已載入線上最新設定。", true);
+    }).catch(function(err){
+      setStatus($("tokStatus"), "❌ " + err.message, false);
+    });
+  };
+
+  $("clearTok").onclick = function(){
+    localStorage.removeItem(TOK_KEY);
+    state.token = "";
+    $("tok").value = "";
+    setStatus($("tokStatus"), "已清除金鑰。", true);
+  };
+
+  $("save").onclick = function(){
+    if(!state.token){ setStatus($("tokStatus"), "請先在步驟 1 儲存金鑰。", false); return; }
+    $("saveStatus").textContent = "儲存中…";
+    $("saveStatus").className = "text-sm text-slate-500";
+    saveConfig().catch(function(err){
+      $("saveStatus").textContent = "❌ " + err.message;
+      $("saveStatus").className = "text-sm text-red-600";
+    });
+  };
+
+  $("reload").onclick = function(){
+    if(!state.token){
+      loadLocalPreview();
+      $("saveStatus").textContent = "已重新載入本機預覽設定。";
+      $("saveStatus").className = "text-sm text-slate-500";
+      return;
+    }
+    loadConfig().then(function(){
+      $("saveStatus").textContent = "已重新載入線上狀態。";
+      $("saveStatus").className = "text-sm text-slate-500";
+    }).catch(function(err){
+      $("saveStatus").textContent = "❌ " + err.message;
+      $("saveStatus").className = "text-sm text-red-600";
+    });
+  };
+
+  if(state.token){
+    setStatus($("tokStatus"), "已偵測到儲存的金鑰，正在載入線上設定…", true);
+    loadConfig().catch(function(err){
+      setStatus($("tokStatus"), "❌ " + err.message, false);
+      loadLocalPreview();
+    });
+  } else {
+    loadLocalPreview();
+  }
+}
+init();
+</script>
+</body>
+</html>
