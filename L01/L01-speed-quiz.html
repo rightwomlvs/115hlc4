@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>L01 Moving Forward After a Breakup｜考速快刷（翰林技英 Choice 第四冊）</title>
+<link rel="stylesheet" href="../assets/exam-engine.css">
+</head>
+<body>
+<div id="exam-root"></div>
+<script>
+"use strict";
+window.EXAM_META = {
+  unit: "L01",
+  unitEn: "Moving Forward After a Breakup",
+  unitZh: "⚡ 考速快刷模式：自動計時、連對 Combo、課文填空與朗讀特訓",
+  badge: "Lesson 1｜115下 技高英文 Choice 版（四）考速卷（測驗 1＋2＋3）",
+  theme: "amber",
+  mode: "speed",
+  gateKey: "speed_quizzes",
+  homeUrl: "../index.html",
+  configUrl: "../config.json",
+  sourceNote: "題目來源：翰林出版 115 下技高英文 Choice 版（四）考速卷。看圖填字題已轉化為無版權爭議之情境提示卡，以便線上快刷與課堂投影。"
+};
+
+window.DATA = {
+  num: 1,
+  en: "Moving Forward After a Breakup",
+  zh: "考速快刷（單字＋課文填空＋朗讀）",
+  sections: [
+    {
+      id: "sp1",
+      shortTitle: "中選英",
+      title: "測驗 1｜I. 中選英",
+      subtitle: "依據中文定義選擇對應的英文單字代號（每題 10 分，共 50 分）",
+      type: "match",
+      points: 50,
+      wordbank: [
+        {code: "A", word: "messy"},
+        {code: "B", word: "jealous"},
+        {code: "C", word: "spice"},
+        {code: "D", word: "regret"},
+        {code: "E", word: "argue"}
+      ],
+      questions: [
+        {
+          id: "m1", no: 1, prompt: "爭吵，爭執", code: "E", answer: "argue", pts: 10,
+          ex: {
+            clue: "動詞「爭吵，爭執」，對應名詞 argument。",
+            words: "argue [ˋɑrgjʊ] vi. 爭吵，爭執（SYN fight）",
+            grammar: "argue with sb. about/over sth. 為某事與某人爭吵。",
+            trans: "我常和哥哥為了洗碗而吵架。→ I often argue with my brother about who should do the dishes."
+          }
+        },
+        {
+          id: "m2", no: 2, prompt: "吃醋的，嫉妒的", code: "B", answer: "jealous", pts: 10,
+          ex: {
+            clue: "形容詞字尾常見 -ous，代表「嫉妒的、吃醋的」。",
+            words: "jealous [ˋdʒɛləs] adj. 吃醋的，嫉妒的（SYN envious）；jealousy n. 嫉妒",
+            grammar: "be jealous of sb. 對某人感到吃醋或嫉妒。",
+            trans: "別對別人得到的關注感到嫉妒。→ Don’t be jealous of the attention others get."
+          }
+        },
+        {
+          id: "m3", no: 3, prompt: "懊悔，惋惜", code: "D", answer: "regret", pts: 10,
+          ex: {
+            clue: "對過去的事情感到「懊悔、遺憾」，可當動詞或名詞。",
+            words: "regret [rɪˋgrɛt] vt. 懊悔，惋惜；n. [C, U] 遺憾",
+            grammar: "regret + V-ing（後悔做過某事）；regret + to VR（遺憾將要告知……）。",
+            trans: "她現在後悔沒有接受那份好工作。→ She now regrets not accepting that great job offer."
+          }
+        },
+        {
+          id: "m4", no: 4, prompt: "髒亂的", code: "A", answer: "messy", pts: 10,
+          ex: {
+            clue: "名詞 mess 加 -y 變形容詞「髒亂的」。",
+            words: "messy [ˋmɛsɪ] adj. 髒亂的；mess [mɛs] n. 混亂；髒亂",
+            grammar: "形容詞 messy 可修飾 room、desk、hair 等名詞。",
+            trans: "我真好奇他怎麼受得了這麼亂的房間。→ I wonder how he can bear staying in his messy room."
+          }
+        },
+        {
+          id: "m5", no: 5, prompt: "香料", code: "C", answer: "spice", pts: 10,
+          ex: {
+            clue: "形容詞 spicy（辛辣的）對應的名詞是「香料」。",
+            words: "spice [spaɪs] n. [C] 香料；spicy [ˋspaɪsɪ] adj. 辛辣的",
+            grammar: "可數名詞，複數為 spices。",
+            trans: "胡椒是許多料理都會用到的香料。→ Pepper is a spice that is used in many dishes."
+          }
+        }
+      ]
+    },
+    {
+      id: "sp2",
+      shortTitle: "情境填字",
+      title: "測驗 1｜II. 情境填字（對應考速卷看圖填字）",
+      subtitle: "依提示字詞庫與情境卡填入英文單字（每題 10 分，共 50 分）",
+      type: "word",
+      points: 50,
+      wordbank: ["weird", "spicy", "mess", "argument", "breakup"],
+      questions: [
+        {
+          id: "c6", no: 6,
+          cue: {emoji: "📄😫", title: "辦公桌文件堆成山", desc: "男子雙手抱頭，面前文件散亂成一團糟（n.）"},
+          answer: "mess", accept: ["mess"], pts: 10,
+          placeholder: "從上方字詞庫填入單字",
+          ex: {
+            clue: "桌面混亂、一團糟的名詞是 mess。",
+            words: "mess [mɛs] n. [sing.] 混亂；髒亂（SYN chaos）",
+            grammar: "in a mess 處於混亂狀態；make a mess 弄亂。",
+            trans: "我的書桌和思緒現在都一團亂。"
+          }
+        },
+        {
+          id: "c7", no: 7,
+          cue: {emoji: "🤵💨", title: "超違和浮誇造型", desc: "穿正式西裝卻頂著一頭瘋狂飄揚長髮，表情很奇特（adj.）"},
+          answer: "weird", accept: ["weird"], pts: 10,
+          placeholder: "從上方字詞庫填入單字",
+          ex: {
+            clue: "形容造型或感覺「奇怪、怪異」的形容詞是 weird。",
+            words: "weird [wɪrd] adj. 奇怪的，怪異的（SYN odd, strange）",
+            grammar: "記住拼字順序：w-e-i-r-d（e 在 i 前面）。",
+            trans: "那種既好笑又怪異的感覺讓我印象深刻。"
+          }
+        },
+        {
+          id: "c8", no: 8,
+          cue: {emoji: "🗣️👉👈", title: "面對面互指大吵", desc: "兩人神情激動、比手畫腳起口角衝突（n.）"},
+          answer: "argument", accept: ["argument"], pts: 10,
+          placeholder: "從上方字詞庫填入單字",
+          ex: {
+            clue: "口角衝突與「爭吵」的名詞是 argument。",
+            words: "argument [ˋɑrgjəmənt] n. [C, U] 爭吵，爭執；have an argument 吵架",
+            grammar: "argue → 去 e 加 ment → argument。",
+            trans: "他們又為了家事起了一場爭執。"
+          }
+        },
+        {
+          id: "c9", no: 9,
+          cue: {emoji: "💔", title: "愛心裂成兩半", desc: "雙手各握著半顆撕裂的紙愛心，象徵戀情結束（n.）"},
+          answer: "breakup", accept: ["breakup"], pts: 10,
+          placeholder: "從上方字詞庫填入單字",
+          ex: {
+            clue: "象徵感情結束的名詞「分手」是 breakup。",
+            words: "breakup [ˋbrek͵ʌp] n. [C] 分手",
+            grammar: "名詞連寫為 breakup；動詞片語分寫為 break up。",
+            trans: "走出分手需要時間與自我照顧。"
+          }
+        },
+        {
+          id: "c10", no: 10,
+          cue: {emoji: "🌶️🥵", title: "一口下去辣到吐舌", desc: "女子端著餐點張嘴扇風，完全被辣到了（adj.）"},
+          answer: "spicy", accept: ["spicy"], pts: 10,
+          placeholder: "從上方字詞庫填入單字",
+          ex: {
+            clue: "形容食物口味「辛辣的」形容詞是 spicy。",
+            words: "spicy [ˋspaɪsɪ] adj. 辛辣的",
+            grammar: "spicy food 辣的食物。",
+            trans: "我討厭吃辣，但以前為了他還是會吃。"
+          }
+        }
+      ]
+    },
+    {
+      id: "sp3",
+      shortTitle: "課文填空I",
+      title: "測驗 2｜I. 課文填空（字詞代號）",
+      subtitle: "依據課文日記（Dec 7 & Dec 31）選出正確字詞（每題 5 分，共 50 分）",
+      type: "cloze",
+      points: 50,
+      wordbank: [
+        {code: "A", word: "easily"},
+        {code: "B", word: "believed"},
+        {code: "C", word: "who"},
+        {code: "D", word: "which"},
+        {code: "E", word: "How"},
+        {code: "F", word: "jealous"},
+        {code: "G", word: "been"},
+        {code: "H", word: "right"},
+        {code: "I", word: "anymore"},
+        {code: "J", word: "such as"}
+      ],
+      passages: [
+        {
+          id: "sp_p1",
+          title: "Dear Diary",
+          date: "Dec 7th & Dec 31st",
+          text: "He says it’s over, and he’s breaking up with me. Millie, __1__ knows both of us well, says he’s probably just in a bad mood. I bet she’s __2__. I know that he’ll come back. It’s New Year’s Eve, and he still hasn’t __3__ in touch! I can’t believe he could just walk away so __4__. I did everything I could to make him happy but almost lost myself. For example, I gave him my time and my trust. I pretended not to be __5__ when he was talking to other girls. I hate spicy food, __6__ is his favorite, but I ate it when I was with him. I had always __7__ that we were good together because he showed his love for me in many ways, __8__ little gifts and tender words. Now it seems he doesn’t care __9__. __10__ can he be so cruel?",
+          questions: [
+            {
+              id: "sk1", no: 1, compact: true,
+              options: ["easily", "believed", "who", "which", "How", "jealous", "been", "right", "anymore", "such as"],
+              ans: 2, answer: "who", pts: 5,
+              ex: {
+                clue: "Millie 為人名且逗號後缺主詞，非限定關係子句用 who。",
+                words: "know sb. well 很了解某人",
+                grammar: "非限定關係子句指人（主格）→ , who。",
+                trans: "很了解我們兩個的 Millie 說，他可能只是心情不好。"
+              }
+            },
+            {
+              id: "sk2", no: 2, compact: true,
+              options: ["easily", "believed", "who", "which", "How", "jealous", "been", "right", "anymore", "such as"],
+              ans: 7, answer: "right", pts: 5,
+              ex: {
+                clue: "I bet she’s ___（我敢說她是對的），be 動詞後接形容詞 right。",
+                words: "bet v. 斷定，確信；right adj. 正確的",
+                grammar: "I bet (that) + 子句。",
+                trans: "我敢說她是對的。"
+              }
+            },
+            {
+              id: "sk3", no: 3, compact: true,
+              options: ["easily", "believed", "who", "which", "How", "jealous", "been", "right", "anymore", "such as"],
+              ans: 6, answer: "been", pts: 5,
+              ex: {
+                clue: "hasn’t ___ in touch 為現在完成式（has/have + been in touch）。",
+                words: "be in touch 保持聯絡",
+                grammar: "現在完成式否定：hasn’t + Vpp（been）。",
+                trans: "已經跨年夜了，他還是沒有聯絡我！"
+              }
+            },
+            {
+              id: "sk4", no: 4, compact: true,
+              options: ["easily", "believed", "who", "which", "How", "jealous", "been", "right", "anymore", "such as"],
+              ans: 0, answer: "easily", pts: 5,
+              ex: {
+                clue: "修飾動詞片語 walk away 必須使用副詞 easily（輕易地）。",
+                words: "walk away 走開，離開；easily adv. 輕易地",
+                grammar: "so + 副詞 easily。",
+                trans: "我真不敢相信他能這麼輕易地就走開。"
+              }
+            },
+            {
+              id: "sk5", no: 5, compact: true,
+              options: ["easily", "believed", "who", "which", "How", "jealous", "been", "right", "anymore", "such as"],
+              ans: 5, answer: "jealous", pts: 5,
+              ex: {
+                clue: "當他和別的女生聊天時，我假裝沒有「吃醋」。",
+                words: "pretend v. 假裝；jealous adj. 吃醋的，嫉妒的",
+                grammar: "pretend not to be + adj. 假裝不是……的。",
+                trans: "當他和別的女孩說話時，我假裝沒有吃醋。"
+              }
+            },
+            {
+              id: "sk6", no: 6, compact: true,
+              options: ["easily", "believed", "who", "which", "How", "jealous", "been", "right", "anymore", "such as"],
+              ans: 3, answer: "which", pts: 5,
+              ex: {
+                clue: "先行詞 spicy food 是事物，逗號後的非限定關係子句用 which。",
+                words: "spicy food 辣食；favorite adj. 最喜愛的",
+                grammar: "非限定關係子句指事物 → , which。",
+                trans: "我討厭辣食，但那是他的最愛，跟他在一起時我還是吃了。"
+              }
+            },
+            {
+              id: "sk7", no: 7, compact: true,
+              options: ["easily", "believed", "who", "which", "How", "jealous", "been", "right", "anymore", "such as"],
+              ans: 1, answer: "believed", pts: 5,
+              ex: {
+                clue: "I had always ___ that... 為過去完成式（had + Vpp），表示過去一直深信。",
+                words: "believe v. 相信；be good together 很相配",
+                grammar: "過去完成式：had + always + believed。",
+                trans: "我一直以為我們很相配，因為他用很多方式表達愛意。"
+              }
+            },
+            {
+              id: "sk8", no: 8, compact: true,
+              options: ["easily", "believed", "who", "which", "How", "jealous", "been", "right", "anymore", "such as"],
+              ans: 9, answer: "such as", pts: 5,
+              ex: {
+                clue: "本課 Reading Tip 為 Looking for Examples！後面列舉名詞 little gifts and tender words，用 such as。",
+                words: "such as 例如（後接名詞或名詞片語）；tender words 溫柔的話語",
+                grammar: "such as + 例子（與 for example 後接完整句子區隔）。",
+                trans: "例如小禮物和溫柔的話語。"
+              }
+            },
+            {
+              id: "sk9", no: 9, compact: true,
+              options: ["easily", "believed", "who", "which", "How", "jealous", "been", "right", "anymore", "such as"],
+              ans: 8, answer: "anymore", pts: 5,
+              ex: {
+                clue: "前面有否定詞 doesn’t，搭配句尾 anymore 表「不再」。",
+                words: "not ... anymore 不再……",
+                grammar: "否定句句尾使用 anymore。",
+                trans: "現在他似乎不再在乎了。"
+              }
+            },
+            {
+              id: "sk10", no: 10, compact: true,
+              options: ["easily", "believed", "who", "which", "How", "jealous", "been", "right", "anymore", "such as"],
+              ans: 4, answer: "How", pts: 5,
+              ex: {
+                clue: "句首大寫且為疑問句，詢問「他怎麼可以如此殘忍？」→ How。",
+                words: "cruel adj. 殘忍的",
+                grammar: "How can + S + be + adj.?（怎麼能如此……？）",
+                trans: "他怎麼可以這麼殘忍？"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      id: "sp4",
+      shortTitle: "課文填空II",
+      title: "測驗 2｜II. 課文填空（選擇題）",
+      subtitle: "依據課文日記（Jan 13, Feb 6, Mar 4）選出正確答案（每題 5 分，共 50 分）",
+      type: "cloze",
+      points: 50,
+      passages: [
+        {
+          id: "sp_p2",
+          title: "Dear Diary",
+          date: "Jan 13th, Feb 6th & Mar 4th",
+          text: "I wonder __11__ there’s still a chance to get him back. I regret not listening to him more. I regret not staying chill when I found out he and his ex __12__ in touch. In my head, I keep replaying the __13__ we had. My mind is a mess! I need to __14__ and figure out what to do. I thought keeping busy would help, __15__ nope. Every little thing reminds me of him. For instance, we used to go to an ice cream shop together. Now I can’t go there alone. Even though I keep __16__ myself to be strong, I’m struggling to get back to normal. I just started a new painting class today. __17__ colors on paper helps me feel peaceful. __18__ my way home, I stopped by the ice cream shop on purpose. I had this __19__ moment when I realized ... I’m actually okay. We had fun, but it’s time to move on. Right now, my priority is to __20__ my life for the better. Maybe I’ll go back to the shop for more of my favorite ice cream tomorrow.",
+          questions: [
+            {
+              id: "sk11", no: 11,
+              options: ["who", "what", "if", "which"],
+              ans: 2, answer: "if", pts: 5,
+              ex: {
+                clue: "wonder 後接完整子句，表「想知道是否還有機會」，用 if（＝whether）。",
+                words: "wonder if 是否想知道；get sb. back 挽回某人",
+                grammar: "I wonder if + S + V（名詞子句表「是否」）。",
+                opts_trans: ["誰", "什麼", "是否", "哪一個"],
+                why: "後方子句結構完整不缺主受詞，語意為「是否」，故選 if。",
+                trans: "我想知道是否還有機會挽回他。"
+              }
+            },
+            {
+              id: "sk12", no: 12,
+              options: ["be", "is", "has been", "had been"],
+              ans: 3, answer: "had been", pts: 5,
+              ex: {
+                clue: "在「發現（found out，過去式）」之前，他和前任就已經「保持聯絡（had been in touch）」。",
+                words: "find out 發現；be in touch 聯絡",
+                grammar: "過去完成式 had + Vpp（had been），表比 found out 更早發生的持續狀態。",
+                opts_trans: ["原形動詞", "現在式", "現在完成式", "過去完成式"],
+                why: "found out 為過去式，且聯絡發生在發現之前，選 had been。",
+                trans: "我後悔在發現他和前任還有聯絡時，沒有保持冷靜。"
+              }
+            },
+            {
+              id: "sk13", no: 13,
+              options: ["wastes", "spices", "arguments", "trends"],
+              ans: 2, answer: "arguments", pts: 5,
+              ex: {
+                clue: "腦海裡一直重播我們之間曾經有過的「爭吵」。",
+                words: "replay v. 重播；argument n. 爭吵",
+                grammar: "the arguments (that/which) we had 省略了受格關代。",
+                opts_trans: ["浪費", "香料", "爭吵", "趨勢"],
+                why: "只有 arguments 符合失戀後腦海反覆回想吵架畫面的語境。",
+                trans: "在腦海裡，我不斷重播我們有過的爭吵。"
+              }
+            },
+            {
+              id: "sk14", no: 14,
+              options: ["try out", "calm down", "break up", "sign up"],
+              ans: 1, answer: "calm down", pts: 5,
+              ex: {
+                clue: "前句 My mind is a mess!，所以需要「冷靜下來」才能想清楚怎麼做。",
+                words: "calm down 冷靜；figure out 搞懂",
+                grammar: "need to + 原形動詞片語。",
+                opts_trans: ["試用／參加選拔", "冷靜下來", "分手", "報名"],
+                why: "思緒混亂時必須先 calm down 再 figure out。",
+                trans: "我需要冷靜下來，弄清楚該怎麼做。"
+              }
+            },
+            {
+              id: "sk15", no: 15,
+              options: ["but", "when", "so", "because"],
+              ans: 0, answer: "but", pts: 5,
+              ex: {
+                clue: "「以為讓自己忙碌會有用」與「nope（沒有用）」語意相反，選 but。",
+                words: "keep busy 保持忙碌；nope (口語) 不，沒這回事",
+                grammar: "對等連接詞 but 連接轉折。",
+                opts_trans: ["但是", "當……時", "所以", "因為"],
+                why: "預期有效卻失敗，用轉折連接詞 but。",
+                trans: "我以為讓自己忙碌會有用，但並沒有。"
+              }
+            },
+            {
+              id: "sk16", no: 16,
+              options: ["tells", "told", "to tell", "telling"],
+              ans: 3, answer: "telling", pts: 5,
+              ex: {
+                clue: "keep 後面表達「持續做某事」須接 V-ing。",
+                words: "keep + V-ing 持續做……；be strong 堅強",
+                grammar: "keep telling myself（不斷告訴自己）。",
+                opts_trans: ["三單現在式", "過去式", "不定詞", "動名詞"],
+                why: "動詞 keep 接動名詞 V-ing。",
+                trans: "雖然我不斷告訴自己要堅強，但我仍努力想恢復正常。"
+              }
+            },
+            {
+              id: "sk17", no: 17,
+              options: ["Puts", "Put", "Putting", "It put"],
+              ans: 2, answer: "Putting", pts: 5,
+              ex: {
+                clue: "後面有單數動詞 helps，空格必須是「動名詞片語當主詞」。",
+                words: "peaceful adj. 平靜的",
+                grammar: "動名詞（V-ing）放句首當主詞視為單數，搭配動詞 helps。",
+                opts_trans: ["動詞三單", "原形動詞", "動名詞", "多餘主詞結構錯誤"],
+                why: "句中已有動詞 helps，不可再放動詞，需改用動名詞 Putting 當主詞。",
+                trans: "把色彩揮灑在紙上，幫助我感到平靜。"
+              }
+            },
+            {
+              id: "sk18", no: 18,
+              options: ["On", "At", "From", "In"],
+              ans: 0, answer: "On", pts: 5,
+              ex: {
+                clue: "「在回家的路上」固定搭配介系詞 On。",
+                words: "on one’s way home 在某人回家的路上；stop by 順道停留；on purpose 故意地",
+                grammar: "home 為副詞，前面不加 to。",
+                opts_trans: ["On（固定用法）", "At", "From", "In"],
+                why: "固定片語為 on my way home。",
+                trans: "在我回家的路上，我故意順道去了那間冰淇淋店。"
+              }
+            },
+            {
+              id: "sk19", no: 19,
+              options: ["spicy", "weird", "caring", "messy"],
+              ans: 1, answer: "weird", pts: 5,
+              ex: {
+                clue: "突然發現「自己其實沒事了」那種說不出的「奇妙／怪異」瞬間。",
+                words: "weird adj. 奇怪的，奇妙的；realize v. 領悟",
+                grammar: "this weird moment 這個奇妙的時刻。",
+                opts_trans: ["辣的", "奇妙／怪異的", "體貼的", "髒亂的"],
+                why: "依文意選 weird moment 最貼切。",
+                trans: "我有那麼一個奇妙的瞬間，意識到……我其實很好。"
+              }
+            },
+            {
+              id: "sk20", no: 20,
+              options: ["break", "regret", "argue", "change"],
+              ans: 3, answer: "change", pts: 5,
+              ex: {
+                clue: "片語 change ... for the better 表示「讓……變得更好」。",
+                words: "priority n. 優先事項；for the better 朝好的方向發展",
+                grammar: "my priority is to + VR（change）。",
+                opts_trans: ["打破", "後悔", "爭吵", "改變"],
+                why: "走出失戀後優先要把生活「改變」得更好，選 change。",
+                trans: "現在我的首要任務，就是讓我的生活變得更好。"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      id: "sp5",
+      shortTitle: "朗讀加分區",
+      title: "測驗 3｜課文大聲唸（朗讀練習・不計分）",
+      subtitle: "點擊各段「🔊 朗讀本段」跟讀，練習語調與關鍵字發音",
+      type: "readaloud",
+      points: 0,
+      items: [
+        {
+          title: "① 導言 & December 7th",
+          en: "Anita keeps a diary, and she has been writing about her recent experience of a breakup. Dear Diary, He says it’s over, and he’s breaking up with me. Millie, who knows both of us well, says he’s probably just in a bad mood. I bet she’s right. I know that he’ll come back.",
+          zh: "Anita 有寫日記的習慣，她一直在記錄最近失戀的經歷。親愛的日記：他說結束了，他要跟我分手。很了解我們兩個的 Millie 說，他可能只是心情不好。我敢說她是對的，我知道他會回來。"
+        },
+        {
+          title: "② December 31st（上）",
+          en: "Dear Diary, It’s New Year’s Eve, and he still hasn’t been in touch! I can’t believe he could just walk away so easily. I did everything I could to make him happy but almost lost myself. For example, I gave him my time and my trust. I pretended not to be jealous when he was talking to other girls. I hate spicy food, which is his favorite, but I ate it when I was with him.",
+          zh: "親愛的日記：跨年夜了，他還是沒聯絡我！我不敢相信他這麼輕易就走開。我為了討他歡心幾乎迷失自己——給他時間與信任、假裝不吃醋、陪他吃我不喜歡的辣食。"
+        },
+        {
+          title: "③ December 31st（下）",
+          en: "I had always believed that we were good together because he showed his love for me in many ways, such as little gifts and tender words. Now it seems he doesn’t care anymore. How can he be so cruel?",
+          zh: "我一直深信我們很相配，因為他曾透過小禮物與溫柔話語展現愛意。現在他似乎不再在乎了，他怎麼可以如此殘忍？"
+        },
+        {
+          title: "④ January 13th",
+          en: "Dear Diary, I wonder if there’s still a chance to get him back. I regret not listening to him more. I regret not staying chill when I found out he and his ex had been in touch. In my head, I keep replaying the arguments we had. My mind is a mess! I need to calm down and figure out what to do.",
+          zh: "親愛的日記：不知道還有沒有機會挽回他。我後悔沒有多傾聽、後悔發現他和前任聯絡時沒有保持冷靜。腦海一直重播爭吵畫面，我必須冷靜下來想清楚該怎麼辦。"
+        },
+        {
+          title: "⑤ February 6th",
+          en: "Dear Diary, I thought keeping busy would help, but nope. Every little thing reminds me of him. For instance, we used to go to an ice cream shop together. Now I can’t go there alone. Even though I keep telling myself to be strong, I’m struggling to get back to normal.",
+          zh: "親愛的日記：我以為忙碌會有幫助，但並沒有。每件小事都讓我想起他，例如以前常一起去的冰淇淋店。即使我一直叫自己堅強，生活仍很難恢復正常。"
+        },
+        {
+          title: "⑥ March 4th",
+          en: "Dear Diary, I just started a new painting class today. Putting colors on paper helps me feel peaceful. On my way home, I stopped by the ice cream shop on purpose. I had this weird moment when I realized ... I’m actually okay. We had fun, but it’s time to move on. Right now, my priority is to change my life for the better. Maybe I’ll go back to the shop for more of my favorite ice cream tomorrow.",
+          zh: "親愛的日記：我今天開始上畫畫課，讓心情平靜下來。回家路上我故意去冰淇淋店，突然奇妙地領悟到「我其實很好」。我們曾有快樂回憶，但該向前看了。明天也許再去吃最愛的冰淇淋吧！"
+        }
+      ]
+    }
+  ]
+};
+</script>
+<script src="../assets/exam-engine.js"></script>
+</body>
+</html>
