@@ -1,0 +1,625 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>L01 Moving Forward After a Breakup｜隨堂測驗互動評量（翰林技英 Choice 第四冊）</title>
+<link rel="stylesheet" href="../assets/exam-engine.css">
+</head>
+<body>
+<div id="exam-root"></div>
+<script>
+"use strict";
+window.EXAM_META = {
+  unit: "L01",
+  unitEn: "Moving Forward After a Breakup",
+  unitZh: "生命教育（走出失戀陰霾與自我成長）｜互動隨堂測驗：作答、計分、四類詳解與 A4 列印",
+  badge: "Lesson 1｜115下 技高英文 Choice 版（四）隨堂測驗（測驗 1＋2）",
+  theme: "violet",
+  mode: "standard",
+  gateKey: "quizzes",
+  homeUrl: "../index.html",
+  configUrl: "../config.json",
+  sourceNote: "題目來源：翰林出版 115 下技高英文 Choice 版（四）隨堂測驗卷（測驗 1 與測驗 2）。本頁面為互動教學練習教材，僅供課堂使用。"
+};
+
+window.DATA = {
+  num: 1,
+  en: "Moving Forward After a Breakup",
+  zh: "生命教育（走出失戀陰霾與自我成長）",
+  sections: [
+    {
+      id: "sec1",
+      shortTitle: "中翻英",
+      title: "測驗 1｜一、單字中翻英",
+      subtitle: "每題 2 分，共 10 分",
+      type: "vocab",
+      points: 10,
+      questions: [
+        {
+          id: "v1", no: 1, word: "mess", answer: "混亂；髒亂 (n.)", pts: 2,
+          ex: {
+            clue: "名詞「混亂；髒亂」，常見片語 make a mess（弄得一團亂）或 in a mess。",
+            words: "mess [mɛs] n. [sing.] 混亂；髒亂（SYN chaos）；messy adj. 髒亂的",
+            grammar: "常作單數名詞使用：be a mess（一團糟）、make a mess（搞亂）。",
+            trans: "他的房間總是一團亂。→ His room is always a mess."
+          }
+        },
+        {
+          id: "v2", no: 2, word: "chill", answer: "（口語）從容的，放鬆的 (adj.)", pts: 2,
+          ex: {
+            clue: "口語形容詞，代表冷靜、放鬆、不慌張。",
+            words: "chill [tʃɪl] adj. 從容的，放鬆的（SYN relaxed）",
+            grammar: "常用 stay chill / feel chill 表示「保持冷靜放鬆」。",
+            trans: "試著保持冷靜放鬆，別急著生氣。→ Try to stay chill and don’t get angry quickly."
+          }
+        },
+        {
+          id: "v3", no: 3, word: "breakup", answer: "分手 (n.)", pts: 2,
+          ex: {
+            clue: "名詞「分手」，是由動詞片語 break up 連寫而成的複合名詞。",
+            words: "breakup [ˋbrek͵ʌp] n. [C] 分手；break up (with sb.) 與某人分手",
+            grammar: "名詞 breakup 連寫；動詞片語 break up 分開寫，兩者詞性與用法不同。",
+            trans: "分手之後，Anita 開始學畫畫來療癒自己。→ After the breakup, Anita started taking a painting class."
+          }
+        },
+        {
+          id: "v4", no: 4, word: "bet", answer: "斷定；打賭 (v.)", pts: 2,
+          ex: {
+            clue: "動詞「斷定；打賭」，三態同形（bet-bet-bet）。",
+            words: "bet [bɛt] vt. vi. 斷定；打賭（SYN gamble）",
+            grammar: "I bet (that) + 子句：我敢保證／我斷定……；bet money on sth. 在某事上下注。",
+            trans: "我敢說她今天一定會準時到。→ I bet she’ll arrive on time today."
+          }
+        },
+        {
+          id: "v5", no: 5, word: "normal", answer: "正常（狀況） (n.)", pts: 2,
+          ex: {
+            clue: "表示平常、預期的狀態，常搭配片語 get back to normal（恢復正常）。",
+            words: "normal [ˋnɔrmḷ] n. [U] 正常狀況；adj. 平常的，正常的（ANT abnormal）",
+            grammar: "get back to normal / return to normal 為高頻固定片語。",
+            trans: "我的生活正慢慢恢復正常。→ My life is slowly getting back to normal."
+          }
+        }
+      ]
+    },
+    {
+      id: "sec2",
+      shortTitle: "文意字彙",
+      title: "測驗 1｜二、文意字彙",
+      subtitle: "每題 5 分，共 50 分（依首尾字母提示填入單字）",
+      type: "word",
+      points: 50,
+      questions: [
+        {
+          id: "w1", no: 1,
+          sent: "The soup was so <span class='hint'>s y</span> that no one could eat it.",
+          answer: "spicy", accept: ["spicy"], pts: 5,
+          ex: {
+            clue: "湯「辣到」沒人喝得下，首尾字母 s、y。",
+            words: "spicy [ˋspaɪsɪ] adj. 辛辣的；spice [spaɪs] n. [C] 香料",
+            grammar: "so + adj. + that + 子句：如此……以至於……。",
+            trans: "這湯辣到沒有人能喝得下去。"
+          }
+        },
+        {
+          id: "w2", no: 2,
+          sent: "The audience laughed when the clown <span class='hint'>p ded</span> to fall down.",
+          answer: "pretended", accept: ["pretended"], pts: 5,
+          ex: {
+            clue: "小丑「假裝」跌倒逗笑觀眾，主要子句是過去式 laughed，空格需加 -ed。",
+            words: "pretend [prɪˋtɛnd] vi. vt. 假裝；clown n. 小丑；audience n. 觀眾",
+            grammar: "pretend to + VR（假裝做某事）；時態須與 laughed 一致用過去式 pretended。",
+            trans: "當小丑假裝跌倒時，觀眾都笑了出來。"
+          }
+        },
+        {
+          id: "w3", no: 3,
+          sent: "Ivy is <span class='hint'>j s</span> of the girl who sits next to the boy she likes.",
+          answer: "jealous", accept: ["jealous"], pts: 5,
+          ex: {
+            clue: "Ivy 「嫉妒／吃醋」坐在她喜歡男生旁邊的女孩，搭配介系詞 of。",
+            words: "jealous [ˋdʒɛləs] adj. 吃醋的，嫉妒的（SYN envious）；jealousy n. [U] 嫉妒",
+            grammar: "be jealous of sb./sth. 對某人／某物感到嫉妒或吃醋。",
+            trans: "Ivy 嫉妒那個坐在她喜歡男生旁邊的女生。"
+          }
+        },
+        {
+          id: "w4", no: 4,
+          sent: "You have to decide which task is your <span class='hint'>p y</span> and do it first.",
+          answer: "priority", accept: ["priority"], pts: 5,
+          ex: {
+            clue: "後文提到 do it first（優先做它），故指「優先事項」。",
+            words: "priority [praɪˋɔrətɪ] n. [C, U] 優先事項；task n. 任務",
+            grammar: "your top priority 最優先的事情；which task 為間接問句當 decide 的受詞。",
+            trans: "你必須決定哪一項任務是你的優先事項，並先完成它。"
+          }
+        },
+        {
+          id: "w5", no: 5,
+          sent: "Their discussion ended in an <span class='hint'>a t</span> because they couldn’t agree with each other.",
+          answer: "argument", accept: ["argument"], pts: 5,
+          ex: {
+            clue: "因為意見不合（couldn’t agree），討論最後以「爭吵」收場。",
+            words: "argument [ˋɑrgjəmənt] n. [C, U] 爭吵，爭執；argue vi. 爭吵；discussion n. 討論",
+            grammar: "注意拼字：argue 轉名詞時去掉字尾 e，加上 -ment → argument；母音開頭用 an。",
+            trans: "因為彼此無法達成共識，他們的討論最後以爭吵收場。"
+          }
+        },
+        {
+          id: "w6", no: 6,
+          sent: "It is <span class='hint'>c l</span> to ask a young child to do difficult housework.",
+          answer: "cruel", accept: ["cruel"], pts: 5,
+          ex: {
+            clue: "叫年幼小孩做困難家事很「殘忍」。",
+            words: "cruel [ˋkruəl] adj. 殘忍的（ANT kind）；cruelty n. [U] 殘忍；housework n. 家事",
+            grammar: "It is + adj. + to VR（虛主詞句型）：做……是很……的。",
+            trans: "要求年幼的孩子做困難的家事是很殘忍的。"
+          }
+        },
+        {
+          id: "w7", no: 7,
+          sent: "Pete <span class='hint'>r ts</span> giving up his dream of becoming a singer.",
+          answer: "regrets", accept: ["regrets"], pts: 5,
+          ex: {
+            clue: "放棄成為歌手的夢想，Pete 感到「懊悔」，主詞為第三人稱單數。",
+            words: "regret [rɪˋgrɛt] vt. 懊悔，惋惜；give up 放棄",
+            grammar: "regret + V-ing：後悔已經做過的事；主詞 Pete 為單數現在式，動詞加 -s。",
+            trans: "Pete 後悔放棄了他成為歌手的夢想。"
+          }
+        },
+        {
+          id: "w8", no: 8,
+          sent: "Rosa gave her anxious friend a <span class='hint'>t r</span> smile to calm her.",
+          answer: "tender", accept: ["tender"], pts: 5,
+          ex: {
+            clue: "為了安撫焦慮的朋友，Rosa 給了她一個「溫柔的」微笑。",
+            words: "tender [ˋtɛndɚ] adj. 溫柔的，體貼的（SYN gentle）；軟嫩的；anxious adj. 焦慮的",
+            grammar: "a + 形容詞 tender + 名詞 smile，修飾「微笑」。",
+            trans: "Rosa 給了她焦慮的朋友一個溫柔的微笑來安撫她。"
+          }
+        },
+        {
+          id: "w9", no: 9,
+          sent: "We couldn’t take our eyes off Jeff because of his <span class='hint'>w d</span> clothes.",
+          answer: "weird", accept: ["weird"], pts: 5,
+          ex: {
+            clue: "因為 Jeff 的衣服很「怪異」，大家目光移不開。注意 i 在 e 之前？不，weird 是例外 e 在 i 之前！",
+            words: "weird [wɪrd] adj. 奇怪的，怪異的（SYN odd, strange；ANT normal）",
+            grammar: "take one’s eyes off sb. 把目光從某人身上移開；because of + 名詞片語。",
+            trans: "因為 Jeff 的穿著很奇怪，我們無法把目光從他身上移開。"
+          }
+        },
+        {
+          id: "w10", no: 10,
+          sent: "The earthquake victims are <span class='hint'>s ling</span> for survival with a limited supply of food and water.",
+          answer: "struggling", accept: ["struggling"], pts: 5,
+          ex: {
+            clue: "地震災民在食物飲水有限下「努力／掙扎」求生，前有 be 動詞 are，需用 V-ing。",
+            words: "struggle [ˋstrʌgḷ] vi. 努力，掙扎；victim n. 受害者，災民；limited adj. 有限的",
+            grammar: "are + struggling（現在進行式）；struggle for sth. 為……而掙扎奮鬥。",
+            trans: "地震災民在有限的食物與飲水補給下，正努力掙扎求生。"
+          }
+        }
+      ]
+    },
+    {
+      id: "sec3",
+      shortTitle: "翻譯填充",
+      title: "測驗 1｜三、翻譯填充",
+      subtitle: "每格 4 分，共 40 分（依中文與提示字母完成片語）",
+      type: "fill",
+      points: 40,
+      questions: [
+        {
+          id: "f1", no: 1,
+          cn: "我回家途中在超市順道停留買些牛奶。",
+          en: "I ((0)) ((1)) the supermarket to get some milk on my way home.",
+          blanks: [
+            {label: "(s)", ans: "stopped", accept: ["stopped"]},
+            {label: "", ans: "by", accept: ["by"]}
+          ],
+          pts: 4,
+          ex: {
+            clue: "片語「順道停留（某地）」是 stop by；搭配過去情境用過去式 stopped。",
+            words: "stop by (somewhere) 順道停留（SYN drop by）；on one’s way home 在回家路上",
+            grammar: "stop 的過去式須重複字尾子音 p 再加 -ed → stopped。",
+            trans: "我回家途中在超市順道停留買了一些牛奶。"
+          }
+        },
+        {
+          id: "f2", no: 2,
+          cn: "雖然 Dave 是一名優秀的籃球員，他仍有進步的空間。",
+          en: "((0)) ((1)) Dave is a good basketball player, he still has room to improve.",
+          blanks: [
+            {label: "", ans: "Even", accept: ["even"]},
+            {label: "(t)", ans: "though", accept: ["though"]}
+          ],
+          pts: 4,
+          ex: {
+            clue: "表「雖然」且位於句首需大寫：Even though。",
+            words: "even though 雖然（引導讓步副詞子句）；have room to improve 有進步空間",
+            grammar: "Even though + S + V, S + V；英文中不可與 but 同時連用。",
+            trans: "雖然 Dave 是一名優秀的籃球員，他仍有進步的空間。"
+          }
+        },
+        {
+          id: "f3", no: 3,
+          cn: "Evelyn 以前經常熬夜，但現在她盡量晚上十一點前入睡。",
+          en: "Evelyn ((0)) ((1)) stay up late, but now she tries to go to bed before 11 p.m.",
+          blanks: [
+            {label: "(u)", ans: "used", accept: ["used"]},
+            {label: "", ans: "to", accept: ["to"]}
+          ],
+          pts: 4,
+          ex: {
+            clue: "表達「過去常常（但現在不這樣了）」用 used to + 原形動詞。",
+            words: "used to (+ V) 過去常常；stay up late 熬夜",
+            grammar: "used to + VR（stay）；注意與 be used to + V-ing（習慣於）區分。",
+            trans: "Evelyn 以前經常熬夜，但現在她盡量在晚上十一點前睡覺。"
+          }
+        },
+        {
+          id: "f4", no: 4,
+          cn: "我不明白 Shawn 為何要故意把東西丟到地上。他在為什麼事生氣嗎？",
+          en: "I don’t know why Shawn threw things on the floor ((0)) ((1)). Is he mad about something?",
+          blanks: [
+            {label: "", ans: "on", accept: ["on"]},
+            {label: "(p)", ans: "purpose", accept: ["purpose"]}
+          ],
+          pts: 4,
+          ex: {
+            clue: "片語「故意地」是 on purpose（反義詞 by accident / by mistake）。",
+            words: "on purpose 故意地；be mad about 對……生氣",
+            grammar: "介系詞 on + 名詞 purpose 構成副詞片語，修飾動詞 threw。",
+            trans: "我不知道 Shawn 為什麼要故意把東西丟到地上。他在生什麼氣嗎？"
+          }
+        },
+        {
+          id: "f5", no: 5,
+          cn: "Winnie 觀看一些烘焙影片以搞懂如何製作乳酪蛋糕。",
+          en: "Winnie watched some baking videos to ((0)) ((1)) how to make a cheesecake.",
+          blanks: [
+            {label: "(f)", ans: "figure", accept: ["figure"]},
+            {label: "", ans: "out", accept: ["out"]}
+          ],
+          pts: 4,
+          ex: {
+            clue: "「搞懂，弄明白」對應本課片語 figure out。",
+            words: "figure out 搞懂，弄明白；baking video 烘焙影片",
+            grammar: "to figure out 表目的（不定詞），後接名詞片語 how to make a cheesecake 當受詞。",
+            trans: "Winnie 看了一些烘焙影片來搞懂怎麼做乳酪蛋糕。"
+          }
+        }
+      ]
+    },
+    {
+      id: "sec4",
+      shortTitle: "語法測驗",
+      title: "測驗 2｜一、語法測驗",
+      subtitle: "每題 4 分，共 20 分（核心文法：過去完成式、非限定關係子句）",
+      type: "choice",
+      points: 20,
+      questions: [
+        {
+          id: "g1", no: 1,
+          stem: "The writer had ___ from an illness before her last novel came out.",
+          options: ["dying", "die", "dies", "died"],
+          ans: 3, answer: "died", pts: 4,
+          ex: {
+            clue: "空格前已有 had，後有過去時間子句 before her last novel came out，須用「過去完成式 had + Vpp」。",
+            words: "illness n. 疾病；novel n. 小說；come out 出版，發行",
+            grammar: "過去完成式（had + Vpp）表達在過去某動作（came out）之前已發生的事。",
+            opts_trans: ["現在分詞", "原形動詞", "第三人稱單數現在式", "過去分詞／過去式"],
+            why: "助動詞 had 後面必須接過去分詞 Vpp（died）；dying、die、dies 皆不符合 had + Vpp 結構。",
+            trans: "這位作家在她最後一本小說出版前就已經因病去世了。"
+          }
+        },
+        {
+          id: "g2", no: 2,
+          stem: "The shop is named after my father ___ opened it.",
+          options: ["that", ", which", "whom", ", who"],
+          ans: 3, answer: ", who", pts: 4,
+          ex: {
+            clue: "先行詞 my father 為「特定唯一的對象（人）」，須使用「逗號＋關係代名詞 who」作非限定補充說明，且後面缺主詞。",
+            words: "be named after sb. 以某人命名",
+            grammar: "非限定關係子句（補述用法）：先行詞唯一且明確時加逗號，禁用 that；指人且當主詞用 who。",
+            opts_trans: ["that（不可用於逗號後）", ", which（用於事物）", "whom（用於受格）", ", who（指人且當主詞）"],
+            why: "my father 是唯一特定對象，需加逗號補述且為人、在子句中當 opened 的主詞，故選 , who。",
+            trans: "這家店是以我父親的名字命名的，正是他開了這家店。"
+          }
+        },
+        {
+          id: "g3", no: 3,
+          stem: "On the way to the airport, Ruby found that she ___ her passport at home.",
+          options: ["had left", "leaves", "has left", "is leaving"],
+          ans: 0, answer: "had left", pts: 4,
+          ex: {
+            clue: "Ruby「發現（found，過去式）」之前，護照就已經「留在（had left）」家裡了。",
+            words: "on the way to 在前往……的路上；passport n. 護照；leave sth. at home 把某物留在家",
+            grammar: "「先發生的過去動作」用過去完成式（had + Vpp），「後發生的過去動作」用過去簡單式（found）。",
+            opts_trans: ["過去完成式", "現在簡單式", "現在完成式", "現在進行式"],
+            why: "主要動詞 found 為過去式，不可用現在式／現在完成式；發生在 found 之前的動作須用 had left。",
+            trans: "在前往機場的路上，Ruby 發現她把護照留在家裡了。"
+          }
+        },
+        {
+          id: "g4", no: 4,
+          stem: "I hadn’t spoken to Ryan for weeks when he ___ me a message yesterday.",
+          options: ["has sent", "sent", "will send", "sends"],
+          ans: 1, answer: "sent", pts: 4,
+          ex: {
+            clue: "句尾有明確過去時間 yesterday，且前句已用過去完成式 hadn’t spoken，搭配的較晚動作須用過去簡單式。",
+            words: "send sb. a message 傳訊息給某人",
+            grammar: "過去完成式 hadn’t spoken ＋ when ＋ 過去簡單式 sent。",
+            opts_trans: ["現在完成式", "過去簡單式", "未來式", "現在簡單式"],
+            why: "yesterday 指過去特定時間點，只可搭配過去簡單式 sent。",
+            trans: "昨天 Ryan 傳訊息給我之前，我已經好幾週沒跟他說話了。"
+          }
+        },
+        {
+          id: "g5", no: 5,
+          stem: "Jasmine is preparing for the school fair, ___ is three days away.",
+          options: ["which", "that", "who", "what"],
+          ans: 0, answer: "which", pts: 4,
+          ex: {
+            clue: "逗號後面為非限定關係子句，先行詞 the school fair 是事物，故用 which。",
+            words: "prepare for 為……做準備；school fair 校慶園遊會；three days away 還有三天",
+            grammar: "非限定用法逗號後指事物用 which，絕不可用 that 或 what。",
+            opts_trans: ["指事物（可用於逗號後）", "不可用於逗號後", "指人", "含先行詞，不重複使用"],
+            why: "先行詞 the school fair 已有且前面有逗號，非限定子句指事物只能選 which。",
+            trans: "Jasmine 正在為校慶園遊會做準備，離現在只剩三天了。"
+          }
+        }
+      ]
+    },
+    {
+      id: "sec5",
+      shortTitle: "綜合測驗",
+      title: "測驗 2｜二、綜合測驗",
+      subtitle: "每題 4 分，共 40 分（點擊文章中的數字標籤可跳轉詳解）",
+      type: "cloze",
+      points: 40,
+      passages: [
+        {
+          id: "p1",
+          title: "綜合測驗 I",
+          text: "I’m heartbroken because I’m spending New Year’s Eve alone. Brad __1__ was my boyfriend, hasn’t been in touch for a while. I used to __2__ everything to keep our relationship strong. I __3__ that I didn’t mind when he talked to his ex. I ate spicy food just to please him __4__ I didn’t like it. __5__, he wasn’t moved at all and just walked away. I don’t understand what went wrong between us.",
+          questions: [
+            {
+              id: "k1", no: 1,
+              options: [", who", "whom", ", which", "that"],
+              ans: 0, answer: ", who", pts: 4,
+              ex: {
+                clue: "人名 Brad 是專有名詞（唯一對象），後面 was 缺主詞，因此需加逗號並用 who。",
+                words: "heartbroken adj. 心碎的；be in touch 保持聯絡",
+                grammar: "非限定關係子句插入主詞 Brad 與動詞 hasn’t been 之間，須用成對逗號隔開。",
+                opts_trans: [", who（指人，主格）", "whom（缺逗號且為受格）", ", which（指事物）", "that（不可接逗號後）"],
+                why: "Brad 為人名且子句缺主詞，故選 , who。",
+                trans: "曾經是我男朋友的 Brad，已經有一陣子沒聯絡了。"
+              }
+            },
+            {
+              id: "k2", no: 2,
+              options: ["did", "do", "done", "doing"],
+              ans: 1, answer: "do", pts: 4,
+              ex: {
+                clue: "片語 used to（過去常常）後面要接原形動詞。",
+                words: "used to + VR 過去常常；relationship n. 關係，戀情",
+                grammar: "used to + 原形動詞 do，不可誤用成過去式或分詞。",
+                opts_trans: ["過去式", "原形動詞", "過去分詞", "動名詞／現在分詞"],
+                why: "used to 表過去習慣，後接原形動詞 do。",
+                trans: "我過去常常做盡一切努力來維持我們的感情。"
+              }
+            },
+            {
+              id: "k3", no: 3,
+              options: ["challenged", "processed", "wondered", "pretended"],
+              ans: 3, answer: "pretended", pts: 4,
+              ex: {
+                clue: "她其實介意男友跟前任講話，但為了讓他開心只好「假裝」不在意。",
+                words: "pretend v. 假裝；mind v. 介意；ex n. 前任",
+                grammar: "pretend that + 子句：假裝……。",
+                opts_trans: ["挑戰", "處理", "想知道", "假裝"],
+                why: "依文意她壓抑吃醋「假裝」不在意，只有 pretended 合理。",
+                trans: "當他和前女友說話時，我假裝自己不在意。"
+              }
+            },
+            {
+              id: "k4", no: 4,
+              options: ["but also", "so that", "even though", "as soon as"],
+              ans: 2, answer: "even though", pts: 4,
+              ex: {
+                clue: "「為了討好他我吃辣食」與「我不喜歡吃辣」語意轉折，應填入「雖然」。",
+                words: "please v. 討好，取悅；even though 雖然",
+                grammar: "even though 引導讓步副詞子句。",
+                opts_trans: ["而且", "以便，為了", "雖然", "一……就……"],
+                why: "前後兩句為對比讓步關係，故選 even though。",
+                trans: "即使我不喜歡辣食，我仍為了討好他而吃。"
+              }
+            },
+            {
+              id: "k5", no: 5,
+              options: ["Still", "Also", "What’s better", "As a result"],
+              ans: 0, answer: "Still", pts: 4,
+              ex: {
+                clue: "她付出這麼多，但對方「儘管如此／仍然」一點也不感動就走了。",
+                words: "still adv. 儘管如此，仍然；be moved 被感動；walk away 走開",
+                grammar: "Still 放句首並加逗號，表示強烈轉折「儘管如此」。",
+                opts_trans: ["儘管如此，仍然", "此外，也", "更棒的是", "結果"],
+                why: "前文努力討好，後文冷漠離開，選轉折語 Still。",
+                trans: "儘管如此，他一點也不為所動，只是轉身走開。"
+              }
+            }
+          ]
+        },
+        {
+          id: "p2",
+          title: "綜合測驗 II",
+          text: "I thought my ex would come back, but she didn’t. I tried to __6__ why she broke up with me. Then I realized that I __7__ some mistakes in our relationship. I regret not __8__ more about her feelings when she was upset. Anyway, things will never be the same, and my priority is to move __9__. Now I’m trying hard to __10__. I hope that my life will get better soon.",
+          questions: [
+            {
+              id: "k6", no: 6,
+              options: ["cut down", "cope with", "figure out", "stop by"],
+              ans: 2, answer: "figure out", pts: 4,
+              ex: {
+                clue: "後面接 why she broke up with me（為什麼她跟我分手），故選「弄明白」。",
+                words: "figure out 搞懂，弄明白；cut down 減少；cope with 應付；stop by 順道拜訪",
+                grammar: "try to + 原形動詞（努力去做某事）。",
+                opts_trans: ["減少", "應付，處理", "搞懂，弄明白", "順道拜訪"],
+                why: "搭配疑問詞子句 why ... 表「想找出原因」，選 figure out。",
+                trans: "我試著搞明白她為什麼要跟我分手。"
+              }
+            },
+            {
+              id: "k7", no: 7,
+              options: ["had made", "will make", "was made", "were making"],
+              ans: 0, answer: "had made", pts: 4,
+              ex: {
+                clue: "在「領悟到（realized，過去式）」之前，就已經在感情中「犯了（had made）」錯。",
+                words: "realize v. 了解，察覺；make mistakes 犯錯",
+                grammar: "過去完成式 had + Vpp（had made），表早於 realized 的動作。",
+                opts_trans: ["過去完成式", "未來式", "過去被動式", "過去進行式（複數主詞錯誤）"],
+                why: "「犯錯」發生在「察覺」之前，且為主動語態，故選 had made。",
+                trans: "後來我領悟到，我在這段感情中也犯了一些錯。"
+              }
+            },
+            {
+              id: "k8", no: 8,
+              options: ["care", "to care", "cared", "caring"],
+              ans: 3, answer: "caring", pts: 4,
+              ex: {
+                clue: "表示「後悔（沒有）做過某事」用 regret (not) + V-ing。",
+                words: "regret v. 後悔；care about 關心，在乎；upset adj. 難過的",
+                grammar: "regret + (not) V-ing 指對過去已發生或未發生的事感到遺憾。",
+                opts_trans: ["原形動詞", "不定詞", "過去式", "動名詞"],
+                why: "regret 否定動名詞結構為 regret not caring。",
+                trans: "我後悔在她難過時沒有多關心她的感受。"
+              }
+            },
+            {
+              id: "k9", no: 9,
+              options: ["behind", "to", "forward", "for"],
+              ans: 2, answer: "forward", pts: 4,
+              ex: {
+                clue: "本課標題即為 Moving Forward After a Breakup，「向前看、往前走」是 move forward。",
+                words: "move forward 向前邁進；priority n. 優先事項",
+                grammar: "my priority is to + VR（我的首要任務是……）。",
+                opts_trans: ["在後面", "往……", "向前", "為了"],
+                why: "固定搭配 move forward 表走出陰霾、向前邁進。",
+                trans: "無論如何，事情再也不會一樣了，我的首要任務就是向前看。"
+              }
+            },
+            {
+              id: "k10", no: 10,
+              options: ["remind me of her", "get back to normal", "give her my trust", "solve the arguments"],
+              ans: 1, answer: "get back to normal", pts: 4,
+              ex: {
+                clue: "後一句接 I hope that my life will get better soon，前面應是努力「讓生活恢復正常」。",
+                words: "get back to normal 恢復正常；remind sb. of sth. 使某人想起某事",
+                grammar: "try hard to + 原形動詞片語。",
+                opts_trans: ["讓我想起她", "恢復正常", "給她我的信任", "解決爭吵"],
+                why: "既然已經決定向前邁進，目前努力的目標當然是 get back to normal。",
+                trans: "現在我正努力讓自己恢復正常生活。"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      id: "sec6",
+      shortTitle: "句型練習",
+      title: "測驗 2｜三、句型練習",
+      subtitle: "每題 8 分，共 40 分（合併句子與重組）",
+      type: "sentence",
+      points: 40,
+      questions: [
+        {
+          id: "s1", no: 1,
+          task: "My best friend is William. / I’ve known William for years.（將第二句改為關係子句修飾第一句）",
+          answer: "My best friend is William, who I’ve known for years.",
+          accept: [
+            "My best friend is William, who I've known for years.",
+            "My best friend is William, whom I've known for years.",
+            "My best friend is William, who I have known for years.",
+            "My best friend is William, whom I have known for years."
+          ],
+          pts: 8,
+          ex: {
+            clue: "先行詞 William 是人名（唯一對象），需先加逗號；在第二句當受詞，故可用 who 或 whom。",
+            words: "know sb. for years 認識某人很多年",
+            grammar: "非限定關係子句：人名 + , who/whom + S + V（不可用 that，也不可省略關代）。",
+            trans: "我最好的朋友是 William，我已經認識他很多年了。"
+          }
+        },
+        {
+          id: "s2", no: 2,
+          task: "Susie never visited this museum before that. / She came with us.（用過去完成式 had + Vpp 合併）",
+          answer: "Susie had never visited this museum before she came with us.",
+          accept: [
+            "Susie had never visited this museum before she came with us.",
+            "Before she came with us, Susie had never visited this museum."
+          ],
+          pts: 8,
+          ex: {
+            clue: "「從沒參觀過」發生在「她跟我們來」之前，故用過去完成式 had never visited。",
+            words: "museum n. 博物館；come with us 跟我們一起來",
+            grammar: "S + had never + Vpp + before + 過去簡單式子句。",
+            trans: "在 Susie 跟我們來之前，她從來沒有參觀過這間博物館。"
+          }
+        },
+        {
+          id: "s3", no: 3,
+          task: "chose the bag / out of many / Demi / suited her best / that（句子重組）",
+          answer: "Demi chose the bag that suited her best out of many.",
+          accept: [
+            "Demi chose the bag that suited her best out of many.",
+            "Out of many, Demi chose the bag that suited her best."
+          ],
+          pts: 8,
+          ex: {
+            clue: "主詞 Demi + 動詞 chose the bag + 關係子句 that suited her best + 介系詞片語 out of many。",
+            words: "suit v. 適合；out of many 在眾多之中",
+            grammar: "that 引導限定關係子句修飾 the bag；suit sb. best 最適合某人。",
+            trans: "Demi 從眾多包包之中選了最適合她的那一個。"
+          }
+        },
+        {
+          id: "s4", no: 4,
+          task: "already saved / When Charlie graduated / 20,000 dollars / he had / from high school,（句子重組）",
+          answer: "When Charlie graduated from high school, he had already saved 20,000 dollars.",
+          accept: [
+            "When Charlie graduated from high school, he had already saved 20,000 dollars."
+          ],
+          pts: 8,
+          ex: {
+            clue: "先排有逗號的副詞子句 When Charlie graduated from high school,，再接主句 he had already saved 20,000 dollars.。",
+            words: "graduate from 從……畢業；save money 存錢",
+            grammar: "already 常放在 had 與 Vpp（saved）之間，強調在畢業前「已經」存好。",
+            trans: "當 Charlie 高中畢業時，他已經存了兩萬元。"
+          }
+        },
+        {
+          id: "s5", no: 5,
+          task: "a blue bed sheet, / last week / which / Mom is washing / she bought（句子重組）",
+          answer: "Mom is washing a blue bed sheet, which she bought last week.",
+          accept: [
+            "Mom is washing a blue bed sheet, which she bought last week."
+          ],
+          pts: 8,
+          ex: {
+            clue: "主句 Mom is washing a blue bed sheet, 後面接非限定關係子句 which she bought last week.。",
+            words: "bed sheet n. 床單；wash v. 清洗",
+            grammar: "非限定關係子句前有逗號，修飾前面明確提到的 a blue bed sheet。",
+            trans: "媽媽正在洗一條藍色的床單，那是她上週買的。"
+          }
+        }
+      ]
+    }
+  ]
+};
+</script>
+<script src="../assets/exam-engine.js"></script>
+</body>
+</html>
