@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>L02 S+V 句構挑戰｜Real, Fake, or AI?｜翰林技英 Choice 第四冊</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="stylesheet" href="../assets/sv-engine.css">
+</head>
+<body class="bg-slate-100 min-h-screen text-slate-800">
+<div id="sv-root"></div>
+<script>
+"use strict";
+window.SV_DATA = {
+  title: "L02 Real, Fake, or AI? — S+V Challenge",
+  subtitle: "逐段拆解課文全部 23 個句子，依序點擊每組主詞 (S) 與動詞 (V)！",
+  homeUrl: "../index.html",
+  tabs: [
+    { id: "p1", label: "第 1 段｜導論" },
+    { id: "p2", label: "第 2 段｜東京老師案例" },
+    { id: "p3", label: "第 3 段｜哥大新聞學院" },
+    { id: "p4", label: "第 4 段｜假照片與貓" },
+    { id: "p5", label: "第 5 段｜假影片風險" },
+    { id: "p6", label: "第 6 段｜保持警覺" }
+  ],
+  sentences: [
+    /* Paragraph 1 */
+    {
+      section: "p1",
+      words: ["There", "’s", "a lot of information", "on the Internet,", "but", "how much of it", "is", "reliable?"],
+      pairs: [
+        { subject: "a lot of information", verb: "’s" },
+        { subject: "how much of it", verb: "is" }
+      ],
+      translation: {
+        parts: [
+          { text: "網路上" },
+          { text: "有", type: "v" },
+          { text: "很多資訊，", type: "s" },
+          { text: "但" },
+          { text: "其中有多少", type: "s" },
+          { text: "是", type: "v" },
+          { text: "可靠的呢？" }
+        ]
+      }
+    },
+    {
+      section: "p1",
+      words: ["In particular,", "can", "we", "always", "trust", "AI tools", "or", "all the images", "we", "see?"],
+      pairs: [
+        { subject: "we", verb: "trust" },
+        { subject: "we", verb: "see?" }
+      ],
+      translation: {
+        parts: [
+          { text: "尤其是，" },
+          { text: "我們", type: "s" },
+          { text: "能永遠" },
+          { text: "信任", type: "v" },
+          { text: "AI 工具" },
+          { text: "或是" },
+          { text: "我們", type: "s" },
+          { text: "看見", type: "v" },
+          { text: "的所有圖片嗎？" }
+        ]
+      }
+    },
+    {
+      section: "p1",
+      words: ["To find out,", "let’s", "look at", "some examples."],
+      pairs: [
+        { subject: null, verb: "look at", skip: true }
+      ],
+      translation: {
+        parts: [
+          { text: "為了找出答案，" },
+          { text: "（我們）", type: "s", implicit: true },
+          { text: "來看看", type: "v" },
+          { text: "幾個例子吧。" }
+        ]
+      }
+    },
+
+    /* Paragraph 2 */
+    {
+      section: "p2",
+      words: ["Many people", "use", "AI", "as an assistant,", "but", "not everyone", "fact-checks", "the content", "it", "generates."],
+      pairs: [
+        { subject: "Many people", verb: "use" },
+        { subject: "not everyone", verb: "fact-checks" },
+        { subject: "it", verb: "generates." }
+      ],
+      translation: {
+        parts: [
+          { text: "許多人", type: "s" },
+          { text: "使用", type: "v" },
+          { text: "AI 當作助手，" },
+          { text: "但" },
+          { text: "並非每個人", type: "s" },
+          { text: "都會查核", type: "v" },
+          { text: "它", type: "s" },
+          { text: "生成", type: "v" },
+          { text: "的內容。" }
+        ]
+      }
+    },
+    {
+      section: "p2",
+      words: ["As reported by a local newspaper,", "a schoolteacher in Tokyo", "found", "that", "over half of his students", "had", "the same wrong answer", "on their science homework."],
+      pairs: [
+        { subject: "a schoolteacher in Tokyo", verb: "found" },
+        { subject: "over half of his students", verb: "had" }
+      ],
+      translation: {
+        parts: [
+          { text: "據當地報紙報導，" },
+          { text: "東京一名學校老師", type: "s" },
+          { text: "發現", type: "v" },
+          { text: "他超過半數的學生", type: "s" },
+          { text: "（寫）有", type: "v" },
+          { text: "相同的錯誤答案" },
+          { text: "在自然科作業上。" }
+        ]
+      }
+    },
+    {
+      section: "p2",
+      words: ["It", "turned out", "that", "they", "had gotten", "it", "from an AI tool."],
+      pairs: [
+        { subject: "It", verb: "turned out" },
+        { subject: "they", verb: "had gotten" }
+      ],
+      translation: {
+        parts: [
+          { text: "這件事", type: "s" },
+          { text: "結果是", type: "v" },
+          { text: "他們", type: "s" },
+          { text: "已經取得", type: "v" },
+          { text: "它（答案）" },
+          { text: "從某個 AI 工具。" }
+        ]
+      }
+    },
+    {
+      section: "p2",
+      words: ["The teacher", "didn’t criticize", "the students", "but instead", "taught", "them", "how to check information properly."],
+      pairs: [
+        { subject: "The teacher", verb: "didn’t criticize" },
+        { subject: null, verb: "taught", skip: true }
+      ],
+      translation: {
+        parts: [
+          { text: "這位老師", type: "s" },
+          { text: "沒有批評", type: "v" },
+          { text: "學生，" },
+          { text: "反而" },
+          { text: "教導", type: "v" },
+          { text: "他們如何正確地查核資訊。" }
+        ]
+      }
+    },
+
+    /* Paragraph 3 */
+    {
+      section: "p3",
+      words: ["If", "AI", "were", "always accurate,", "researchers", "wouldn’t need", "to warn us about the risks."],
+      pairs: [
+        { subject: "AI", verb: "were" },
+        { subject: "researchers", verb: "wouldn’t need" }
+      ],
+      translation: {
+        parts: [
+          { text: "如果" },
+          { text: "AI", type: "s" },
+          { text: "總是", type: "v" },
+          { text: "準確的，" },
+          { text: "研究者", type: "s" },
+          { text: "就不需要", type: "v" },
+          { text: "警告我們有關的風險。" }
+        ]
+      }
+    },
+    {
+      section: "p3",
+      words: ["According to Columbia Journalism School,", "around 60% of the answers", "that", "are offered", "by AI tools such as ChatGPT and Gemini", "are", "inaccurate."],
+      pairs: [
+        { subject: "around 60% of the answers", verb: "are" },
+        { subject: "that", verb: "are offered" }
+      ],
+      translation: {
+        parts: [
+          { text: "根據哥倫比亞大學新聞學院，" },
+          { text: "約百分之六十的答案", type: "s" },
+          { text: "（那些）", type: "s" },
+          { text: "被提供", type: "v" },
+          { text: "由 ChatGPT 與 Gemini 等 AI 工具（的）" },
+          { text: "是", type: "v" },
+          { text: "不準確的。" }
+        ]
+      }
+    },
+    {
+      section: "p3",
+      words: ["Therefore,", "if", "you", "“outsource”", "an assignment", "to such programs,", "make sure", "they", "don’t get", "you into trouble."],
+      pairs: [
+        { subject: "you", verb: "“outsource”" },
+        { subject: null, verb: "make sure", skip: true },
+        { subject: "they", verb: "don’t get" }
+      ],
+      translation: {
+        parts: [
+          { text: "因此，" },
+          { text: "如果" },
+          { text: "你", type: "s" },
+          { text: "「外包」", type: "v" },
+          { text: "一項作業給這類程式，" },
+          { text: "（你）", type: "s", implicit: true },
+          { text: "務必確保", type: "v" },
+          { text: "它們", type: "s" },
+          { text: "不會讓", type: "v" },
+          { text: "你陷入麻煩。" }
+        ]
+      }
+    },
+
+    /* Paragraph 4 */
+    {
+      section: "p4",
+      words: ["Because of new photo editing tools,", "even photographs", "are", "no longer", "a guarantee of truth."],
+      pairs: [
+        { subject: "even photographs", verb: "are" }
+      ],
+      translation: {
+        parts: [
+          { text: "因為新的修圖工具，" },
+          { text: "就連照片", type: "s" },
+          { text: "也（不）是", type: "v" },
+          { text: "再也不是" },
+          { text: "真實的保證。" }
+        ]
+      }
+    },
+    {
+      section: "p4",
+      words: ["Here", "are", "two photos of the same cat."],
+      pairs: [
+        { subject: "two photos of the same cat.", verb: "are" }
+      ],
+      translation: {
+        parts: [
+          { text: "這裡" },
+          { text: "有", type: "v" },
+          { text: "同一隻貓的兩張照片。", type: "s" }
+        ]
+      }
+    },
+    {
+      section: "p4",
+      words: ["One", "has", "eyebrows,", "but", "the other", "doesn’t."],
+      pairs: [
+        { subject: "One", verb: "has" },
+        { subject: "the other", verb: "doesn’t." }
+      ],
+      translation: {
+        parts: [
+          { text: "一張", type: "s" },
+          { text: "有", type: "v" },
+          { text: "眉毛，" },
+          { text: "但" },
+          { text: "另一張", type: "s" },
+          { text: "沒有。", type: "v" }
+        ]
+      }
+    },
+    {
+      section: "p4",
+      words: ["Can", "you", "spot", "which photo", "has been digitally changed?"],
+      pairs: [
+        { subject: "you", verb: "spot" },
+        { subject: "which photo", verb: "has been digitally changed?" }
+      ],
+      translation: {
+        parts: [
+          { text: "你", type: "s" },
+          { text: "能" },
+          { text: "看出", type: "v" },
+          { text: "哪一張照片", type: "s" },
+          { text: "已被數位修改？", type: "v" }
+        ]
+      }
+    },
+    {
+      section: "p4",
+      words: ["In fact,", "the cat", "does have", "that cute mustache,", "but", "the eyebrows", "were added."],
+      pairs: [
+        { subject: "the cat", verb: "does have" },
+        { subject: "the eyebrows", verb: "were added." }
+      ],
+      translation: {
+        parts: [
+          { text: "事實上，" },
+          { text: "這隻貓", type: "s" },
+          { text: "確實有", type: "v" },
+          { text: "那撮可愛的白鬍子，" },
+          { text: "但" },
+          { text: "那些眉毛", type: "s" },
+          { text: "是後來加上去的。", type: "v" }
+        ]
+      }
+    },
+    {
+      section: "p4",
+      words: ["Yet,", "when", "the picture", "first appeared,", "many people", "believed", "the cat with the eyebrows", "actually existed."],
+      pairs: [
+        { subject: "the picture", verb: "first appeared," },
+        { subject: "many people", verb: "believed" },
+        { subject: "the cat with the eyebrows", verb: "actually existed." }
+      ],
+      translation: {
+        parts: [
+          { text: "然而，" },
+          { text: "當" },
+          { text: "這張照片", type: "s" },
+          { text: "初次出現時，", type: "v" },
+          { text: "許多人", type: "s" },
+          { text: "相信", type: "v" },
+          { text: "有眉毛的貓", type: "s" },
+          { text: "真的存在。", type: "v" }
+        ]
+      }
+    },
+
+    /* Paragraph 5 */
+    {
+      section: "p5",
+      words: ["Sharing a fun picture like this", "may not be", "a big deal,", "but", "what if", "a photo or video", "misleads", "people with false information?"],
+      pairs: [
+        { subject: "Sharing a fun picture like this", verb: "may not be" },
+        { subject: "a photo or video", verb: "misleads" }
+      ],
+      translation: {
+        parts: [
+          { text: "分享像這樣的有趣圖片", type: "s" },
+          { text: "也許不是", type: "v" },
+          { text: "什麼大不了的事，" },
+          { text: "但" },
+          { text: "萬一" },
+          { text: "照片或影片", type: "s" },
+          { text: "誤導", type: "v" },
+          { text: "大眾用假資訊呢？" }
+        ]
+      }
+    },
+    {
+      section: "p5",
+      words: ["For example,", "fake disaster scenes and realistic AI-generated videos", "are spreading", "on social media."],
+      pairs: [
+        { subject: "fake disaster scenes and realistic AI-generated videos", verb: "are spreading" }
+      ],
+      translation: {
+        parts: [
+          { text: "例如，" },
+          { text: "假災難現場和逼真的 AI 生成影片", type: "s" },
+          { text: "正在散播", type: "v" },
+          { text: "在社群媒體上。" }
+        ]
+      }
+    },
+    {
+      section: "p5",
+      words: ["If", "people", "start", "to believe them,", "they", "could cause", "a panic", "or hurt", "a person’s good name."],
+      pairs: [
+        { subject: "people", verb: "start" },
+        { subject: "they", verb: "could cause" },
+        { subject: null, verb: "or hurt", skip: true }
+      ],
+      translation: {
+        parts: [
+          { text: "如果" },
+          { text: "人們", type: "s" },
+          { text: "開始", type: "v" },
+          { text: "相信它們，" },
+          { text: "它們", type: "s" },
+          { text: "可能引起", type: "v" },
+          { text: "恐慌" },
+          { text: "或傷害", type: "v" },
+          { text: "一個人的名譽。" }
+        ]
+      }
+    },
+
+    /* Paragraph 6 */
+    {
+      section: "p6",
+      words: ["In a world where", "information", "is", "not always what it seems,", "staying alert", "is", "very important."],
+      pairs: [
+        { subject: "information", verb: "is" },
+        { subject: "staying alert", verb: "is" }
+      ],
+      translation: {
+        parts: [
+          { text: "在一個……的世界裡，" },
+          { text: "資訊", type: "s" },
+          { text: "是", type: "v" },
+          { text: "未必總是如表面所見的，" },
+          { text: "保持警覺", type: "s" },
+          { text: "是", type: "v" },
+          { text: "非常重要的。" }
+        ]
+      }
+    },
+    {
+      section: "p6",
+      words: ["One tip", "is", "to use fact-checking tools", "like Taiwan FactCheck Center or Google Reverse Image Search."],
+      pairs: [
+        { subject: "One tip", verb: "is" }
+      ],
+      translation: {
+        parts: [
+          { text: "一個秘訣", type: "s" },
+          { text: "是", type: "v" },
+          { text: "使用事實查核工具，" },
+          { text: "像是台灣事實查核中心或 Google 反向圖片搜尋。" }
+        ]
+      }
+    },
+    {
+      section: "p6",
+      words: ["Another", "is", "to give all information a careful look."],
+      pairs: [
+        { subject: "Another", verb: "is" }
+      ],
+      translation: {
+        parts: [
+          { text: "另一個（秘訣）", type: "s" },
+          { text: "是", type: "v" },
+          { text: "仔細檢視所有的資訊。" }
+        ]
+      }
+    },
+    {
+      section: "p6",
+      words: ["After all,", "technology", "can only help", "us", "if", "we", "keep", "our eyes open for the truth."],
+      pairs: [
+        { subject: "technology", verb: "can only help" },
+        { subject: "we", verb: "keep" }
+      ],
+      translation: {
+        parts: [
+          { text: "畢竟，" },
+          { text: "科技", type: "s" },
+          { text: "只能幫助", type: "v" },
+          { text: "我們，" },
+          { text: "如果" },
+          { text: "我們", type: "s" },
+          { text: "保持", type: "v" },
+          { text: "雙眼睜開去追尋真相。" }
+        ]
+      }
+    }
+  ]
+};
+</script>
+<script src="../assets/sv-engine.js"></script>
+</body>
+</html>
