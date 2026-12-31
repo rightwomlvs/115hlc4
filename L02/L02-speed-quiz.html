@@ -1,0 +1,515 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>L02 Real, Fake, or AI?｜考速快刷（翰林技英 Choice 第四冊）</title>
+<link rel="stylesheet" href="../assets/exam-engine.css">
+</head>
+<body>
+<div id="exam-root"></div>
+<script>
+"use strict";
+window.EXAM_META = {
+  unit: "L02",
+  unitEn: "Real, Fake, or AI?",
+  unitZh: "⚡ 考速快刷模式：自動計時、連對 Combo、課文填空與朗讀特訓",
+  badge: "Lesson 2｜115下 技高英文 Choice 版（四）考速卷（測驗 1＋2＋3）",
+  theme: "amber",
+  mode: "speed",
+  gateKey: "speed_quizzes",
+  homeUrl: "../index.html",
+  configUrl: "../config.json",
+  sourceNote: "題目來源：翰林出版 115 下技高英文 Choice 版（四）考速卷。看圖填字題已轉化為無版權爭議之情境提示卡，以便線上快刷與課堂投影。"
+};
+
+window.DATA = {
+  num: 2,
+  en: "Real, Fake, or AI?",
+  zh: "考速快刷（單字＋課文填空＋朗讀）",
+  sections: [
+    {
+      id: "sp1",
+      shortTitle: "中選英",
+      title: "測驗 1｜I. 中選英",
+      subtitle: "依據中文定義選擇對應的英文單字代號（每題 10 分，共 50 分）",
+      type: "match",
+      points: 50,
+      wordbank: [
+        {code: "A", word: "content"},
+        {code: "B", word: "false"},
+        {code: "C", word: "accurate"},
+        {code: "D", word: "spot"},
+        {code: "E", word: "alert"}
+      ],
+      questions: [
+        {
+          id: "m1", no: 1, prompt: "地點，場所", code: "D", answer: "spot", pts: 10,
+          ex: {
+            clue: "名詞「地點，場所」是 spot（亦可當動詞「注意到，看見」）。",
+            words: "spot [spɑt] n. [C] 地點，場所；斑點；vt. 注意到，看見",
+            grammar: "常見片語：a good spot for a picnic（野餐的好地方）、on the spot（當場）。",
+            trans: "這間咖啡廳是安靜讀書的好地方。→ This café is a good spot to study quietly."
+          }
+        },
+        {
+          id: "m2", no: 2, prompt: "警示，警戒", code: "E", answer: "alert", pts: 10,
+          ex: {
+            clue: "名詞「警示，警戒」或形容詞「警覺的」，對應 alert。",
+            words: "alert [əˋlɝt] n. [C] 警示，警戒；adj. 警覺的",
+            grammar: "stay alert（保持警覺）；on high alert（處於高度戒備狀態）。",
+            trans: "系統發出了假消息的警示。→ The system sent out an alert about false news."
+          }
+        },
+        {
+          id: "m3", no: 3, prompt: "準確的，精確的", code: "C", answer: "accurate", pts: 10,
+          ex: {
+            clue: "形容詞字尾 -ate，代表「準確的，精確的」，反義詞為 inaccurate。",
+            words: "accurate [ˋækjərət] adj. 準確的，精確的（ANT inaccurate）；accuracy n. 準確度",
+            grammar: "常用搭配：accurate information / accurate data / accurate results。",
+            trans: "使用 AI 時，請確認資訊是否準確。→ Make sure the information is accurate when using AI."
+          }
+        },
+        {
+          id: "m4", no: 4, prompt: "內容", code: "A", answer: "content", pts: 10,
+          ex: {
+            clue: "名詞「內容」為 content，常用來指網站、影片或文章的內容。",
+            words: "content [ˋkɑntɛnt] n. [U] 內容；online content 網路內容",
+            grammar: "作「內容（內涵）」解時為不可數名詞；作「目錄」解時常用複數 contents。",
+            trans: "不是每個人都會查核 AI 產生的內容。→ Not everyone fact-checks the content AI generates."
+          }
+        },
+        {
+          id: "m5", no: 5, prompt: "錯誤的；假的", code: "B", answer: "false", pts: 10,
+          ex: {
+            clue: "形容詞「錯誤的；假的」對應 false（常見於是非題 True / False）。",
+            words: "false [fɔls] adj. 錯誤的；假的（SYN fake, wrong；ANT true）",
+            grammar: "常見搭配：false information（假資訊）、false news（假新聞）。",
+            trans: "這則報導充滿了假資訊。→ This report is full of false information."
+          }
+        }
+      ]
+    },
+    {
+      id: "sp2",
+      shortTitle: "情境填字",
+      title: "測驗 1｜II. 情境填字（對應考速卷看圖填字）",
+      subtitle: "依提示字詞庫與情境卡填入英文單字（每題 10 分，共 50 分）",
+      type: "word",
+      points: 50,
+      wordbank: ["spot", "spread", "digitally", "criticize", "alert"],
+      questions: [
+        {
+          id: "c6", no: 6,
+          cue: {emoji: "📷✨", title: "數位相機預覽與修圖", desc: "雙手拿著數位單眼相機，從螢幕上檢視並處理影像（adv.）"},
+          answer: "digitally", accept: ["digitally"], pts: 10,
+          placeholder: "從上方字詞庫填入單字",
+          ex: {
+            clue: "描述影像經由數位方式處理或修改的副詞是 digitally。",
+            words: "digitally [ˋdɪdʒɪtḷɪ] adv. 數位地；digital adj. 數位的",
+            grammar: "digitally changed / digitally edited（經過數位修改／編輯的）。",
+            trans: "你能看出哪張照片經過數位修改嗎？"
+          }
+        },
+        {
+          id: "c7", no: 7,
+          cue: {emoji: "👀🤩", title: "抬手遮眼驚喜發現", desc: "女子把手放在額頭上往遠方張望，眼神一亮發現了目標（v.）"},
+          answer: "spot", accept: ["spot"], pts: 10,
+          placeholder: "從上方字詞庫填入單字",
+          ex: {
+            clue: "動詞「注意到，看見，一眼發現」是 spot。",
+            words: "spot [spɑt] vt. 注意到，看見（SYN notice）",
+            grammar: "spot + N / wh- 子句。",
+            trans: "她立刻就注意到人群中的老朋友。"
+          }
+        },
+        {
+          id: "c8", no: 8,
+          cue: {emoji: "🤧🦠", title: "飛沫微粒四處擴散", desc: "側臉對著空氣噴出許多小粒子，如同謠言與病毒快速傳播開來（v.）"},
+          answer: "spread", accept: ["spread"], pts: 10,
+          placeholder: "從上方字詞庫填入單字",
+          ex: {
+            clue: "病毒、消息或謠言「傳播，蔓延」的動詞是 spread。",
+            words: "spread [sprɛd] vi. vt. 傳播，蔓延（三態同形：spread-spread-spread）",
+            grammar: "spread quickly on social media（在社群媒體上迅速傳播）。",
+            trans: "假影片正在社群媒體上快速傳播。"
+          }
+        },
+        {
+          id: "c9", no: 9,
+          cue: {emoji: "⚠️🚨", title: "三角形驚嘆號警告標誌", desc: "醒目的三角形內含驚嘆號，提醒人們注意危險並提高戒備（n. / adj.）"},
+          answer: "alert", accept: ["alert"], pts: 10,
+          placeholder: "從上方字詞庫填入單字",
+          ex: {
+            clue: "驚嘆號警告圖示代表「警示，警戒」或「警覺的」，即 alert。",
+            words: "alert [əˋlɝt] n. [C] 警示，警戒；adj. 警覺的",
+            grammar: "stay alert（保持警覺）。",
+            trans: "在資訊真假難辨的世界裡，保持警覺非常重要。"
+          }
+        },
+        {
+          id: "c10", no: 10,
+          cue: {emoji: "👎😒", title: "比倒讚露出嫌棄表情", desc: "男子對著桌上的餐點皺眉搖頭並比出倒讚，表達不滿與責備（v.）"},
+          answer: "criticize", accept: ["criticize"], pts: 10,
+          placeholder: "從上方字詞庫填入單字",
+          ex: {
+            clue: "對表現或作品比倒讚、挑毛病的動詞是「批評」criticize。",
+            words: "criticize [ˋkrɪtə͵saɪz] vt. 批評，指責；criticism n. 批評",
+            grammar: "criticize sb. for sth. 因某事批評某人。",
+            trans: "那位老師沒有批評學生，而是教他們如何正確查核資訊。"
+          }
+        }
+      ]
+    },
+    {
+      id: "sp3",
+      shortTitle: "課文填空I",
+      title: "測驗 2｜I. 課文填空（字詞代號）",
+      subtitle: "依據課文前段與 AI: Helping or Not Helping? 選出正確字詞（每題 5 分，共 50 分）",
+      type: "cloze",
+      points: 50,
+      wordbank: [
+        {code: "A", word: "how much"},
+        {code: "B", word: "but"},
+        {code: "C", word: "In particular"},
+        {code: "D", word: "were"},
+        {code: "E", word: "To"},
+        {code: "F", word: "turned out"},
+        {code: "G", word: "criticize"},
+        {code: "H", word: "According to"},
+        {code: "I", word: "reported"},
+        {code: "J", word: "by"}
+      ],
+      passages: [
+        {
+          id: "sp_p1",
+          title: "AI: Helping or Not Helping?",
+          text: "There’s a lot of information on the Internet, but __1__ of it is reliable? __2__, can we always trust AI tools or all the images we see? __3__ find out, let’s look at some examples. Many people use AI as an assistant, __4__ not everyone fact-checks the content it generates. As __5__ by a local newspaper, a schoolteacher in Tokyo found that over half of his students had the same wrong answer on their science homework. It __6__ that they had gotten it from an AI tool. The teacher didn’t __7__ the students but instead taught them how to check information properly. If AI __8__ always accurate, researchers wouldn’t need to warn us about the risks. __9__ Columbia Journalism School, around 60% of the answers that are offered __10__ AI tools such as ChatGPT and Gemini are inaccurate. Therefore, if you “outsource” an assignment to such programs, make sure they don’t get you into trouble.",
+          questions: [
+            {
+              id: "sk1", no: 1, compact: true,
+              options: ["how much", "but", "In particular", "were", "To", "turned out", "criticize", "According to", "reported", "by"],
+              ans: 0, answer: "how much", pts: 5,
+              ex: {
+                clue: "information 為不可數名詞，詢問「有多少（資訊）是可靠的？」使用 how much。",
+                words: "reliable [rɪˋlaɪəbḷ] adj. 可靠的；information n. [U] 資訊",
+                grammar: "how much of + 不可數名詞 + 單數動詞 (is)。",
+                opts_trans: ["有多少（不可數）", "但是", "尤其是", "假設語氣 be 動詞", "為了（不定詞）", "結果是", "批評", "根據", "報導", "被／藉由"],
+                why: "修飾不可數名詞 information 並詢問數量，故選 how much。",
+                trans: "網路上有很多資訊，但其中有多少是可靠的呢？"
+              }
+            },
+            {
+              id: "sk2", no: 2, compact: true,
+              options: ["how much", "but", "In particular", "were", "To", "turned out", "criticize", "According to", "reported", "by"],
+              ans: 2, answer: "In particular", pts: 5,
+              ex: {
+                clue: "從大範圍的網路資訊聚焦到「尤其是」AI 工具與影像，句首首字母大寫選 In particular。",
+                words: "in particular 尤其，特別（= especially）；trust vt. 信任",
+                grammar: "In particular, 置於句首修飾整句問句。",
+                opts_trans: ["有多少", "但是", "尤其是", "假設語氣 be 動詞", "為了", "結果是", "批評", "根據", "報導", "被／藉由"],
+                why: "符合句首大寫且語意承接舉出特別焦點，選 In particular。",
+                trans: "尤其是，我們能總是信任 AI 工具或是我們看到的所有影像嗎？"
+              }
+            },
+            {
+              id: "sk3", no: 3, compact: true,
+              options: ["how much", "but", "In particular", "were", "To", "turned out", "criticize", "According to", "reported", "by"],
+              ans: 4, answer: "To", pts: 5,
+              ex: {
+                clue: "「為了」找出答案，讓我們看一些例子：To find out, let’s ...。",
+                words: "find out 找出，查明；example n. 例子",
+                grammar: "不定詞片語 To + VR 置於句首表目的「為了……」。",
+                opts_trans: ["有多少", "但是", "尤其是", "假設語氣 be 動詞", "為了（不定詞）", "結果是", "批評", "根據", "報導", "被／藉由"],
+                why: "後面接原形動詞 find out 且在句首，只有 To 正確。",
+                trans: "為了找出答案，讓我們來看看一些例子。"
+              }
+            },
+            {
+              id: "sk4", no: 4, compact: true,
+              options: ["how much", "but", "In particular", "were", "To", "turned out", "criticize", "According to", "reported", "by"],
+              ans: 1, answer: "but", pts: 5,
+              ex: {
+                clue: "許多人把 AI 當助理，「但是」並非每個人都會查核它產生的內容，前後轉折。",
+                words: "assistant n. 助理；fact-check vt. 查核事實；generate vt. 產生",
+                grammar: "對等連接詞 but 連接兩個語意對比的獨立子句。",
+                opts_trans: ["有多少", "但是", "尤其是", "假設語氣 be 動詞", "為了", "結果是", "批評", "根據", "報導", "被／藉由"],
+                why: "前後句形成轉折對比，須用連接詞 but。",
+                trans: "許多人將 AI 當作助理，但並非每個人都會查核它生成的內容。"
+              }
+            },
+            {
+              id: "sk5", no: 5, compact: true,
+              options: ["how much", "but", "In particular", "were", "To", "turned out", "criticize", "According to", "reported", "by"],
+              ans: 8, answer: "reported", pts: 5,
+              ex: {
+                clue: "As reported by a local newspaper（如同當地報紙所報導的），被動語態使用過去分詞 reported。",
+                words: "report vt. 報導；local adj. 當地的；newspaper n. 報紙",
+                grammar: "As (it was) reported by... 省略結構，表示「據……報導」。",
+                opts_trans: ["有多少", "但是", "尤其是", "假設語氣 be 動詞", "為了", "結果是", "批評", "根據", "報導（過去分詞）", "被／藉由"],
+                why: "後面有介系詞 by 引出報導來源，必須搭配過去分詞 reported。",
+                trans: "據當地一家報紙報導，東京一名學校教師發現超過半數學生在自然作業上寫了同樣的錯誤答案。"
+              }
+            },
+            {
+              id: "sk6", no: 6, compact: true,
+              options: ["how much", "but", "In particular", "were", "To", "turned out", "criticize", "According to", "reported", "by"],
+              ans: 5, answer: "turned out", pts: 5,
+              ex: {
+                clue: "固定句型 It turned out that + S + V（結果是……）。",
+                words: "turn out 結果是，證明是",
+                grammar: "虛主詞 It + turned out + that 子句；過去事件用過去式 turned out。",
+                opts_trans: ["有多少", "但是", "尤其是", "假設語氣 be 動詞", "為了", "結果是", "批評", "根據", "報導", "被／藉由"],
+                why: "前後為 It ... that 句型，只有 turned out 符合文法與語意。",
+                trans: "結果發現，他們是從某個 AI 工具取得那個答案的。"
+              }
+            },
+            {
+              id: "sk7", no: 7, compact: true,
+              options: ["how much", "but", "In particular", "were", "To", "turned out", "criticize", "According to", "reported", "by"],
+              ans: 6, answer: "criticize", pts: 5,
+              ex: {
+                clue: "老師沒有「批評」學生，而是教他們如何正確查核資訊；didn’t 後接原形動詞。",
+                words: "criticize vt. 批評；instead adv. 反而，而是；properly adv. 正確地，適當地",
+                grammar: "didn’t + 原形動詞 criticize + but instead + 過去式 taught。",
+                opts_trans: ["有多少", "但是", "尤其是", "假設語氣 be 動詞", "為了", "結果是", "批評", "根據", "報導", "被／藉由"],
+                why: "didn’t 後需接原形動詞，且與「教導正確方法」對比，選 criticize。",
+                trans: "這位老師並沒有批評學生，而是教導他們如何正確查核資訊。"
+              }
+            },
+            {
+              id: "sk8", no: 8, compact: true,
+              options: ["how much", "but", "In particular", "were", "To", "turned out", "criticize", "According to", "reported", "by"],
+              ans: 3, answer: "were", pts: 5,
+              ex: {
+                clue: "後句 wouldn’t need 為與現在事實相反的假設語氣，if 子句中 be 動詞一律用 were。",
+                words: "accurate adj. 準確的；warn sb. about sth. 警告某人某事；risk n. 風險",
+                grammar: "If + S + were ..., S + wouldn’t + VR。",
+                opts_trans: ["有多少", "但是", "尤其是", "假設語氣 be 動詞", "為了", "結果是", "批評", "根據", "報導", "被／藉由"],
+                why: "假設語氣中，即使主詞 AI 是單數仍須使用 were。",
+                trans: "如果 AI 總是準確的話，研究人員就不需要警告我們相關風險了。"
+              }
+            },
+            {
+              id: "sk9", no: 9, compact: true,
+              options: ["how much", "but", "In particular", "were", "To", "turned out", "criticize", "According to", "reported", "by"],
+              ans: 7, answer: "According to", pts: 5,
+              ex: {
+                clue: "引用哥倫比亞新聞學院（Columbia Journalism School）的數據來源：「根據……」。",
+                words: "according to 根據；inaccurate adj. 不準確的",
+                grammar: "According to + 名詞／機構名稱，置於句首加逗號。",
+                opts_trans: ["有多少", "但是", "尤其是", "假設語氣 be 動詞", "為了", "結果是", "批評", "根據", "報導", "被／藉由"],
+                why: "後方直接接研究機構名稱，故選 According to。",
+                trans: "根據哥倫比亞新聞學院的說法，ChatGPT 與 Gemini 等 AI 工具提供的答案中，約有 60% 是不準確的。"
+              }
+            },
+            {
+              id: "sk10", no: 10, compact: true,
+              options: ["how much", "but", "In particular", "were", "To", "turned out", "criticize", "According to", "reported", "by"],
+              ans: 9, answer: "by", pts: 5,
+              ex: {
+                clue: "被動語態 are offered ___ AI tools，引出動作的執行者使用介系詞 by。",
+                words: "offer vt. 提供；such as 例如；outsource vt. 外包",
+                grammar: "be + Vpp + by + 行為者（被 AI 工具所提供的答案）。",
+                opts_trans: ["有多少", "但是", "尤其是", "假設語氣 be 動詞", "為了", "結果是", "批評", "根據", "報導", "被／藉由"],
+                why: "被動結構引出「由誰提供」，唯一選擇是 by。",
+                trans: "……由 ChatGPT 和 Gemini 等 AI 工具所提供的答案。"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      id: "sp4",
+      shortTitle: "課文填空II",
+      title: "測驗 2｜II. 課文填空（四選一）",
+      subtitle: "依據課文 Fake Pictures: Seeing Is Not Believing 選擇正確答案（每題 5 分，共 50 分）",
+      type: "cloze",
+      points: 50,
+      passages: [
+        {
+          id: "sp_p2",
+          title: "Fake Pictures: Seeing Is Not Believing",
+          text: "Because of new photo editing tools, even photographs are no longer a guarantee of __11__. Here are two photos of the same cat. One has eyebrows, but __12__ doesn’t. Can you __13__ which photo has been digitally changed? In fact, the cat does have that cute mustache, but the eyebrows __14__. Yet, __15__ the picture first appeared, many people believed the cat with the eyebrows actually existed. __16__ a fun picture like this may not be a big deal, but what if a photo or video misleads people with false information? For example, fake disaster scenes and realistic AI-generated videos are __17__ on social media. If people start to believe them, they could cause a panic or hurt a person’s good name. In a world __18__ information is not always what it seems, staying __19__ is very important. One tip is to use fact-checking tools like Taiwan FactCheck Center or Google Reverse Image Search. __20__ is to give all information a careful look. After all, technology can only help us if we keep our eyes open for the truth.",
+          questions: [
+            {
+              id: "sk11", no: 11,
+              options: ["truth", "spot", "mess", "chance"],
+              ans: 0, answer: "truth", pts: 5,
+              ex: {
+                clue: "因為新的修圖工具，連照片都不再是「真實／真相」的保證。",
+                words: "guarantee [͵gærənˋti] n. [C] 保證；truth n. [U] 真相，真實",
+                grammar: "a guarantee of + N（……的保證）。",
+                opts_trans: ["真相，真實", "地點／斑點", "混亂", "機會"],
+                why: "標題為 Seeing Is Not Believing（眼見不為憑），照片不再保證 truth。",
+                trans: "由於新的照片編輯工具，就連照片也不再是真實的保證。"
+              }
+            },
+            {
+              id: "sk12", no: 12,
+              options: ["the other", "others", "ones", "the ones"],
+              ans: 0, answer: "the other", pts: 5,
+              ex: {
+                clue: "兩張（two photos）貓照片中，一張（One）有眉毛，剩下的「另一張」用 the other。",
+                words: "one ..., but the other ... 兩者中一個……，但另一個……",
+                grammar: "單數動詞 doesn’t 也提示主詞必為單數 the other。",
+                opts_trans: ["兩者中剩下的另一個", "其他（複數）", "一些（複數代名詞）", "那些（複數）"],
+                why: "總數為 2 且後接 doesn’t，故選 the other。",
+                trans: "一張有眉毛，但另一張沒有。"
+              }
+            },
+            {
+              id: "sk13", no: 13,
+              options: ["spot", "grab", "pat", "spread"],
+              ans: 0, answer: "spot", pts: 5,
+              ex: {
+                clue: "你能「看出／辨識出」哪一張照片被數位修改過嗎？",
+                words: "spot vt. 注意到，看見，看出；grab vt. 抓住；pat vt. 輕拍；spread v. 傳播",
+                grammar: "Can you spot + 間接問句 (which photo has been digitally changed)?",
+                opts_trans: ["看出，注意到", "抓住", "輕拍", "傳播"],
+                why: "語意為「辨認出哪一張改過」，只有 spot 符合。",
+                trans: "你能看出哪一張照片經過數位修改嗎？"
+              }
+            },
+            {
+              id: "sk14", no: 14,
+              options: ["was added", "were added", "added", "have added"],
+              ans: 1, answer: "were added", pts: 5,
+              ex: {
+                clue: "眉毛（the eyebrows）是複數名詞，而且是「被加上去的」，過去被動語態用 were added。",
+                words: "add vt. 添加，加上；eyebrow n. 眉毛（常用複數）；mustache n. 八字鬍",
+                grammar: "複數主詞 eyebrows + 過去被動式 were added。",
+                opts_trans: ["單數過去被動", "複數過去被動", "過去主動", "現在完成主動"],
+                why: "主詞 eyebrows 為複數且承受動作，必選 were added。",
+                trans: "事實上，這隻貓確實有可愛的八字鬍，但眉毛是後來加上去的。"
+              }
+            },
+            {
+              id: "sk15", no: 15,
+              options: ["at", "when", "if", "before"],
+              ans: 1, answer: "when", pts: 5,
+              ex: {
+                clue: "「當」這張照片第一次出現時，許多人相信長著眉毛的貓真的存在。",
+                words: "appear vi. 出現；actually adv. 實際上；exist vi. 存在",
+                grammar: "時間副詞子句連接詞 when + S + V。",
+                opts_trans: ["在（介系詞，後不可接子句）", "當……時", "如果", "在……之前"],
+                why: "後面接完整子句且表時間點，故選 when。",
+                trans: "然而，當這張照片首次出現時，許多人相信那隻有眉毛的貓真的存在。"
+              }
+            },
+            {
+              id: "sk16", no: 16,
+              options: ["Shared", "Shares", "Sharing", "Share"],
+              ans: 2, answer: "Sharing", pts: 5,
+              ex: {
+                clue: "整句動詞是 may not be，前面「分享像這樣的有趣圖片」是動名詞片語當主詞。",
+                words: "a big deal 什麼大不了的事",
+                grammar: "V-ing（動名詞）作句子的主詞，視為單數。",
+                opts_trans: ["過去分詞／過去式", "第三人稱單數動詞", "動名詞（當主詞）", "原形動詞（祈使句）"],
+                why: "句子需要主詞片語與助動詞 may 搭配，故選 Sharing。",
+                trans: "分享一張像這樣的有趣照片也許沒什麼大不了，但如果是誤導大眾的假資訊呢？"
+              }
+            },
+            {
+              id: "sk17", no: 17,
+              options: ["criticizing", "guiding", "scoring", "spreading"],
+              ans: 3, answer: "spreading", pts: 5,
+              ex: {
+                clue: "假的災難現場照片與逼真的 AI 生成影片正在社群媒體上「傳播」。",
+                words: "disaster n. 災難；scene n. 場景；spread vi. 傳播",
+                grammar: "are + spreading（現在進行式，表正在擴散蔓延）。",
+                opts_trans: ["批評", "引導", "得分", "傳播"],
+                why: "配合 on social media 與影片散播語意，選 spreading。",
+                trans: "例如，假災難場景與逼真的 AI 生成影片正在社群媒體上四處傳播。"
+              }
+            },
+            {
+              id: "sk18", no: 18,
+              options: ["who", "what", "where", "how"],
+              ans: 2, answer: "where", pts: 5,
+              ex: {
+                clue: "先行詞 a world 為抽象地點，後面子句語意完整，故使用關係副詞 where（相當於 in which）。",
+                words: "information is not always what it seems 資訊未必總是表面看起來的那樣",
+                grammar: "關係副詞 where 引導形容詞子句修飾先行詞 a world。",
+                opts_trans: ["指人", "含先行詞", "關係副詞（修飾地點／世界）", "如何"],
+                why: "表「在這樣一個世界裡」，需用關係副詞 where。",
+                trans: "在一個資訊未必總是如表面般真實的世界裡，保持警覺非常關鍵。"
+              }
+            },
+            {
+              id: "sk19", no: 19,
+              options: ["false", "alert", "digital", "talented"],
+              ans: 1, answer: "alert", pts: 5,
+              ex: {
+                clue: "面對真假難辨的網路資訊，保持「警覺」非常重要。",
+                words: "stay alert 保持警覺；talented adj. 有天分的",
+                grammar: "動名詞片語 staying alert 作主詞，後接單數動詞 is。",
+                opts_trans: ["假的", "警覺的", "數位的", "有才華的"],
+                why: "對應前文需要查核與防範假消息，選 alert。",
+                trans: "保持警覺是非常重要的。"
+              }
+            },
+            {
+              id: "sk20", no: 20,
+              options: ["Others", "Other", "Still others", "Another"],
+              ans: 3, answer: "Another", pts: 5,
+              ex: {
+                clue: "前句提到「一個訣竅（One tip）是使用查核工具」，這句接「另一個（不限定總數且配單數 is）」用 Another。",
+                words: "tip n. 訣竅，提示；careful look 仔細查看",
+                grammar: "One ... Another ...（單數，不限定總共有幾個訣竅），後接單數動詞 is。",
+                opts_trans: ["其他（複數）", "其他的（形容詞）", "還有一些（複數）", "另一個（單數）"],
+                why: "搭配單數動詞 is 且未限定總共只有兩個訣竅，故選 Another。",
+                trans: "另一個訣竅是對所有資訊都仔細審視一番。"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      id: "sp5",
+      shortTitle: "朗讀加分區",
+      title: "測驗 3｜課文大聲唸（朗讀練習・不計分）",
+      subtitle: "點擊各段「🔊 朗讀本段」跟讀，練習語調與關鍵字發音",
+      type: "readaloud",
+      points: 0,
+      items: [
+        {
+          title: "① 導言",
+          en: "There’s a lot of information on the Internet, but how much of it is reliable? In particular, can we always trust AI tools or all the images we see? To find out, let’s look at some examples.",
+          zh: "網路上有許多資訊，但其中有多少是可靠的呢？尤其是，我們能總是信任 AI 工具或是我們看到的所有影像嗎？為了找出答案，讓我們來看看一些例子。"
+        },
+        {
+          title: "② AI: Helping or Not Helping?（上）",
+          en: "AI: Helping or Not Helping? Many people use AI as an assistant, but not everyone fact-checks the content it generates. As reported by a local newspaper, a schoolteacher in Tokyo found that over half of his students had the same wrong answer on their science homework. It turned out that they had gotten it from an AI tool. The teacher didn’t criticize the students but instead taught them how to check information properly.",
+          zh: "AI：是幫忙還是幫倒忙？許多人把 AI 當助理，但並非每個人都會查核它產生的內容。據當地報紙報導，東京一名教師發現超過半數學生在自然作業上有相同的錯誤答案，結果是來自某個 AI 工具。老師沒有批評學生，反而教他們如何正確查核資訊。"
+        },
+        {
+          title: "③ AI: Helping or Not Helping?（下）",
+          en: "If AI were always accurate, researchers wouldn’t need to warn us about the risks. According to Columbia Journalism School, around 60% of the answers that are offered by AI tools such as ChatGPT and Gemini are inaccurate. Therefore, if you “outsource” an assignment to such programs, make sure they don’t get you into trouble.",
+          zh: "如果 AI 總是準確的，研究人員就不需警告我們風險了。根據哥倫比亞新聞學院，ChatGPT 與 Gemini 等 AI 工具提供的答案約有 60% 不準確。因此，如果你把作業「外包」給這類程式，務必確保它們不會害你惹上麻煩。"
+        },
+        {
+          title: "④ Fake Pictures: Seeing Is Not Believing（上）",
+          en: "Fake Pictures: Seeing Is Not Believing. Because of new photo editing tools, even photographs are no longer a guarantee of truth. Here are two photos of the same cat. One has eyebrows, but the other doesn’t. Can you spot which photo has been digitally changed? In fact, the cat does have that cute mustache, but the eyebrows were added. Yet, when the picture first appeared, many people believed the cat with the eyebrows actually existed.",
+          zh: "假照片：眼見不為憑。由於新的修圖工具，就連照片也不再是真實的保證。這裡有兩張同一隻貓的照片，一張有眉毛，另一張沒有。你能看出哪一張被數位修改過嗎？事實上貓真的有可愛八字鬍，但眉毛是加上去的。然而照片首次出現時，許多人都相信長眉毛的貓真的存在。"
+        },
+        {
+          title: "⑤ Fake Pictures: Seeing Is Not Believing（中）",
+          en: "Sharing a fun picture like this may not be a big deal, but what if a photo or video misleads people with false information? For example, fake disaster scenes and realistic AI-generated videos are spreading on social media. If people start to believe them, they could cause a panic or hurt a person’s good name.",
+          zh: "分享像這樣的趣味照片或許沒什麼大不了，但如果照片或影片以假資訊誤導大眾呢？例如假災難場景與逼真的 AI 生成影片正在社群媒體上流傳。若人們信以為真，可能會引發恐慌或傷害他人名譽。"
+        },
+        {
+          title: "⑥ Fake Pictures: Seeing Is Not Believing（下）",
+          en: "In a world where information is not always what it seems, staying alert is very important. One tip is to use fact-checking tools like Taiwan FactCheck Center or Google Reverse Image Search. Another is to give all information a careful look. After all, technology can only help us if we keep our eyes open for the truth.",
+          zh: "在資訊未必總是如表面般真實的世界裡，保持警覺至關重要。一個訣竅是使用事實查核工具，例如台灣事實查核中心或 Google 以圖搜圖；另一個訣竅則是仔細檢視所有資訊。畢竟，唯有我們擦亮雙眼尋找真相，科技才能真正幫助我們。"
+        }
+      ]
+    }
+  ]
+};
+</script>
+<script src="../assets/exam-engine.js"></script>
+</body>
+</html>
