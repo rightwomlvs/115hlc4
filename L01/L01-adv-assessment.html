@@ -1,0 +1,755 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>L01 Moving Forward After a Breakup｜進階評量（翰林技英 Choice 第四冊）</title>
+<link rel="stylesheet" href="../assets/exam-engine.css">
+<style>
+  .passage .ptitle:has(.rc-body) > span{width:100%}
+  .passage p:empty{display:none}
+  .rc-title{font-weight:700;color:var(--accent-dark);font-size:15px;margin-bottom:8px;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:6px}
+  .rc-body{font-weight:400;color:#1f2430;font-size:14.8px;line-height:1.8}
+  .rc-body p{margin:0 0 10px}
+  .rc-body p:last-child{margin-bottom:0}
+  .browser-card{background:#fff;border:1.5px solid #cbd5e1;border-radius:12px;overflow:hidden;margin:6px 0 12px}
+  .browser-bar{background:#f1f5f9;border-bottom:1px solid #cbd5e1;padding:7px 12px;display:flex;align-items:center;gap:10px;font-size:12.5px;color:#475569}
+  .browser-dots{display:inline-flex;gap:5px}
+  .browser-dots span{width:9px;height:9px;border-radius:999px;background:#cbd5e1;display:inline-block}
+  .browser-url{flex:1;background:#fff;border:1px solid #cbd5e1;border-radius:999px;padding:2px 12px;text-align:center;font-family:ui-monospace,SFMono-Regular,Consolas,monospace;font-size:12px;color:#334155;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  .browser-inner{padding:14px 16px}
+  .tip-table{width:100%;border-collapse:collapse;margin-top:10px;font-size:13.8px}
+  .tip-table th,.tip-table td{border:1px solid #cbd5e1;padding:8px 10px;vertical-align:top;text-align:left}
+  .tip-table th{background:var(--accent-soft);color:var(--accent-dark);font-weight:700}
+  .tip-table ul{margin:0;padding-left:18px}
+  .tip-table li{margin-bottom:2px}
+  @media (max-width:640px){.tip-table{font-size:12.5px}.tip-table th,.tip-table td{padding:6px 7px}}
+  @media print{.browser-card{border-color:#999 !important}.tip-table th{background:#f3f4f6 !important;color:#000 !important}}
+</style>
+</head>
+<body>
+<div id="exam-root"></div>
+<script>
+"use strict";
+window.EXAM_META = {
+  unit: "L01",
+  unitEn: "Moving Forward After a Breakup",
+  unitZh: "生命教育（走出失戀陰霾與自我成長）｜進階評量卷：作答、計分、四類詳解與 A4 列印",
+  badge: "Lesson 1｜115下 技高英文 Choice 版（四）進階評量（第 1 課）",
+  theme: "fuchsia",
+  mode: "standard",
+  gateKey: "assessments_adv",
+  homeUrl: "../index.html",
+  configUrl: "../config.json",
+  sourceNote: "題目來源：翰林出版 115 下技高英文 Choice 版（四）進階評量 L01（第 1 課）。本頁面為互動教學練習教材，僅供課堂使用。"
+};
+
+window.DATA = {
+  num: 1,
+  en: "Moving Forward After a Breakup",
+  zh: "生命教育（走出失戀陰霾與自我成長）",
+  sections: [
+    {
+      id: "sec1a",
+      shortTitle: "字彙填空",
+      title: "一、文意字彙（第 1～6 題：字彙填空）",
+      subtitle: "每題 2 分，共 12 分（依首尾字母提示填入適當的字彙）",
+      type: "word",
+      points: 12,
+      questions: [
+        {
+          id: "w1", no: 1,
+          sent: "I dreamed that my cat could speak perfect English, which was <span class='hint'>w d</span>.",
+          answer: "weird", accept: ["weird"], pts: 2,
+          ex: {
+            clue: "夢到貓會說一口流利的英文，這件事很「奇怪／怪異」。",
+            words: "weird [wɪrd] adj. 奇怪的，怪異的（SYN strange, odd；ANT normal）",
+            grammar: "非限定關係代名詞 which 指代前面整個子句，動詞用單數 was。",
+            trans: "我夢到我的貓會說完美的英文，這真是奇怪。"
+          }
+        },
+        {
+          id: "w2", no: 2,
+          sent: "You should avoid <span class='hint'>s y</span> food, since hot chilies（辣椒）can cause stomach pain.",
+          answer: "spicy", accept: ["spicy"], pts: 2,
+          ex: {
+            clue: "後文提到辣椒會引起胃痛，故應避免「辛辣的」食物。",
+            words: "spicy [ˋspaɪsɪ] adj. 辛辣的；avoid vt. 避免；chili n. 辣椒；stomach pain 胃痛",
+            grammar: "since 在此表「因為」，引導原因副詞子句。",
+            trans: "你應該避免吃辛辣食物，因為辣椒可能會造成胃痛。"
+          }
+        },
+        {
+          id: "w3", no: 3,
+          sent: "Many people think it is <span class='hint'>c l</span> to keep wild animals in small cages. They belong in the wild.",
+          answer: "cruel", accept: ["cruel"], pts: 2,
+          ex: {
+            clue: "野生動物屬於野外，把牠們關在小籠子裡很「殘忍」。",
+            words: "cruel [ˋkruəl] adj. 殘忍的（ANT kind）；cage n. 籠子；belong in 屬於",
+            grammar: "it is + adj. + to VR（虛主詞句型）。",
+            trans: "許多人認為把野生動物關在小籠子裡是很殘忍的。牠們屬於野外。"
+          }
+        },
+        {
+          id: "w4", no: 4,
+          sent: "Rainfall this month has been way below <span class='hint'>n l</span>, and the water supply will be cut off for a few hours this Wednesday.",
+          answer: "normal", accept: ["normal"], pts: 2,
+          ex: {
+            clue: "即將停水幾小時，代表本月降雨量遠低於「正常值」。",
+            words: "normal [ˋnɔrmḷ] n. [U] 正常狀態／標準；rainfall n. 降雨量；supply n. 供給；cut off 切斷",
+            grammar: "way below normal（遠低於正常標準），way 作副詞修飾介系詞片語。",
+            trans: "本月的降雨量遠低於正常值，這個星期三供水將會中斷數小時。"
+          }
+        },
+        {
+          id: "w5", no: 5,
+          sent: "Some small animals will stop moving and <span class='hint'>p d</span> to be dead when they face danger.",
+          answer: "pretend", accept: ["pretend"], pts: 2,
+          ex: {
+            clue: "面對危險時，某些小動物會停止不動並「假裝」死掉。",
+            words: "pretend [prɪˋtɛnd] vi. vt. 假裝；face danger 面對危險",
+            grammar: "will + stop ... and pretend ...（對等原形動詞）；pretend to be + adj. 假裝……。",
+            trans: "有些小動物在面對危險時會停止不動並假裝死掉。"
+          }
+        },
+        {
+          id: "w6", no: 6,
+          sent: "Instead of living with <span class='hint'>r t</span>, Ben used his failure as a valuable lesson for the future.",
+          answer: "regret", accept: ["regret"], pts: 2,
+          ex: {
+            clue: "把失敗當成未來的寶貴教訓，而不是活在「懊悔／遺憾」中。",
+            words: "regret [rɪˋgrɛt] n. [U, C] 懊悔，遺憾；failure n. 失敗；valuable adj. 寶貴的",
+            grammar: "instead of + V-ing（而不是……）；with regret 帶著懊悔。",
+            trans: "Ben 沒有活在懊悔之中，而是將失敗當作未來的寶貴教訓。"
+          }
+        }
+      ]
+    },
+    {
+      id: "sec1b",
+      shortTitle: "字彙選擇",
+      title: "一、文意字彙（第 7～10 題：字彙選擇與同義字）",
+      subtitle: "每題 2 分，共 8 分（7～8 題依句意選字；9～10 題選出與畫底線字意思最接近的答案）",
+      type: "choice",
+      points: 8,
+      questions: [
+        {
+          id: "v7", no: 7,
+          stem: "A customer spilled her drink and made a ___ on the coffee shop floor.",
+          options: ["moment", "mess", "refusal", "downside"],
+          ans: 1, answer: "mess", pts: 2,
+          ex: {
+            clue: "客人打翻飲料，把咖啡店地板「弄得一團亂（made a mess）」。",
+            words: "make a mess 弄得一團亂；spill vt. 打翻，灑出；customer n. 顧客",
+            grammar: "spilled ... and made ... 兩個過去式動詞對等連接。",
+            opts_trans: ["時刻", "混亂，髒亂", "拒絕", "缺點"],
+            why: "打翻飲料對應固定片語 make a mess，故選 (B)。",
+            trans: "一位顧客打翻了她的飲料，把咖啡店的地板弄得一團亂。"
+          }
+        },
+        {
+          id: "v8", no: 8,
+          stem: "The company gives top ___ to safety when designing new electronic products.",
+          options: ["priority", "jealousy", "identity", "pattern"],
+          ans: 0, answer: "priority", pts: 2,
+          ex: {
+            clue: "設計新電子產品時，公司將安全性列為最高「優先事項」。",
+            words: "give top priority to sth. 將某事列為最優先；electronic adj. 電子的；safety n. 安全",
+            grammar: "when designing ... 為分詞構句（省略主詞與 be 動詞）。",
+            opts_trans: ["優先事項", "嫉妒", "身分，認同", "模式，圖案"],
+            why: "固定搭配 give top priority to ... 表「最重視……」，故選 (A)。",
+            trans: "這家公司在設計新電子產品時，將安全性列為最優先考量。"
+          }
+        },
+        {
+          id: "v9", no: 9,
+          stem: "（同義字）The people <u>struggled</u> to protect their homes and country from the enemy.",
+          options: ["discovered", "shook", "fought", "followed"],
+          ans: 2, answer: "fought", pts: 2,
+          ex: {
+            clue: "畫底線字 struggled（掙扎，奮鬥）在此表抵禦敵人、保護家園，與 fought（奮戰）最接近。",
+            words: "struggle [ˋstrʌgḷ] vi. 掙扎，奮鬥（SYN fight）；protect A from B 保護 A 免受 B 侵害；enemy n. 敵人",
+            grammar: "struggle to + VR：努力／奮鬥去做某事。",
+            opts_trans: ["發現", "搖晃", "戰鬥，奮戰", "跟隨"],
+            why: "保衛國家免受敵人侵犯的上下文中，fought 最貼切。",
+            trans: "人民奮力保護他們的家園與國家免於敵人的侵害。"
+          }
+        },
+        {
+          id: "v10", no: 10,
+          stem: "（同義字）Pam felt very <u>jealous</u> when she saw her coworker’s amazing vacation photos on social media.",
+          options: ["envious", "anxious", "relaxed", "serious"],
+          ans: 0, answer: "envious", pts: 2,
+          ex: {
+            clue: "畫底線字 jealous（嫉妒的，吃醋的）的同義字是 envious（嫉妒的，羨慕的）。",
+            words: "jealous [ˋdʒɛləs] adj. 嫉妒的（SYN envious）；coworker n. 同事；social media 社群媒體",
+            grammar: "feel + 形容詞（連綴動詞結構）。",
+            opts_trans: ["羨慕的，嫉妒的", "焦慮的", "放鬆的", "嚴肅的，認真的"],
+            why: "jealous 與 envious 為常見同義詞，故選 (A)。",
+            trans: "當 Pam 在社群媒體上看到同事精彩的度假照片時，她感到非常嫉妒。"
+          }
+        }
+      ]
+    },
+    {
+      id: "sec2",
+      shortTitle: "語法測驗",
+      title: "二、語法測驗",
+      subtitle: "每題 2 分，共 16 分（核心文法：過去完成式、非限定／限定關係子句）",
+      type: "choice",
+      points: 16,
+      questions: [
+        {
+          id: "g11", no: 11,
+          stem: "Danny didn’t go to the movie with us because he ___ it before.",
+          options: ["sees", "was seeing", "would see", "had seen"],
+          ans: 3, answer: "had seen", pts: 2,
+          ex: {
+            clue: "「之前看過了」發生在「沒跟我們去看電影（didn’t go，過去式）」之前，須用過去完成式 had seen。",
+            words: "go to the movie 去看電影；before adv. 以前",
+            grammar: "過去完成式（had + Vpp）表達早於過去某時間點已完成的動作。",
+            opts_trans: ["現在簡單式", "過去進行式", "過去未來式", "過去完成式"],
+            why: "主句為過去式，原因子句動作發生更早，須用 had seen。",
+            trans: "Danny 沒和我們去看電影，因為他之前已經看過了。"
+          }
+        },
+        {
+          id: "g12", no: 12,
+          stem: "When I ___ Liam at home, he had gone out. So I didn’t get to talk to him.",
+          options: ["have called", "called", "call", "will call"],
+          ans: 1, answer: "called", pts: 2,
+          ex: {
+            clue: "主要子句已有過去完成式 he had gone out，when 引導的較晚過去動作須用過去簡單式 called。",
+            words: "go out 外出；get to + VR 有機會做某事",
+            grammar: "When + 過去簡單式, S + had + Vpp。",
+            opts_trans: ["現在完成式", "過去簡單式", "現在簡單式", "未來式"],
+            why: "「打電話」發生在「外出」之後，且後句有 didn’t，故選過去式 called。",
+            trans: "當我打電話到 Liam 家時，他已經出門了。所以我沒能跟他說到話。"
+          }
+        },
+        {
+          id: "g13", no: 13,
+          stem: "The Huang family spent their vacation in Kenting ___ is famous for its beautiful beaches.",
+          options: ["which", ", which", "that", "it"],
+          ans: 1, answer: ", which", pts: 2,
+          ex: {
+            clue: "先行詞 Kenting（墾丁）為專有名詞，後面關係子句僅作補充說明，屬非限定用法，故須加逗號並用 which。",
+            words: "spend one’s vacation 度假；be famous for 以……聞名；beach n. 海灘",
+            grammar: "專有名詞 + , which + V ...（非限定關係子句禁用 that，也不可用代名詞 it）。",
+            opts_trans: ["which（缺逗號）", ", which（正確）", "that（不可用於非限定用法）", "it（缺連接詞）"],
+            why: "墾丁為唯一特定地名，需用逗號補述且指地／物，故選 , which。",
+            trans: "黃家人去墾丁度假，那裡以美麗的海灘而聞名。"
+          }
+        },
+        {
+          id: "g14", no: 14,
+          stem: "My new phone ___ I bought just two weeks ago, is already broken.",
+          options: [", which", "what", "who", "that"],
+          ans: 0, answer: ", which", pts: 2,
+          ex: {
+            clue: "is already broken 前已有逗號，代表句中插入了一個非限定關係子句，需配對前逗號與指事物的 which。",
+            words: "two weeks ago 兩週前；be broken 壞掉了",
+            grammar: "非限定關係子句插入主詞與動詞之間時，前後都必須加逗號（禁用 that）。",
+            opts_trans: [", which（正確，成對逗號）", "what（含先行詞，不可重複）", "who（指人）", "that（不可接於逗號後）"],
+            why: "句尾 is 前已有逗號提示成對非限定子句，且先行詞為 phone（事物），故選 , which。",
+            trans: "我的新手機，我兩週前才買的，就已經壞掉了。"
+          }
+        },
+        {
+          id: "g15", no: 15,
+          stem: "Maya couldn’t pay for her dinner because she ___ to bring her wallet.",
+          options: ["forgets", "forgotten", "had forgotten", "is forgetting"],
+          ans: 2, answer: "had forgotten", pts: 2,
+          ex: {
+            clue: "「忘記帶錢包」發生在「無法付晚餐錢（couldn’t pay，過去式）」之前，故選過去完成式 had forgotten。",
+            words: "pay for 支付；wallet n. 錢包；forget to + VR 忘記要做……",
+            grammar: "had + forgotten（forget–forgot–forgotten）。",
+            opts_trans: ["現在簡單式", "只有 Vpp 缺助動詞", "過去完成式", "現在進行式"],
+            why: "比過去某時間點更早的動作需用過去完成式，故選 had forgotten。",
+            trans: "Maya 沒辦法付她的晚餐錢，因為她忘記帶錢包了。"
+          }
+        },
+        {
+          id: "g16", no: 16,
+          stem: "We love chatting with Uncle Tom ___ always tells the funniest stories.",
+          options: [", which", "which", ", who", "whom"],
+          ans: 2, answer: ", who", pts: 2,
+          ex: {
+            clue: "Uncle Tom 為特定人名，關係子句作補充說明，且在子句中當 always tells 的主詞，故選 , who。",
+            words: "chat with 和……聊天；tell stories 說故事",
+            grammar: "非限定關係子句指人且當主詞時用 , who（whom 為受格）。",
+            opts_trans: [", which（指事物）", "which（指事物且缺逗號）", ", who（正確）", "whom（缺逗號且為受格）"],
+            why: "先行詞是唯一人物且缺主格關代，故選 , who。",
+            trans: "我們喜歡和湯姆叔叔聊天，他總是說最好笑的故事。"
+          }
+        },
+        {
+          id: "g17", no: 17,
+          stem: "The train had already left before the travelers ___ to the station.",
+          options: ["get", "got", "will get", "are getting"],
+          ans: 1, answer: "got", pts: 2,
+          ex: {
+            clue: "主句已用過去完成式 had already left，before 引導較晚發生的過去動作須用過去簡單式 got。",
+            words: "traveler n. 旅客；get to 抵達；station n. 車站",
+            grammar: "過去完成式（先發生）+ before + 過去簡單式（後發生）。",
+            opts_trans: ["現在簡單式", "過去簡單式", "未來式", "現在進行式"],
+            why: "配合 had already left，before 子句動詞須用過去簡單式 got。",
+            trans: "在旅客抵達車站之前，火車就已經開走了。"
+          }
+        },
+        {
+          id: "g18", no: 18,
+          stem: "The woman ___ you met in the elevator is our new manager.",
+          options: [", which", ", who", "which", "whom"],
+          ans: 3, answer: "whom", pts: 2,
+          ex: {
+            clue: "需要用 you met in the elevator 來「限定」是哪位女性，不可加逗號；先行詞為人且當 met 的受詞，故選 whom。",
+            words: "elevator n. 電梯；manager n. 經理",
+            grammar: "限定關係子句不加逗號；指人當受格可用 whom（或 who／that／省略）。",
+            opts_trans: [", which（指事物且誤加逗號）", ", who（限定用法不加逗號）", "which（指事物）", "whom（限定用法，指人受格）"],
+            why: "The woman 需限定辨識，不可加逗號，且在子句作受詞，故選 whom。",
+            trans: "你在電梯裡遇到的那位女性是我們的新經理。"
+          }
+        }
+      ]
+    },
+    {
+      id: "sec3",
+      shortTitle: "綜合測驗",
+      title: "三、綜合測驗",
+      subtitle: "每題 2 分，共 10 分（依短文文意選出最適合空格的答案，點擊數字可跳轉詳解）",
+      type: "cloze",
+      points: 10,
+      passages: [
+        {
+          id: "p1",
+          title: "綜合測驗（第 19～23 題）",
+          text: "For weeks, I tried not to think about my ex-girlfriend. However, things in my room kept reminding me __19__ her. Yesterday, I decided to put them away. I packed up her letters, gifts, and the photo album we __20__ together. We used to __21__ through it page by page. When I placed it in the box, I couldn’t hold back my tears. After I finished packing, though, I felt strangely relieved. I knew I still needed time to heal __22__ I felt much better. Putting away those memories felt like __23__. Now I’m ready to focus on my own life again.",
+          questions: [
+            {
+              id: "k19", no: 19,
+              options: ["of", "with", "to", "from"],
+              ans: 0, answer: "of", pts: 2,
+              ex: {
+                clue: "固定片語 remind sb. of sb./sth.（讓某人想起某人／某事）。",
+                words: "remind sb. of ... 使某人想起……；put away 收拾起來；keep + V-ing 持續……",
+                grammar: "動詞片語固定搭配介系詞 of。",
+                opts_trans: ["of（搭配 remind）", "with", "to", "from"],
+                why: "只有 remind me of her 符合標準介系詞搭配。",
+                trans: "然而，我房間裡的東西一直讓我想起她。"
+              }
+            },
+            {
+              id: "k20", no: 20,
+              options: ["was made", "had made", "would make", "has made"],
+              ans: 1, answer: "had made", pts: 2,
+              ex: {
+                clue: "「一起做相本」的時間明顯早於昨天「打包收拾（packed up，過去式）」，故用過去完成式 had made。",
+                words: "pack up 打包；photo album 相本",
+                grammar: "過去完成式 had + Vpp 表達早於過去動作的事（省略受格關代 that/which）。",
+                opts_trans: ["過去被動式（主詞單數誤用且語態錯）", "過去完成式（主動）", "過去未來式", "現在完成式"],
+                why: "製作相本發生在打包之前，且為主詞 we 的主動動作，故選 had made。",
+                trans: "我打包了她的信件、禮物，還有我們曾經一起製作的相本。"
+              }
+            },
+            {
+              id: "k21", no: 21,
+              options: ["going", "went", "go", "gone"],
+              ans: 2, answer: "go", pts: 2,
+              ex: {
+                clue: "片語 used to（過去常常）後面須接原形動詞。",
+                words: "used to + VR 過去常常；go through 翻閱，瀏覽；page by page 一頁一頁地",
+                grammar: "used to + 原形動詞 go。",
+                opts_trans: ["動名詞／現在分詞", "過去式", "原形動詞", "過去分詞"],
+                why: "表達過去常做的習慣，used to 後接原形動詞 go。",
+                trans: "我們過去常常一頁一頁地翻閱它。"
+              }
+            },
+            {
+              id: "k22", no: 22,
+              options: ["even though", "as soon as", "ever since", "no matter that"],
+              ans: 0, answer: "even though", pts: 2,
+              ex: {
+                clue: "「我知道我仍需要時間療癒」與「我感覺好多了」語意轉折，應填「雖然」。",
+                words: "even though 雖然；heal vi. 癒合，復原；relieved adj. 寬心的，解脫的",
+                grammar: "even though 引導讓步副詞子句。",
+                opts_trans: ["雖然，儘管", "一……就……", "自從……以來", "錯誤搭配（應為 no matter what 等）"],
+                why: "前後呈對比讓步關係，故選 even though。",
+                trans: "即使我覺得好多了，但我知道自己仍然需要時間來療癒。"
+              }
+            },
+            {
+              id: "k23", no: 23,
+              options: ["a messy situation", "an act of jealousy", "a small step forward", "no matter what"],
+              ans: 2, answer: "a small step forward", pts: 2,
+              ex: {
+                clue: "下一句說「現在我準備好重新專注在自己的生活上」，可見收起回憶像是「向前邁出的一小步」。",
+                words: "a small step forward 向前邁出一小步；hold back 抑制（情緒／眼淚）；focus on 專注於",
+                grammar: "feel like + 名詞片語：感覺像是……。",
+                opts_trans: ["一個混亂的處境", "一個嫉妒的行為", "向前邁出的一小步", "無論什麼"],
+                why: "全文結尾正向走出失戀，只有 (C) 符合語意。",
+                trans: "把那些回憶收起來，感覺像是向前邁出了一小步。"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      id: "sec4",
+      shortTitle: "對話測驗",
+      title: "四、對話",
+      subtitle: "每題 3 分，共 15 分（根據對話選出最適當的答案）",
+      type: "choice",
+      points: 15,
+      questions: [
+        {
+          id: "d24", no: 24,
+          stem: "Ethan: I bought flowers and was ready to tell Bella my feelings for her.<br>Chloe: ___<br>Ethan: No. I got too nervous when I saw her. I just said hello and walked away.<br>Chloe: That’s too bad. Maybe you can try again.",
+          options: ["What happened?", "So, did you tell her?", "I had no idea you like her.", "It’s been a while."],
+          ans: 1, answer: "So, did you tell her?", pts: 3,
+          ex: {
+            clue: "Ethan 回答「No.（沒有）」，代表 Chloe 上一句是 Yes/No 問句，且問他有沒有向 Bella 告白。",
+            words: "get nervous 變得緊張；walk away 走開；tell sb. one’s feelings 向某人表達心意",
+            grammar: "過去式一般問句：Did + S + VR ...?",
+            opts_trans: ["發生什麼事了？", "所以，你有告訴她嗎？", "我不知道你喜歡她。", "好久不見了。"],
+            why: "只有 (B) 是能以 No. 回答的是非問句，且精準銜接 Ethan 準備告白的話。",
+            trans: "Ethan：我買了花，準備好告訴 Bella 我對她的感覺。<br>Chloe：所以，你有告訴她嗎？<br>Ethan：沒有，我看到她時太緊張了，只說了聲嗨就走開了。<br>Chloe：真可惜，也許你可以再試一次。"
+          }
+        },
+        {
+          id: "d25", no: 25,
+          stem: "Ryan: I want to ask Linda to go to a movie with me this weekend.<br>Amber: Go ahead and ask her.<br>Ryan: ___<br>Amber: Come on. You won’t know how she feels unless you try.",
+          options: ["It is really worth a shot.", "I don’t feel the same way.", "She is totally your type.", "But what if she says no?"],
+          ans: 3, answer: "But what if she says no?", pts: 3,
+          ex: {
+            clue: "Amber 鼓勵他「除非你試了，否則不會知道她怎麼想」，可見 Ryan 前一句表達了害怕被拒絕的擔心。",
+            words: "what if 如果……怎麼辦；unless conj. 除非；go ahead 去吧",
+            grammar: "unless + 現在簡單式（表條件），主要子句用未來式 won’t know。",
+            opts_trans: ["這真的很值得一試。", "我沒有同樣的感覺。", "她完全是你的菜。", "但如果她拒絕怎麼辦？"],
+            why: "只有 (D) 表達猶豫與擔心被拒絕，對應 Amber 的鼓勵。",
+            trans: "Ryan：我想約 Linda 這週末去看電影。<br>Amber：去問她啊。<br>Ryan：但如果她說不要怎麼辦？<br>Amber：拜託，不試試看你怎麼知道她的感覺。"
+          }
+        },
+        {
+          id: "d26", no: 26,
+          stem: "Justin: Have you noticed how Eric acts around Fiona?<br>Daisy: Yeah. He’s always hanging around her and even brings her milk tea every morning.<br>Justin: ___<br>Daisy: I wonder if she knows.",
+          options: ["I bet he has a crush on her.", "He wants to break up with her.", "He is already seeing someone.", "I’d love to get to know him better."],
+          ans: 0, answer: "I bet he has a crush on her.", pts: 3,
+          ex: {
+            clue: "Eric 總在 Fiona 身邊打轉還天天買奶茶，Justin 猜測「我敢說他暗戀她」，Daisy 接著說「不曉得她知不知道」。",
+            words: "have a crush on sb. 暗戀某人；hang around 在附近閒晃；I bet 我敢說／斷定",
+            grammar: "I wonder if + 子句：我想知道是否……。",
+            opts_trans: ["我敢說他暗戀她。", "他想跟她分手。", "他已經有交往對象了。", "我很想更了解他。"],
+            why: "只有 (A) 的推測能自然引出 Daisy 回答「不曉得她知不知道」。",
+            trans: "Justin：你有注意到 Eric 在 Fiona 旁邊的表現嗎？<br>Daisy：有啊，他總在她附近晃，每天早上還買奶茶給她。<br>Justin：我敢說他暗戀她。<br>Daisy：我不知道她知不知道。"
+          }
+        },
+        {
+          id: "d27", no: 27,
+          stem: "Tyler: I can’t believe Grace turned down Gary. They’d be so good together.<br>Megan: Gary is a nice guy, but Grace said ___.<br>Tyler: What does that mean?<br>Megan: She doesn’t want to date anyone right now.",
+          options: ["he is more than a friend", "it’s love at first sight", "she will go for it", "she isn’t looking for a relationship"],
+          ans: 3, answer: "she isn’t looking for a relationship", pts: 3,
+          ex: {
+            clue: "Megan 最後一句直接解釋了這句話的意思：「她現在不想和任何人約會」。",
+            words: "turn down 拒絕；look for a relationship 尋求感情／想談戀愛；date v. 約會",
+            grammar: "Megan said (that) ... 間接引述。",
+            opts_trans: ["他不只是朋友", "是一見鍾情", "她會放手一搏", "她不想談戀愛"],
+            why: "「不想和任何人約會」正是對 she isn’t looking for a relationship 的解釋。",
+            trans: "Tyler：真不敢相信 Grace 拒絕了 Gary，他們明明很登對。<br>Megan：Gary 是個好人，但 Grace 說她現在不想談戀愛。<br>Tyler：那是什麼意思？<br>Megan：她目前不想跟任何人約會。"
+          }
+        },
+        {
+          id: "d28", no: 28,
+          stem: "Jake: How was your date with Sophie?<br>Ryan: Better than I expected. We had dinner and walked around the night market.<br>Jake: Sounds like you two really enjoyed yourselves. ___<br>Ryan: Yeah. We’re going to an outdoor music festival next Saturday.",
+          options: ["I haven’t texted her yet.", "Did you make the first move?", "Are you going to see her again?", "Don’t overthink it."],
+          ans: 2, answer: "Are you going to see her again?", pts: 3,
+          ex: {
+            clue: "Ryan 回答「對啊，我們下週六要去戶外音樂節」，可見 Jake 問的是「你們還會再見面嗎？」。",
+            words: "outdoor music festival 戶外音樂節；enjoy oneself 玩得開心；expect vt. 預期",
+            grammar: "be going to + VR（詢問未來的計畫或安排）。",
+            opts_trans: ["我還沒傳訊息給她。", "是你主動踏出第一步的嗎？", "你們還會再見面嗎？", "別想太多了。"],
+            why: "(C) 的是非問句與 Ryan 回答下週六再見面的計畫完全相符。",
+            trans: "Jake：你跟 Sophie 的約會怎麼樣？<br>Ryan：比我想像的好多了。我們吃了晚餐還去逛了夜市。<br>Jake：聽起來你們兩個玩得很開心。你們還會再見面嗎？<br>Ryan：會啊，我們下週六要去一個戶外音樂節。"
+          }
+        }
+      ]
+    },
+    {
+      id: "sec5a",
+      shortTitle: "閱讀 A",
+      title: "五、閱讀測驗（A 篇：第 29～31 題）",
+      subtitle: "每題 3 分，共 9 分（閱讀部落格文章與表格後作答）",
+      type: "cloze",
+      points: 9,
+      passages: [
+        {
+          id: "ra",
+          title: "<div class='rc-title'><span>Reading A｜部落格文章與表格</span></div><div class='rc-body'><div class='browser-card'><div class='browser-bar'><span class='browser-dots'><span></span><span></span><span></span></span><span class='browser-url'>sunnydays.blog/healing-a-broken-heart</span><span aria-hidden='true'>↻</span></div><div class='browser-inner'><p>Three years ago, I went through a painful breakup. At first, I could hardly eat, sleep, or focus on everyday tasks. I thought the pain would never end. However, as time passed, I slowly began to accept that the relationship was over. It wasn’t easy, but little by little, I learned how to smile again.</p><p>I’d like to share three tips that helped me through my darkest days. If you are dealing with a broken heart right now, I hope they can help you move forward, too.</p><table class='tip-table'><thead><tr><th style='width:24%'>Tip</th><th style='width:42%'>What to do</th><th style='width:34%'>Why it helps</th></tr></thead><tbody><tr><td><b>1. Create Some Distance</b></td><td><ul><li>Stop messaging your ex.</li><li>Stay away from their social media pages.</li></ul></td><td>This helps you stop thinking about the past all the time.</td></tr><tr><td><b>2. Face Your Feelings</b></td><td><ul><li>Allow yourself to cry.</li><li>Don’t act like you are fine when you are hurting inside.</li></ul></td><td>Accepting your sadness can help you cope with it instead of running away from it.</td></tr><tr><td><b>3. Focus on Yourself</b></td><td><ul><li>Try a new sport or read a good book.</li><li>Spend more time with your family.</li></ul></td><td>These activities can help you rebuild your confidence and begin a new chapter in your life.</td></tr></tbody></table></div></div></div>",
+          text: "",
+          questions: [
+            {
+              id: "r29", no: 29,
+              stem: "What is the main purpose of this post?",
+              options: [
+                "To ask for advice about love troubles.",
+                "To share ways to get over a breakup.",
+                "To explain why relationships often end.",
+                "To tell a sad story that happened three years ago."
+              ],
+              ans: 1, answer: "To share ways to get over a breakup.", pts: 3,
+              ex: {
+                clue: "第二段明言：I’d like to share three tips that helped me through my darkest days ... help you move forward, too.",
+                words: "get over 克服，走出（傷痛）；purpose n. 目的；tip n. 建議，撇步",
+                grammar: "To + VR 不定詞片語表目的。",
+                opts_trans: ["尋求感情煩惱的建議。", "分享走出分手陰霾的方法。", "解釋為何戀情常常結束。", "講述三年前發生的悲傷故事。"],
+                why: "作者用簡短經歷引出三個具體療傷方法，核心目的是分享走出分手的方式。",
+                trans: "這篇貼文的主要目的是什麼？→ 分享走出分手的方法。"
+              }
+            },
+            {
+              id: "r30", no: 30,
+              stem: "Why is it helpful to stop looking at an ex’s social media pages?",
+              options: [
+                "It helps you forget the person’s face.",
+                "It prevents you from sending angry messages.",
+                "It gives you a break from thinking about the past.",
+                "It gives you more time to do homework."
+              ],
+              ans: 2, answer: "It gives you a break from thinking about the past.", pts: 3,
+              ex: {
+                clue: "表格第 1 點「Why it helps」：This helps you stop thinking about the past all the time.",
+                words: "social media pages 社群媒體頁面；give sb. a break 讓某人喘口氣；cope with 應付",
+                grammar: "stop + V-ing 停止某行為。",
+                opts_trans: ["幫助你忘記對方的長相。", "防止你傳送生氣的訊息。", "讓你暫時不必一直想著過去。", "給你更多時間寫功課。"],
+                why: "give you a break from thinking about the past 同義改寫表格說明。",
+                trans: "為什麼停止看前任的社群媒體頁面會有幫助？→ 它能讓你暫停一直想著過去。"
+              }
+            },
+            {
+              id: "r31", no: 31,
+              stem: "Kevin has just broken up with someone. Although he says he doesn’t care, you know he is heartbroken. According to the tips, what would you suggest he do?",
+              options: [
+                "Allow himself a good cry and face his true feelings.",
+                "Stay away from everyone to calm down.",
+                "Start a new relationship as soon as possible.",
+                "Keep himself busy with everyday tasks."
+              ],
+              ans: 0, answer: "Allow himself a good cry and face his true feelings.", pts: 3,
+              ex: {
+                clue: "Kevin 內心心碎卻嘴硬說不在乎，對應表格第 2 點 Face Your Feelings：Allow yourself to cry. Don’t act like you are fine when you are hurting inside.",
+                words: "rebuild confidence 重建自信；true feelings 真實感受；suggest sb. (should) do 建議某人做某事",
+                grammar: "suggest + 受詞 + 原形動詞（省略 should）。",
+                opts_trans: ["允許自己好好哭一場並面對真實感受。", "遠離所有人讓自己冷靜（表格建議多陪家人）。", "盡快開始一段新戀情。", "讓自己忙於日常工作。"],
+                why: "表格特別強調不要假裝沒事，應該面對悲傷、允許自己哭泣，故選 (A)。",
+                trans: "Kevin 剛分手，雖然他說他不在乎，但你知道他很心碎。根據這些建議，你會建議他怎麼做？→ 允許自己好好哭一場並面對真實感受。"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      id: "sec5b",
+      shortTitle: "閱讀 B",
+      title: "五、閱讀測驗（B 篇：第 32～34 題）",
+      subtitle: "每題 3 分，共 9 分（閱讀短文後作答）",
+      type: "cloze",
+      points: 9,
+      passages: [
+        {
+          id: "rb",
+          title: "Reading B｜心碎對身心造成的影響",
+          text: "A breakup can affect more than a person’s emotions. In a 2011 study, researchers examined 40 people who had recently experienced an unwanted breakup. Brain scans showed that looking at a photo of an ex-partner activated some of the same brain areas connected to physical pain. In other words, the pain of rejection is not simply “in one’s head.” The brain may handle it in ways similar to a physical injury.<br><br>Emotional pain can place real stress on the body. After a breakup, some people have trouble sleeping, lose their appetite, or find it difficult to focus. If these problems continue, daily tasks may become harder and make people feel more tired and alone each day. To escape the pain, they may act like everything is fine or quickly start a new relationship. However, ignoring their sadness won’t make it disappear. Psychologists generally suggest facing the sadness and seeking support from trusted friends. Understanding that heartbreak affects both the mind and the body can help people take better care of themselves and feel hopeful again.",
+          questions: [
+            {
+              id: "r32", no: 32,
+              stem: "Which of the following is the best title for this passage?",
+              options: [
+                "How to End a Relationship Peacefully",
+                "Why Psychologists Warn Us against Love",
+                "Friendship: The Best Cure for Body Pain",
+                "Heartbreak: Pain in Both Mind and Body"
+              ],
+              ans: 3, answer: "Heartbreak: Pain in Both Mind and Body", pts: 3,
+              ex: {
+                clue: "首句點出分手影響的不只是情緒，末句總結 heartbreak affects both the mind and the body。",
+                words: "affect vt. 影響；rejection n. 拒絕；psychologist n. 心理學家；ignore vt. 忽略",
+                grammar: "best title 需涵蓋全文重點，不可過度狹隘或偏題。",
+                opts_trans: ["如何和平地結束一段關係", "為何心理學家警告我們遠離愛情", "友誼：治療身體疼痛的最佳良藥", "心碎：身心靈都感受到的疼痛"],
+                why: "全文從腦部掃描談到睡眠與食慾等身體壓力，(D) 最精準概括全文。",
+                trans: "下列哪一個是這篇文章最適合的標題？→ 心碎：身與心的疼痛。"
+              }
+            },
+            {
+              id: "r33", no: 33,
+              stem: "What happened in the brain when the people in the study looked at a photo of an ex-partner?",
+              options: [
+                "The areas related to memory stopped working.",
+                "The brain reacted as if they were falling in love again.",
+                "Some areas linked to physical pain became active.",
+                "All areas of the brain slowed down."
+              ],
+              ans: 2, answer: "Some areas linked to physical pain became active.", pts: 3,
+              ex: {
+                clue: "第一段第 3 句：looking at a photo of an ex-partner activated some of the same brain areas connected to physical pain.",
+                words: "activate vt. 啟動；connected to / linked to 與……有關聯；brain scan 腦部掃描",
+                grammar: "some areas (which are) linked to ... 過去分詞片語修飾 areas。",
+                opts_trans: ["與記憶相關的區域停止運作。", "大腦的反應彷彿他們再次墜入愛河。", "一些與身體疼痛相關的區域變得活躍。", "大腦所有區域都慢了下來。"],
+                why: "became active 對應原文動詞 activated，故選 (C)。",
+                trans: "當研究中的受試者看著前任的照片時，大腦發生了什麼事？→ 一些與身體疼痛相關的區域變得活躍。"
+              }
+            },
+            {
+              id: "r34", no: 34,
+              stem: "According to the passage, which of the following is true about heartbreak?",
+              options: [
+                "It can affect both mental and physical health.",
+                "It becomes less painful when people hide their sadness.",
+                "It usually disappears when a new relationship begins.",
+                "It has a stronger effect on people who are already in poor health."
+              ],
+              ans: 0, answer: "It can affect both mental and physical health.", pts: 3,
+              ex: {
+                clue: "文章指出心碎不僅影響情緒（mental），也會讓身體承受壓力、影響睡眠食慾（physical）。",
+                words: "have trouble + V-ing 做……有困難；appetite n. 食慾；disappear vi. 消失",
+                grammar: "both A and B：A 與 B 兩者皆是。",
+                opts_trans: ["它會影響心理與身體健康。", "當人們隱藏悲傷時，痛苦會減輕（文意相反）。", "開始新戀情時通常就會消失（文意相反）。", "對健康本就不好的人影響更強（未提及）。"],
+                why: "全文反覆證明心碎同時衝擊身心，(B)(C) 與文章所述相反，(D) 未提及。",
+                trans: "根據文章，關於心碎下列哪一項正確？→ 它會同時影響心理與身體健康。"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      id: "sec6",
+      shortTitle: "翻譯填充",
+      title: "六、填充",
+      subtitle: "每格 2 分，共 8 分（依中文與提示字母完成片語）",
+      type: "fill",
+      points: 8,
+      questions: [
+        {
+          id: "f35", no: 35,
+          cn: "如果你今晚有空，隨時可以順道來我家玩。",
+          en: "If you are free tonight, you can ((0)) ((1)) my house whenever you like.",
+          blanks: [
+            {label: "(s)", ans: "stop", accept: ["stop"]},
+            {label: "", ans: "by", accept: ["by"]}
+          ],
+          pts: 2,
+          ex: {
+            clue: "「順道來我家」對應片語 stop by，情態助動詞 can 後接原形動詞。",
+            words: "stop by 順道停留／拜訪；whenever conj. 無論何時",
+            grammar: "can + VR（stop by + 地點）。",
+            trans: "如果你今晚有空，隨時都可以順道來我家。"
+          }
+        },
+        {
+          id: "f36", no: 36,
+          cn: "抱歉，我不是故意踩你的腳。",
+          en: "I’m sorry. I didn’t step on your foot ((0)) ((1)).",
+          blanks: [
+            {label: "(o)", ans: "on", accept: ["on"]},
+            {label: "", ans: "purpose", accept: ["purpose"]}
+          ],
+          pts: 2,
+          ex: {
+            clue: "「故意地」的固定片語是 on purpose。",
+            words: "on purpose 故意地（ANT by accident）；step on 踩到",
+            grammar: "on purpose 作副詞片語放在句尾修飾動作 step on your foot。",
+            trans: "抱歉，我不是故意踩到你的腳。"
+          }
+        }
+      ]
+    },
+    {
+      id: "sec7a",
+      shortTitle: "句型練習",
+      title: "七、句型練習（第 37～39 題）",
+      subtitle: "每題 3 分，共 9 分（句子重組與合併）",
+      type: "sentence",
+      points: 9,
+      questions: [
+        {
+          id: "s37", no: 37,
+          task: "he / moved to Taipei for college, / Before Andy / lived alone / had never（句子重組）",
+          answer: "Before Andy moved to Taipei for college, he had never lived alone.",
+          accept: [
+            "Before Andy moved to Taipei for college, he had never lived alone."
+          ],
+          pts: 3,
+          ex: {
+            clue: "先排帶逗號的時間子句 Before Andy moved to Taipei for college,，再接主句 he had never lived alone.。",
+            words: "move to 搬到；live alone 獨居",
+            grammar: "Before + 過去簡單式, S + had never + Vpp（早於過去時間點前的經驗）。",
+            trans: "在 Andy 搬到台北念大學之前，他從來沒有獨居過。"
+          }
+        },
+        {
+          id: "s38", no: 38,
+          task: "I recognized（認出）the designer. / I read about her in a magazine.（用 because 及過去完成式合併句子）",
+          answer: "I recognized the designer because I had read about her in a magazine.",
+          accept: [
+            "I recognized the designer because I had read about her in a magazine.",
+            "Because I had read about her in a magazine, I recognized the designer."
+          ],
+          pts: 3,
+          ex: {
+            clue: "「在雜誌上讀到她」發生在「認出她（recognized）」之前，因此原因子句須改為 because I had read about her in a magazine。",
+            words: "recognize vt. 認出；designer n. 設計師；magazine n. 雜誌",
+            grammar: "read 的三態同形，但發音不同（過去分詞讀 [rɛd]）。",
+            trans: "我認出了那位設計師，因為我之前曾在雜誌上讀過關於她的報導。"
+          }
+        },
+        {
+          id: "s39", no: 39,
+          task: "My grandma recently learned how to use a smartphone. / My grandma now shares photos in our family group chat every day.（將第一句改為關係子句，合併到第二句，並判斷為限定或非限定）",
+          answer: "My grandma, who recently learned how to use a smartphone, now shares photos in our family group chat every day.",
+          accept: [
+            "My grandma, who recently learned how to use a smartphone, now shares photos in our family group chat every day."
+          ],
+          pts: 3,
+          ex: {
+            clue: "先行詞 My grandma 為特定唯一對象，故為「非限定」關係子句，須加逗號並用 who。",
+            words: "recently adv. 最近；smartphone n. 智慧型手機；group chat 群組聊天室",
+            grammar: "非限定關係子句：My grandma, who ..., now shares ...（成對逗號不可少，禁用 that）。",
+            trans: "我奶奶最近學會了怎麼用智慧型手機，她現在每天都會在我們家的群組裡分享照片。"
+          }
+        }
+      ]
+    },
+    {
+      id: "sec7b",
+      shortTitle: "中譯英",
+      title: "七、中譯英（第 40 題）",
+      subtitle: "每題 4 分，共 4 分（依中文翻譯成完整英文句子）",
+      type: "sentence",
+      points: 4,
+      questions: [
+        {
+          id: "s40", no: 40,
+          task: "即使 Molly 試圖解釋，Alan 還是搞不懂她為何跟他分手。",
+          answer: "Even though Molly tried to explain, Alan still couldn’t figure out why she broke up with him.",
+          accept: [
+            "Even though Molly tried to explain, Alan still couldn't figure out why she broke up with him.",
+            "Alan still couldn't figure out why she broke up with him even though Molly tried to explain."
+          ],
+          pts: 4,
+          ex: {
+            clue: "關鍵片語：即使 even though、試圖解釋 tried to explain、搞不懂 couldn’t figure out、跟他分手 broke up with him。",
+            words: "even though 雖然／即使；figure out 搞懂，弄明白；break up with sb. 與某人分手",
+            grammar: "Even though + 過去式子句, 主句（過去式）；名詞子句 why she broke up with him 為間接問句（直述語序）。",
+            trans: "即使 Molly 試圖解釋，Alan 還是搞不懂她為何跟他分手。"
+          }
+        }
+      ]
+    }
+  ]
+};
+</script>
+<script src="../assets/exam-engine.js"></script>
+</body>
+</html>
