@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Quizlet 單字卡｜翰林技英 Choice 第四冊</title>
+<link rel="icon" href="quizlet-icon.png">
+<script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-slate-100 min-h-screen text-slate-800">
+<div class="max-w-4xl mx-auto p-6">
+    <header class="mb-8">
+        <a href="index.html" class="text-sm text-slate-500 hover:text-slate-700">← 返回課程總覽</a>
+        <h1 class="text-3xl font-extrabold text-slate-800 mt-2 flex items-center gap-3">
+            <img src="quizlet-icon.png" alt="Quizlet" class="w-9 h-9 rounded-lg">Quizlet 單字卡
+        </h1>
+        <p class="text-slate-500 mt-1 text-sm md:text-base">翰林技英 Choice 第四冊：每課預留三種版本——簡易版（核心字）、完整版（全單字片語）、例句練習。</p>
+    </header>
+    <main id="quizletList" class="grid gap-5"></main>
+    <footer class="text-center text-slate-400 text-xs mt-10 pb-6">
+        翰林技英 Choice 第四冊 · Quizlet 單字卡索引（連結將於建置完成後陸續補上）
+    </footer>
+</div>
+
+<div id="toast" class="fixed left-1/2 bottom-6 -translate-x-1/2 z-50 bg-slate-900 text-white text-sm px-5 py-3 rounded-xl shadow-lg opacity-0 pointer-events-none transition-opacity duration-200"></div>
+
+<script>
+"use strict";
+var SETS = [
+  {code: "L1", title: "Moving Forward After a Breakup", issue: "生命教育", simple: "", full: "", sentences: ""},
+  {code: "L2", title: "Real, Fake, or AI?", issue: "資訊教育", simple: "", full: "", sentences: ""},
+  {code: "L3", title: "Your Job, Your Choice: No Gender Limits", issue: "性別平等教育", simple: "", full: "", sentences: ""},
+  {code: "L4", title: "Science in the Kitchen", issue: "生活科學", simple: "", full: "", sentences: ""},
+  {code: "L5", title: "The Supermarket War", issue: "商業行銷", simple: "", full: "", sentences: ""},
+  {code: "L6", title: "My Comic-Con Adventures", issue: "多元文化教育", simple: "", full: "", sentences: ""}
+];
+
+var toastTimer = null;
+function showToast(msg){
+  var el = document.getElementById("toast");
+  el.textContent = msg;
+  el.style.opacity = "1";
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(function(){ el.style.opacity = "0"; }, 2400);
+}
+
+function makeBtn(label, url, cls){
+  var a = document.createElement("a");
+  if(url){
+    a.href = url;
+    a.target = "_blank";
+    a.rel = "noopener";
+    a.className = "inline-flex items-center justify-center gap-1 text-white font-bold text-sm px-4 py-2 rounded-lg transition " + cls;
+    a.textContent = label;
+  } else {
+    a.href = "#";
+    a.className = "inline-flex items-center justify-center gap-1 bg-slate-200 text-slate-500 font-bold text-sm px-4 py-2 rounded-lg cursor-pointer hover:bg-slate-300 transition";
+    a.textContent = label + "（待補）";
+    a.addEventListener("click", function(e){
+      e.preventDefault();
+      showToast("🚧 此課 Quizlet 學習集連結尚未填入");
+    });
+  }
+  return a;
+}
+
+var list = document.getElementById("quizletList");
+SETS.forEach(function(s){
+  var card = document.createElement("div");
+  card.className = "bg-white rounded-2xl shadow p-6";
+  card.innerHTML = "<h2 class='text-xl font-bold text-slate-700'>" + s.code + " " + s.title
+    + " <span class='text-sm font-normal text-slate-400'>" + s.issue + "</span></h2>";
+  var row = document.createElement("div");
+  row.className = "flex flex-wrap gap-3 mt-4";
+  row.appendChild(makeBtn("📖 簡易版", s.simple, "bg-sky-500 hover:bg-sky-600"));
+  row.appendChild(makeBtn("📚 完整版", s.full, "bg-indigo-500 hover:bg-indigo-600"));
+  row.appendChild(makeBtn("✏️ 例句練習", s.sentences, "bg-emerald-500 hover:bg-emerald-600"));
+  card.appendChild(row);
+  list.appendChild(card);
+});
+</script>
+</body>
+</html>
