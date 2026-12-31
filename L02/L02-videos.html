@@ -4,9 +4,13 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>L02 教學影片｜Real, Fake, or AI?｜翰林技英 Choice 第四冊</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link data-b4-fonts="1" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600;700&family=Noto+Sans+TC:wght@400;500;700&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet">
 <script src="https://cdn.tailwindcss.com"></script>
+<script>tailwind.config={theme:{extend:{fontFamily:{sans:['Inter','Noto Sans TC','sans-serif'],display:['Plus Jakarta Sans','Noto Sans TC','sans-serif'],mono:['JetBrains Mono','monospace']}}}};</script>
 </head>
-<body class="bg-slate-100 min-h-screen text-slate-800">
+<body class="bg-slate-50 min-h-screen text-slate-900 font-sans antialiased">
 <div class="max-w-5xl mx-auto p-4 md:p-6">
     <div class="flex flex-wrap items-center justify-between gap-3 mb-6">
         <div>
@@ -71,8 +75,8 @@
                     <li>範圍：Reading p.36–38 ＋ Reading Tip（Identifying Sources）</li>
                     <li>規格：1920×1080｜30fps｜2 分 49.8 秒｜中英雙語字幕</li>
                     <li>風格：Vox Paper（紙張拼貼動畫）</li>
-                    <li>配音：ElevenLabs（Daniel · eleven_multilingual_v2）</li>
-                    <li>配樂：程式合成輕快和弦（bgm.py）</li>
+                    <li>配音：自然英語旁白配音</li>
+                    <li>配樂：輕快節奏背景音樂</li>
                 </ul>
             </div>
             <div class="bg-slate-50 rounded-xl p-3.5 border border-slate-100">
@@ -87,10 +91,11 @@
         </div>
     </section>
 
-    <footer class="text-center text-slate-400 text-xs mt-8 pb-6">
+    <footer class="text-center text-slate-500 text-xs mt-8 pb-6">
         翰林技英 Choice 第四冊 · L02 教學影片專區
     </footer>
 </div>
+<div id="videoToast" role="status" aria-live="polite" class="fixed left-1/2 bottom-6 -translate-x-1/2 z-50 bg-slate-900 text-white text-sm font-medium px-4 py-2.5 rounded-xl shadow-lg opacity-0 pointer-events-none transition-opacity duration-200 max-w-[90vw] text-center"></div>
 
 <script>
 "use strict";
@@ -429,21 +434,49 @@ function renderPlayer(v, startSec, autoplay) {
       else vidEl.addEventListener("loadedmetadata", seekAndPlay, { once: true });
     }
   } else {
-    modeChip.textContent = "☁️ 雲端待機（尚未填入 YouTube ID）";
+    modeChip.textContent = "影片即將上架";
     extLink.classList.add("hidden");
-    area.className = "bg-gradient-to-br from-slate-900 via-slate-800 to-zinc-900 w-full p-6 md:p-10 flex items-center justify-center";
+    area.className = "bg-slate-900 w-full p-6 md:p-10 flex items-center justify-center";
     area.innerHTML =
       '<div class="max-w-xl text-center text-white">' +
-        '<div class="inline-flex items-center justify-center w-14 h-14 rounded-2xl bg-amber-500/20 border border-amber-400/40 text-3xl mb-4">🎬</div>' +
-        '<h3 class="text-xl md:text-2xl font-extrabold mb-2">影片已完成製作，即將上架 YouTube</h3>' +
-        '<p class="text-slate-300 text-sm md:text-base leading-relaxed mb-4">上傳至 YouTube 後，只要在原始碼將 <code class="bg-white/10 px-2 py-0.5 rounded text-amber-300">YOUTUBE_ID</code> 填入影片代碼，此區塊即自動切換為嵌入播放器與章節跳轉。</p>' +
+        '<h3 class="font-display text-xl md:text-2xl font-extrabold mb-2">課文雙語動畫即將上架</h3>' +
+        '<p class="text-slate-300 text-sm md:text-base leading-relaxed mb-4">目前可先點擊下方章節或展開「完整中英雙語逐字稿（47 句）」，對照英文與繁中內容預習本課重點。</p>' +
         '<div class="flex flex-wrap justify-center gap-2 text-xs font-semibold">' +
-          '<span class="px-3 py-1 rounded-full bg-white/10 text-slate-200">1920×1080 · 30fps</span>' +
-          '<span class="px-3 py-1 rounded-full bg-white/10 text-slate-200">片長 2:49.8</span>' +
-          '<span class="px-3 py-1 rounded-full bg-white/10 text-slate-200">Vox Paper 紙張拼貼</span>' +
-          '<span class="px-3 py-1 rounded-full bg-white/10 text-slate-200">中英雙語字幕</span>' +
+          '<span class="px-3 py-1 rounded-full bg-slate-800 border border-slate-700 text-slate-200">1920×1080</span>' +
+          '<span class="px-3 py-1 rounded-full bg-slate-800 border border-slate-700 text-slate-200 font-mono">2:49.8</span>' +
+          '<span class="px-3 py-1 rounded-full bg-slate-800 border border-slate-700 text-slate-200">紙張拼貼動畫</span>' +
+          '<span class="px-3 py-1 rounded-full bg-slate-800 border border-slate-700 text-slate-200">中英雙語字幕</span>' +
         '</div>' +
       '</div>';
+  }
+}
+
+let toastTimer = null;
+function showVideoToast(msg) {
+  const t = document.getElementById("videoToast");
+  if (!t) return;
+  t.textContent = msg;
+  t.style.opacity = "1";
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(function () { t.style.opacity = "0"; }, 2600);
+}
+
+function jumpToTranscriptSec(sec) {
+  const body = document.getElementById("transcriptBody");
+  const arrow = document.getElementById("transcriptArrow");
+  if (body.classList.contains("hidden")) {
+    body.classList.remove("hidden");
+    arrow.style.transform = "rotate(180deg)";
+  }
+  const rows = Array.prototype.slice.call(body.querySelectorAll("[data-cue-sec]"));
+  let target = rows[0] || null;
+  for (let i = 0; i < rows.length; i++) {
+    if (Number(rows[i].getAttribute("data-cue-sec")) <= sec + 1) target = rows[i];
+  }
+  rows.forEach(function (r) { r.classList.remove("bg-blue-50"); });
+  if (target) {
+    target.classList.add("bg-blue-50");
+    target.scrollIntoView({ behavior: "smooth", block: "center" });
   }
 }
 
@@ -474,7 +507,13 @@ function renderChapters(v, activeSec, isActiveJump) {
       ? "px-3 py-1.5 rounded-lg text-xs md:text-sm font-bold bg-amber-500 text-white shadow-sm transition cursor-pointer"
       : "px-3 py-1.5 rounded-lg text-xs md:text-sm font-semibold bg-slate-100 text-slate-700 hover:bg-amber-100 hover:text-amber-900 transition cursor-pointer";
     b.textContent = ch.time + " " + ch.label;
-    b.addEventListener("click", function () { selectVideo(currentIdx, ch.sec, true); });
+    b.addEventListener("click", function () {
+      selectVideo(currentIdx, ch.sec, true);
+      if (!v.id && !IS_LOCAL) {
+        jumpToTranscriptSec(ch.sec);
+        showVideoToast("影片即將上架，已為您定位至 " + ch.time + " 雙語逐字稿。");
+      }
+    });
     chEl.appendChild(b);
   });
 }
@@ -496,14 +535,19 @@ function renderTranscript() {
   body.innerHTML = "";
   TRANSCRIPT.forEach(function (item) {
     const row = document.createElement("div");
-    row.className = "flex items-start gap-3 px-5 py-3 hover:bg-amber-50/50 transition";
+    row.setAttribute("data-cue-sec", String(item.sec));
+    row.className = "flex items-start gap-3 px-5 py-3 hover:bg-blue-50/50 transition";
 
     const btn = document.createElement("button");
     btn.type = "button";
-    btn.className = "shrink-0 font-mono text-xs font-bold px-2.5 py-1 rounded-md bg-slate-100 text-slate-700 hover:bg-amber-500 hover:text-white transition cursor-pointer mt-0.5";
+    btn.className = "shrink-0 font-mono text-xs font-bold px-2.5 py-1 rounded-md bg-slate-100 text-slate-700 hover:bg-blue-600 hover:text-white transition cursor-pointer mt-0.5";
     btn.textContent = item.time;
     btn.title = "跳轉至 " + item.time;
     btn.addEventListener("click", function () {
+      if (!VIDEOS[currentIdx].id && !IS_LOCAL) {
+        showVideoToast("影片即將上架，此段落時間碼為 " + item.time + "。");
+        return;
+      }
       selectVideo(currentIdx, item.sec, true);
       window.scrollTo({ top: 0, behavior: "smooth" });
     });
