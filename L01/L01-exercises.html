@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>L01 Moving Forward After a Breakup｜課本 Exercises 互動練習（翰林技英 Choice 第四冊）</title>
+<link rel="stylesheet" href="../assets/exam-engine.css">
+</head>
+<body>
+<div id="exam-root"></div>
+<script>
+"use strict";
+window.EXAM_META = {
+  unit: "L01",
+  unitEn: "Moving Forward After a Breakup",
+  unitZh: "課本 Exercises（p.31–33）｜字彙、文法、克漏字、引導式翻譯、重組翻譯與圖表閱讀挑戰（100 分）",
+  badge: "Lesson 1｜115下 技高英文 Choice 版（四）課本 Exercises",
+  theme: "fuchsia",
+  mode: "standard",
+  gateKey: null,
+  homeUrl: "../index.html",
+  configUrl: "../config.json",
+  sourceNote: "題目來源：翰林出版 115 下技高英文 Choice 版（四）課本 Lesson 1 Exercises（p.31–33）。本頁面為互動教學練習教材，僅供課堂使用。"
+};
+
+window.DATA = {
+  num: 1,
+  en: "Moving Forward After a Breakup",
+  zh: "課本 Exercises（p.31–33）",
+  sections: [
+    {
+      id: "sec1a",
+      shortTitle: "字彙填寫",
+      title: "一、Vocabulary（第 1–5 題）文意字彙",
+      subtitle: "依文意與首尾字母提示填入最適當的單字（每題 5 分，共 25 分）",
+      type: "word",
+      points: 25,
+      questions: [
+        {
+          id: "ev1", no: 1,
+          sent: "Jason’s great success in sales made his co-workers <span class='hint'>j s</span>.",
+          answer: "jealous", accept: ["jealous"], pts: 5,
+          ex: {
+            clue: "Jason 業績太好，讓同事們感到「嫉妒」，首尾字母為 j、s。",
+            words: "jealous [ˋdʒɛləs] adj. 吃醋的，嫉妒的（SYN envious）；co-worker n. 同事；sales n. 銷售",
+            grammar: "使役動詞句型：make + O + adj.（made his co-workers jealous）。",
+            trans: "Jason 在銷售上的巨大成功讓他的同事們感到嫉妒。"
+          }
+        },
+        {
+          id: "ev2", no: 2,
+          sent: "It has been hot, and temperatures are above <span class='hint'>n l</span> for this time of year.",
+          answer: "normal", accept: ["normal"], pts: 5,
+          ex: {
+            clue: "天氣一直很熱，氣溫高於往年這時候的「正常水準」，片語 above normal。",
+            words: "normal [ˋnɔrmḷ] n. [U] 正常狀況；temperature n. 氣溫；above prep. 高於",
+            grammar: "介系詞 above 後接名詞 normal，構成表狀態的片語 above normal。",
+            trans: "天氣一直很熱，氣溫高於每年這個時候的正常值。"
+          }
+        },
+        {
+          id: "ev3", no: 3,
+          sent: "John and Lisa often have <span class='hint'>a ts</span> about their different opinions.",
+          answer: "arguments", accept: ["arguments"], pts: 5,
+          ex: {
+            clue: "意見不同所以常「爭吵」，注意字尾提示為 ts，須用複數形 arguments。",
+            words: "argument [ˋɑrgjəmənt] n. [C, U] 爭吵（SYN fight）；opinion n. 意見",
+            grammar: "have arguments (with sb.) about sth.（就某事發生爭執）；argue 去 e 加 -ment 再加 -s。",
+            trans: "John 和 Lisa 經常因為不同的意見而發生爭吵。"
+          }
+        },
+        {
+          id: "ev4", no: 4,
+          sent: "The team is <span class='hint'>s ling</span> to finish the project by the deadline.",
+          answer: "struggling", accept: ["struggling"], pts: 5,
+          ex: {
+            clue: "想在截止日前完成專案，團隊正「努力／掙扎」，前有 is，提示字尾 ling。",
+            words: "struggle [ˋstrʌgḷ] vi. 努力，掙扎；project n. 專案；deadline n. 截止日期",
+            grammar: "現在進行式 be + struggling；struggle to + VR 努力去做某事。",
+            trans: "這個團隊正努力趕在截止日期前完成專案。"
+          }
+        },
+        {
+          id: "ev5", no: 5,
+          sent: "We had a <span class='hint'>c l</span> afternoon at the beach café, enjoying the sea breeze with a latte.",
+          answer: "chill", accept: ["chill"], pts: 5,
+          ex: {
+            clue: "在海邊咖啡廳吹海風喝拿鐵，是個很「放鬆、悠閒的」下午。",
+            words: "chill [tʃɪl] adj. （口語）從容的，放鬆的（SYN relaxed）；sea breeze n. 海風",
+            grammar: "a + 形容詞 chill + 名詞 afternoon，修飾午後氛圍。",
+            trans: "我們在海邊咖啡廳邊吹海風邊喝拿鐵，度過了一個悠閒的下午。"
+          }
+        }
+      ]
+    },
+    {
+      id: "sec1b",
+      shortTitle: "同義字彙",
+      title: "一、Vocabulary（第 6 題）同義字選擇",
+      subtitle: "選出最接近畫底線字詞意思的選項（5 分）",
+      type: "choice",
+      points: 5,
+      questions: [
+        {
+          id: "ev6", no: 6,
+          stem: "The nurse calmed the nervous child with a <u>tender</u> smile.",
+          options: ["fancy", "gentle", "similar", "private"],
+          ans: 1, answer: "gentle", pts: 5,
+          ex: {
+            clue: "tender 修飾微笑（smile）以安撫緊張的小孩，意思為「溫柔的」。",
+            words: "tender adj. 溫柔的，體貼的（SYN gentle）；calm v. 安撫；nervous adj. 緊張的",
+            grammar: "形容詞修飾名詞 smile，依語境尋找正向溫和的同義字。",
+            opts_trans: ["花俏的；昂貴的", "溫柔的；輕柔的", "相似的", "私人的"],
+            why: "fancy（華麗）、similar（相似）、private（私人）皆與安撫緊張孩童的笑容語意不符，僅 gentle（溫柔的）與 tender 同義。",
+            trans: "護理師用溫柔的微笑安撫那位緊張的孩子。"
+          }
+        }
+      ]
+    },
+    {
+      id: "sec2",
+      shortTitle: "文法選擇",
+      title: "二、Grammar 文法選擇",
+      subtitle: "選擇最適合填入空格的答案（每題 4 分，共 20 分）",
+      type: "choice",
+      points: 20,
+      questions: [
+        {
+          id: "eg1", no: 1,
+          stem: "Before the school trip, I had never ___ to Kenting National Park.",
+          options: ["be", "being", "been", "am"],
+          ans: 2, answer: "been", pts: 4,
+          ex: {
+            clue: "空格前已有 had never，須接過去分詞（Vpp）構成過去完成式。",
+            words: "school trip n. 校外教學；have/had never been to 從未去過某地",
+            grammar: "過去完成式：S + had (never) + Vpp（be 動詞過去分詞為 been）。",
+            opts_trans: ["原形動詞", "現在分詞／動名詞", "過去分詞（正確）", "現在簡單式"],
+            why: "助動詞 had 後面必須接過去分詞 been，表在畢業旅行之前從未去過墾丁。",
+            trans: "在那次校外教學之前，我從來沒有去過墾丁國家公園。"
+          }
+        },
+        {
+          id: "eg2", no: 2,
+          stem: "Mindy ___ her homework before she went out with friends.",
+          options: ["has finished", "finishes", "will finish", "had finished"],
+          ans: 3, answer: "had finished", pts: 4,
+          ex: {
+            clue: "before 子句使用過去簡單式 went out，「寫完作業」發生在「出門」之前，屬過去的過去。",
+            words: "finish one’s homework 完成作業；go out with friends 和朋友出門",
+            grammar: "先發生的過去動作使用過去完成式（had + Vpp），後發生的過去動作用過去簡單式（went out）。",
+            opts_trans: ["現在完成式", "現在簡單式", "未來式", "過去完成式（正確）"],
+            why: "主要事件 went out 在過去，不可搭配現在式或未來式；較早完成須用 had finished。",
+            trans: "Mindy 在和朋友出門之前，就已經完成作業了。"
+          }
+        },
+        {
+          id: "eg3", no: 3,
+          stem: "Lionel Messi ___ was born in Argentina, is one of the greatest football players in history.",
+          options: [", who", "which", "who", "that"],
+          ans: 0, answer: ", who", pts: 4,
+          ex: {
+            clue: "先行詞 Lionel Messi 為專有名詞（人名），且後面已有右逗號 Argentina,，前面必須補上左逗號與 who。",
+            words: "be born in 出生於；Argentina 阿根廷；in history 在歷史上",
+            grammar: "非限定關係子句插入主詞與動詞之間時，前後皆須加逗號，指人且當主詞用 , who，禁用 that。",
+            opts_trans: [", who（含逗號，指人）", "which（指事物且缺逗號）", "who（缺逗號）", "that（不可用於非限定）"],
+            why: "人名後已有右逗號與動詞 is，需配對左逗號並指人，唯有 , who 正確。",
+            trans: "出生於阿根廷的 Lionel Messi，是史上最偉大的足球員之一。"
+          }
+        },
+        {
+          id: "eg4", no: 4,
+          stem: "Ken had finished his popcorn before the movie ___.",
+          options: ["starts", "started", "will start", "had started"],
+          ans: 1, answer: "started", pts: 4,
+          ex: {
+            clue: "主句已經是過去完成式 had finished，before 引導「較晚發生的過去動作」應使用過去簡單式。",
+            words: "popcorn n. 爆米花；finish v. 吃完，完成",
+            grammar: "過去完成式（先）+ before + 過去簡單式（後）。",
+            opts_trans: ["現在簡單式", "過去簡單式（正確）", "未來式", "過去完成式（兩邊不應同為 had + Vpp）"],
+            why: "主句已明確標示「先吃完爆米花」，電影開始是較晚的過去動作，只需用 started。",
+            trans: "在電影開始之前，Ken 就已經把爆米花吃完了。"
+          }
+        },
+        {
+          id: "eg5", no: 5,
+          stem: "Shops ___ offer discounts are usually crowded with customers.",
+          options: ["who", "which", ", which", ", whom"],
+          ans: 1, answer: "which", pts: 4,
+          ex: {
+            clue: "先行詞 Shops 是一般複數名詞（事物），且需要「限定」是「有打折的」商店，不加逗號。",
+            words: "discount n. 折扣；be crowded with 擠滿……；customer n. 顧客",
+            grammar: "限定關係子句不加逗號（刪除後不知道是哪些商店），指事物當主詞用 which 或 that。",
+            opts_trans: ["who（指人）", "which（指事物，限定用法）", ", which（不應加逗號，且後方缺右逗號）", ", whom（指人受格）"],
+            why: "Shops 為事物，且為限定修飾（有折扣的店），不可加逗號，選 which。",
+            trans: "提供折扣的商店通常都擠滿了顧客。"
+          }
+        }
+      ]
+    },
+    {
+      id: "sec3",
+      shortTitle: "綜合測驗",
+      title: "三、Cloze 綜合測驗",
+      subtitle: "依照短文文意，選出最適合的答案（每題 4 分，共 20 分）",
+      type: "cloze",
+      points: 20,
+      passages: [
+        {
+          id: "ep1",
+          title: "課本綜合測驗（p.32）",
+          text: "Ending a relationship can be one of the hardest experiences in life. Some people may __1__ that everything is fine. Other people may regret not __2__ better in the relationship. Take Anita, for example. She felt sad because her boyfriend __3__. She __4__ hard to keep busy before she found it was a waste of time. Old memories bothered her over and over again. __5__, an ice cream shop reminded her of him. Luckily, Anita gradually accepted the situation and started to move on.",
+          questions: [
+            {
+              id: "ec1", no: 1,
+              options: ["explore", "attract", "pretend", "wonder"],
+              ans: 2, answer: "pretend", pts: 4,
+              ex: {
+                clue: "分手很痛苦，但有些人可能會「假裝」一切都沒事，符合後文 that everything is fine。",
+                words: "pretend v. 假裝；explore v. 探索；attract v. 吸引；wonder v. 想知道",
+                grammar: "情態助動詞 may + 原形動詞 pretend + that 子句。",
+                opts_trans: ["探索", "吸引", "假裝（正確）", "想知道"],
+                why: "依文意失戀者常掩飾傷痛「假裝」沒事，選 pretend。",
+                trans: "有些人可能會假裝一切都很好。"
+              }
+            },
+            {
+              id: "ec2", no: 2,
+              options: ["did", "doing", "done", "to do"],
+              ans: 1, answer: "doing", pts: 4,
+              ex: {
+                clue: "表達「後悔（沒）做過某事」應使用 regret (not) + V-ing。",
+                words: "regret v. 後悔；do better 做得更好",
+                grammar: "regret + not + 動名詞 V-ing（指過去發生的遺憾）。",
+                opts_trans: ["過去式", "動名詞（正確）", "過去分詞", "不定詞"],
+                why: "regret 後接動名詞表後悔過去未做到的事，故選 doing。",
+                trans: "其他人可能會後悔在這段感情中沒有做得更好。"
+              }
+            },
+            {
+              id: "ec3", no: 3,
+              options: ["calmed her down", "figured out the answer", "coped with the problem", "broke up with her"],
+              ans: 3, answer: "broke up with her", pts: 4,
+              ex: {
+                clue: "前面說她感到難過（felt sad），原因是她的男友「跟她分手」。",
+                words: "break up with sb. 與某人分手；calm sb. down 安撫某人；figure out 搞懂；cope with 應付",
+                grammar: "主要子句為過去式 felt，reason 子句時態一致用過去式 broke up with her。",
+                opts_trans: ["安撫她冷靜", "找出答案", "處理問題", "和她分手（正確）"],
+                why: "前文談論失戀與 Anita 的悲傷，最合理的原因是 broke up with her。",
+                trans: "她感到難過，因為她男朋友跟她分手了。"
+              }
+            },
+            {
+              id: "ec4", no: 4,
+              options: ["tries", "will try", "has tried", "had tried"],
+              ans: 3, answer: "had tried", pts: 4,
+              ex: {
+                clue: "在「她發現那是浪費時間（found，過去式）」之前，她就已經「努力讓自己忙碌」。",
+                words: "keep busy 保持忙碌；a waste of time 浪費時間",
+                grammar: "過去完成式 had tried（先）+ before + 過去簡單式 found（後）。",
+                opts_trans: ["現在簡單式", "未來式", "現在完成式", "過去完成式（正確）"],
+                why: "before 後接過去式 found，較早發生的動作須用過去完成式 had tried。",
+                trans: "在她發現那只是浪費時間之前，她曾經很努力讓自己保持忙碌。"
+              }
+            },
+            {
+              id: "ec5", no: 5,
+              options: ["For instance", "What’s better", "Instead", "In general"],
+              ans: 0, answer: "For instance", pts: 4,
+              ex: {
+                clue: "前一句提到「舊回憶不斷困擾她」，這一句用「冰淇淋店」來「舉例」說明。",
+                words: "for instance 例如（SYN for example）；remind sb. of sth. 使某人想起某事",
+                grammar: "銜接抽象敘述與具體事例，使用舉例轉承語 For instance,（呼應本課 Reading Tips: Looking for Examples）。",
+                opts_trans: ["例如（正確）", "更棒的是", "反而；取而代之", "一般而言"],
+                why: "冰淇淋店是「舊回憶」的具體例子，故選 For instance。",
+                trans: "例如，一間冰淇淋店就讓她想起了他。"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      id: "sec4a",
+      shortTitle: "引導翻譯",
+      title: "四、Sentences｜Guided Translation 引導式翻譯",
+      subtitle: "依中文提示與字首完成片語（每格 3 分，共 12 分）",
+      type: "fill",
+      points: 12,
+      questions: [
+        {
+          id: "ef1", no: 1,
+          cn: "在昨天回家的路上，莉絲順道去參觀新的藝廊。",
+          en: "On her way home yesterday, Liz ((0)) ((1)) the new art gallery.",
+          blanks: [
+            { label: "(s)", ans: "stopped", accept: ["stopped"] },
+            { label: "", ans: "by", accept: ["by"] }
+          ],
+          pts: 3,
+          ex: {
+            clue: "「順道停留／參觀某地」為 stop by，句中時間為 yesterday，須用過去式 stopped by。",
+            words: "stop by (somewhere) 順道停留（SYN drop by）；art gallery n. 藝廊",
+            grammar: "stop 為短母音單子音結尾，過去式須雙寫 p 加 -ed → stopped。",
+            trans: "昨天回家路上，莉絲順道去參觀了新的藝廊。"
+          }
+        },
+        {
+          id: "ef2", no: 2,
+          cn: "雖然當時在下雨，我們還是決定去散步。",
+          en: "((0)) ((1)) it was raining, we decided to go for a walk.",
+          blanks: [
+            { label: "(E)", ans: "Even", accept: ["even", "Even"] },
+            { label: "", ans: "though", accept: ["though"] }
+          ],
+          pts: 3,
+          ex: {
+            clue: "句首大寫提示 (E)，表示「雖然」的雙字連接詞片語為 Even though。",
+            words: "even though 雖然；decide to + VR 決定去做；go for a walk 去散步",
+            grammar: "Even though 引導讓步副詞子句，主句不可再加 but。",
+            trans: "雖然當時在下雨，我們還是決定去散步。"
+          }
+        }
+      ]
+    },
+    {
+      id: "sec4b",
+      shortTitle: "重組翻譯",
+      title: "四、Sentences｜Reordering & Translation",
+      subtitle: "句子重組與中譯英（每題 4 分，共 8 分）",
+      type: "sentence",
+      points: 8,
+      questions: [
+        {
+          id: "es1", no: 1,
+          task: "【句子重組】my top priority / a lot of time / with my family, / I spend / who are（提示：注意關係子句修飾的對象）",
+          answer: "I spend a lot of time with my family, who are my top priority.",
+          accept: [
+            "I spend a lot of time with my family, who are my top priority."
+          ],
+          pts: 4,
+          ex: {
+            clue: "主句 I spend a lot of time with my family, 後接非限定關係子句 who are my top priority. 補充說明家人。",
+            words: "spend time with sb. 花時間陪某人；top priority 最優先事項",
+            grammar: "逗號後的非限定關係子句修飾對象唯一明確的 my family（指家人們，配複數動詞 are）。",
+            trans: "我花很多時間和家人相處，他們是我最優先的事項。"
+          }
+        },
+        {
+          id: "es2", no: 2,
+          task: "【中譯英】我們到火車站的時候，火車已經離開了。（had + Vpp｜提示：注意事件發生順序）",
+          answer: "When we arrived at the train station, the train had already left.",
+          accept: [
+            "When we arrived at the train station, the train had already left.",
+            "The train had already left when we arrived at the train station.",
+            "When we got to the train station, the train had already left.",
+            "The train had already left when we got to the train station.",
+            "When we reached the train station, the train had already left.",
+            "The train had already left when we reached the train station."
+          ],
+          pts: 4,
+          ex: {
+            clue: "先發生的動作「火車已離開」用過去完成式 had already left；後發生的「我們抵達」用過去簡單式 arrived at / got to。",
+            words: "arrive at + 小地點（車站）；leave-left-left 離開",
+            grammar: "When + 過去簡單式, 過去完成式（或前後子句對調不加逗號）。",
+            trans: "我們到火車站的時候，火車已經離開了。"
+          }
+        }
+      ]
+    },
+    {
+      id: "sec5a",
+      shortTitle: "閱讀挑戰1",
+      title: "五、Reading Challenge 圖表閱讀（第 1 題）",
+      subtitle: "根據課本 p.33 情緒量表回答問題（2 分）",
+      type: "choice",
+      points: 2,
+      questions: [
+        {
+          id: "er1", no: 1,
+          stem: "<div style='background:#f8fafc;border:1px solid #e2e8f0;border-radius:10px;padding:10px 12px;margin-bottom:10px;font-size:13.5px;overflow-x:auto'><table style='width:100%;border-collapse:collapse'><thead><tr style='background:#e2e8f0;text-align:left'><th style='padding:6px 8px'>Scale</th><th style='padding:6px 8px'>How I Feel</th><th style='padding:6px 8px'>What I Can Do</th></tr></thead><tbody><tr><td style='padding:6px 8px;font-weight:700;color:#dc2626'>4</td><td style='padding:6px 8px'>I’m very uneasy and have low energy levels. I get annoyed easily.</td><td style='padding:6px 8px'>I can make a change and get some advice.</td></tr><tr style='background:#fff'><td style='padding:6px 8px;font-weight:700;color:#ea580c'>3</td><td style='padding:6px 8px'>My confidence is a bit low. I often feel nervous.</td><td style='padding:6px 8px'>I can eat a healthier diet and learn to relax.</td></tr><tr><td style='padding:6px 8px;font-weight:700;color:#ca8a04'>2</td><td style='padding:6px 8px'>I feel a little pressure, but I can handle it.</td><td style='padding:6px 8px'>I can deal with important matters first.</td></tr><tr style='background:#fff'><td style='padding:6px 8px;font-weight:700;color:#16a34a'>1</td><td style='padding:6px 8px'>I feel I can do anything. I feel cheerful.</td><td style='padding:6px 8px'>I can enjoy life and share my positive mood.</td></tr></tbody></table></div>What is the purpose of the table?",
+          options: [
+            "To help choose an employee.",
+            "To show personality.",
+            "To suggest how to manage emotions.",
+            "To understand abilities."
+          ],
+          ans: 2, answer: "To suggest how to manage emotions.", pts: 2,
+          ex: {
+            clue: "圖表說明文字寫道：shows different levels of emotions, the feelings people may have, and how people can cope with them。",
+            words: "purpose n. 目的；manage emotions 管理情緒；cope with 應對，處理",
+            grammar: "表目的的不定詞片語 To + VR。",
+            opts_trans: ["幫助挑選員工", "展現個性", "建議如何管理情緒（正確）", "了解能力"],
+            why: "表格呈現 1–4 級情緒感受與對應做法，目的是教導如何調適管理情緒。",
+            trans: "這張圖表的目的是什麼？→ 建議如何管理情緒。"
+          }
+        }
+      ]
+    },
+    {
+      id: "sec5b",
+      shortTitle: "閱讀挑戰2",
+      title: "五、Reading Challenge 圖表閱讀（第 2 題）",
+      subtitle: "依據上表情緒量表，完成醫師 Richard 的病歷填空（每格 2 分，共 8 分）",
+      type: "fill",
+      points: 8,
+      questions: [
+        {
+          id: "er2", no: 2,
+          cn: "【病患 1：James Hang】症狀：感到緊張且缺乏自信（對應 Scale 3）→ 建議：試著 (1) 放鬆並保持更健康的 (2) 飲食。【病患 2：Ellen Chen】症狀：感到非常 (3) 不安且低能量、易因小事感到 (4) 煩躁（對應 Scale 4）。",
+          en: "James Hang — Medical Advice: He should try to ((0)) and have a healthier ((1)). Ellen Chen — Symptoms: She feels very ((2)) and low on energy. She also gets ((3)) by little things easily.",
+          blanks: [
+            { label: "(r)", ans: "relax", accept: ["relax"] },
+            { label: "(d)", ans: "diet", accept: ["diet"] },
+            { label: "(u)", ans: "uneasy", accept: ["uneasy"] },
+            { label: "(a)", ans: "annoyed", accept: ["annoyed"] }
+          ],
+          pts: 2,
+          ex: {
+            clue: "James 對應 Scale 3（low confidence, nervous）→ 右欄 eat a healthier diet and learn to relax；Ellen 對應 Scale 4（very uneasy, low energy, get annoyed easily）。",
+            words: "relax v. 放鬆；diet n. 飲食；uneasy adj. 不安的；annoyed adj. 煩躁的，惱火的",
+            grammar: "try to + 原形動詞 relax；a healthier + 名詞 diet；feels very + 形容詞 uneasy；gets + 過去分詞 annoyed（表感到煩躁）。",
+            trans: "James 應該試著放鬆並擁有更健康的飲食。Ellen 感到非常不安且能量低落，也容易被小事惹煩。"
+          }
+        }
+      ]
+    }
+  ]
+};
+</script>
+<script src="../assets/exam-engine.js"></script>
+</body>
+</html>
