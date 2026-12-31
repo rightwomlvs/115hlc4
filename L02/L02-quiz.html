@@ -1,0 +1,624 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>L02 Real, Fake, or AI?｜隨堂測驗互動評量（翰林技英 Choice 第四冊）</title>
+<link rel="stylesheet" href="../assets/exam-engine.css">
+</head>
+<body>
+<div id="exam-root"></div>
+<script>
+"use strict";
+window.EXAM_META = {
+  unit: "L02",
+  unitEn: "Real, Fake, or AI?",
+  unitZh: "資訊科技與媒體識讀（辨識真偽與 AI 內容）｜互動隨堂測驗：作答、計分、四類詳解與 A4 列印",
+  badge: "Lesson 2｜115下 技高英文 Choice 版（四）隨堂測驗（測驗 1＋2）",
+  theme: "violet",
+  mode: "standard",
+  gateKey: "quizzes",
+  homeUrl: "../index.html",
+  configUrl: "../config.json",
+  sourceNote: "題目來源：翰林出版 115 下技高英文 Choice 版（四）隨堂測驗卷（測驗 1 與測驗 2）。本頁面為互動教學練習教材，僅供課堂使用。"
+};
+
+window.DATA = {
+  num: 2,
+  en: "Real, Fake, or AI?",
+  zh: "資訊科技與媒體識讀（辨識真偽與 AI 內容）",
+  sections: [
+    {
+      id: "sec1",
+      shortTitle: "中翻英",
+      title: "測驗 1｜一、單字中翻英",
+      subtitle: "每題 2 分，共 10 分",
+      type: "vocab",
+      points: 10,
+      questions: [
+        {
+          id: "v1", no: 1, word: "spot", answer: "注意到，看見 (v.)", pts: 2,
+          ex: {
+            clue: "動詞「注意到，看見，辨識出」，亦可當名詞表示「地點，斑點」。",
+            words: "spot [spɑt] vt. 注意到，看見（SYN notice）；n. [C] 地點，場所；斑點",
+            grammar: "常見搭配：spot a mistake / spot the difference / spot a fake photo。",
+            trans: "你能看出哪一張照片經過數位修改嗎？→ Can you spot which photo has been digitally changed?"
+          }
+        },
+        {
+          id: "v2", no: 2, word: "digitally", answer: "數位地 (adv.)", pts: 2,
+          ex: {
+            clue: "由形容詞 digital（數位的）加上副詞字尾 -ly 構成「數位地」。",
+            words: "digitally [ˋdɪdʒɪtḷɪ] adv. 數位地；digital adj. 數位的；digit n. 數字，數位",
+            grammar: "副詞常修飾動詞或過去分詞，例如 digitally changed / digitally edited。",
+            trans: "這張圖片已經經過數位修改。→ This image has been digitally changed."
+          }
+        },
+        {
+          id: "v3", no: 3, word: "mislead", answer: "誤導 (v.)", pts: 2,
+          ex: {
+            clue: "字首 mis- 表「錯誤」，加上 lead（引導），合起來即「誤導」。三態為 mislead-misled-misled。",
+            words: "mislead [mɪsˋlid] vt. 誤導（SYN deceive）；misleading adj. 令人誤解的",
+            grammar: "常用結構：mislead sb. into + V-ing（誤導某人做某事）；be misled by（被……誤導）。",
+            trans: "假消息可能會誤導大眾。→ False information may mislead the public."
+          }
+        },
+        {
+          id: "v4", no: 4, word: "realistic", answer: "逼真的；實際的 (adj.)", pts: 2,
+          ex: {
+            clue: "由 real（真實的）衍生而來的形容詞，字尾 -istic 表「逼真的；寫實的；務實的」。",
+            words: "realistic [͵rɪəˋlɪstɪk] adj. 逼真的；實際的（SYN lifelike；ANT unrealistic）",
+            grammar: "常用於修飾影像、場景或目標：realistic AI-generated videos / a realistic goal。",
+            trans: "AI 生成的影片變得越來越逼真。→ AI-generated videos are becoming more and more realistic."
+          }
+        },
+        {
+          id: "v5", no: 5, word: "assignment", answer: "作業，任務 (n.)", pts: 2,
+          ex: {
+            clue: "由動詞 assign（指派）加上名詞字尾 -ment，指學校指派的「作業」或工作「任務」。",
+            words: "assignment [əˋsaɪnmənt] n. [C] 作業，任務（SYN task, homework）；assign vt. 指派，分配",
+            grammar: "可數名詞，搭配動詞常用 finish / hand in / outsource an assignment。",
+            trans: "請在週五前完成這項寫作作業。→ Please finish this writing assignment before Friday."
+          }
+        }
+      ]
+    },
+    {
+      id: "sec2",
+      shortTitle: "文意字彙",
+      title: "測驗 1｜二、文意字彙",
+      subtitle: "每題 5 分，共 50 分（依首尾字母提示填入單字）",
+      type: "word",
+      points: 50,
+      questions: [
+        {
+          id: "w1", no: 1,
+          sent: "Water can <span class='hint'>e t</span> in three states: gas, liquid, and solid.",
+          answer: "exist", accept: ["exist"], pts: 5,
+          ex: {
+            clue: "水能以氣態、液態、固態三種狀態「存在」，情態助動詞 can 後接原形動詞。",
+            words: "exist [ɪgˋzɪst] vi. 存在；existence n. [U] 存在；state n. 狀態",
+            grammar: "can + 原形動詞 exist；exist in + 狀態／環境（以……形式存在）。",
+            trans: "水可以以三種狀態存在：氣體、液體與固體。"
+          }
+        },
+        {
+          id: "w2", no: 2,
+          sent: "Daisy works as a teaching <span class='hint'>a t</span> and helps Professor Mills in class.",
+          answer: "assistant", accept: ["assistant"], pts: 5,
+          ex: {
+            clue: "在課堂上協助教授的「教學助理（TA）」，首尾字母 a、t。",
+            words: "assistant [əˋsɪstənt] n. [C] 助理，助手；assist vt. 協助",
+            grammar: "teaching assistant 教學助理；work as a/an + 職業（擔任……工作）。",
+            trans: "Daisy 擔任教學助理，並在課堂上協助 Mills 教授。"
+          }
+        },
+        {
+          id: "w3", no: 3,
+          sent: "News reports should provide <span class='hint'>a e</span> descriptions of events.",
+          answer: "accurate", accept: ["accurate"], pts: 5,
+          ex: {
+            clue: "新聞報導應該提供事件「準確的」描述，修飾名詞 descriptions 需用形容詞。",
+            words: "accurate [ˋækjərət] adj. 準確的，精確的（ANT inaccurate）；accuracy n. 準確性",
+            grammar: "provide accurate descriptions of... 提供關於……的準確描述。",
+            trans: "新聞報導應該提供事件的準確描述。"
+          }
+        },
+        {
+          id: "w4", no: 4,
+          sent: "The doctor said that some online information about the disease was <span class='hint'>f e</span>.",
+          answer: "false", accept: ["false"], pts: 5,
+          ex: {
+            clue: "醫生說網路上關於該疾病的某些資訊是「假的／錯誤的」，首尾字母 f、e。",
+            words: "false [fɔls] adj. 錯誤的；假的（SYN wrong, fake；ANT true）；disease n. 疾病",
+            grammar: "be 動詞 was 後接形容詞 false 作主詞補語。",
+            trans: "醫生說網路上一些關於這種疾病的資訊是錯誤的。"
+          }
+        },
+        {
+          id: "w5", no: 5,
+          sent: "The TV show has amazing set design, but it lacks good <span class='hint'>c t</span>.",
+          answer: "content", accept: ["content"], pts: 5,
+          ex: {
+            clue: "電視節目佈景很棒，但缺乏好的「內容」，首尾字母 c、t。",
+            words: "content [ˋkɑntɛnt] n. [U] 內容；set design 佈景設計；lack vt. 缺乏",
+            grammar: "content 作「內容（主題／內涵）」時常作不可數名詞，不加 s。",
+            trans: "這個電視節目有驚人的佈景設計，但缺乏好內容。"
+          }
+        },
+        {
+          id: "w6", no: 6,
+          sent: "When traveling alone, you need to stay <span class='hint'>a t</span> all the time.",
+          answer: "alert", accept: ["alert"], pts: 5,
+          ex: {
+            clue: "獨自旅行時需要隨時保持「警覺」，搭配連綴動詞 stay 使用形容詞 alert。",
+            words: "alert [əˋlɝt] adj. 警覺的，警惕的；n. 警示，警戒",
+            grammar: "stay alert 保持警覺；all the time 一直，隨時。",
+            trans: "獨自旅行時，你需要隨時保持警覺。"
+          }
+        },
+        {
+          id: "w7", no: 7,
+          sent: "Checking spelling is an important part of <span class='hint'>e ting</span> a book.",
+          answer: "editing", accept: ["editing"], pts: 5,
+          ex: {
+            clue: "檢查拼字是「編輯」一本書的重要部分，介系詞 of 後需接動名詞 V-ing。",
+            words: "edit [ˋɛdɪt] vt. 編輯，修訂；editor n. 編輯；spelling n. 拼字",
+            grammar: "part of + V-ing（……的一部分），故填入 editing。",
+            trans: "檢查拼字是編輯一本書的重要部分。"
+          }
+        },
+        {
+          id: "w8", no: 8,
+          sent: "The company was <span class='hint'>c ed</span> for its poor handling of customer complaints.",
+          answer: "criticized", accept: ["criticized"], pts: 5,
+          ex: {
+            clue: "這家公司因處理客訴不當而遭到「批評」，前有 was 表被動，需用過去分詞。",
+            words: "criticize [ˋkrɪtə͵saɪz] vt. 批評，指責；criticism n. 批評；complaint n. 抱怨，投訴",
+            grammar: "be criticized for + N/V-ing：因……而受到批評。",
+            trans: "這家公司因其對客戶投訴的不當處理而受到批評。"
+          }
+        },
+        {
+          id: "w9", no: 9,
+          sent: "It is important to behave <span class='hint'>p rly</span> in public places.",
+          answer: "properly", accept: ["properly"], pts: 5,
+          ex: {
+            clue: "在公共場合舉止「得體／適當地」很重要，修飾動詞 behave 需用副詞。",
+            words: "properly [ˋprɑpɚlɪ] adv. 適當地，正確地（SYN correctly）；behave vi. 表現，舉止",
+            grammar: "It is important to + VR（做……很重要）；副詞 properly 修飾 behave。",
+            trans: "在公共場所舉止得體是很重要的。"
+          }
+        },
+        {
+          id: "w10", no: 10,
+          sent: "The pleasant smell of flowers <span class='hint'>s ds</span> through the garden in spring.",
+          answer: "spreads", accept: ["spreads"], pts: 5,
+          ex: {
+            clue: "花香在春天「傳遍／瀰漫」整個花園，主詞 The pleasant smell 為單數且為客觀事實，現在式加 s。",
+            words: "spread [sprɛd] vi. vt. 傳播，蔓延，瀰漫（三態同形：spread-spread-spread）；pleasant adj. 令人愉悅的",
+            grammar: "單數不可數主詞 smell 搭配現在簡單式第三人稱單數動詞 spreads。",
+            trans: "春天時，怡人的花香瀰漫在花園之中。"
+          }
+        }
+      ]
+    },
+    {
+      id: "sec3",
+      shortTitle: "翻譯填充",
+      title: "測驗 1｜三、翻譯填充",
+      subtitle: "每格 4 分，共 40 分（依中文與提示字母完成片語）",
+      type: "fill",
+      points: 40,
+      questions: [
+        {
+          id: "f1", no: 1,
+          cn: "Ned 把他所有的舊玩具送人，因為他不再需要它們了。",
+          en: "Ned gave all his old toys away because he ((0)) ((1)) needed them.",
+          blanks: [
+            {label: "", ans: "no", accept: ["no"]},
+            {label: "(l)", ans: "longer", accept: ["longer"]}
+          ],
+          pts: 4,
+          ex: {
+            clue: "片語「不再……」為 no longer，通常放在一般動詞（needed）之前、be 動詞之後。",
+            words: "no longer 不再（= not ... any longer）；give away 送人，捐贈",
+            grammar: "副詞片語 no longer 修飾動詞 needed，表狀態不再持續。",
+            trans: "Ned 把他所有的舊玩具都送人了，因為他不再需要它們。"
+          }
+        },
+        {
+          id: "f2", no: 2,
+          cn: "如果最糟的狀況發生了怎麼辦？你確定我們能應付嗎？",
+          en: "((0)) ((1)) the worst happens? Are you sure we can handle it?",
+          blanks: [
+            {label: "(W)", ans: "What", accept: ["what"]},
+            {label: "", ans: "if", accept: ["if"]}
+          ],
+          pts: 4,
+          ex: {
+            clue: "表達「如果……怎麼辦？」的句型是 What if + S + V?，句首 W 須大寫。",
+            words: "What if ...? 如果……怎麼辦？；handle vt. 處理，應付",
+            grammar: "What if 後接完整子句，用來詢問某種可能性發生時的後果。",
+            trans: "如果最糟的狀況發生了怎麼辦？你確定我們能應付嗎？"
+          }
+        },
+        {
+          id: "f3", no: 3,
+          cn: "Liz 應徵工作時沒有信心，但結果她被錄取了。",
+          en: "Liz wasn’t confident when she applied for the job, but it ((0)) ((1)) that she got it.",
+          blanks: [
+            {label: "(t)", ans: "turned", accept: ["turned"]},
+            {label: "", ans: "out", accept: ["out"]}
+          ],
+          pts: 4,
+          ex: {
+            clue: "片語「結果（是）……」是 turn out，主句為過去時間（wasn’t / applied / got），須用過去式 turned out。",
+            words: "turn out (that) 結果是……；confident adj. 有信心的；apply for 應徵，申請",
+            grammar: "It turned out that + 子句（結果竟然……），時態須與前後句一致用過去式。",
+            trans: "Liz 應徵這份工作時沒有信心，但結果她被錄取了。"
+          }
+        },
+        {
+          id: "f4", no: 4,
+          cn: "這座島嶼生產許多種水果，尤其是香蕉和木瓜。",
+          en: "This island produces many kinds of fruit, bananas and papayas ((0)) ((1)).",
+          blanks: [
+            {label: "", ans: "in", accept: ["in"]},
+            {label: "(p)", ans: "particular", accept: ["particular"]}
+          ],
+          pts: 4,
+          ex: {
+            clue: "片語「尤其，特別」為 in particular，可放在名詞片語之後或句首。",
+            words: "in particular 尤其，特別（= particularly）；produce vt. 生產；papaya n. 木瓜",
+            grammar: "介系詞片語 in particular 用於舉出最顯著或特別的例子。",
+            trans: "這座島嶼生產許多種水果，尤其是香蕉和木瓜。"
+          }
+        },
+        {
+          id: "f5", no: 5,
+          cn: "我不訝異 Jenny 搬出了公寓。畢竟，現在她能負擔得起大一點住處的費用。",
+          en: "I’m not surprised Jenny moved out of the apartment. ((0)) ((1)), she can afford a bigger place now.",
+          blanks: [
+            {label: "(A)", ans: "After", accept: ["after"]},
+            {label: "", ans: "all", accept: ["all"]}
+          ],
+          pts: 4,
+          ex: {
+            clue: "連接副詞片語「畢竟」是 After all，位於句首首字母 A 須大寫。",
+            words: "after all 畢竟；move out of 搬出；afford vt. 負擔得起",
+            grammar: "After all, + 子句：引出支持前面看法的理由。",
+            trans: "我並不訝異 Jenny 搬出了那間公寓。畢竟，她現在負擔得起大一點的地方了。"
+          }
+        }
+      ]
+    },
+    {
+      id: "sec4",
+      shortTitle: "語法測驗",
+      title: "測驗 2｜一、語法測驗",
+      subtitle: "每題 4 分，共 20 分（核心文法：與現在事實相反的假設語氣、one/another/the other）",
+      type: "choice",
+      points: 20,
+      questions: [
+        {
+          id: "g1", no: 1,
+          stem: "If I ___ Jessie, I would tell the boy how I feel.",
+          options: ["be", "am", "were", "is"],
+          ans: 2, answer: "were", pts: 4,
+          ex: {
+            clue: "主要子句出現 would tell，判斷為「與現在事實相反的假設語氣」，be 動詞不分人稱一律用 were。",
+            words: "how I feel 我的感受",
+            grammar: "與現在事實相反：If + S + V-ed / were ..., S + would/could/might + VR。",
+            opts_trans: ["原形動詞", "現在式（I 用）", "假設語氣專用過去式", "現在式（第三人稱單數）"],
+            why: "「如果我是 Jessie」明顯與現在事實相反，標準文法一律選 were。",
+            trans: "如果我是 Jessie，我就會告訴那個男孩我的感受。"
+          }
+        },
+        {
+          id: "g2", no: 2,
+          stem: "Kayla got two cookies. One was for me, and ___ was for herself.",
+          options: ["the others", "the other", "another", "other"],
+          ans: 1, answer: "the other", pts: 4,
+          ex: {
+            clue: "前句限定共有兩塊餅乾（two cookies），一塊給我，剩下的「另一塊（特定單數）」用 the other。",
+            words: "one ..., and the other ... 兩者中一個……，另一個……",
+            grammar: "範圍為兩者（2）時，第二個是唯一剩下的特定單數，必須加定冠詞 the → the other。",
+            opts_trans: ["剩餘的全部（複數）", "兩者中剩下的另一個（單數）", "（不限定範圍的）另一個", "其他的（形容詞，後須接名詞）"],
+            why: "總數為 2，扣掉 one 之後只剩 1 個特定對象，故選 the other。",
+            trans: "Kayla 拿到兩塊餅乾。一塊給我，另一塊給她自己。"
+          }
+        },
+        {
+          id: "g3", no: 3,
+          stem: "We had several tests last week. One was on Tuesday. ___ was on Friday.",
+          options: ["Another", "The one", "Other", "Some"],
+          ans: 0, answer: "Another", pts: 4,
+          ex: {
+            clue: "前句說有「好幾場考試（several tests）」，數量不限定且後面動詞為單數 was，故選「（其中）另一場」Another。",
+            words: "several adj. 幾個，數個",
+            grammar: "範圍大於二且未指定最後一場時，單數「另一個」用 Another（搭配單數動詞 was）。",
+            opts_trans: ["（多者中的）另一個（單數）", "那一個（用於明確對比或限定）", "其他的（形容詞）", "一些（複數，不配 was）"],
+            why: "several 表至少三場以上，未指特定最後一場且搭配單數 was，選 Another。",
+            trans: "我們上週有好幾場考試。一場在星期二，另一場在星期五。"
+          }
+        },
+        {
+          id: "g4", no: 4,
+          stem: "If Frank’s garage had more space, he ___ his new bike there.",
+          options: ["can keep", "could keep", "will keep", "has kept"],
+          ans: 1, answer: "could keep", pts: 4,
+          ex: {
+            clue: "條件子句用過去式 had，表達「與現在事實相反的假設」（車庫現在空間不夠），主句須用過去式助動詞 would/could/might + VR。",
+            words: "garage n. 車庫；space n. 空間",
+            grammar: "If + S + V-ed ..., S + could + VR。",
+            opts_trans: ["現在式助動詞", "過去式助動詞（表假設）", "未來式", "現在完成式"],
+            why: "配合 if 子句過去式 had 的假設語氣，主要子句只能選 could keep。",
+            trans: "如果 Frank 的車庫有更多空間，他就能把新腳踏車停在那裡。"
+          }
+        },
+        {
+          id: "g5", no: 5,
+          stem: "Cody received three gifts. One was a camera, another was a backpack, and ___ was a pair of sports shoes.",
+          options: ["others", "other", "the others", "the other"],
+          ans: 3, answer: "the other", pts: 4,
+          ex: {
+            clue: "明確限定共有三份禮物（three gifts）：One ..., another ..., and the other ...。",
+            words: "backpack n. 背包；a pair of sports shoes 一雙運動鞋",
+            grammar: "三者列舉句型：One ..., another ..., and the other ...（最後剩下的那一個）。",
+            opts_trans: ["其他（不特定複數）", "其他的（形容詞）", "其餘全部（複數）", "最後剩下的那一個（單數）"],
+            why: "總數為 3，扣掉前兩份後只剩最後 1 份，且後面動詞是 was，故選 the other。",
+            trans: "Cody 收到三份禮物。一份是相機，另一份是背包，最後一份是一雙運動鞋。"
+          }
+        }
+      ]
+    },
+    {
+      id: "sec5",
+      shortTitle: "綜合測驗",
+      title: "測驗 2｜二、綜合測驗",
+      subtitle: "每題 4 分，共 40 分（點擊文章中的數字標籤可跳轉詳解）",
+      type: "cloze",
+      points: 40,
+      passages: [
+        {
+          id: "p1",
+          title: "綜合測驗 I",
+          text: "Many people turn to AI for work. __1__, not everyone fact-checks the information they get from AI. If AI were always accurate, it __2__ cause so much concern. Researchers tested several AI tools, and it __3__ that around 60% of the answers they provided were incorrect. This shows that users may believe __4__ information is true if they trust AI too much. To make sure they don’t get into trouble, people should not simply copy its answers __5__ should fact-check them carefully. All in all, AI is most useful when people use it wisely.",
+          questions: [
+            {
+              id: "k1", no: 1,
+              options: ["What’s better", "For example", "Instead", "Yet"],
+              ans: 3, answer: "Yet", pts: 4,
+              ex: {
+                clue: "前句說「許多人求助於 AI」，後句說「不是每個人都會查核資訊」，語意呈現轉折對比。",
+                words: "turn to sb./sth. 向……求助；fact-check v. 查核事實；yet adv. 然而",
+                grammar: "Yet 置於句首並加逗號，相當於 However（然而）。",
+                opts_trans: ["更棒的是", "例如", "相反地／而是", "然而"],
+                why: "兩句為明顯的讓步轉折關係，選 Yet 最貼切。",
+                trans: "許多人工作時會求助於 AI。然而，並不是每個人都會查核從 AI 獲得的資訊。"
+              }
+            },
+            {
+              id: "k2", no: 2,
+              options: ["won’t", "doesn’t", "wouldn’t", "hasn’t"],
+              ans: 2, answer: "wouldn’t", pts: 4,
+              ex: {
+                clue: "前面 If AI were always accurate 是「與現在事實相反的假設」，主要子句須用過去式助動詞 wouldn’t + VR。",
+                words: "concern n. 擔憂，顧慮；accurate adj. 準確的",
+                grammar: "If + S + were ..., S + wouldn’t + VR（就不會……）。",
+                opts_trans: ["未來式否定", "現在式否定", "假設語氣過去式否定", "現在完成式否定"],
+                why: "搭配 if 子句 were 的假設語氣，主句必須選 wouldn’t。",
+                trans: "如果 AI 總是準確的，它就不會引起這麼多擔憂。"
+              }
+            },
+            {
+              id: "k3", no: 3,
+              options: ["looked into", "argued with", "turned out", "tried out"],
+              ans: 2, answer: "turned out", pts: 4,
+              ex: {
+                clue: "句型 it turned out that + 子句，表示「結果（發現）……」。",
+                words: "turn out 結果是；look into 調查；argue with 與……爭吵；try out 試用",
+                grammar: "研究人員測試了數款工具（tested），結果（turned out）約有 60% 的答案錯誤。",
+                opts_trans: ["調查", "與……爭吵", "結果是", "試用"],
+                why: "只有 turned out 能搭配虛主詞 it + that 子句，表測試結果。",
+                trans: "研究人員測試了數款 AI 工具，結果發現它們提供的答案中約有 60% 是不正確的。"
+              }
+            },
+            {
+              id: "k4", no: 4,
+              options: ["false", "proper", "chill", "reliable"],
+              ans: 0, answer: "false", pts: 4,
+              ex: {
+                clue: "若太信任 AI，使用者可能會把「錯誤的／假的」資訊誤以為是真的。",
+                words: "false adj. 錯誤的，假的；proper adj. 適當的；chill adj. 放鬆的；reliable adj. 可靠的",
+                grammar: "believe (that) false information is true 相信假資訊是真的。",
+                opts_trans: ["假的，錯誤的", "適當的", "放鬆的", "可靠的"],
+                why: "與後面的 true 形成對比，只有 false 符合語意邏輯。",
+                trans: "這顯示如果使用者太信任 AI，他們可能會以為假資訊是真的。"
+              }
+            },
+            {
+              id: "k5", no: 5,
+              options: ["but also", "but", "or", "that"],
+              ans: 1, answer: "but", pts: 4,
+              ex: {
+                clue: "句型 not A but B（不是 A，而是 B）：不應該只是複製答案，「而是」應該仔細查核。",
+                words: "not ... but ... 不是……而是……；simply adv. 只是，僅僅",
+                grammar: "連接兩個對等的動詞片語：should not simply copy ... but should fact-check ...。",
+                opts_trans: ["而且（搭配 not only）", "而是（搭配 not）", "或者", "那，那個"],
+                why: "本句是 not ... but ... 的對比結構，並無 not only，故選 but。",
+                trans: "為了確保不惹上麻煩，人們不應只是複製它的答案，而應該仔細查核事實。"
+              }
+            }
+          ]
+        },
+        {
+          id: "p2",
+          title: "綜合測驗 II",
+          text: "Today, AI photo editing tools are becoming more and more popular. As a result, people can __6__ believe what they see. Imagine looking at two photos of the same cat. One has eyebrows, but __7__ doesn’t, and both look realistic. Even though we know cats don’t have eyebrows, it may still be hard to tell which one was __8__ changed. Sharing a fake picture or video doesn’t seem like a big deal, but __9__ someone is misled by it? __10__, online posts can spread quickly on social media. People who don’t fact-check may be fooled by them and get into unnecessary trouble.",
+          questions: [
+            {
+              id: "k6", no: 6,
+              options: ["no longer", "no wonder", "no doubt", "no matter"],
+              ans: 0, answer: "no longer", pts: 4,
+              ex: {
+                clue: "AI 修圖工具越來越普及，因此人們「不再」能相信自己所看到的東西。",
+                words: "no longer 不再；no wonder 難怪；no doubt 無疑地；no matter 無論",
+                grammar: "情態助動詞 can + no longer + 原形動詞 believe。",
+                opts_trans: ["不再", "難怪", "無疑地", "無論"],
+                why: "依文意與 can 後接副詞的位置，只有 no longer 正確。",
+                trans: "結果，人們不再能相信自己所看到的畫面。"
+              }
+            },
+            {
+              id: "k7", no: 7,
+              options: ["other", "the one", "others", "the other"],
+              ans: 3, answer: "the other", pts: 4,
+              ex: {
+                clue: "前句說「兩張（two photos）同一隻貓的照片」，一張有眉毛，另一張（特定單數）用 the other。",
+                words: "one ..., but the other ... 兩者中一個……，但另一個……",
+                grammar: "兩張照片中扣掉 One，剩下的那張唯一特定單數用 the other。",
+                opts_trans: ["其他的（形容詞）", "那一個", "其他的（複數）", "兩者中剩下的另一個"],
+                why: "明確為兩張照片（two photos），故搭配 the other。",
+                trans: "一張有眉毛，但另一張沒有，而且兩張看起來都很逼真。"
+              }
+            },
+            {
+              id: "k8", no: 8,
+              options: ["digital", "digit", "digitalize", "digitally"],
+              ans: 3, answer: "digitally", pts: 4,
+              ex: {
+                clue: "空格位於 be 動詞 was 與過去分詞 changed 之間，需用副詞「數位地」來修飾動作。",
+                words: "digitally adv. 數位地；digital adj. 數位的；digit n. 數字；digitalize vt. 數位化",
+                grammar: "was + 副詞 (digitally) + 過去分詞 (changed)。",
+                opts_trans: ["數位的（形容詞）", "數字（名詞）", "數位化（動詞）", "數位地（副詞）"],
+                why: "修飾動詞／過去分詞 changed 必須使用副詞 digitally。",
+                trans: "即使我們知道貓沒有眉毛，可能還是很難分辨哪一張是被數位修改過的。"
+              }
+            },
+            {
+              id: "k9", no: 9,
+              options: ["which if", "how if", "what if", "why if"],
+              ans: 2, answer: "what if", pts: 4,
+              ex: {
+                clue: "問句表達「但是『如果』有人被它誤導了『怎麼辦』？」固定用法為 what if。",
+                words: "what if ...? 如果……怎麼辦？；mislead vt. 誤導",
+                grammar: "but what if + S + V? 引出假設性的擔憂或反問。",
+                opts_trans: ["錯誤搭配", "錯誤搭配", "如果……怎麼辦", "錯誤搭配"],
+                why: "英文中固定片語為 what if，其他選項皆無此用法。",
+                trans: "分享一張假照片或假影片似乎沒什麼大不了，但如果有人因此被誤導了怎麼辦？"
+              }
+            },
+            {
+              id: "k10", no: 10,
+              options: ["After all", "Right away", "For short", "At most"],
+              ans: 0, answer: "After all", pts: 4,
+              ex: {
+                clue: "解釋為何可能造成誤導與麻煩：「畢竟」，網路貼文會在社群媒體上快速傳播。",
+                words: "after all 畢竟；right away 立刻；for short 簡稱；at most 至多",
+                grammar: "After all, 放句首引出補充理由。",
+                opts_trans: ["畢竟", "立刻", "簡稱", "至多"],
+                why: "語氣承接上一句提醒大家「畢竟」網路擴散很快，選 After all。",
+                trans: "畢竟，網路貼文可能在社群媒體上迅速傳播。"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      id: "sec6",
+      shortTitle: "句型練習",
+      title: "測驗 2｜三、句型練習",
+      subtitle: "每題 8 分，共 40 分（假設語氣改寫、One/another/the other 與重組）",
+      type: "sentence",
+      points: 40,
+      questions: [
+        {
+          id: "s1", no: 1,
+          task: "Judy lives far from her school, and she spends a lot of time commuting（通勤）.（改寫為「與現在事實相反的假設」）",
+          answer: "If Judy didn’t live far from her school, she wouldn’t spend a lot of time commuting.",
+          accept: [
+            "If Judy didn't live far from her school, she wouldn't spend a lot of time commuting.",
+            "If Judy lived close to her school, she wouldn't spend a lot of time commuting.",
+            "If Judy didn't live far from her school, she would not spend a lot of time commuting.",
+            "If Judy lived near her school, she wouldn't spend a lot of time commuting."
+          ],
+          pts: 8,
+          ex: {
+            clue: "原本事實是肯定句（lives far / spends a lot of time），改成與現在事實相反時須「改肯定為否定」並「用過去式」。",
+            words: "commute vi. 通勤；spend time + V-ing 花時間做某事",
+            grammar: "If + S + didn’t + VR ..., S + wouldn’t + VR ...（也可把 far 改為 close/near 並維持肯定）。",
+            trans: "如果 Judy 住得離學校不遠（／很近），她就不會花很多時間通勤。"
+          }
+        },
+        {
+          id: "s2", no: 2,
+          task: "Gina’s three brothers have different jobs: a pilot, a dentist, and an engineer.（用 One …, another …, and … 改寫）",
+          answer: "Gina has three brothers. One is a pilot, another is a dentist, and the other is an engineer.",
+          accept: [
+            "Gina has three brothers. One is a pilot, another is a dentist, and the other is an engineer.",
+            "Gina's three brothers have different jobs. One is a pilot, another is a dentist, and the other is an engineer."
+          ],
+          pts: 8,
+          ex: {
+            clue: "總數為三人（three brothers），依序套用 One is ..., another is ..., and the other is ...。",
+            words: "pilot n. 飛行員；dentist n. 牙醫；engineer n. 工程師",
+            grammar: "三者列舉句型最後一位必須使用 the other，搭配單數動詞 is。",
+            trans: "Gina 有三個兄弟。一個是飛行員，另一個是牙醫，最後一個是工程師。"
+          }
+        },
+        {
+          id: "s3", no: 3,
+          task: "If / he might / were in Patrick’s size, / buy them / the jeans（句子重組）",
+          answer: "If the jeans were in Patrick’s size, he might buy them.",
+          accept: [
+            "If the jeans were in Patrick's size, he might buy them."
+          ],
+          pts: 8,
+          ex: {
+            clue: "以 If 引導假設子句，主詞 the jeans 搭配 were in Patrick’s size,，主要子句為 he might buy them.。",
+            words: "jeans n. [pl.] 牛仔褲（恆用複數）；in one’s size 符合某人的尺寸",
+            grammar: "與現在事實相反的假設語氣：If + S + were ..., S + might + VR。",
+            trans: "如果這件牛仔褲有 Patrick 的尺寸，他可能會買下來。"
+          }
+        },
+        {
+          id: "s4", no: 4,
+          task: "has a path / has many trees, / One side of the river / the other side / and（句子重組）",
+          answer: "One side of the river has many trees, and the other side has a path.",
+          accept: [
+            "One side of the river has many trees, and the other side has a path."
+          ],
+          pts: 8,
+          ex: {
+            clue: "河流只有兩側，故用 One side of the river ..., and the other side ...。",
+            words: "side n. 邊，側；path n. 小徑，步道",
+            grammar: "One (side) ..., and the other (side) ... 連接兩個對等獨立子句。",
+            trans: "河的一邊有許多樹，另一邊則有一條小徑。"
+          }
+        },
+        {
+          id: "s5", no: 5,
+          task: "if / offered delivery service / it / would attract more customers / The restaurant（句子重組）",
+          answer: "The restaurant would attract more customers if it offered delivery service.",
+          accept: [
+            "The restaurant would attract more customers if it offered delivery service."
+          ],
+          pts: 8,
+          ex: {
+            clue: "大寫 The restaurant 為句首主句主詞，後接 would attract more customers，再接小寫 if 子句 if it offered delivery service.。",
+            words: "delivery service 外送服務；attract vt. 吸引；customer n. 顧客",
+            grammar: "假設語氣主句放前面時，if 子句前不加逗號。",
+            trans: "如果這間餐廳提供外送服務，它就會吸引更多顧客。"
+          }
+        }
+      ]
+    }
+  ]
+};
+</script>
+<script src="../assets/exam-engine.js"></script>
+</body>
+</html>
