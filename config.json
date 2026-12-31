@@ -1,0 +1,46 @@
+{
+  "updated": "2026-12-31T13:00:00.000Z",
+  "pinned": [
+    "L01"
+  ],
+  "quizzes": {
+    "L01": true,
+    "L02": false,
+    "L03": false,
+    "L04": false,
+    "L05": false,
+    "L06": false
+  },
+  "speed_quizzes": {
+    "L01": true,
+    "L02": false,
+    "L03": false,
+    "L04": false,
+    "L05": false,
+    "L06": false
+  },
+  "assessments": {
+    "L01": false,
+    "L02": false,
+    "L03": false,
+    "L04": false,
+    "L05": false,
+    "L06": false,
+    "R12": false,
+    "R34": false,
+    "R56": false,
+    "R16": false
+  },
+  "assessments_adv": {
+    "L01": false,
+    "L02": false,
+    "L03": false,
+    "L04": false,
+    "L05": false,
+    "L06": false,
+    "R12": false,
+    "R34": false,
+    "R56": false,
+    "R16": false
+  }
+}
