@@ -1,0 +1,557 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>L01 Moving Forward After a Breakup｜S+V 句構挑戰（翰林技英 Choice 第四冊）</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="stylesheet" href="../assets/sv-engine.css">
+</head>
+<body class="bg-slate-100 min-h-screen text-slate-800">
+<div id="sv-root"></div>
+<script>
+"use strict";
+window.SV_DATA = {
+  title: "L01 S+V Challenge｜Moving Forward After a Breakup",
+  subtitle: "課文全句拆解（引言＋五篇日記）— 依序找出每組主詞 (S) 與動詞 (V)，特別注意過去完成式與非限定關係子句",
+  homeUrl: "../index.html",
+  tabs: [
+    { id: "intro", label: "引言 Intro" },
+    { id: "dec7", label: "Dec 7th（否認）" },
+    { id: "dec31", label: "Dec 31st（憤怒）" },
+    { id: "jan13", label: "Jan 13th（討價還價）" },
+    { id: "feb6", label: "Feb 6th（沮喪）" },
+    { id: "mar4", label: "Mar 4th（接受）" }
+  ],
+  sentences: [
+    /* ===== INTRO ===== */
+    {
+      section: "intro",
+      words: ["Anita", "keeps", "a diary,", "and", "she", "has been writing", "about her recent experience of a breakup."],
+      pairs: [
+        { subject: "Anita", verb: "keeps" },
+        { subject: "she", verb: "has been writing" }
+      ],
+      translation: {
+        parts: [
+          { text: "Anita", type: "s" },
+          { text: "寫", type: "v" },
+          { text: "日記，而且", type: "other" },
+          { text: "她", type: "s" },
+          { text: "一直在書寫", type: "v" },
+          { text: "她最近分手的經歷。", type: "other" }
+        ]
+      }
+    },
+
+    /* ===== DEC 7th (Denial) ===== */
+    {
+      section: "dec7",
+      words: ["He", "says", "it", "is", "over,", "and", "he", "is breaking up", "with me."],
+      pairs: [
+        { subject: "He", verb: "says" },
+        { subject: "it", verb: "is" },
+        { subject: "he", verb: "is breaking up" }
+      ],
+      translation: {
+        parts: [
+          { text: "他", type: "s" },
+          { text: "說", type: "v" },
+          { text: "一切", type: "s" },
+          { text: "結束", type: "v" },
+          { text: "了，而且", type: "other" },
+          { text: "他", type: "s" },
+          { text: "要分手", type: "v" },
+          { text: "跟我。", type: "other" }
+        ]
+      }
+    },
+    {
+      section: "dec7",
+      words: ["Millie,", "who", "knows", "both of us well,", "says", "he’s probably just in a bad mood."],
+      pairs: [
+        { subject: "who", verb: "knows" },
+        { subject: "Millie,", verb: "says" }
+      ],
+      translation: {
+        parts: [
+          { text: "很了解我們兩人的", type: "other" },
+          { text: "（非限定關係代名詞 who）", type: "s" },
+          { text: "熟悉", type: "v" },
+          { text: "我們兩人的", type: "other" },
+          { text: "Millie", type: "s" },
+          { text: "說", type: "v" },
+          { text: "他可能只是心情不好。", type: "other" }
+        ]
+      }
+    },
+    {
+      section: "dec7",
+      words: ["I", "bet", "she’s", "right."],
+      pairs: [
+        { subject: "I", verb: "bet" }
+      ],
+      translation: {
+        parts: [
+          { text: "我", type: "s" },
+          { text: "敢斷定", type: "v" },
+          { text: "她是對的。", type: "other" }
+        ]
+      }
+    },
+    {
+      section: "dec7",
+      words: ["I", "know", "that", "he’ll", "come back."],
+      pairs: [
+        { subject: "I", verb: "know" },
+        { subject: "he’ll", verb: "come back." }
+      ],
+      translation: {
+        parts: [
+          { text: "我", type: "s" },
+          { text: "知道", type: "v" },
+          { text: "他", type: "s" },
+          { text: "會回來。", type: "v" }
+        ]
+      }
+    },
+
+    /* ===== DEC 31st (Anger) ===== */
+    {
+      section: "dec31",
+      words: ["It", "is", "New Year’s Eve,", "and", "he", "still hasn’t been", "in touch!"],
+      pairs: [
+        { subject: "It", verb: "is" },
+        { subject: "he", verb: "still hasn’t been" }
+      ],
+      translation: {
+        parts: [
+          { text: "今天", type: "s" },
+          { text: "是", type: "v" },
+          { text: "跨年夜，而", type: "other" },
+          { text: "他", type: "s" },
+          { text: "依然沒有", type: "v" },
+          { text: "聯絡！", type: "other" }
+        ]
+      }
+    },
+    {
+      section: "dec31",
+      words: ["I", "can’t believe", "he", "could just walk away", "so easily."],
+      pairs: [
+        { subject: "I", verb: "can’t believe" },
+        { subject: "he", verb: "could just walk away" }
+      ],
+      translation: {
+        parts: [
+          { text: "我", type: "s" },
+          { text: "不敢相信", type: "v" },
+          { text: "他", type: "s" },
+          { text: "竟能如此輕易地走開。", type: "v" }
+        ]
+      }
+    },
+    {
+      section: "dec31",
+      words: ["I", "did", "everything I could to make him happy", "but", "almost lost", "myself."],
+      pairs: [
+        { subject: "I", verb: "did" }
+      ],
+      translation: {
+        parts: [
+          { text: "我", type: "s" },
+          { text: "做了", type: "v" },
+          { text: "所有能讓他開心的事，卻幾乎失去自己。", type: "other" }
+        ]
+      }
+    },
+    {
+      section: "dec31",
+      words: ["For example,", "I", "gave", "him my time and my trust."],
+      subject: "I",
+      verb: "gave",
+      translation: {
+        parts: [
+          { text: "例如，", type: "other" },
+          { text: "我", type: "s" },
+          { text: "給了", type: "v" },
+          { text: "他我的時間與信任。", type: "other" }
+        ]
+      }
+    },
+    {
+      section: "dec31",
+      words: ["I", "pretended", "not to be jealous", "when", "he", "was talking", "to other girls."],
+      pairs: [
+        { subject: "I", verb: "pretended" },
+        { subject: "he", verb: "was talking" }
+      ],
+      translation: {
+        parts: [
+          { text: "我", type: "s" },
+          { text: "假裝", type: "v" },
+          { text: "沒有吃醋，當", type: "other" },
+          { text: "他", type: "s" },
+          { text: "在和別的女生說話", type: "v" },
+          { text: "時。", type: "other" }
+        ]
+      }
+    },
+    {
+      section: "dec31",
+      words: ["I", "hate", "spicy food,", "which", "is", "his favorite,", "but", "I", "ate", "it when I was with him."],
+      pairs: [
+        { subject: "I", verb: "hate" },
+        { subject: "which", verb: "is" },
+        { subject: "I", verb: "ate" }
+      ],
+      translation: {
+        parts: [
+          { text: "我", type: "s" },
+          { text: "討厭", type: "v" },
+          { text: "辣食（", type: "other" },
+          { text: "那", type: "s" },
+          { text: "是", type: "v" },
+          { text: "他的最愛），但", type: "other" },
+          { text: "我", type: "s" },
+          { text: "還是吃了", type: "v" },
+          { text: "當我和他在一起時。", type: "other" }
+        ]
+      }
+    },
+    {
+      section: "dec31",
+      words: ["I", "had always believed", "that", "we", "were", "good together", "because", "he", "showed", "his love for me in many ways, such as little gifts and tender words."],
+      pairs: [
+        { subject: "I", verb: "had always believed" },
+        { subject: "we", verb: "were" },
+        { subject: "he", verb: "showed" }
+      ],
+      translation: {
+        parts: [
+          { text: "我", type: "s" },
+          { text: "一直都相信", type: "v" },
+          { text: "我們", type: "s" },
+          { text: "很", type: "v" },
+          { text: "般配，因為", type: "other" },
+          { text: "他", type: "s" },
+          { text: "展現", type: "v" },
+          { text: "對我的愛，用像是小禮物和溫柔情話等許多方式。", type: "other" }
+        ]
+      }
+    },
+    {
+      section: "dec31",
+      words: ["Now", "it", "seems", "he", "doesn’t care", "anymore."],
+      pairs: [
+        { subject: "it", verb: "seems" },
+        { subject: "he", verb: "doesn’t care" }
+      ],
+      translation: {
+        parts: [
+          { text: "現在", type: "other" },
+          { text: "似乎", type: "v" },
+          { text: "他", type: "s" },
+          { text: "不再在乎", type: "v" },
+          { text: "了。", type: "other" }
+        ]
+      }
+    },
+    {
+      section: "dec31",
+      words: ["How", "can", "he", "be", "so cruel?"],
+      subject: "he",
+      verb: "be",
+      translation: {
+        parts: [
+          { text: "他", type: "s" },
+          { text: "怎麼能夠", type: "other" },
+          { text: "如此", type: "v" },
+          { text: "殘忍？", type: "other" }
+        ]
+      }
+    },
+
+    /* ===== JAN 13th (Bargaining) ===== */
+    {
+      section: "jan13",
+      words: ["I", "wonder", "if there’s still a chance", "to get him back."],
+      subject: "I",
+      verb: "wonder",
+      translation: {
+        parts: [
+          { text: "我", type: "s" },
+          { text: "想知道", type: "v" },
+          { text: "是否還有機會挽回他。", type: "other" }
+        ]
+      }
+    },
+    {
+      section: "jan13",
+      words: ["I", "regret", "not listening to him more."],
+      subject: "I",
+      verb: "regret",
+      translation: {
+        parts: [
+          { text: "我", type: "s" },
+          { text: "後悔", type: "v" },
+          { text: "沒有多聽他說話。", type: "other" }
+        ]
+      }
+    },
+    {
+      section: "jan13",
+      words: ["I", "regret", "not staying chill", "when", "I", "found out", "he and his ex", "had been", "in touch."],
+      pairs: [
+        { subject: "I", verb: "regret" },
+        { subject: "I", verb: "found out" },
+        { subject: "he and his ex", verb: "had been" }
+      ],
+      translation: {
+        parts: [
+          { text: "我", type: "s" },
+          { text: "後悔", type: "v" },
+          { text: "沒有保持冷靜，當", type: "other" },
+          { text: "我", type: "s" },
+          { text: "發現", type: "v" },
+          { text: "他和他的前任", type: "s" },
+          { text: "一直保持", type: "v" },
+          { text: "聯絡時。", type: "other" }
+        ]
+      }
+    },
+    {
+      section: "jan13",
+      words: ["In my head,", "I", "keep replaying", "the arguments", "we", "had."],
+      pairs: [
+        { subject: "I", verb: "keep replaying" },
+        { subject: "we", verb: "had." }
+      ],
+      translation: {
+        parts: [
+          { text: "在我的腦海裡，", type: "other" },
+          { text: "我", type: "s" },
+          { text: "不停重播", type: "v" },
+          { text: "我們", type: "s" },
+          { text: "有過的", type: "v" },
+          { text: "那些爭吵。", type: "other" }
+        ]
+      }
+    },
+    {
+      section: "jan13",
+      words: ["My mind", "is", "a mess!"],
+      subject: "My mind",
+      verb: "is",
+      translation: {
+        parts: [
+          { text: "我的思緒", type: "s" },
+          { text: "是", type: "v" },
+          { text: "一團亂！", type: "other" }
+        ]
+      }
+    },
+    {
+      section: "jan13",
+      words: ["I", "need", "to calm down and figure out", "what to do."],
+      subject: "I",
+      verb: "need",
+      translation: {
+        parts: [
+          { text: "我", type: "s" },
+          { text: "需要", type: "v" },
+          { text: "冷靜下來並弄清楚該怎麼做。", type: "other" }
+        ]
+      }
+    },
+
+    /* ===== FEB 6th (Depression) ===== */
+    {
+      section: "feb6",
+      words: ["I", "thought", "keeping busy", "would help,", "but nope."],
+      pairs: [
+        { subject: "I", verb: "thought" },
+        { subject: "keeping busy", verb: "would help," }
+      ],
+      translation: {
+        parts: [
+          { text: "我", type: "s" },
+          { text: "以為", type: "v" },
+          { text: "保持忙碌", type: "s" },
+          { text: "會有幫助，", type: "v" },
+          { text: "但並沒有。", type: "other" }
+        ]
+      }
+    },
+    {
+      section: "feb6",
+      words: ["Every little thing", "reminds", "me of him."],
+      subject: "Every little thing",
+      verb: "reminds",
+      translation: {
+        parts: [
+          { text: "每一件小事", type: "s" },
+          { text: "都讓想起", type: "v" },
+          { text: "我有關他的事。", type: "other" }
+        ]
+      }
+    },
+    {
+      section: "feb6",
+      words: ["For instance,", "we", "used to go", "to an ice cream shop together."],
+      subject: "we",
+      verb: "used to go",
+      translation: {
+        parts: [
+          { text: "例如，", type: "other" },
+          { text: "我們", type: "s" },
+          { text: "以前常去", type: "v" },
+          { text: "一間冰淇淋店。", type: "other" }
+        ]
+      }
+    },
+    {
+      section: "feb6",
+      words: ["Now", "I", "can’t go", "there alone."],
+      subject: "I",
+      verb: "can’t go",
+      translation: {
+        parts: [
+          { text: "現在", type: "other" },
+          { text: "我", type: "s" },
+          { text: "沒辦法去", type: "v" },
+          { text: "那裡（獨自一人）。", type: "other" }
+        ]
+      }
+    },
+    {
+      section: "feb6",
+      words: ["Even though", "I", "keep telling", "myself to be strong,", "I’m", "struggling", "to get back to normal."],
+      pairs: [
+        { subject: "I", verb: "keep telling" },
+        { subject: "I’m", verb: "struggling" }
+      ],
+      translation: {
+        parts: [
+          { text: "雖然", type: "other" },
+          { text: "我", type: "s" },
+          { text: "一直告訴", type: "v" },
+          { text: "自己要堅強，", type: "other" },
+          { text: "我", type: "s" },
+          { text: "仍在努力掙扎", type: "v" },
+          { text: "以恢復正常。", type: "other" }
+        ]
+      }
+    },
+
+    /* ===== MAR 4th (Acceptance) ===== */
+    {
+      section: "mar4",
+      words: ["I", "just started", "a new painting class today."],
+      subject: "I",
+      verb: "just started",
+      translation: {
+        parts: [
+          { text: "我", type: "s" },
+          { text: "今天剛開始上", type: "v" },
+          { text: "一堂新的繪畫課。", type: "other" }
+        ]
+      }
+    },
+    {
+      section: "mar4",
+      words: ["Putting colors on paper", "helps", "me feel peaceful."],
+      subject: "Putting colors on paper",
+      verb: "helps",
+      translation: {
+        parts: [
+          { text: "在紙上塗上色彩", type: "s" },
+          { text: "幫助", type: "v" },
+          { text: "我感到平靜。", type: "other" }
+        ]
+      }
+    },
+    {
+      section: "mar4",
+      words: ["On my way home,", "I", "stopped by", "the ice cream shop on purpose."],
+      subject: "I",
+      verb: "stopped by",
+      translation: {
+        parts: [
+          { text: "回家的路上，", type: "other" },
+          { text: "我", type: "s" },
+          { text: "順道停留", type: "v" },
+          { text: "（故意地）那間冰淇淋店。", type: "other" }
+        ]
+      }
+    },
+    {
+      section: "mar4",
+      words: ["I", "had", "this weird moment", "when", "I", "realized", "I’m actually okay."],
+      pairs: [
+        { subject: "I", verb: "had" },
+        { subject: "I", verb: "realized" }
+      ],
+      translation: {
+        parts: [
+          { text: "我", type: "s" },
+          { text: "有", type: "v" },
+          { text: "這樣一個奇妙的瞬間，當", type: "other" },
+          { text: "我", type: "s" },
+          { text: "意識到", type: "v" },
+          { text: "我其實沒事。", type: "other" }
+        ]
+      }
+    },
+    {
+      section: "mar4",
+      words: ["We", "had", "fun,", "but", "it", "is", "time to move on."],
+      pairs: [
+        { subject: "We", verb: "had" },
+        { subject: "it", verb: "is" }
+      ],
+      translation: {
+        parts: [
+          { text: "我們", type: "s" },
+          { text: "曾有過", type: "v" },
+          { text: "快樂時光，但", type: "other" },
+          { text: "現在", type: "s" },
+          { text: "是", type: "v" },
+          { text: "向前走的時候了。", type: "other" }
+        ]
+      }
+    },
+    {
+      section: "mar4",
+      words: ["Right now,", "my priority", "is", "to change my life for the better."],
+      subject: "my priority",
+      verb: "is",
+      translation: {
+        parts: [
+          { text: "現在，", type: "other" },
+          { text: "我的首要任務", type: "s" },
+          { text: "是", type: "v" },
+          { text: "把我的生活變得更好。", type: "other" }
+        ]
+      }
+    },
+    {
+      section: "mar4",
+      words: ["Maybe", "I’ll", "go back", "to the shop for more of my favorite ice cream tomorrow."],
+      subject: "I’ll",
+      verb: "go back",
+      translation: {
+        parts: [
+          { text: "也許", type: "other" },
+          { text: "我會", type: "s" },
+          { text: "回到", type: "v" },
+          { text: "那間店再吃點明天我最愛的冰淇淋。", type: "other" }
+        ]
+      }
+    }
+  ]
+};
+</script>
+<script src="../assets/sv-engine.js"></script>
+</body>
+</html>
