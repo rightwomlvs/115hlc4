@@ -1,0 +1,533 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>L02 句型手冊｜Real, Fake, or AI?｜翰林技英 Choice 第四冊</title>
+<link rel="stylesheet" href="../assets/exam-engine.css">
+</head>
+<body>
+<div id="exam-root"></div>
+<script>
+"use strict";
+window.EXAM_META = {
+  unit: "L02",
+  unitEn: "Real, Fake, or AI?",
+  unitZh: "句型手冊：小試身手（50 分）＋ 實力測驗（100 分）｜第二條件句、one/another/the other、do+V 強調、關係副詞",
+  badge: "Lesson 2｜115下 技高英文 Choice 版（四）句型手冊 p.14–21",
+  theme: "teal",
+  mode: "standard",
+  gateKey: null,
+  homeUrl: "../index.html",
+  configUrl: "../config.json",
+  sourceNote: "題目來源：翰林出版 115 下技高英文 Choice 版（四）句型手冊 p.14–21（解答 p.55）。本頁面為互動教學練習教材，僅供課堂使用。"
+};
+
+window.DATA = {
+  num: 2,
+  en: "Real, Fake, or AI?",
+  zh: "句型手冊｜小試身手＋實力測驗",
+  sections: [
+    {
+      id: "sp_choice",
+      shortTitle: "停看聽・選擇",
+      title: "句型停看聽｜小試身手（選擇題）",
+      subtitle: "句型 1、3、4 隨堂選擇（每題 3 分，共 12 分）",
+      type: "choice",
+      points: 12,
+      questions: [
+        {
+          id: "spc1", no: 1,
+          stem: "【句型 1】If Marcus ___ shorter, he couldn’t reach the top shelf.",
+          options: ["is", "are", "be", "were"],
+          ans: 3, answer: "were", pts: 3,
+          ex: {
+            clue: "主要子句為 couldn’t reach（過去式助動詞＋VR），判定為與現在事實相反的假設語氣，be 動詞一律用 were。",
+            words: "reach v. 伸手夠到；top shelf 最上層架子",
+            grammar: "If + S + were / V-ed, S + would/could/might/should + VR。",
+            opts_trans: ["現在式", "現在複數", "原形", "假設語氣專用 were"],
+            why: "第二條件句談現在相反的假設，be 動詞不論單複數主詞皆用 were。",
+            trans: "如果 Marcus 矮一點的話，他就夠不到最上面的架子了。"
+          }
+        },
+        {
+          id: "spc2", no: 2,
+          stem: "【句型 3】In ancient times, many people ___ that the Earth was flat（扁平的）.",
+          options: ["believe", "does believe", "do believe", "did believe"],
+          ans: 3, answer: "did believe", pts: 3,
+          ex: {
+            clue: "句首有過去時間 In ancient times（在古代），故使用過去式強調助動詞 did + 原形動詞 believe。",
+            words: "ancient adj. 古代的；flat adj. 扁平的；believe v. 相信",
+            grammar: "強調語氣：過去簡單式用 did + VR（表達「確實曾經……」）。",
+            opts_trans: ["原形現在式", "單數現在式強調", "複數現在式強調", "過去式強調（did + VR）"],
+            why: "In ancient times 指過去，且選項中需強調語氣，故選 did believe。",
+            trans: "在古代，許多人確實相信地球是扁平的。"
+          }
+        },
+        {
+          id: "spc3", no: 3,
+          stem: "【句型 4】There were moments ___ Daniel wanted to give up.",
+          options: ["what", "where", "when", "why"],
+          ans: 2, answer: "when", pts: 3,
+          ex: {
+            clue: "先行詞 moments（時刻，表時間），後方子句 Daniel wanted to give up 結構完整，須用關係副詞 when。",
+            words: "moment n. 時刻；give up 放棄",
+            grammar: "關係副詞 when（= at which）修飾時間先行詞，子句結構完整。",
+            opts_trans: ["含先行詞（不可重複）", "表地點", "表時間", "表原因"],
+            why: "moments 為時間概念，故選 when。",
+            trans: "曾經有過 Daniel 想放棄的時刻。"
+          }
+        },
+        {
+          id: "spc4", no: 4,
+          stem: "【句型 4】Electric cars cause less pollution, and there are lots of places in the city ___ you can charge your car.【統112年】",
+          options: ["which", "where", "when", "why"],
+          ans: 1, answer: "where", pts: 3,
+          ex: {
+            clue: "先行詞 lots of places（地點），後方子句 you can charge your car 主詞與受詞皆完整，須用關係副詞 where。",
+            words: "electric car 電動車；pollution n. 污染；charge v. 充電",
+            grammar: "關係副詞 where（= in which）代替地點副詞，引導完整子句。",
+            opts_trans: ["關係代名詞（子句缺主受詞才用）", "關係副詞（地點）", "關係副詞（時間）", "關係副詞（原因）"],
+            why: "後方子句結構完整且先行詞為 places，必選 where。",
+            trans: "電動車造成的污染較少，而且城裡有許多地方可以替你的車充電。"
+          }
+        }
+      ]
+    },
+    {
+      id: "sp_fill",
+      shortTitle: "停看聽・填充",
+      title: "句型停看聽｜小試身手（填充題）",
+      subtitle: "句型 1–4 翻譯填充（每格 2 分，共 15 格，30 分）",
+      type: "fill",
+      points: 30,
+      questions: [
+        {
+          id: "spf1", no: 1,
+          cn: "【句型 1】如果我是美國總統，我會盡一切努力制止這場戰爭。",
+          en: "If I ((0)) the President of the United States, I ((1)) everything I could to stop this war.",
+          blanks: [
+            {label: "(w)", ans: "were", accept: ["were"]},
+            {label: "(w)", ans: "would do", accept: ["would do"]}
+          ],
+          pts: 2,
+          ex: {
+            clue: "「如果我是……」與現在事實相反：if 子句用 were，主句用 would do。",
+            words: "the President of the United States 美國總統；stop the war 制止戰爭",
+            grammar: "If I were ..., I would + VR。",
+            trans: "如果我是美國總統，我會盡一切努力制止這場戰爭。"
+          }
+        },
+        {
+          id: "spf2", no: 2,
+          cn: "【句型 2】設計師給了我們三種選擇：一種是紅色，另一種是銀色，剩下的一種是金色。",
+          en: "The designer has given us three options: ((0)) is red, ((1)) is silver, and ((2)) is gold.",
+          blanks: [
+            {label: "(o)", ans: "one", accept: ["one"]},
+            {label: "(a)", ans: "another", accept: ["another"]},
+            {label: "(t)", ans: "the other", accept: ["the other"]}
+          ],
+          pts: 2,
+          ex: {
+            clue: "總數為三（three options）：第一個 one，第二個 another，最後剩下那個 the other。",
+            words: "designer n. 設計師；option n. 選擇；silver adj./n. 銀色；gold adj./n. 金色",
+            grammar: "one ..., another ..., and the other ...（固定三者分配句型）。",
+            trans: "設計師給了我們三種選擇：一種是紅色，另一種是銀色，剩下的一種是金色。"
+          }
+        },
+        {
+          id: "spf3", no: 3,
+          cn: "【句型 2】老師請兩位學生解釋他們的行為。一個承認了自己的錯誤，另一個則保持沉默。",
+          en: "The teacher asked the two students to explain their behavior. ((0)) admitted his mistake, but ((1)) kept silent.",
+          blanks: [
+            {label: "(O)", ans: "One", accept: ["one", "One"]},
+            {label: "(t)", ans: "the other", accept: ["the other"]}
+          ],
+          pts: 2,
+          ex: {
+            clue: "總數為兩位（two students）：第一個 One（句首大寫），剩下的那個 the other。",
+            words: "behavior n. 行為；admit v. 承認；keep silent 保持沉默",
+            grammar: "One ..., but the other ...（限定兩者時的固定寫法）。",
+            trans: "老師請兩位學生解釋他們的行為。一個承認了自己的錯誤，另一個則保持沉默。"
+          }
+        },
+        {
+          id: "spf4", no: 4,
+          cn: "【句型 2】Victoria 非常喜歡這本小說，她讀完了一章，又馬上開始讀另一章。",
+          en: "Victoria enjoyed this novel so much that she finished ((0)) chapter and started ((1)) right away.",
+          blanks: [
+            {label: "(o)", ans: "one", accept: ["one"]},
+            {label: "(a)", ans: "another", accept: ["another"]}
+          ],
+          pts: 2,
+          ex: {
+            clue: "小說通常有許多章（不確定總數），提到「一章……又另一章……」用 one ... another。",
+            words: "novel n. 小說；chapter n. 章節；right away 立刻，馬上",
+            grammar: "one + 單數名詞 ..., another（沒有限定最後一章，不可用 the other）。",
+            trans: "Victoria 非常喜歡這本小說，她讀完了一章，又馬上開始讀另一章。"
+          }
+        },
+        {
+          id: "spf5", no: 5,
+          cn: "【句型 3】科學家已經證實，塑膠垃圾確實會污染我們的海洋。",
+          en: "Scientists have confirmed that plastic waste ((0)) ((1)) our oceans.",
+          blanks: [
+            {label: "(d)", ans: "does", accept: ["does"]},
+            {label: "(p)", ans: "pollute", accept: ["pollute"]}
+          ],
+          pts: 2,
+          ex: {
+            clue: "主詞 plastic waste 為不可數單數，表達客觀事實且要強調「確實會」，用 does + 原形動詞 pollute。",
+            words: "confirm v. 證實；plastic waste 塑膠垃圾；pollute v. 污染",
+            grammar: "第三人稱單數強調助動詞：does + VR。",
+            trans: "科學家已經證實，塑膠垃圾確實會污染我們的海洋。"
+          }
+        },
+        {
+          id: "spf6", no: 6,
+          cn: "【句型 3】繳交試卷前務必仔細檢查你的答案。",
+          en: "((0)) ((1)) your answers carefully before turning in the test paper.",
+          blanks: [
+            {label: "(D)", ans: "Do", accept: ["do", "Do"]},
+            {label: "(c)", ans: "check", accept: ["check"]}
+          ],
+          pts: 2,
+          ex: {
+            clue: "祈使句加上助動詞 Do 放在句首，加強語氣表示「務必……」。",
+            words: "turn in 繳交；test paper 試卷",
+            grammar: "強調祈使句：Do + 原形動詞（check）。",
+            trans: "繳交試卷前務必仔細檢查你的答案。"
+          }
+        },
+        {
+          id: "spf7", no: 7,
+          cn: "【句型 4】人們喜歡手搖茶飲的原因有很多。",
+          en: "There are many ((0)) ((1)) people love bubble tea.",
+          blanks: [
+            {label: "(r)", ans: "reasons", accept: ["reasons"]},
+            {label: "(w)", ans: "why", accept: ["why"]}
+          ],
+          pts: 2,
+          ex: {
+            clue: "前有 many 接複數名詞 reasons，後接完整子句 people love bubble tea，用關係副詞 why。",
+            words: "reason n. 原因；bubble tea 手搖珍奶／茶飲",
+            grammar: "the reason(s) why（= for which）+ S + V。",
+            trans: "人們喜歡手搖茶飲的原因有很多。"
+          }
+        }
+      ]
+    },
+    {
+      id: "sp_sent",
+      shortTitle: "停看聽・改寫",
+      title: "句型停看聽｜小試身手（句子改寫）",
+      subtitle: "句型 1 假設語氣改寫（8 分）",
+      type: "sentence",
+      points: 8,
+      questions: [
+        {
+          id: "sps1", no: 1,
+          task: "【句型 1】Emily doesn’t have enough money, so she can’t buy a new laptop.（用與現在事實相反的假設語氣改寫）",
+          answer: "If Emily had enough money, she could buy a new laptop.",
+          accept: [
+            "If Emily had enough money, she could buy a new laptop.",
+            "Emily could buy a new laptop if she had enough money.",
+            "If Emily had enough money, she would be able to buy a new laptop."
+          ],
+          pts: 8,
+          ex: {
+            clue: "原句為現在否定事實（doesn’t have / can’t buy），改寫成假設語氣時改為過去肯定（had / could buy）。",
+            words: "enough adj. 足夠的；laptop n. 筆記型電腦",
+            grammar: "If + S + V-ed（had）, S + could + VR（buy）。",
+            trans: "如果 Emily 有足夠的錢，她就可以買一台新筆電了。"
+          }
+        }
+      ]
+    },
+    {
+      id: "pt_choice",
+      shortTitle: "實力・語法",
+      title: "實力測驗｜一、語法測驗",
+      subtitle: "選出一個最適當的答案（每題 4 分，共 40 分）",
+      type: "choice",
+      points: 40,
+      questions: [
+        {
+          id: "pc1", no: 1,
+          stem: "If I ___ enough time, I would learn to play the guitar.",
+          options: ["will have", "has", "had", "have had"],
+          ans: 2, answer: "had", pts: 4,
+          ex: {
+            clue: "後句為 would learn（與現在事實相反的假設語氣），if 條件句須用過去式 had。",
+            words: "learn to play the guitar 學彈吉他",
+            grammar: "If + S + V-ed, S + would + VR。",
+            opts_trans: ["未來式", "現在單數", "過去式", "現在完成式"],
+            why: "第二條件句的 if 子句必用過去式 had。",
+            trans: "如果我有足夠的時間，我會學彈吉他。"
+          }
+        },
+        {
+          id: "pc2", no: 2,
+          stem: "Two similar paintings are hanging on the wall. One is real, but ___ is fake.",
+          options: ["one", "other", "others", "the other"],
+          ans: 3, answer: "the other", pts: 4,
+          ex: {
+            clue: "前句指出 Two similar paintings（兩幅畫），一幅用 One，剩下的那幅用 the other。",
+            words: "similar adj. 相似的；painting n. 油畫／畫作；fake adj. 假的",
+            grammar: "限定數量為二：One ..., but the other ...。",
+            opts_trans: ["一個", "其他的（形容詞）", "其他人／物（複數）", "剩下的那一個（單數）"],
+            why: "總數為 2，唯一剩下的一幅畫須加定冠詞 the。",
+            trans: "牆上掛著兩幅相似的畫。一幅是真的，但另一幅是假的。"
+          }
+        },
+        {
+          id: "pc3", no: 3,
+          stem: "Ian tried on a few jackets. One was too small, and ___ was too expensive.",
+          options: ["the other", "another", "other", "others"],
+          ans: 1, answer: "another", pts: 4,
+          ex: {
+            clue: "a few jackets 表示「好幾件」（三件以上未定總數），提到另一件用 another。",
+            words: "try on 試穿；a few 幾個（接可數複數）；expensive adj. 昂貴的",
+            grammar: "One ..., and another ...（三件以上未限定總數）。",
+            opts_trans: ["剩下的最後一件（限總數為二）", "任意另一件", "其他的（形容詞）", "其他（複數）"],
+            why: "a few 代表不只兩件，且後接單數 was，故選 another。",
+            trans: "Ian 試穿了幾件夾克。一件太小，另一件太貴。"
+          }
+        },
+        {
+          id: "pc4", no: 4,
+          stem: "Hannah ___ know the answer. She was just too shy to raise her hand.",
+          options: ["did", "will", "can", "had"],
+          ans: 0, answer: "did", pts: 4,
+          ex: {
+            clue: "後句時態為過去式 was，空格後為原形動詞 know，故用過去強調助動詞 did。",
+            words: "shy adj. 害羞的；raise one’s hand 舉手",
+            grammar: "強調語氣：過去式用 did + 原形動詞（know）。",
+            opts_trans: ["過去式強調助動詞", "未來助動詞", "能力助動詞", "後須接 Vpp，不接原形 know"],
+            why: "與過去式 was 一致且強調「她確實知道答案」，選 did。",
+            trans: "Hannah 確實知道答案。她只是太害羞不敢舉手而已。"
+          }
+        },
+        {
+          id: "pc5", no: 5,
+          stem: "This restaurant is the place ___ that famous movie scene was shot.",
+          options: ["which", "where", "when", "that"],
+          ans: 1, answer: "where", pts: 4,
+          ex: {
+            clue: "先行詞 the place（地點），後方子句為主詞 that famous movie scene + 被動動詞 was shot，結構完整，用關係副詞 where。",
+            words: "scene n. 場景；shoot a movie scene 拍攝電影場景（過去分詞 shot）",
+            grammar: "the place where（= at/in which）+ 完整子句。",
+            opts_trans: ["關代（缺主受詞才用）", "關係副詞（地點）", "關係副詞（時間）", "非地點關係副詞"],
+            why: "後方子句被動語態已完整，修飾地點 the place 用 where。",
+            trans: "這間餐廳就是那場著名電影場景拍攝的地方。"
+          }
+        },
+        {
+          id: "pc6", no: 6,
+          stem: "I’m sorry. If I ___ busy today, I could show you around the city.",
+          options: ["am not", "won’t be", "are not", "were not"],
+          ans: 3, answer: "were not", pts: 4,
+          ex: {
+            clue: "後句為 could show（與現在事實相反的假設語氣），否定條件句用 were not。",
+            words: "show sb. around 帶某人四處參觀",
+            grammar: "If + S + were not ..., S + could + VR。",
+            opts_trans: ["現在式否定", "未來式否定", "現在式且不搭 I", "假設語氣專用 were not"],
+            why: "雖然有 today，但因事實相反，假設語氣 be 動詞仍一律用 were。",
+            trans: "抱歉。如果我今天不忙的話，就可以帶你逛逛這座城市了。"
+          }
+        },
+        {
+          id: "pc7", no: 7,
+          stem: "Summer and fall are the seasons ___ typhoons occur most often.",
+          options: ["which", "that", "where", "when"],
+          ans: 3, answer: "when", pts: 4,
+          ex: {
+            clue: "先行詞 the seasons（季節，時間概念），後面 typhoons occur most often（不及物動詞完整子句），選關係副詞 when。",
+            words: "season n. 季節；typhoon n. 颱風；occur v. 發生",
+            grammar: "the seasons when（= in which）+ 完整子句。",
+            opts_trans: ["關代（缺主受詞才用）", "關代（同上）", "關係副詞（地點）", "關係副詞（時間）"],
+            why: "seasons 表示時間，且子句結構完整，選 when。",
+            trans: "夏天和秋天是颱風最常發生的季節。"
+          }
+        },
+        {
+          id: "pc8", no: 8,
+          stem: "If Julie had a motorcycle license, she ___ to school instead of taking the bus.",
+          options: ["might ride", "will ride", "rides", "rode"],
+          ans: 0, answer: "might ride", pts: 4,
+          ex: {
+            clue: "if 子句用過去式 had，主要子句須用 would/could/might/should + VR。",
+            words: "motorcycle license 機車駕照；instead of 而不是",
+            grammar: "If + S + V-ed, S + might + VR。",
+            opts_trans: ["過去式助動詞＋VR（符合假設）", "未來式", "現在式", "過去簡單式（缺助動詞）"],
+            why: "第二條件句主句需搭配過去式助動詞，只有 might ride 正確。",
+            trans: "如果 Julie 有機車駕照，她可能會騎車上學而不是搭公車。"
+          }
+        },
+        {
+          id: "pc9", no: 9,
+          stem: "Rachel has three dogs; one is white, ___ is brown, and ___ is black.",
+          options: ["other … the other", "one … another", "another … the other", "other … another"],
+          ans: 2, answer: "another … the other", pts: 4,
+          ex: {
+            clue: "總數明確為 three dogs：第一隻 one，第二隻 another，最後剩下那隻 the other。",
+            words: "brown adj. 棕色的",
+            grammar: "one ..., another ..., and the other ...（三者固定配對）。",
+            opts_trans: ["第一格誤用 other", "第二格誤用 another", "正確的三者配對", "兩格皆誤"],
+            why: "三隻狗分別稱呼 one → another → the other。",
+            trans: "Rachel 有三隻狗；一隻是白的，另一隻是棕的，剩下那隻是黑的。"
+          }
+        },
+        {
+          id: "pc10", no: 10,
+          stem: "The nutrition facts label is the place ___ you can find how much sugar is in a drink.",
+          options: ["which", "where", "when", "that"],
+          ans: 1, answer: "where", pts: 4,
+          ex: {
+            clue: "先行詞 the place（地點），後方子句 you can find how much sugar is in a drink 結構完整，用關係副詞 where。",
+            words: "nutrition facts label 營養標示；sugar n. 糖",
+            grammar: "the place where（= on/in which）+ S + V + O。",
+            opts_trans: ["關代（不可接完整子句）", "關係副詞（地點）", "關係副詞（時間）", "非地點關係副詞"],
+            why: "you（主詞）+ can find（動詞）+ 間接問句（受詞）已完整，故選 where。",
+            trans: "營養標示就是你可以查到飲料裡含多少糖的地方。"
+          }
+        }
+      ]
+    },
+    {
+      id: "pt_fill",
+      shortTitle: "實力・填充",
+      title: "實力測驗｜二、填充",
+      subtitle: "依中文提示填入正確字詞（每格 2 分，共 5 格，10 分）",
+      type: "fill",
+      points: 10,
+      questions: [
+        {
+          id: "pf1", no: 1,
+          cn: "如果你有能力改變世界，你會做什麼？",
+          en: "If you ((0)) the power to change the world, what ((1)) you ((2))?",
+          blanks: [
+            {label: "(h)", ans: "had", accept: ["had"]},
+            {label: "(w)", ans: "would", accept: ["would"]},
+            {label: "(d)", ans: "do", accept: ["do"]}
+          ],
+          pts: 2,
+          ex: {
+            clue: "與現在事實相反的假設問句：if 子句用過去式 had，主要疑問句用 would + S + VR（do）。",
+            words: "power n. 能力，力量；change the world 改變世界",
+            grammar: "If + S + V-ed, what would + S + VR?",
+            trans: "如果你有能力改變世界，你會做什麼？"
+          }
+        },
+        {
+          id: "pf2", no: 2,
+          cn: "Sandra 的待辦事項清單上有很多事情。她剛完成了一項，然後接著做另一項。",
+          en: "There are many things on Sandra’s to-do list. She’s just finished ((0)) and moved on to ((1)).",
+          blanks: [
+            {label: "(o)", ans: "one", accept: ["one"]},
+            {label: "(a)", ans: "another", accept: ["another"]}
+          ],
+          pts: 2,
+          ex: {
+            clue: "many things 表示數量眾多且未定確切總數，用 one ... another。",
+            words: "to-do list 待辦事項清單；move on to 接著進行下一項",
+            grammar: "one ..., and ... another（未限定最後一個時）。",
+            trans: "Sandra 的待辦事項清單上有很多事情。她剛完成了一項，然後接著做另一項。"
+          }
+        }
+      ]
+    },
+    {
+      id: "pt_sent",
+      shortTitle: "實力・句型",
+      title: "實力測驗｜三、句型練習",
+      subtitle: "句子重組、改寫與合併（每題 10 分，共 50 分）",
+      type: "sentence",
+      points: 50,
+      questions: [
+        {
+          id: "ps1", no: 1,
+          task: "【句子重組】were me / You would / if you / make the same decision / as I did",
+          answer: "You would make the same decision as I did if you were me.",
+          accept: [
+            "You would make the same decision as I did if you were me.",
+            "If you were me, you would make the same decision as I did."
+          ],
+          pts: 10,
+          ex: {
+            clue: "主要子句放句首（You would make the same decision as I did），if 條件句放句尾且中間不加逗號。",
+            words: "make the same decision 做相同的決定",
+            grammar: "S + would + VR + if + S + were ...（與現在事實相反的假設語氣）。",
+            trans: "如果你是我的話，你會做出跟我一樣的決定。"
+          }
+        },
+        {
+          id: "ps2", no: 2,
+          task: "【句子重組】a buffet restaurant / you can try / a variety of seafood / where / I know",
+          answer: "I know a buffet restaurant where you can try a variety of seafood.",
+          accept: [
+            "I know a buffet restaurant where you can try a variety of seafood."
+          ],
+          pts: 10,
+          ex: {
+            clue: "先接主要子句 I know a buffet restaurant，再用關係副詞 where 連接完整子句 you can try a variety of seafood。",
+            words: "buffet restaurant 自助餐廳；a variety of 各式各樣的；seafood n. 海鮮",
+            grammar: "地點名詞 + where + S + V + O。",
+            trans: "我知道一間可以品嚐各式海鮮的自助餐廳。"
+          }
+        },
+        {
+          id: "ps3", no: 3,
+          task: "【句子重組】whenever / come by our place / Please / you are in town / do",
+          answer: "Please do come by our place whenever you are in town.",
+          accept: [
+            "Please do come by our place whenever you are in town."
+          ],
+          pts: 10,
+          ex: {
+            clue: "禮貌強調祈使句：Please do + 原形動詞片語 come by our place + 副詞子句 whenever you are in town。",
+            words: "come by 順道來訪；whenever conj. 無論何時；in town 在城裡／在附近",
+            grammar: "Please do + VR（務必……）。",
+            trans: "無論你何時來到城裡，請務必順道來我們家坐坐。"
+          }
+        },
+        {
+          id: "ps4", no: 4,
+          task: "【句子改寫】We have two options: we can either fix the bike or buy a new one.（用「一個……另一個……」改寫）",
+          answer: "We have two options: one is to fix the bike, and the other is to buy a new one.",
+          accept: [
+            "We have two options: one is to fix the bike, and the other is to buy a new one.",
+            "We have two options: one is fixing the bike, and the other is buying a new one."
+          ],
+          pts: 10,
+          ex: {
+            clue: "總數為 two options，依序用 one is to ..., and the other is to ... 改寫。",
+            words: "option n. 選項；either ... or ... 不是……就是……；fix v. 修理",
+            grammar: "one ..., and the other ...（限定兩者）；不定詞 to VR 作主詞補語。",
+            trans: "我們有兩個選擇：一個是修腳踏車，另一個是買一輛新的。"
+          }
+        },
+        {
+          id: "ps5", no: 5,
+          task: "【句子合併】1969 was the memorable year. / Humans walked on the Moon for the first time in that year.（用關係副詞合併）",
+          answer: "1969 was the memorable year when humans walked on the Moon for the first time.",
+          accept: [
+            "1969 was the memorable year when humans walked on the Moon for the first time.",
+            "1969 was the memorable year in which humans walked on the Moon for the first time."
+          ],
+          pts: 10,
+          ex: {
+            clue: "第二句的 in that year 代表時間，改寫為關係副詞 when 接在 the memorable year 後面。",
+            words: "memorable adj. 令人難忘的；human n. 人類；for the first time 第一次",
+            grammar: "時間先行詞 + when（= in which）+ S + V（刪去原句重複的 in that year）。",
+            trans: "1969 年是人類首次登上月球的那個難忘年份。"
+          }
+        }
+      ]
+    }
+  ]
+};
+</script>
+<script src="../assets/exam-engine.js"></script>
+</body>
+</html>
