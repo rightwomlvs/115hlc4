@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>翰林技英 Choice 第四冊 互動教材</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<style>
+  .pinned-card {
+    border: 2px solid #f59e0b;
+    box-shadow: 0 10px 25px -5px rgba(245, 158, 11, 0.18), 0 4px 10px -4px rgba(15, 23, 42, 0.08);
+    background: linear-gradient(180deg, #fffbeb 0%, #ffffff 42%);
+  }
+  .filter-pill.active {
+    background-color: #1e293b;
+    color: #ffffff;
+    border-color: #1e293b;
+  }
+  #pendingToast {
+    transition: opacity 0.25s ease, transform 0.25s ease;
+  }
+</style>
+</head>
+<body class="bg-slate-100 min-h-screen text-slate-800">
+<div class="max-w-5xl mx-auto p-5 md:p-6">
+    <header class="text-center mb-8">
+        <h1 class="text-3xl md:text-4xl font-extrabold text-slate-800">
+            翰林技英 Choice 第四冊<img id="adminAvatar" src="j.png" alt="" aria-hidden="true" draggable="false" style="display:inline-block; width:44px; height:44px; border-radius:9999px; border:2px solid #fff; box-shadow:0 3px 8px rgba(0,0,0,.18); cursor:pointer; margin-left:10px; vertical-align:middle; transition:transform .12s; user-select:none; -webkit-user-drag:none;"><span id="avatarHint" style="display:inline-block; font-size:13px; color:#94a3b8; opacity:0; transition:opacity .25s; pointer-events:none; margin-left:6px; vertical-align:middle;"></span>
+        </h1>
+        <p class="text-slate-500 mt-2 text-sm md:text-base">互動式課堂教材：字卡、S+V 句型挑戰、課本配套、考速快刷與職場商英</p>
+    </header>
+
+    <section class="bg-gradient-to-r from-indigo-600 to-purple-600 rounded-2xl shadow-lg p-6 mb-6 text-white">
+        <div class="flex flex-col md:flex-row md:items-center justify-between gap-4">
+            <div>
+                <h2 class="text-2xl font-bold">🎮 單字練習平台</h2>
+                <p class="text-indigo-100 mt-1 text-sm">全冊六課單字片語：14 種題型、錯題特訓、單元金榜</p>
+            </div>
+            <div class="flex flex-wrap gap-3">
+                <a href="quizlet.html" class="inline-flex items-center gap-2 bg-[#4255FF] text-white font-bold px-5 py-3 rounded-xl hover:bg-[#3341cc] transition shadow"><img src="quizlet-icon.png" alt="" class="w-6 h-6 rounded-md">Quizlet</a>
+                <a href="https://rightwomlvs.github.io/115hlc4vocab/" target="_blank" rel="noopener" data-pending="1" data-label="第四冊單字自主練習平台（Phase 2 建置）" class="inline-flex items-center gap-2 bg-white text-indigo-700 font-bold px-5 py-3 rounded-xl hover:bg-indigo-50 transition shadow">📝 自主練習</a>
+            </div>
+        </div>
+    </section>
+
+    <nav id="filterBar" aria-label="單元篩選" class="sticky top-2 z-30 bg-white/95 backdrop-blur border border-slate-200 shadow-sm rounded-2xl p-2.5 mb-6 flex flex-wrap gap-2 items-center">
+        <button type="button" data-filter="all" class="filter-pill active px-3.5 py-1.5 rounded-xl text-sm font-bold border border-slate-200 text-slate-600 hover:bg-slate-100 transition">全部單元</button>
+        <button type="button" data-filter="pinned" class="filter-pill px-3.5 py-1.5 rounded-xl text-sm font-bold border border-amber-200 text-amber-700 bg-amber-50 hover:bg-amber-100 transition">🔥 目前進度</button>
+        <button type="button" data-filter="exam1" class="filter-pill px-3.5 py-1.5 rounded-xl text-sm font-bold border border-slate-200 text-slate-600 hover:bg-slate-100 transition">第一次段考 (L1–L2)</button>
+        <button type="button" data-filter="exam2" class="filter-pill px-3.5 py-1.5 rounded-xl text-sm font-bold border border-slate-200 text-slate-600 hover:bg-slate-100 transition">第二次段考 (L3–L4)</button>
+        <button type="button" data-filter="exam3" class="filter-pill px-3.5 py-1.5 rounded-xl text-sm font-bold border border-slate-200 text-slate-600 hover:bg-slate-100 transition">期末考 (L5–L6)</button>
+        <button type="button" data-filter="esp" class="filter-pill px-3.5 py-1.5 rounded-xl text-sm font-bold border border-slate-200 text-slate-600 hover:bg-slate-100 transition">💼 商英 &amp; 🥫 易開罐</button>
+    </nav>
+
+    <section id="pinnedContainer" class="space-y-5 mb-8 hidden" aria-label="目前授課進度置頂區"></section>
+
+    <main id="unitList" class="space-y-6">
+        <!-- L01 -->
+        <section class="bg-white rounded-2xl shadow p-6" data-lesson="L01" data-exam-group="exam1">
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+                <h2 class="text-xl md:text-2xl font-bold text-slate-700">L01 Moving Forward After a Breakup</h2>
+                <span class="bg-emerald-100 text-emerald-700 text-xs md:text-sm font-semibold px-3 py-1 rounded-full">Phase 1 樣板</span>
+            </div>
+            <p class="text-slate-500 text-sm mb-4">主題：生命教育（走出失戀陰霾與自我成長）｜文法：過去完成式、非限定關係子句</p>
+            <div class="flex flex-wrap gap-2.5">
+                <a href="L01/L01-flashcards.html" data-pending="1" class="inline-flex items-center gap-1.5 bg-blue-600 text-white font-bold px-4 py-2.5 rounded-xl hover:bg-blue-700 transition text-sm md:text-base">🔤 字卡</a>
+                <a href="L01/L01-SV-challenge.html" data-pending="1" class="inline-flex items-center gap-1.5 bg-emerald-600 text-white font-bold px-4 py-2.5 rounded-xl hover:bg-emerald-700 transition text-sm md:text-base">🎯 S+V 挑戰</a>
+                <a href="L01/L01-exercises.html" data-pending="1" class="inline-flex items-center gap-1.5 bg-rose-600 text-white font-bold px-4 py-2.5 rounded-xl hover:bg-rose-700 transition text-sm md:text-base">📔 課本Exercises</a>
+                <a href="L01/L01-sentence-pattern.html" data-pending="1" class="inline-flex items-center gap-1.5 bg-cyan-600 text-white font-bold px-4 py-2.5 rounded-xl hover:bg-cyan-700 transition text-sm md:text-base">📖 句型手冊</a>
+                <a href="L01/L01-workbook.html" data-pending="1" class="inline-flex items-center gap-1.5 bg-orange-600 text-white font-bold px-4 py-2.5 rounded-xl hover:bg-orange-700 transition text-sm md:text-base">✍️ 習作</a>
+                <a href="L01/L01-quiz.html" data-quiz-link="L01" class="inline-flex items-center gap-1.5 bg-violet-600 text-white font-bold px-4 py-2.5 rounded-xl hover:bg-violet-700 transition text-sm md:text-base shadow-sm">📝 隨堂測驗</a>
+                <a href="L01/L01-speed-quiz.html" data-speed-link="L01" class="inline-flex items-center gap-1.5 bg-amber-500 text-white font-bold px-4 py-2.5 rounded-xl hover:bg-amber-600 transition text-sm md:text-base shadow-sm">⚡ 考速快刷</a>
+                <a href="L01/L01-assessment.html" data-assess-link="L01" data-pending="1" class="inline-flex items-center gap-1.5 bg-teal-600 text-white font-bold px-4 py-2.5 rounded-xl hover:bg-teal-700 transition text-sm md:text-base">📘 學習評量</a>
+                <a href="L01/L01-adv-assessment.html" data-adv-link="L01" data-pending="1" class="inline-flex items-center gap-1.5 bg-fuchsia-600 text-white font-bold px-4 py-2.5 rounded-xl hover:bg-fuchsia-700 transition text-sm md:text-base">📗 進階評量</a>
+                <a href="L01/L01-videos.html" data-pending="1" data-label="L01 有聲漫劇（目前 Gate 3 進行中）" class="inline-flex items-center gap-1.5 bg-zinc-800 text-white font-bold px-4 py-2.5 rounded-xl hover:bg-zinc-900 transition text-sm md:text-base">🎬 教學影片</a>
+            </div>
+        </section>
+
+        <!-- L02 -->
+        <section class="bg-white rounded-2xl shadow p-6" data-lesson="L02" data-exam-group="exam1">
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+                <h2 class="text-xl md:text-2xl font-bold text-slate-700">L02 Real, Fake, or AI?</h2>
+                <span class="bg-slate-100 text-slate-600 text-xs md:text-sm font-semibold px-3 py-1 rounded-full">待建置</span>
+            </div>
+            <p class="text-slate-500 text-sm mb-4">主題：資訊教育（媒體識讀與 AI 真偽查核）｜文法：與現在事實相反假設語氣、one... the other / another...</p>
+            <div class="flex flex-wrap gap-2.5">
+                <a href="L02/L02-flashcards.html" data-pending="1" class="inline-flex items-center gap-1.5 bg-blue-600 text-white font-bold px-4 py-2.5 rounded-xl hover:bg-blue-700 transition text-sm md:text-base">🔤 字卡</a>
+                <a href="L02/L02-SV-challenge.html" data-pending="1" class="inline-flex items-center gap-1.5 bg-emerald-600 text-white font-bold px-4 py-2.5 rounded-xl hover:bg-emerald-700 transition text-sm md:text-base">🎯 S+V 挑戰</a>
+                <a href="L02/L02-exercises.html" data-pending="1" class="inline-flex items-center gap-1.5 bg-rose-600 text-white font-bold px-4 py-2.5 rounded-xl hover:bg-rose-700 transition text-sm md:text-base">📔 課本Exercises</a>
+                <a href="L02/L02-sentence-pattern.html" data-pending="1" class="inline-flex items-center gap-1.5 bg-cyan-600 text-white font-bold px-4 py-2.5 rounded-xl hover:bg-cyan-700 transition text-sm md:text-base">📖 句型手冊</a>
+                <a href="L02/L02-workbook.html" data-pending="1" class="inline-flex items-center gap-1.5 bg-orange-600 text-white font-bold px-4 py-2.5 rounded-xl hover:bg-orange-700 transition text-sm md:text-base">✍️ 習作</a>
+                <a href="L02/L02-quiz.html" data-quiz-link="L02" data-pending="1" class="inline-flex items-center gap-1.5 bg-violet-600 text-white font-bold px-4 py-2.5 rounded-xl hover:bg-violet-700 transition text-sm md:text-base">📝 隨堂測驗</a>
+                <a href="L02/L02-speed-quiz.html" data-speed-link="L02" data-pending="1" class="inline-flex items-center gap-1.5 bg-amber-500 text-white font-bold px-4 py-2.5 rounded-xl hover:bg-amber-600 transition text-sm md:text-base">⚡ 考速快刷</a>
+                <a href="L02/L02-assessment.html" data-assess-link="L02" data-pending="1" class="inline-flex items-center gap-1.5 bg-teal-600 text-white font-bold px-4 py-2.5 rounded-xl hover:bg-teal-700 transition text-sm md:text-base">📘 學習評量</a>
+                <a href="L02/L02-adv-assessment.html" data-adv-link="L02" data-pending="1" class="inline-flex items-center gap-1.5 bg-fuchsia-600 text-white font-bold px-4 py-2.5 rounded-xl hover:bg-fuchsia-700 transition text-sm md:text-base">📗 進階評量</a>
+                <a href="L02/L02-videos.html" data-pending="1" data-label="L02 Vox 雙語解說動畫（待嵌入影片頁）" class="inline-flex items-center gap-1.5 bg-zinc-800 text-white font-bold px-4 py-2.5 rounded-xl hover:bg-zinc-900 transition text-sm md:text-base">🎬 教學影片</a>
+            </div>
+        </section>
+
+        <!-- R12 -->
+        <section class="bg-white rounded-2xl shadow p-6" data-lesson="R12" data-exam-group="exam1">
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+                <h2 class="text-xl md:text-2xl font-bold text-slate-700">R12 複習卷｜第 1～2 課</h2>
+                <span class="bg-amber-100 text-amber-700 text-xs md:text-sm font-semibold px-3 py-1 rounded-full">第一次段考</span>
+            </div>
+            <p class="text-slate-500 text-sm mb-4">範圍：L01 Moving Forward After a Breakup、L02 Real, Fake, or AI?</p>
+            <div class="flex flex-wrap gap-2.5">
+                <a href="R12/R12-assessment.html" data-assess-link="R12" data-pending="1" class="inline-flex items-center gap-1.5 bg-teal-600 text-white font-bold px-4 py-2.5 rounded-xl hover:bg-teal-700 transition text-sm md:text-base">📘 學習評量</a>
+                <a href="R12/R12-adv-assessment.html" data-adv-link="R12" data-pending="1" class="inline-flex items-center gap-1.5 bg-fuchsia-600 text-white font-bold px-4 py-2.5 rounded-xl hover:bg-fuchsia-700 transition text-sm md:text-base">📗 進階評量</a>
+            </div>
+        </section>
+
+        <!-- L03 -->
+        <section class="bg-white rounded-2xl shadow p-6" data-lesson="L03" data-exam-group="exam2">
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+                <h2 class="text-xl md:text-2xl font-bold text-slate-700">L03 Your Job, Your Choice: No Gender Limits</h2>
+                <span class="bg-slate-100 text-slate-600 text-xs md:text-sm font-semibold px-3 py-1 rounded-full">待建置</span>
+            </div>
+            <p class="text-slate-500 text-sm mb-4">主題：性別平等教育（打破職業性別框架）｜文法：關代簡化現在分詞片語、Some... others / the others...</p>
+            <div class="flex flex-wrap gap-2.5">
+                <a href="L03/L03-flashcards.html" data-pending="1" class="inline-flex items-center gap-1.5 bg-blue-600 text-white font-bold px-4 py-2.5 rounded-xl hover:bg-blue-700 transition text-sm md:text-base">🔤 字卡</a>
+                <a href="L03/L03-SV-challenge.html" data-pending="1" class="inline-flex items-center gap-1.5 bg-emerald-600 text-white font-bold px-4 py-2.5 rounded-xl hover:bg-emerald-700 transition text-sm md:text-base">🎯 S+V 挑戰</a>
+                <a href="L03/L03-exercises.html" data-pending="1" class="inline-flex items-center gap-1.5 bg-rose-600 text-white font-bold px-4 py-2.5 rounded-xl hover:bg-rose-700 transition text-sm md:text-base">📔 課本Exercises</a>
+                <a href="L03/L03-sentence-pattern.html" data-pending="1" class="inline-flex items-center gap-1.5 bg-cyan-600 text-white font-bold px-4 py-2.5 rounded-xl hover:bg-cyan-700 transition text-sm md:text-base">📖 句型手冊</a>
+                <a href="L03/L03-workbook.html" data-pending="1" class="inline-flex items-center gap-1.5 bg-orange-600 text-white font-bold px-4 py-2.5 rounded-xl hover:bg-orange-700 transition text-sm md:text-base">✍️ 習作</a>
+                <a href="L03/L03-quiz.html" data-quiz-link="L03" data-pending="1" class="inline-flex items-center gap-1.5 bg-violet-600 text-white font-bold px-4 py-2.5 rounded-xl hover:bg-violet-700 transition text-sm md:text-base">📝 隨堂測驗</a>
+                <a href="L03/L03-speed-quiz.html" data-speed-link="L03" data-pending="1" class="inline-flex items-center gap-1.5 bg-amber-500 text-white font-bold px-4 py-2.5 rounded-xl hover:bg-amber-600 transition text-sm md:text-base">⚡ 考速快刷</a>
+                <a href="L03/L03-assessment.html" data-assess-link="L03" data-pending="1" class="inline-flex items-center gap-1.5 bg-teal-600 text-white font-bold px-4 py-2.5 rounded-xl hover:bg-teal-700 transition text-sm md:text-base">📘 學習評量</a>
+                <a href="L03/L03-adv-assessment.html" data-adv-link="L03" data-pending="1" class="inline-flex items-center gap-1.5 bg-fuchsia-600 text-white font-bold px-4 py-2.5 rounded-xl hover:bg-fuchsia-700 transition text-sm md:text-base">📗 進階評量</a>
+                <a href="ESP/lh1-interview.html" data-pending="1" class="inline-flex items-center gap-1.5 bg-sky-600 text-white font-bold px-4 py-2.5 rounded-xl hover:bg-sky-700 transition text-sm md:text-base">💼 LH1 面試自介</a>
+            </div>
+        </section>
+
+        <!-- L04 -->
+        <section class="bg-white rounded-2xl shadow p-6" data-lesson="L04" data-exam-group="exam2">
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+                <h2 class="text-xl md:text-2xl font-bold text-slate-700">L04 Science in the Kitchen</h2>
+                <span class="bg-slate-100 text-slate-600 text-xs md:text-sm font-semibold px-3 py-1 rounded-full">待建置</span>
+            </div>
+            <p class="text-slate-500 text-sm mb-4">主題：生活科學（廚房裡的料理科學）｜文法：關代簡化過去分詞片語、until / not... until...</p>
+            <div class="flex flex-wrap gap-2.5">
+                <a href="L04/L04-flashcards.html" data-pending="1" class="inline-flex items-center gap-1.5 bg-blue-600 text-white font-bold px-4 py-2.5 rounded-xl hover:bg-blue-700 transition text-sm md:text-base">🔤 字卡</a>
+                <a href="L04/L04-SV-challenge.html" data-pending="1" class="inline-flex items-center gap-1.5 bg-emerald-600 text-white font-bold px-4 py-2.5 rounded-xl hover:bg-emerald-700 transition text-sm md:text-base">🎯 S+V 挑戰</a>
+                <a href="L04/L04-exercises.html" data-pending="1" class="inline-flex items-center gap-1.5 bg-rose-600 text-white font-bold px-4 py-2.5 rounded-xl hover:bg-rose-700 transition text-sm md:text-base">📔 課本Exercises</a>
+                <a href="L04/L04-sentence-pattern.html" data-pending="1" class="inline-flex items-center gap-1.5 bg-cyan-600 text-white font-bold px-4 py-2.5 rounded-xl hover:bg-cyan-700 transition text-sm md:text-base">📖 句型手冊</a>
+                <a href="L04/L04-workbook.html" data-pending="1" class="inline-flex items-center gap-1.5 bg-orange-600 text-white font-bold px-4 py-2.5 rounded-xl hover:bg-orange-700 transition text-sm md:text-base">✍️ 習作</a>
+                <a href="L04/L04-quiz.html" data-quiz-link="L04" data-pending="1" class="inline-flex items-center gap-1.5 bg-violet-600 text-white font-bold px-4 py-2.5 rounded-xl hover:bg-violet-700 transition text-sm md:text-base">📝 隨堂測驗</a>
+                <a href="L04/L04-speed-quiz.html" data-speed-link="L04" data-pending="1" class="inline-flex items-center gap-1.5 bg-amber-500 text-white font-bold px-4 py-2.5 rounded-xl hover:bg-amber-600 transition text-sm md:text-base">⚡ 考速快刷</a>
+                <a href="L04/L04-assessment.html" data-assess-link="L04" data-pending="1" class="inline-flex items-center gap-1.5 bg-teal-600 text-white font-bold px-4 py-2.5 rounded-xl hover:bg-teal-700 transition text-sm md:text-base">📘 學習評量</a>
+                <a href="L04/L04-adv-assessment.html" data-adv-link="L04" data-pending="1" class="inline-flex items-center gap-1.5 bg-fuchsia-600 text-white font-bold px-4 py-2.5 rounded-xl hover:bg-fuchsia-700 transition text-sm md:text-base">📗 進階評量</a>
+            </div>
+        </section>
+
+        <!-- R34 -->
+        <section class="bg-white rounded-2xl shadow p-6" data-lesson="R34" data-exam-group="exam2">
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+                <h2 class="text-xl md:text-2xl font-bold text-slate-700">R34 複習卷｜第 3～4 課</h2>
+                <span class="bg-amber-100 text-amber-700 text-xs md:text-sm font-semibold px-3 py-1 rounded-full">第二次段考</span>
+            </div>
+            <p class="text-slate-500 text-sm mb-4">範圍：L03 Your Job, Your Choice、L04 Science in the Kitchen</p>
+            <div class="flex flex-wrap gap-2.5">
+                <a href="R34/R34-assessment.html" data-assess-link="R34" data-pending="1" class="inline-flex items-center gap-1.5 bg-teal-600 text-white font-bold px-4 py-2.5 rounded-xl hover:bg-teal-700 transition text-sm md:text-base">📘 學習評量</a>
+                <a href="R34/R34-adv-assessment.html" data-adv-link="R34" data-pending="1" class="inline-flex items-center gap-1.5 bg-fuchsia-600 text-white font-bold px-4 py-2.5 rounded-xl hover:bg-fuchsia-700 transition text-sm md:text-base">📗 進階評量</a>
+            </div>
+        </section>
+
+        <!-- L05 -->
+        <section class="bg-white rounded-2xl shadow p-6" data-lesson="L05" data-exam-group="exam3">
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+                <h2 class="text-xl md:text-2xl font-bold text-slate-700">L05 The Supermarket War</h2>
+                <span class="bg-slate-100 text-slate-600 text-xs md:text-sm font-semibold px-3 py-1 rounded-full">待建置</span>
+            </div>
+            <p class="text-slate-500 text-sm mb-4">主題：商業行銷（超市行銷心理與客訴應對）｜文法：require / suggest that...、強調句 It is/was... that...</p>
+            <div class="flex flex-wrap gap-2.5">
+                <a href="L05/L05-flashcards.html" data-pending="1" class="inline-flex items-center gap-1.5 bg-blue-600 text-white font-bold px-4 py-2.5 rounded-xl hover:bg-blue-700 transition text-sm md:text-base">🔤 字卡</a>
+                <a href="L05/L05-SV-challenge.html" data-pending="1" class="inline-flex items-center gap-1.5 bg-emerald-600 text-white font-bold px-4 py-2.5 rounded-xl hover:bg-emerald-700 transition text-sm md:text-base">🎯 S+V 挑戰</a>
+                <a href="L05/L05-exercises.html" data-pending="1" class="inline-flex items-center gap-1.5 bg-rose-600 text-white font-bold px-4 py-2.5 rounded-xl hover:bg-rose-700 transition text-sm md:text-base">📔 課本Exercises</a>
+                <a href="L05/L05-sentence-pattern.html" data-pending="1" class="inline-flex items-center gap-1.5 bg-cyan-600 text-white font-bold px-4 py-2.5 rounded-xl hover:bg-cyan-700 transition text-sm md:text-base">📖 句型手冊</a>
+                <a href="L05/L05-workbook.html" data-pending="1" class="inline-flex items-center gap-1.5 bg-orange-600 text-white font-bold px-4 py-2.5 rounded-xl hover:bg-orange-700 transition text-sm md:text-base">✍️ 習作</a>
+                <a href="L05/L05-quiz.html" data-quiz-link="L05" data-pending="1" class="inline-flex items-center gap-1.5 bg-violet-600 text-white font-bold px-4 py-2.5 rounded-xl hover:bg-violet-700 transition text-sm md:text-base">📝 隨堂測驗</a>
+                <a href="L05/L05-speed-quiz.html" data-speed-link="L05" data-pending="1" class="inline-flex items-center gap-1.5 bg-amber-500 text-white font-bold px-4 py-2.5 rounded-xl hover:bg-amber-600 transition text-sm md:text-base">⚡ 考速快刷</a>
+                <a href="L05/L05-assessment.html" data-assess-link="L05" data-pending="1" class="inline-flex items-center gap-1.5 bg-teal-600 text-white font-bold px-4 py-2.5 rounded-xl hover:bg-teal-700 transition text-sm md:text-base">📘 學習評量</a>
+                <a href="L05/L05-adv-assessment.html" data-adv-link="L05" data-pending="1" class="inline-flex items-center gap-1.5 bg-fuchsia-600 text-white font-bold px-4 py-2.5 rounded-xl hover:bg-fuchsia-700 transition text-sm md:text-base">📗 進階評量</a>
+                <a href="ESP/lh2-marketing.html" data-pending="1" class="inline-flex items-center gap-1.5 bg-sky-600 text-white font-bold px-4 py-2.5 rounded-xl hover:bg-sky-700 transition text-sm md:text-base">📊 LH2 行銷英語</a>
+            </div>
+        </section>
+
+        <!-- L06 -->
+        <section class="bg-white rounded-2xl shadow p-6" data-lesson="L06" data-exam-group="exam3">
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+                <h2 class="text-xl md:text-2xl font-bold text-slate-700">L06 My Comic-Con Adventures</h2>
+                <span class="bg-slate-100 text-slate-600 text-xs md:text-sm font-semibold px-3 py-1 rounded-full">待建置</span>
+            </div>
+            <p class="text-slate-500 text-sm mb-4">主題：多元文化教育（動漫展體驗與流行文化）｜文法：虛受詞 it、感嘆句</p>
+            <div class="flex flex-wrap gap-2.5">
+                <a href="L06/L06-flashcards.html" data-pending="1" class="inline-flex items-center gap-1.5 bg-blue-600 text-white font-bold px-4 py-2.5 rounded-xl hover:bg-blue-700 transition text-sm md:text-base">🔤 字卡</a>
+                <a href="L06/L06-SV-challenge.html" data-pending="1" class="inline-flex items-center gap-1.5 bg-emerald-600 text-white font-bold px-4 py-2.5 rounded-xl hover:bg-emerald-700 transition text-sm md:text-base">🎯 S+V 挑戰</a>
+                <a href="L06/L06-exercises.html" data-pending="1" class="inline-flex items-center gap-1.5 bg-rose-600 text-white font-bold px-4 py-2.5 rounded-xl hover:bg-rose-700 transition text-sm md:text-base">📔 課本Exercises</a>
+                <a href="L06/L06-sentence-pattern.html" data-pending="1" class="inline-flex items-center gap-1.5 bg-cyan-600 text-white font-bold px-4 py-2.5 rounded-xl hover:bg-cyan-700 transition text-sm md:text-base">📖 句型手冊</a>
+                <a href="L06/L06-workbook.html" data-pending="1" class="inline-flex items-center gap-1.5 bg-orange-600 text-white font-bold px-4 py-2.5 rounded-xl hover:bg-orange-700 transition text-sm md:text-base">✍️ 習作</a>
+                <a href="L06/L06-quiz.html" data-quiz-link="L06" data-pending="1" class="inline-flex items-center gap-1.5 bg-violet-600 text-white font-bold px-4 py-2.5 rounded-xl hover:bg-violet-700 transition text-sm md:text-base">📝 隨堂測驗</a>
+                <a href="L06/L06-speed-quiz.html" data-speed-link="L06" data-pending="1" class="inline-flex items-center gap-1.5 bg-amber-500 text-white font-bold px-4 py-2.5 rounded-xl hover:bg-amber-600 transition text-sm md:text-base">⚡ 考速快刷</a>
+                <a href="L06/L06-assessment.html" data-assess-link="L06" data-pending="1" class="inline-flex items-center gap-1.5 bg-teal-600 text-white font-bold px-4 py-2.5 rounded-xl hover:bg-teal-700 transition text-sm md:text-base">📘 學習評量</a>
+                <a href="L06/L06-adv-assessment.html" data-adv-link="L06" data-pending="1" class="inline-flex items-center gap-1.5 bg-fuchsia-600 text-white font-bold px-4 py-2.5 rounded-xl hover:bg-fuchsia-700 transition text-sm md:text-base">📗 進階評量</a>
+            </div>
+        </section>
+
+        <!-- R56 -->
+        <section class="bg-white rounded-2xl shadow p-6" data-lesson="R56" data-exam-group="exam3">
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+                <h2 class="text-xl md:text-2xl font-bold text-slate-700">R56 複習卷｜第 5～6 課</h2>
+                <span class="bg-amber-100 text-amber-700 text-xs md:text-sm font-semibold px-3 py-1 rounded-full">期末考</span>
+            </div>
+            <p class="text-slate-500 text-sm mb-4">範圍：L05 The Supermarket War、L06 My Comic-Con Adventures</p>
+            <div class="flex flex-wrap gap-2.5">
+                <a href="R56/R56-assessment.html" data-assess-link="R56" data-pending="1" class="inline-flex items-center gap-1.5 bg-teal-600 text-white font-bold px-4 py-2.5 rounded-xl hover:bg-teal-700 transition text-sm md:text-base">📘 學習評量</a>
+                <a href="R56/R56-adv-assessment.html" data-adv-link="R56" data-pending="1" class="inline-flex items-center gap-1.5 bg-fuchsia-600 text-white font-bold px-4 py-2.5 rounded-xl hover:bg-fuchsia-700 transition text-sm md:text-base">📗 進階評量</a>
+            </div>
+        </section>
+
+        <!-- R16 -->
+        <section class="bg-white rounded-2xl shadow p-6" data-lesson="R16" data-exam-group="exam3">
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+                <h2 class="text-xl md:text-2xl font-bold text-slate-700">R16 總複習卷｜第 1～6 課</h2>
+                <span class="bg-amber-100 text-amber-700 text-xs md:text-sm font-semibold px-3 py-1 rounded-full">全冊總複習</span>
+            </div>
+            <p class="text-slate-500 text-sm mb-4">範圍：L01～L06 全冊</p>
+            <div class="flex flex-wrap gap-2.5">
+                <a href="R16/R16-assessment.html" data-assess-link="R16" data-pending="1" class="inline-flex items-center gap-1.5 bg-teal-600 text-white font-bold px-4 py-2.5 rounded-xl hover:bg-teal-700 transition text-sm md:text-base">📘 學習評量</a>
+                <a href="R16/R16-adv-assessment.html" data-adv-link="R16" data-pending="1" class="inline-flex items-center gap-1.5 bg-fuchsia-600 text-white font-bold px-4 py-2.5 rounded-xl hover:bg-fuchsia-700 transition text-sm md:text-base">📗 進階評量</a>
+            </div>
+        </section>
+
+        <!-- ESP & 基礎補給站 -->
+        <section class="bg-gradient-to-br from-sky-50 via-white to-emerald-50 border border-sky-200 rounded-2xl shadow p-6" data-lesson="ESP" data-exam-group="esp">
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+                <h2 class="text-xl md:text-2xl font-bold text-slate-800">💼 職場商英 &amp; 🥫 基礎補給站</h2>
+                <span class="bg-sky-100 text-sky-700 text-xs md:text-sm font-semibold px-3 py-1 rounded-full">常駐開放</span>
+            </div>
+            <p class="text-slate-600 text-sm mb-4">第四冊特色配套：結合 Language Highlights、商英大進擊與英文易開罐，支援學習歷程產出與差異化扶助。</p>
+            <div class="flex flex-wrap gap-2.5">
+                <a href="ESP/lh1-interview.html" data-pending="1" class="inline-flex items-center gap-1.5 bg-sky-600 text-white font-bold px-4 py-2.5 rounded-xl hover:bg-sky-700 transition text-sm md:text-base">💼 LH1 面試自我介紹（搭配 L3）</a>
+                <a href="ESP/lh2-marketing.html" data-pending="1" class="inline-flex items-center gap-1.5 bg-indigo-600 text-white font-bold px-4 py-2.5 rounded-xl hover:bg-indigo-700 transition text-sm md:text-base">📊 LH2 行銷英語（搭配 L5）</a>
+                <a href="ESP/business-english.html" data-pending="1" class="inline-flex items-center gap-1.5 bg-slate-700 text-white font-bold px-4 py-2.5 rounded-xl hover:bg-slate-800 transition text-sm md:text-base">🚀 商英大進擊</a>
+                <a href="ESP/easy-can.html" data-pending="1" class="inline-flex items-center gap-1.5 bg-emerald-600 text-white font-bold px-4 py-2.5 rounded-xl hover:bg-emerald-700 transition text-sm md:text-base">🥫 英文易開罐（全冊基礎補給）</a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="text-center text-slate-400 text-sm mt-12 pb-6">
+        <p>翰林技英 Choice 第四冊 · 互動教材（2026–2027）</p>
+    </footer>
+</div>
+
+<div id="pendingToast" class="fixed left-1/2 bottom-6 -translate-x-1/2 z-50 bg-slate-900 text-white text-sm font-medium px-5 py-3 rounded-xl shadow-lg opacity-0 pointer-events-none max-w-[90vw] text-center"></div>
+
+<script>
+"use strict";
+(function(){
+  var DEFAULT_CFG = {
+    pinned: ["L01"],
+    quizzes: {L01: true, L02: false, L03: false, L04: false, L05: false, L06: false},
+    speed_quizzes: {L01: true, L02: false, L03: false, L04: false, L05: false, L06: false},
+    assessments: {L01: false, L02: false, L03: false, L04: false, L05: false, L06: false, R12: false, R34: false, R56: false, R16: false},
+    assessments_adv: {L01: false, L02: false, L03: false, L04: false, L05: false, L06: false, R12: false, R34: false, R56: false, R16: false}
+  };
+
+  var toastTimer = null;
+  function showToast(msg){
+    var t = document.getElementById("pendingToast");
+    if(!t) return;
+    t.textContent = msg;
+    t.style.opacity = "1";
+    t.style.transform = "translate(-50%, 0)";
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){
+      t.style.opacity = "0";
+      t.style.transform = "translate(-50%, 8px)";
+    }, 2800);
+  }
+
+  function applyLocks(root, cfg){
+    function lock(map, sel, attr, label, openClasses){
+      if(!map) return;
+      root.querySelectorAll(sel).forEach(function(a){
+        var L = a.getAttribute(attr);
+        if(map[L] === false){
+          a.removeAttribute("href");
+          a.removeAttribute("data-pending");
+          a.removeAttribute(attr);
+          openClasses.split(" ").forEach(function(c){ a.classList.remove(c); });
+          a.classList.add("bg-slate-300", "text-slate-500", "cursor-not-allowed");
+          a.setAttribute("aria-disabled", "true");
+          a.setAttribute("title", "本課" + label + "尚未開放");
+          a.textContent = "🔒 " + label;
+        }
+      });
+    }
+    lock(cfg.quizzes, "[data-quiz-link]", "data-quiz-link", "隨堂測驗", "bg-violet-600 hover:bg-violet-700");
+    lock(cfg.speed_quizzes, "[data-speed-link]", "data-speed-link", "考速快刷", "bg-amber-500 hover:bg-amber-600");
+    lock(cfg.assessments, "[data-assess-link]", "data-assess-link", "學習評量", "bg-teal-600 hover:bg-teal-700");
+    lock(cfg.assessments_adv, "[data-adv-link]", "data-adv-link", "進階評量", "bg-fuchsia-600 hover:bg-fuchsia-700");
+    if(cfg.escapeRooms){
+      lock(cfg.escapeRooms, "[data-escape-link]", "data-escape-link", "密室逃脫", "bg-red-600 hover:bg-red-700");
+    }
+  }
+
+  function renderPinned(cfg){
+    var container = document.getElementById("pinnedContainer");
+    if(!container) return;
+    container.innerHTML = "";
+    var pinned = Array.isArray(cfg.pinned) ? cfg.pinned : [];
+    if(!pinned.length){
+      container.classList.add("hidden");
+      return;
+    }
+    var count = 0;
+    pinned.forEach(function(id){
+      var orig = document.querySelector('#unitList [data-lesson="' + id + '"]');
+      if(!orig) return;
+      var clone = orig.cloneNode(true);
+      clone.removeAttribute("data-exam-group");
+      clone.setAttribute("data-pinned-clone", id);
+      clone.classList.add("pinned-card");
+      var badge = document.createElement("div");
+      badge.className = "inline-flex items-center gap-1.5 bg-amber-500 text-white text-xs font-bold px-3 py-1 rounded-full mb-3 shadow-sm";
+      badge.textContent = "📌 目前授課進度";
+      clone.insertBefore(badge, clone.firstChild);
+      container.appendChild(clone);
+      count++;
+    });
+    if(count > 0) container.classList.remove("hidden");
+    else container.classList.add("hidden");
+  }
+
+  function bindPendingLinks(root){
+    root.querySelectorAll('a[data-pending="1"]').forEach(function(a){
+      a.addEventListener("click", function(e){
+        e.preventDefault();
+        var lbl = a.getAttribute("data-label") || a.textContent.trim();
+        showToast("🚧 「" + lbl + "」將於下一階段建置上線");
+      });
+    });
+  }
+
+  function bindFilterBar(cfg){
+    var bar = document.getElementById("filterBar");
+    var pinnedBox = document.getElementById("pinnedContainer");
+    var cards = Array.prototype.slice.call(document.querySelectorAll("#unitList > section[data-lesson]"));
+    var pills = Array.prototype.slice.call(bar.querySelectorAll(".filter-pill"));
+    var hasPinned = Array.isArray(cfg.pinned) && cfg.pinned.length > 0;
+
+    function setFilter(mode){
+      pills.forEach(function(p){
+        if(p.getAttribute("data-filter") === mode) p.classList.add("active");
+        else p.classList.remove("active");
+      });
+      if(mode === "all"){
+        if(hasPinned) pinnedBox.classList.remove("hidden");
+        cards.forEach(function(c){ c.classList.remove("hidden"); });
+      } else if(mode === "pinned"){
+        if(hasPinned){
+          pinnedBox.classList.remove("hidden");
+          cards.forEach(function(c){ c.classList.add("hidden"); });
+        } else {
+          pinnedBox.classList.add("hidden");
+          cards.forEach(function(c){ c.classList.add("hidden"); });
+          showToast("目前尚未設定置頂單元（可於後台管理頁設定）");
+        }
+      } else {
+        pinnedBox.classList.add("hidden");
+        cards.forEach(function(c){
+          if(c.getAttribute("data-exam-group") === mode) c.classList.remove("hidden");
+          else c.classList.add("hidden");
+        });
+      }
+    }
+
+    pills.forEach(function(p){
+      p.addEventListener("click", function(){ setFilter(p.getAttribute("data-filter")); });
+    });
+  }
+
+  function boot(cfg){
+    var effective = cfg || DEFAULT_CFG;
+    renderPinned(effective);
+    applyLocks(document, effective);
+    bindPendingLinks(document);
+    bindFilterBar(effective);
+  }
+
+  fetch("config.json", {cache: "no-store"}).then(function(r){
+    if(!r.ok) return null;
+    return r.json();
+  }).then(function(cfg){
+    boot(cfg);
+  }).catch(function(){
+    boot(DEFAULT_CFG);
+  });
+})();
+
+(function(){
+  var img = document.getElementById("adminAvatar");
+  var hint = document.getElementById("avatarHint");
+  if(!img || !hint) return;
+  var n = 0, t1 = null, t2 = null;
+  img.addEventListener("click", function(){
+    clearTimeout(t2);
+    n++;
+    img.style.transform = "scale(.85)";
+    setTimeout(function(){ img.style.transform = ""; }, 120);
+    if(n >= 5){ location.href = "admin.html"; return; }
+    hint.textContent = n + "/5";
+    hint.style.opacity = ".55";
+    clearTimeout(t1);
+    t1 = setTimeout(function(){ n = 0; }, 5000);
+    t2 = setTimeout(function(){ hint.style.opacity = "0"; }, 1200);
+  });
+})();
+</script>
+</body>
+</html>
