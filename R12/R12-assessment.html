@@ -1,0 +1,741 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>R12 第 1～2 課複習｜學習評量卷（翰林技英 Choice 第四冊）</title>
+<link rel="stylesheet" href="../assets/exam-engine.css">
+<style>
+  .passage .ptitle:has(.rc-body) > span{width:100%}
+  .passage p:empty{display:none}
+  .rc-title{font-weight:700;color:var(--accent-dark);font-size:15px;margin-bottom:8px;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:6px}
+  .rc-body{font-weight:400;color:#1f2430;font-size:14.8px;line-height:1.8}
+  .rc-body p{margin:0 0 8px}
+  .rc-body p:last-child{margin-bottom:0}
+  .rc-split{display:grid;grid-template-columns:1.15fr 0.85fr;gap:14px;align-items:start;margin-top:8px}
+  .ig-card{background:#fff;border:1.5px solid #cbd5e1;border-radius:14px;padding:14px;box-shadow:0 2px 6px rgba(15,23,42,.05)}
+  .ig-head{display:flex;align-items:center;gap:10px;margin-bottom:10px}
+  .ig-avatar{width:38px;height:38px;border-radius:999px;background:linear-gradient(135deg,#0f766e,#2dd4bf);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:16px;flex-shrink:0}
+  .ig-user{font-weight:800;color:#0f172a;font-size:14.5px}
+  .ig-text{font-size:14px;color:#1e293b;line-height:1.7;background:#f8fafc;border-radius:10px;padding:10px 12px;border:1px solid #e2e8f0}
+  .ig-actions{display:flex;justify-content:space-between;align-items:center;margin-top:10px;color:#475569;font-size:16px;letter-spacing:4px}
+  .ig-actions .ig-bm{letter-spacing:0}
+  .dlg-line{margin-bottom:6px;padding-left:4px}
+  .dlg-line b{color:var(--accent-dark)}
+  @media (max-width:720px){.rc-split{grid-template-columns:1fr}}
+  @media print{.rc-split{grid-template-columns:1.15fr 0.85fr !important;gap:10px}.ig-card{border-color:#999 !important;box-shadow:none !important}}
+</style>
+</head>
+<body>
+<div id="exam-root"></div>
+<script>
+"use strict";
+window.EXAM_META = {
+  unit: "R12",
+  unitEn: "Review: Lessons 1–2",
+  unitZh: "第 1～2 課複習（L01 走出失戀＋L02 媒體識讀與 AI）｜G4K 學習評量卷：作答、計分、四類詳解與 A4 列印",
+  badge: "Review L1–L2｜115下 技高英文 Choice 版（四）學習評量卷（第 3 回）",
+  theme: "teal",
+  mode: "standard",
+  gateKey: "assessments",
+  homeUrl: "../index.html",
+  configUrl: "../config.json",
+  sourceNote: "題目來源：翰林出版 115 下技術型高中 G4K 學習評量卷－英文（4）C 版（第 1～2 課複習）。本頁面為互動教學練習教材，僅供課堂使用。"
+};
+
+window.DATA = {
+  num: 3,
+  en: "Review: Lessons 1–2",
+  zh: "第 1～2 課複習（L01 Moving Forward After a Breakup / L02 Real, Fake, or AI?）",
+  sections: [
+    {
+      id: "sec1",
+      shortTitle: "文意字彙",
+      title: "一、文意字彙",
+      subtitle: "每題 2 分，共 20 分（1～7 題依句意選字；8～10 題選出與畫底線字意思最接近的答案）",
+      type: "choice",
+      points: 20,
+      questions: [
+        {
+          id: "v1", no: 1,
+          stem: "The government issued（發布）a weather ___ because of the typhoon.",
+          options: ["spice", "alert", "passion", "mess"],
+          ans: 1, answer: "alert", pts: 2,
+          ex: {
+            clue: "因為颱風，政府發布了天氣「警報（alert）」。",
+            words: "alert [əˋlɝt] n. 警報，警戒；issue vt. 發布；typhoon n. 颱風",
+            grammar: "because of + 名詞片語（the typhoon），不可接子句。",
+            opts_trans: ["香料", "警報", "熱情", "混亂，髒亂"],
+            why: "搭配 weather 與 government issued，語意只有 alert（警報）合理。",
+            trans: "政府因為颱風發布了天氣警報。"
+          }
+        },
+        {
+          id: "v2", no: 2,
+          stem: "I deeply ___ hurting your feelings yesterday. I promise that I will never do that again.",
+          options: ["regret", "react", "remove", "replace"],
+          ans: 0, answer: "regret", pts: 2,
+          ex: {
+            clue: "後句說保證再也不會那樣做，可見非常「後悔」昨天傷了你的心。",
+            words: "regret [rɪˋgrɛt] vt. 後悔，懊悔；hurt one’s feelings 傷某人的心；promise vt. 保證",
+            grammar: "regret + V-ing：後悔已經做過某事。",
+            opts_trans: ["後悔", "反應", "移除", "取代"],
+            why: "後接動名詞 hurting 且表達道歉之意，只有 regret 正確。",
+            trans: "我深深後悔昨天傷害了你的感受。我保證再也不會這樣做了。"
+          }
+        },
+        {
+          id: "v3", no: 3,
+          stem: "I’m sweating now. Is this hot weather ___ in November here?",
+          options: ["accurate", "digital", "chill", "normal"],
+          ans: 3, answer: "normal", pts: 2,
+          ex: {
+            clue: "十一月還熱到流汗，詢問這樣的天氣在這裡是否「正常」。",
+            words: "normal [ˋnɔrmḷ] adj. 正常的（ANT abnormal）；sweat vi. 流汗",
+            grammar: "Is + 主詞 + 形容詞（be 動詞疑問句）。",
+            opts_trans: ["準確的", "數位的", "放鬆的", "正常的"],
+            why: "形容十一月的氣候是否符合常態，應選 normal。",
+            trans: "我現在都在流汗了。這裡十一月有這種炎熱天氣是正常的嗎？"
+          }
+        },
+        {
+          id: "v4", no: 4,
+          stem: "Most people accept that health is a higher ___ than money as they grow older.",
+          options: ["cruelty", "anxiety", "priority", "jealousy"],
+          ans: 2, answer: "priority", pts: 2,
+          ex: {
+            clue: "年紀越大，多數人認為健康是比金錢更高的「優先事項」。",
+            words: "priority [praɪˋɔrətɪ] n. 優先事項；as they grow older 隨著年齡增長",
+            grammar: "比較級結構 a higher + 名詞 + than ...。",
+            opts_trans: ["殘忍", "焦慮", "優先事項", "嫉妒"],
+            why: "比較健康與金錢何者更重要，用 a higher priority 最正確。",
+            trans: "大多數人隨著年齡增長，都會認同健康是比金錢更優先的事。"
+          }
+        },
+        {
+          id: "v5", no: 5,
+          stem: "Do you believe that ghosts ___ and that some people can see them?",
+          options: ["exist", "explore", "express", "ensure"],
+          ans: 0, answer: "exist", pts: 2,
+          ex: {
+            clue: "你相信鬼魂「存在」且有些人看得到牠們嗎？",
+            words: "exist [ɪgˋzɪst] vi. 存在；ghost n. 鬼魂；explore vt. 探索；ensure vt. 確保",
+            grammar: "兩個 that 引導的名詞子句並列作 believe 的受詞。",
+            opts_trans: ["存在", "探索", "表達", "確保"],
+            why: "後接無受詞（不及物動詞）表達鬼魂是否存在，只有 exist 正確。",
+            trans: "你相信鬼魂存在，而且有些人能看見牠們嗎？"
+          }
+        },
+        {
+          id: "v6", no: 6,
+          stem: "You should keep a low profile. Rumors ___ very fast across school.",
+          options: ["survive", "spread", "survey", "spot"],
+          ans: 1, answer: "spread", pts: 2,
+          ex: {
+            clue: "建議保持低調，因為謠言在學校裡「傳播」得非常快。",
+            words: "spread [sprɛd] vi. vt. 傳播，散播；keep a low profile 保持低調；rumor n. 謠言",
+            grammar: "Rumors 為複數主詞，現在簡單式表達普遍事實。",
+            opts_trans: ["存活", "傳播，散播", "調查", "發現，認出"],
+            why: "謠言快速擴散用固定動詞 spread。",
+            trans: "你應該保持低調。謠言在全校傳得非常快。"
+          }
+        },
+        {
+          id: "v7", no: 7,
+          stem: "Candice ___ whenever she sees a huge furry spider.",
+          options: ["pretends", "assigns", "misleads", "panics"],
+          ans: 3, answer: "panics", pts: 2,
+          ex: {
+            clue: "每次看到巨大毛茸茸的蜘蛛，Candice 就會「驚慌失措」。",
+            words: "panic [ˋpænɪk] vi. 驚慌（第三人稱單數 panics；過去式 panicked）；furry adj. 毛茸茸的；spider n. 蜘蛛",
+            grammar: "whenever 引導時間／條件子句，表「每當……的時候」。",
+            opts_trans: ["假裝", "指派", "誤導", "驚慌"],
+            why: "看到大蜘蛛最直覺的情緒反應是不及物動詞 panics。",
+            trans: "Candice 每次看到又大又毛的蜘蛛就會驚慌失措。"
+          }
+        },
+        {
+          id: "v8", no: 8,
+          stem: "（同義字）The villagers are <u>struggling</u> to protect their homes from the flood.",
+          options: ["handling", "grabbing", "tracking", "fighting"],
+          ans: 3, answer: "fighting", pts: 2,
+          ex: {
+            clue: "畫底線字 struggling（掙扎，奮力）在此對應 fighting（奮力抵抗）。",
+            words: "struggle [ˋstrʌgḷ] vi. 掙扎，奮鬥（SYN fight）；villager n. 村民；flood n. 洪水",
+            grammar: "be struggling to + VR（正在奮力做某事）。",
+            opts_trans: ["處理", "抓取", "追蹤", "奮戰，對抗"],
+            why: "村民奮力保護家園免於洪水侵襲，與 fighting 最接近。",
+            trans: "村民們正在奮力保護他們的家園免於洪水侵害。"
+          }
+        },
+        {
+          id: "v9", no: 9,
+          stem: "（同義字）Leo lacked the <u>proper</u> equipment for mountain climbing, so he had to borrow some from his friends.",
+          options: ["harmful", "appropriate", "distant", "amazing"],
+          ans: 1, answer: "appropriate", pts: 2,
+          ex: {
+            clue: "畫底線字 proper 意為「適當的，合適的」，與 appropriate 同義。",
+            words: "proper [ˋprɑpɚ] adj. 適當的（SYN appropriate）；equipment n. [U] 裝備；lack vt. 缺乏",
+            grammar: "some 代指前面不可數名詞 equipment（裝備）。",
+            opts_trans: ["有害的", "適當的", "遙遠的", "驚人的"],
+            why: "缺乏適當登山裝備，proper = appropriate，故選 (B)。",
+            trans: "Leo 缺乏適當的登山裝備，所以他只好跟朋友借一些。"
+          }
+        },
+        {
+          id: "v10", no: 10,
+          stem: "（同義字）To protect her privacy, Janet always puts a <u>false</u> name on surveys.",
+          options: ["fake", "inspiring", "direct", "ancient"],
+          ans: 0, answer: "fake", pts: 2,
+          ex: {
+            clue: "為了保護隱私，在問卷上填寫「假的（false）」名字，等同於 fake。",
+            words: "false [fɔls] adj. 假的，不實的（SYN fake）；privacy n. 隱私；survey n. 問卷調查",
+            grammar: "To protect ... 句首不定詞片語表目的。",
+            opts_trans: ["假的", "激勵人心的", "直接的", "古老的"],
+            why: "false name（假名）與 fake name（假名）意思完全相同。",
+            trans: "為了保護隱私，Janet 總是在問卷調查上填寫假名。"
+          }
+        }
+      ]
+    },
+    {
+      id: "sec2",
+      shortTitle: "語法測驗",
+      title: "二、語法測驗",
+      subtitle: "每題 2 分，共 16 分（核心文法：過去完成式、非限定／限定關係子句、假設語氣、one... the other... another...）",
+      type: "choice",
+      points: 16,
+      questions: [
+        {
+          id: "g11", no: 11,
+          stem: "I really admire my team leader ___ always manages her time properly.",
+          options: ["who", ", who", "which", ", which"],
+          ans: 1, answer: ", who", pts: 2,
+          ex: {
+            clue: "先行詞 my team leader（我的組長）指向非常明確，關係子句作補充說明，須加逗號並用指人的 who。",
+            words: "admire vt. 欽佩；manage vt. 管理；properly adv. 適當地",
+            grammar: "非限定關係子句：明確特定人物 + , who + V ...。",
+            opts_trans: ["who（缺逗號）", ", who（正確）", "which（指事物且缺逗號）", ", which（指事物）"],
+            why: "my team leader 為唯一特定的人且當主詞，故選 , who。",
+            trans: "我真的很欽佩我的組長，她總是能妥善管理自己的時間。"
+          }
+        },
+        {
+          id: "g12", no: 12,
+          stem: "If Phoebe ___ closer to school, she wouldn’t have to get up so early every morning.",
+          options: ["lives", "lived", "will live", "had lived"],
+          ans: 1, answer: "lived", pts: 2,
+          ex: {
+            clue: "主句用 wouldn’t have to + VR，判斷此句為「與現在事實相反的假設語氣」，if 子句須用過去簡單式 lived。",
+            words: "have to 必須；close to 靠近",
+            grammar: "與現在事實相反假設句：If + S + 過去式動詞 (be 用 were), S + would/could/might/should + VR。",
+            opts_trans: ["現在簡單式", "過去簡單式", "未來式", "過去完成式"],
+            why: "配合主句 wouldn’t have to，條件子句動詞須用過去式 lived。",
+            trans: "如果 Phoebe 住得離學校近一點，她就不用每天早上那麼早起床了。"
+          }
+        },
+        {
+          id: "g13", no: 13,
+          stem: "David owns two cars; one is very old, and ___ is brand new.",
+          options: ["the other", "another’s", "others", "other one"],
+          ans: 0, answer: "the other", pts: 2,
+          ex: {
+            clue: "前句已明確限定「共有兩輛車（two cars）」，句型為 one ..., and the other ...（一輛……，另一輛……）。",
+            words: "brand new 全新的；own vt. 擁有",
+            grammar: "兩者之間的區分：one ... the other ...（剩下的那唯一一個，須加定冠詞 the）。",
+            opts_trans: ["兩者中的另一個", "另一個的（所有格錯）", "其他人／事物（無定冠詞且複數）", "錯誤結構（缺定冠詞）"],
+            why: "總數為二時，剩下的唯一一個必用 the other。",
+            trans: "David 擁有兩輛車；一輛很舊，另一輛是全新的。"
+          }
+        },
+        {
+          id: "g14", no: 14,
+          stem: "Tina ___ her messy living room before her friends arrived at noon.",
+          options: ["has cleaned", "cleans", "had cleaned", "will clean"],
+          ans: 2, answer: "had cleaned", pts: 2,
+          ex: {
+            clue: "「打掃客廳」發生在「朋友中午抵達（arrived，過去式）」之前，須用過去完成式 had cleaned。",
+            words: "messy adj. 雜亂的；living room 客廳；at noon 在中午",
+            grammar: "S + had + Vpp + before + 過去簡單式。",
+            opts_trans: ["現在完成式", "現在簡單式", "過去完成式", "未來式"],
+            why: "先發生的過去動作用 had cleaned，後發生的動作用 arrived。",
+            trans: "Tina 在她的朋友中午抵達前，就已經打掃好雜亂的客廳了。"
+          }
+        },
+        {
+          id: "g15", no: 15,
+          stem: "Alex has already deleted the video ___ misled people with incorrect information.",
+          options: [", who", "who", ", which", "which"],
+          ans: 3, answer: "which", pts: 2,
+          ex: {
+            clue: "需要用「誤導人們的那支影片」來限定辨明 Alex 刪了哪支影片，因此不加逗號，且先行詞為事物，選 which。",
+            words: "delete vt. 刪除；mislead vt. 誤導（三態 mislead–misled–misled）；incorrect adj. 不正確的",
+            grammar: "限定關係子句修飾事物：用 which 或 that，不加逗號。",
+            opts_trans: [", who（指人且誤加逗號）", "who（指人）", ", which（誤加逗號）", "which（限定指事物）"],
+            why: "the video 範圍未明需限定說明，且為事物，故選 which。",
+            trans: "Alex 已經刪除了那支用錯誤資訊誤導大眾的影片。"
+          }
+        },
+        {
+          id: "g16", no: 16,
+          stem: "If I ___ a fish, I could stay in the cool river all summer.",
+          options: ["were", "am", "would be", "can be"],
+          ans: 0, answer: "were", pts: 2,
+          ex: {
+            clue: "人不可能變成魚，屬於「與現在事實相反的假設語氣」，if 子句中的 be 動詞不論人稱固定用 were。",
+            words: "all summer 整個夏天；cool adj. 涼爽的",
+            grammar: "If + S + were ..., S + would/could + VR。",
+            opts_trans: ["were（假設語氣固定）", "am（直述現在式）", "would be（用於主句而非 if 子句）", "can be（直述語氣）"],
+            why: "配合主句 could stay 與違背現實的情境，be 動詞必選 were。",
+            trans: "如果我是一條魚，我就可以整個夏天都待在涼爽的河裡。"
+          }
+        },
+        {
+          id: "g17", no: 17,
+          stem: "We ___ Dad hit the roof until Jonathan said those terrible words.",
+          options: ["never see", "never sees", "have never seen", "had never seen"],
+          ans: 3, answer: "had never seen", pts: 2,
+          ex: {
+            clue: "「我們從未見過爸爸勃然大怒」發生在 Jonathan 說出那些話（said，過去式）之前，故用過去完成式 had never seen。",
+            words: "hit the roof（口語）勃然大怒；terrible adj. 可怕的，糟糕的",
+            grammar: "過去完成式 had never + Vpp + until + 過去簡單式。",
+            opts_trans: ["現在簡單式", "第三人稱單數（主詞錯且時態錯）", "現在完成式", "過去完成式"],
+            why: "動作持續至過去時間點 Jonathan said ... 之前，故選 had never seen。",
+            trans: "在 Jonathan 說出那些難聽的話之前，我們從沒看過爸爸這麼大發雷霆。"
+          }
+        },
+        {
+          id: "g18", no: 18,
+          stem: "Emma tried three cakes. One was sweet, another was dry, and ___ was terrible.",
+          options: ["another", "the other", "one", "other"],
+          ans: 1, answer: "the other", pts: 2,
+          ex: {
+            clue: "前句已說共有「三個蛋糕（three cakes）」，句型為 one ..., another ..., and the other ...（一個……，另一個……，最後剩下的那一個……）。",
+            words: "dry adj. 乾的；terrible adj. 糟糕的",
+            grammar: "三者特定範圍：one → another → the other。",
+            opts_trans: ["另一個（用於未限定剩餘數）", "剩下最後的那一個（正確）", "一個", "其他的（形容詞，後需接複數名詞）"],
+            why: "三個蛋糕的前兩個已講完，最後剩下唯一一個須用 the other。",
+            trans: "Emma 試吃了三個蛋糕。一個很甜，另一個很乾，最後一個很難吃。"
+          }
+        }
+      ]
+    },
+    {
+      id: "sec3",
+      shortTitle: "綜合測驗",
+      title: "三、綜合測驗",
+      subtitle: "每題 2 分，共 10 分（依短文文意選出最適合空格的答案，點擊數字可跳轉詳解）",
+      type: "cloze",
+      points: 10,
+      passages: [
+        {
+          id: "p1",
+          title: "綜合測驗（第 19～23 題）",
+          text: "Not every breakup has to become a painful battle. Emma and Andrew __19__ for several years when they decided to go their separate ways. Their breakup __20__ was difficult for both of them, did not lead to anger or arguments. __21__ they felt sad, they talked honestly and accepted the situation. It turned out __22__ they wanted different things in life. After some time apart, they are still friends. Sometimes, __23__ is the best way for two people to move on. An ending can also be a new beginning.",
+          questions: [
+            {
+              id: "k19", no: 19,
+              options: ["have dated", "would date", "had dated", "date"],
+              ans: 2, answer: "had dated", pts: 2,
+              ex: {
+                clue: "「交往了好幾年」發生在「決定分開（decided，過去式）」之前，因此用過去完成式 had dated。",
+                words: "date v. 交往，約會；go one’s separate ways 分道揚鑣；separate adj. 各自的",
+                grammar: "過去完成式 had + Vpp + when + 過去簡單式。",
+                opts_trans: ["現在完成式", "過去未來式", "過去完成式", "現在簡單式"],
+                why: "事件早於 decided，且持續一段時間（for several years），故選 had dated。",
+                trans: "Emma 和 Andrew 在決定分道揚鑣之前已經交往了好幾年。"
+              }
+            },
+            {
+              id: "k20", no: 20,
+              options: ["who", ", which", "that", ", it"],
+              ans: 1, answer: ", which", pts: 2,
+              ex: {
+                clue: "先行詞 Their breakup 明確指兩人的分手，且 did not lead 前有逗號，故採非限定關係子句並用指事物的 , which。",
+                words: "lead to 導致；argument n. 爭吵",
+                grammar: "插入主詞與動詞之間的非限定關係子句須前後成對加逗號。",
+                opts_trans: ["who（指人且缺逗號）", ", which（正確）", "that（不可接逗號後）", ", it（無連接詞）"],
+                why: "配合後面逗號與先行詞為事物（breakup），只有 , which 正確。",
+                trans: "他們的分手對兩人而言都很困難，但並沒有導致憤怒或爭吵。"
+              }
+            },
+            {
+              id: "k21", no: 21,
+              options: ["As long as", "Whether", "Even though", "What if"],
+              ans: 2, answer: "Even though", pts: 2,
+              ex: {
+                clue: "「他們感到難過」與「他們誠實對話並接受現況」呈讓步對比，應填入「雖然」。",
+                words: "even though 雖然；honestly adv. 誠實地；situation n. 情況",
+                grammar: "Even though + S + V, S + V。",
+                opts_trans: ["只要", "是否／無論", "雖然，儘管", "如果……怎麼辦"],
+                why: "前後句意轉折讓步，只有 Even though 最合理。",
+                trans: "雖然他們感到難過，但他們仍誠實地談話並接受了現實。"
+              }
+            },
+            {
+              id: "k22", no: 22,
+              options: ["to be", "how", "was", "that"],
+              ans: 3, answer: "that", pts: 2,
+              ex: {
+                clue: "It turned out that + 完整子句（結果證明……），後方 they wanted different things in life 為完整子句，故選 that。",
+                words: "turn out that ... 結果竟然／證明……",
+                grammar: "It turns/turned out (that) + S + V；比較：turn out + to be + N/adj.。",
+                opts_trans: ["to be（後應接名詞或形容詞而非子句）", "how（不合語意）", "was（句中動詞重複）", "that（引導名詞子句）"],
+                why: "後方已有完整子句 they wanted ...，連接詞必選 that。",
+                trans: "結果發現他們在人生中想要的是不同的東西。"
+              }
+            },
+            {
+              id: "k23", no: 23,
+              options: ["saying goodbye peacefully", "keeping their eyes open", "showing regrets", "making a mess"],
+              ans: 0, answer: "saying goodbye peacefully", pts: 2,
+              ex: {
+                clue: "整段都在談不是每段分手都要鬧得痛苦、分開後還能當朋友，因此「和平道別」是最好的前進方式。",
+                words: "peacefully adv. 和平地；keep one’s eyes open 睜大眼睛留意／保持警覺；move on 向前邁進",
+                grammar: "動名詞片語 saying goodbye peacefully 當主詞，動詞用單數 is。",
+                opts_trans: ["和平地道別", "保持警覺", "展現懊悔", "弄得一團亂"],
+                why: "對應全文理性分手的基調，只有 (A) 完全切合主題。",
+                trans: "有時候，和平地道別是兩個人繼續往前走的最好方式。"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      id: "sec4",
+      shortTitle: "對話測驗",
+      title: "四、對話",
+      subtitle: "每題 3 分，共 15 分（根據對話選出最適當的答案）",
+      type: "choice",
+      points: 15,
+      questions: [
+        {
+          id: "d24", no: 24,
+          stem: "Emma: Marvin was so quiet during lunch. I wonder if he’s upset with me.<br>Sophia: It’s probably because you made a joke about his test score earlier, and ___.<br>Emma: Oh no! I didn’t realize I hurt his feelings. I’ll apologize to him right away.",
+          options: ["he felt quite chill", "it was cruel", "I like you as a friend", "I don’t think I can make it"],
+          ans: 1, answer: "it was cruel", pts: 3,
+          ex: {
+            clue: "Emma 聽完驚覺「天啊！我沒發現傷了他的心，我馬上去道歉」，可見 Sophia 指出她剛才的玩笑很「殘忍／刻薄」。",
+            words: "make a joke about 拿……開玩笑；cruel adj. 殘忍的，刻薄的；apologize vi. 道歉；right away 馬上",
+            grammar: "be upset with sb. 對某人生氣／不高興。",
+            opts_trans: ["他覺得很放鬆", "那很殘忍／太過分了", "我把你當朋友喜歡", "我想我沒辦法去"],
+            why: "只有 (B) 說明了為何這個玩笑會傷到 Marvin 的感受。",
+            trans: "Emma：Marvin 午餐時好安靜。我想知道他是不是在生我的氣。<br>Sophia：大概是因為你稍早拿他的考試成績開玩笑，而且那樣很殘忍。<br>Emma：喔不！我沒發現我傷了他的心。我馬上去跟他道歉。"
+          }
+        },
+        {
+          id: "d25", no: 25,
+          stem: "Customer: My car wouldn’t start this morning, and the lights were very weak. What could be wrong?<br>Mechanic: ___, but the battery may be dead. I’ll test it.<br>Customer: Thanks. Please let me know how much it will cost before you fix it.",
+          options: ["That’s a good idea", "I’d love to", "I’m afraid not", "It’s just a guess"],
+          ans: 3, answer: "It’s just a guess", pts: 3,
+          ex: {
+            clue: "技師說「但可能是電池沒電了，我會測試看看」，表示目前還沒檢查確定，「這只是個猜測」。",
+            words: "mechanic n. 技師；battery n. 電池；just a guess 只是猜測",
+            grammar: "may be dead 表不確定的推測。",
+            opts_trans: ["好主意", "我很樂意", "恐怕不行", "這只是猜測"],
+            why: "尚未測試前只能推測，(D) 與後面 but the battery may be dead. I’ll test it. 完美銜接。",
+            trans: "顧客：我的車今天早上發不動，車燈也很微弱。可能是哪裡出問題？<br>技師：這只是猜測，但可能是電池沒電了。我來測試看看。<br>顧客：謝謝。修之前請先告訴我會花多少錢。"
+          }
+        },
+        {
+          id: "d26", no: 26,
+          stem: "Julie: Look at the water bottle that girl is holding. It holds a lot and looks cool. I’ve been looking for one like that!<br>Robin: Why don’t you just ask her where she bought it?<br>Julie: Wouldn’t that be a bit embarrassing?<br>Robin: Not at all! People actually love giving recommendations（推薦）.___",
+          options: ["Forget it. You need to calm down.", "No way. I’m already seeing someone.", "Go ahead. It’s worth a shot.", "Never mind. It’s fine with me."],
+          ans: 2, answer: "Go ahead. It’s worth a shot.", pts: 3,
+          ex: {
+            clue: "Robin 說「完全不會！人們其實很喜歡推薦東西」，接著應該鼓勵她「去吧，值得一試」。",
+            words: "go ahead 去吧；be worth a shot 值得一試；embarrassing adj. 令人尷尬的",
+            grammar: "Not at all!（一點也不！）用來回應負面疑慮。",
+            opts_trans: ["算了，你需要冷靜下來。", "不行，我已經有交往對象了。", "去吧，值得一試。", "沒關係，我覺得還好。"],
+            why: "Robin 正向鼓勵 Julie 去問水壺在哪買的，故選 (C)。",
+            trans: "Julie：你看那個女生拿的水壺，容量很大又好看，我一直在找那種！<br>Robin：你何不直接問她是在哪買的？<br>Julie：那不會有點尷尬嗎？<br>Robin：一點也不！人們其實很喜歡給推薦。去吧，值得一試。"
+          }
+        },
+        {
+          id: "d27", no: 27,
+          stem: "Andrea: Dad, I’m taking my road test for my driver’s license（駕照）this afternoon.<br>Father: Remember to check your mirrors and your blind spots（視野死角）before turning.<br>Andrea: OK. I think I’m ready. ___<br>Father: Sure! I know you’ll pass easily.",
+          options: ["Don’t sweat it!", "I don’t think so.", "Wish me luck!", "Do you need any help?"],
+          ans: 2, answer: "Wish me luck!", pts: 3,
+          ex: {
+            clue: "Andrea 準備要去考路考，說「我想我準備好了」，接著向爸爸說「祝我好運！」。",
+            words: "road test 路考；driver’s license 駕照；Wish me luck! 祝我好運！；Don’t sweat it! 別擔心！",
+            grammar: "祈使句表達請求祝福。",
+            opts_trans: ["別擔心！", "我不這麼認為。", "祝我好運！", "你需要幫忙嗎？"],
+            why: "爸爸回答 Sure! I know you’ll pass easily.，最適合回應 Wish me luck!。",
+            trans: "Andrea：爸，我今天下午要去考駕照的路考。<br>爸爸：轉彎前記得檢查後照鏡跟視野死角。<br>Andrea：好，我想我準備好了。祝我好運！<br>爸爸：當然！我知道你會輕鬆通過的。"
+          }
+        },
+        {
+          id: "d28", no: 28,
+          stem: "Derek: Laura, will Harvey and his team come to our meeting this afternoon?<br>Laura: ___, they will join us online.<br>Derek: OK. I’ll send the meeting link to everyone right away.<br>Laura: Perfect. Thanks.",
+          options: ["As far as I know", "You are the boss", "Count me in", "No offense"],
+          ans: 0, answer: "As far as I know", pts: 3,
+          ex: {
+            clue: "回答對方的行程詢問「就我所知，他們會線上參加」。",
+            words: "As far as I know 就我所知；Count me in 算我一份；No offense 無意冒犯",
+            grammar: "As far as I know 作轉折／限定副詞子句放句首，後接逗號。",
+            opts_trans: ["就我所知", "你說了算（你是老大）", "算我一份", "無意冒犯"],
+            why: "只有 (A) 能合理銜接後方說明團隊參加方式的子句。",
+            trans: "Derek：Laura，Harvey 和他的團隊今天下午會來開會嗎？<br>Laura：就我所知，他們會線上加入我們。<br>Derek：好的，我馬上把會議連結寄給每個人。<br>Laura：太好了，謝謝。"
+          }
+        }
+      ]
+    },
+    {
+      id: "sec5a",
+      shortTitle: "閱讀 A",
+      title: "五、閱讀測驗（A 篇：第 29～31 題）",
+      subtitle: "每題 3 分，共 9 分（閱讀對話與社群貼文後作答）",
+      type: "cloze",
+      points: 9,
+      passages: [
+        {
+          id: "ra",
+          title: "<div class='rc-title'><span>Reading A｜Instagram 貼文與朋友對話</span></div><div class='rc-body'><p><i>Molly and Sharon are talking about one of Connie’s posts on Instagram.</i></p><div class='rc-split'><div><div class='dlg-line'><b>Molly:</b> Did you see Connie’s latest post on Instagram? She sounds really sad.</div><div class='dlg-line'><b>Sharon:</b> Yes. Do you know what happened?</div><div class='dlg-line'><b>Molly:</b> I guess something happened between her and Noah. Let’s ask if she wants to talk.</div><div class='dlg-line'><b>Sharon:</b> I don’t know if I can do that. <b>Comforting</b> people can be tiring.</div><div class='dlg-line'><b>Molly:</b> We don’t have to solve everything for her. We can listen calmly and help her think things through.</div><div class='dlg-line'><b>Sharon:</b> Yeah, I guess we can support her without making decisions for her.</div><div class='dlg-line'><b>Molly:</b> Exactly. We should just let her know we’re always by her side and care about her.</div></div><div class='ig-card'><div class='ig-head'><div class='ig-avatar' aria-hidden='true'>C</div><div class='ig-user'>connie_613</div></div><div class='ig-text'>Some songs don’t sound the same anymore. I put our photo away today, but the empty seat across from me still felt strange. Maybe not every story is meant to last forever.</div><div class='ig-actions' aria-hidden='true'><span>♡ 💬 ➤</span><span class='ig-bm'>🔖</span></div></div></div></div>",
+          text: "",
+          questions: [
+            {
+              id: "r29", no: 29,
+              stem: "What probably happened to Connie?",
+              options: [
+                "She didn’t pass an important test.",
+                "She broke up with someone.",
+                "She had a fight with Molly.",
+                "She moved to a new place."
+              ],
+              ans: 1, answer: "She broke up with someone.", pts: 3,
+              ex: {
+                clue: "貼文提到 I put our photo away today（收起我們的合照）、the empty seat across from me（對面的空位）與 not every story is meant to last forever（不是每段故事都能永遠持續），明顯暗示分手。",
+                words: "put away 收拾起來；empty seat 空位；be meant to 注定……",
+                grammar: "probably adv. 可能，大概。",
+                opts_trans: ["她沒通過重要考試。", "她和某人分手了。", "她跟 Molly 吵架了。", "她搬到新地方了。"],
+                why: "Molly 猜測她與 Noah 之間出事，且貼文句句呼應分手心境，故選 (B)。",
+                trans: "Connie 可能發生了什麼事？→ 她跟某人分手了。"
+              }
+            },
+            {
+              id: "r30", no: 30,
+              stem: "What is Sharon worried about?",
+              options: [
+                "Connie may not tell them what really happened.",
+                "Their advice may change Connie’s final decision.",
+                "She may say something that makes Connie feel worse.",
+                "She may not have enough emotional energy to support Connie."
+              ],
+              ans: 3, answer: "She may not have enough emotional energy to support Connie.", pts: 3,
+              ex: {
+                clue: "Sharon 說：I don’t know if I can do that. Comforting people can be tiring.（安慰人可能很累人）。",
+                words: "comfort vt. 安慰；tiring adj. 令人疲累的；emotional energy 情緒能量",
+                grammar: "動名詞 Comforting people 當主詞，動詞用單數。",
+                opts_trans: ["Connie 可能不會告訴她們真相。", "她們的建議可能改變 Connie 的最後決定。", "她可能說了讓 Connie 更難過的話。", "她可能沒有足夠的情緒能量來支持 Connie。"],
+                why: "tiring 直接對應擔心自己情緒能量不足以安慰朋友，故選 (D)。",
+                trans: "Sharon 擔心什麼？→ 她可能沒有足夠的情緒能量來支持 Connie。"
+              }
+            },
+            {
+              id: "r31", no: 31,
+              stem: "What might Molly and Sharon do next?",
+              options: [
+                "Ask other friends for advice.",
+                "Spread Connie’s post.",
+                "Talk to Connie.",
+                "Make friends with Connie."
+              ],
+              ans: 2, answer: "Talk to Connie.", pts: 3,
+              ex: {
+                clue: "兩人討論後達成共識，Molly 說 We should just let her know we’re always by her side and care about her.，因此下一步會去和 Connie 聊聊。",
+                words: "by one’s side 在某人身邊；support vt. 支持；think things through 把事情想清楚",
+                grammar: "without + V-ing：不……，沒有……。",
+                opts_trans: ["問其他朋友建議。", "到處傳播 Connie 的貼文。", "去跟 Connie 談談。", "跟 Connie 交朋友（她們已經是朋友）。"],
+                why: "對話主軸即決定是否要去陪伴傾聽 Connie，最後達成共識要去支持她，故選 (C)。",
+                trans: "Molly 和 Sharon 接下來可能會做什麼？→ 去跟 Connie 談談。"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      id: "sec5b",
+      shortTitle: "閱讀 B",
+      title: "五、閱讀測驗（B 篇：第 32～34 題）",
+      subtitle: "每題 3 分，共 9 分（閱讀短文後作答）",
+      type: "cloze",
+      points: 9,
+      passages: [
+        {
+          id: "rb",
+          title: "Reading B｜AI 深偽視訊詐騙案",
+          text: "Can you imagine a single video call leading to a loss of more than $25 million? It actually happened. A finance employee at an international company in Hong Kong received a strange email. It seemed to come from a top manager in the UK and asked her to help with a “secret business deal.” At first, she thought it might be a scam. However, she was invited to a live group video call. During the meeting, she saw the manager and several coworkers she knew. Their familiar faces made her feel safe, so she followed their instructions. She made 15 bank payments totaling $25.6 million.<br><br>Later, she learned that the people she saw on the call were created by AI. The scammers had used deepfake technology to copy the faces and voices of real employees to win her trust. This case shows that “seeing is believing” may no longer be true. Before sending money, employees should check unusual requests in another way, such as calling the person directly. Companies should also ask a second employee to check large payments.",
+          questions: [
+            {
+              id: "r32", no: 32,
+              stem: "What is the main idea of the passage?",
+              options: [
+                "How companies can improve video calls.",
+                "The history of financial scams.",
+                "A case of AI being used in a scam.",
+                "Why workers should avoid relying on AI tools."
+              ],
+              ans: 2, answer: "A case of AI being used in a scam.", pts: 3,
+              ex: {
+                clue: "文章詳述香港跨國公司員工被 AI 深偽視訊會議騙走 2,560 萬美元的實際案例，並提醒防範方式。",
+                words: "scam n. 詐騙；deepfake n. 深偽技術；employee n. 員工；totaling 合計達",
+                grammar: "A case of AI being used in a scam（AI 被用於詐騙的案例）被動動名詞片語。",
+                opts_trans: ["企業如何改善視訊會議。", "金融詐騙的歷史。", "AI 被用來進行詐騙的案例。", "為何員工應該避免依賴 AI 工具。"],
+                why: "全文主體是一個真實 AI 深偽詐騙事件與其警示，故選 (C)。",
+                trans: "這篇文章的主旨是什麼？→ AI 被用於詐騙的案例。"
+              }
+            },
+            {
+              id: "r33", no: 33,
+              stem: "Put the following events in order according to the passage.<br><span style='font-size:13.8px;color:#334155'>a. trusting the people in the meeting　b. joining a video call with manager and coworkers<br>c. sending a large amount of money　d. receiving an email about a secret business deal</span>",
+              options: ["c → b → d → a", "b → a → c → d", "d → a → b → c", "d → b → a → c"],
+              ans: 3, answer: "d → b → a → c", pts: 3,
+              ex: {
+                clue: "依文章順序：①收到秘密交易電郵 (d) → ②參加主管與同事視訊會議 (b) → ③看到熟悉面孔放下戒心、信任他們 (a) → ④匯出 15 筆款項共 2,560 萬美元 (c)。",
+                words: "coworker n. 同事；instruction n. 指示；familiar adj. 熟悉的",
+                grammar: "put ... in order 依序排列。",
+                opts_trans: ["c → b → d → a", "b → a → c → d", "d → a → b → c", "d → b → a → c（正確）"],
+                why: "唯有 (D) 符合第一段事件發生的先後時間軸。",
+                trans: "請依文章順序排列下列事件 → d → b → a → c。"
+              }
+            },
+            {
+              id: "r34", no: 34,
+              stem: "What can be inferred from the passage about deepfake technology?",
+              options: [
+                "It makes all kinds of information hard to believe these days.",
+                "It is easy for people to spot fakes during a video call.",
+                "It will completely replace real humans in the future.",
+                "It is related to most modern online crimes."
+              ],
+              ans: 0, answer: "It makes all kinds of information hard to believe these days.", pts: 3,
+              ex: {
+                clue: "原文：This case shows that “seeing is believing” may no longer be true.（眼見為憑可能不再是真的），表示現今各種資訊變得難以輕信。",
+                words: "infer vt. 推論；no longer 不再；unusual adj. 不尋常的；request n. 要求",
+                grammar: "seeing is believing（眼見為憑）。",
+                opts_trans: ["它讓現今各種資訊難以置信。", "人在視訊通話中很容易辨認偽造（與文意相反）。", "它未來會完全取代真人（未提及）。", "它與大多數現代網路犯罪有關（過度推論）。"],
+                why: "連多人即時視訊都可能是 AI 假造，呼應「眼見為憑已不再可靠」，故選 (A)。",
+                trans: "從這篇文章可以推論出關於深偽技術的什麼事？→ 它讓現今各種資訊難以相信。"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      id: "sec6",
+      shortTitle: "翻譯填充",
+      title: "六、填充",
+      subtitle: "每格 2 分，共 8 分（依中文填入適當的片語）",
+      type: "fill",
+      points: 8,
+      questions: [
+        {
+          id: "f35", no: 35,
+          cn: "很多學生覺得考試很難，尤其是最後一題。",
+          en: "Many students found the test difficult, ((0)) ((1)) the last question.",
+          blanks: [
+            {label: "", ans: "in", accept: ["in"]},
+            {label: "", ans: "particular", accept: ["particular"]}
+          ],
+          pts: 2,
+          ex: {
+            clue: "「尤其是，特別是」對應第二課重點片語 in particular。",
+            words: "in particular 尤其，特別（SYN especially）",
+            grammar: "find + 受詞 + 形容詞（覺得……怎麼樣）。",
+            trans: "很多學生覺得這次考試很難，尤其是最後一題。"
+          }
+        },
+        {
+          id: "f36", no: 36,
+          cn: "請冷靜下來，聽我的解釋。你誤會我的意思了！",
+          en: "Please ((0)) ((1)) and listen to my explanation. You’ve got me wrong!",
+          blanks: [
+            {label: "", ans: "calm", accept: ["calm"]},
+            {label: "", ans: "down", accept: ["down"]}
+          ],
+          pts: 2,
+          ex: {
+            clue: "「冷靜下來」對應第一課重點片語 calm down，Please 後接原形動詞。",
+            words: "calm down 冷靜下來；explanation n. 解釋；get sb. wrong 誤會某人",
+            grammar: "祈使句：Please + VR ... and + VR ...。",
+            trans: "請冷靜下來，聽我的解釋。你誤會我的意思了！"
+          }
+        }
+      ]
+    },
+    {
+      id: "sec7a",
+      shortTitle: "句型練習",
+      title: "七、句型練習（第 37～38 題：句子重組）",
+      subtitle: "每題 4 分，共 8 分（重組以下字詞成為文法正確的句子）",
+      type: "sentence",
+      points: 8,
+      questions: [
+        {
+          id: "s37", no: 37,
+          task: "before / the National Palace Museum / Stephen / had already been to / his class trip",
+          answer: "Stephen had already been to the National Palace Museum before his class trip.",
+          accept: [
+            "Stephen had already been to the National Palace Museum before his class trip.",
+            "Before his class trip, Stephen had already been to the National Palace Museum."
+          ],
+          pts: 4,
+          ex: {
+            clue: "主詞 Stephen + 過去完成式 had already been to + the National Palace Museum + before his class trip。",
+            words: "have/had been to + 地點 曾經去過（且已回來）；National Palace Museum 國立故宮博物院",
+            grammar: "過去完成式 had already been to 表在過去某事件（class trip）之前已經去過。",
+            trans: "Stephen 在班級校外教學之前，就已經去過國立故宮博物院了。"
+          }
+        },
+        {
+          id: "s38", no: 38,
+          task: "no longer talk / after a bad argument / They used to / but they / spend every weekend together,",
+          answer: "They used to spend every weekend together, but they no longer talk after a bad argument.",
+          accept: [
+            "They used to spend every weekend together, but they no longer talk after a bad argument."
+          ],
+          pts: 4,
+          ex: {
+            clue: "前句 They used to spend every weekend together, + 對等連接詞 but + 後句 they no longer talk after a bad argument.。",
+            words: "used to + VR 過去常常；no longer 不再；bad argument 激烈的爭吵",
+            grammar: "used to 與 now/no longer 常形成「過去 vs. 現在」的對比句型。",
+            trans: "他們過去常每個週末都待在一起，但在一場嚴重的爭吵後，他們不再說話了。"
+          }
+        }
+      ]
+    },
+    {
+      id: "sec7b",
+      shortTitle: "句子合併",
+      title: "七、句型練習（第 39 題：句子合併）",
+      subtitle: "每題 5 分，共 5 分（將第一句改為關係子句與第二句合併，並判斷是否加逗號）",
+      type: "sentence",
+      points: 5,
+      questions: [
+        {
+          id: "s39", no: 39,
+          task: "TSMC（台積電）is the world’s largest contract chipmaker（晶片製造商）. / TSMC plays an essential role in the global technology supply chain（供應鏈）.（將第一句改為關係子句，與第二句合併，並判斷是否加逗號）",
+          answer: "TSMC, which is the world’s largest contract chipmaker, plays an essential role in the global technology supply chain.",
+          accept: [
+            "TSMC, which is the world's largest contract chipmaker, plays an essential role in the global technology supply chain."
+          ],
+          pts: 5,
+          ex: {
+            clue: "TSMC（台積電）為專有名詞（全球唯一公司），須採「非限定」關係子句並加上成對逗號。",
+            words: "contract chipmaker 晶圓代工廠／晶片製造商；play an essential role 扮演重要角色；supply chain 供應鏈",
+            grammar: "專有名詞 + , which + is ..., + 主要動詞 plays ...（非限定用法禁用 that，逗號不可省略）。",
+            trans: "台積電是全球最大的晶片製造商，它在全球科技供應鏈中扮演著不可或缺的角色。"
+          }
+        }
+      ]
+    }
+  ]
+};
+</script>
+<script src="../assets/exam-engine.js"></script>
+</body>
+</html>
