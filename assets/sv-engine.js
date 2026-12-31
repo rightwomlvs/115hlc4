@@ -1,5 +1,13 @@
 "use strict";
 (function () {
+  var FONTS_HREF = "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600;700&family=Noto+Sans+TC:wght@400;500;700&family=Plus+Jakarta+Sans:wght@700;800&display=swap";
+  if (!document.querySelector('link[data-b4-fonts]')) {
+    var fl = document.createElement("link");
+    fl.rel = "stylesheet";
+    fl.href = FONTS_HREF;
+    fl.setAttribute("data-b4-fonts", "1");
+    document.head.appendChild(fl);
+  }
   var DATA = window.SV_DATA || { title: "S+V Challenge", subtitle: "找出每句的主詞 (S) 與動詞 (V)", homeUrl: "../index.html", tabs: [], sentences: [] };
   var CANDY_CLASSES = ["candy-0","candy-1","candy-2","candy-3","candy-4","candy-5","candy-6","candy-7","candy-8","candy-9","candy-10","candy-11"];
   var PAIR_S_COLORS = ["#2563eb", "#9333ea", "#16a34a", "#ea580c", "#db2777", "#0891b2", "#475569"];
