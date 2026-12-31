@@ -1,0 +1,719 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>L02 Real, Fake, or AI?｜進階評量互動測驗（翰林技英 Choice 第四冊）</title>
+<link rel="stylesheet" href="../assets/exam-engine.css">
+</head>
+<body>
+<div id="exam-root"></div>
+<script>
+"use strict";
+window.EXAM_META = {
+  unit: "L02",
+  unitEn: "Real, Fake, or AI?",
+  unitZh: "進階評量卷｜完整互動挑戰：字彙、語法、綜合測驗、對話、進階閱讀與句型",
+  badge: "Lesson 2｜115下 技高英文 Choice 版（四）進階評量",
+  theme: "fuchsia",
+  mode: "standard",
+  gateKey: "assessments_adv",
+  homeUrl: "../index.html",
+  configUrl: "../config.json",
+  sourceNote: "題目來源：翰林出版 115 下技高英文 Choice 版（四）進階評量 L02。本頁面為互動教學練習教材，僅供課堂使用。"
+};
+
+window.DATA = {
+  num: 2,
+  en: "Real, Fake, or AI?",
+  zh: "進階評量（完整 100 分）",
+  sections: [
+    {
+      id: "sec1a",
+      shortTitle: "文意字彙(填)",
+      title: "一、文意字彙（第 1～6 題：填入適當的字彙）",
+      subtitle: "每題 2 分，共 12 分（依首尾字母提示作答）",
+      type: "word",
+      points: 12,
+      questions: [
+        {
+          id: "a1", no: 1,
+          sent: "Security guards must stay <span class='hint'>a t</span> and watch for signs of danger while on duty.",
+          answer: "alert", accept: ["alert"], pts: 2,
+          ex: {
+            clue: "警衛值勤時必須保持「警覺」，留意危險徵兆。",
+            words: "alert [əˋlɝt] adj. 警覺的；security guard 警衛；on duty 值勤",
+            grammar: "stay + adj.（保持……狀態）。",
+            trans: "警衛在值勤時必須保持警覺，並留意危險的徵兆。"
+          }
+        },
+        {
+          id: "a2", no: 2,
+          sent: "The story <span class='hint'>s d</span> across the Internet and was reported by several major news outlets.",
+          answer: "spread", accept: ["spread"], pts: 2,
+          ex: {
+            clue: "這則故事在網路上「傳播」開來，後句 was reported 為過去式，spread 三態同形。",
+            words: "spread [sprɛd] vi. vt. 傳播（spread-spread-spread）；news outlet 新聞媒體",
+            grammar: "過去式 spread 與 was reported 時態一致。",
+            trans: "這則故事在網路上傳播開來，並被數家主要新聞媒體報導。"
+          }
+        },
+        {
+          id: "a3", no: 3,
+          sent: "The teacher shares the course <span class='hint'>c t</span> on the school website, including the weekly reading list.",
+          answer: "content", accept: ["content"], pts: 2,
+          ex: {
+            clue: "老師在學校網站上分享課程「內容」，包含每週閱讀書單。",
+            words: "content [ˋkɑntɛnt] n. [U] 內容；course content 課程內容；reading list 閱讀書單",
+            grammar: "content 作「內容」解時為不可數名詞。",
+            trans: "老師在學校網站上分享課程內容，包括每週的閱讀清單。"
+          }
+        },
+        {
+          id: "a4", no: 4,
+          sent: "This app makes video <span class='hint'>e g</span> simple, allowing beginners to add text and music easily.",
+          answer: "editing", accept: ["editing"], pts: 2,
+          ex: {
+            clue: "這款應用程式讓影片「編輯／剪輯」變得很簡單。",
+            words: "video editing 影片剪輯，影片編輯；beginner n. 初學者",
+            grammar: "make + 受詞 (video editing) + 形容詞補語 (simple)。",
+            trans: "這款應用程式讓影片剪輯變得很簡單，初學者也能輕鬆加上文字和音樂。"
+          }
+        },
+        {
+          id: "a5", no: 5,
+          sent: "The seller offers a money-back <span class='hint'>g e</span>. Customers can ask for a refund if they are not satisfied with the product.",
+          answer: "guarantee", accept: ["guarantee"], pts: 2,
+          ex: {
+            clue: "賣家提供退款「保證」，若對產品不滿意可要求退款。",
+            words: "guarantee [͵gærənˋti] n. [C] 保證；refund n. 退款；be satisfied with 對……滿意",
+            grammar: "money-back guarantee 退款保證，無效退費保證。",
+            trans: "賣家提供退款保證。如果顧客對產品不滿意，可以要求退款。"
+          }
+        },
+        {
+          id: "a6", no: 6,
+          sent: "A burning smell is coming from the hairdryer. I’m afraid it’s not working <span class='hint'>p rly</span>.",
+          answer: "properly", accept: ["properly"], pts: 2,
+          ex: {
+            clue: "吹風機傳出燒焦味，恐怕它沒有「正常／適當地」運作。",
+            words: "properly [ˋprɑpɚlɪ] adv. 適當地，正常地；hairdryer n. 吹風機；burning smell 燒焦味",
+            grammar: "副詞 properly 修飾現在進行式動詞 working。",
+            trans: "吹風機傳出燒焦味。我恐怕它沒有正常運作了。"
+          }
+        }
+      ]
+    },
+    {
+      id: "sec1b",
+      shortTitle: "文意字彙(選)",
+      title: "一、文意字彙（第 7～10 題：單選與同義字）",
+      subtitle: "每題 2 分，共 8 分（第 9～10 題選與畫底線字意思最接近的答案）",
+      type: "choice",
+      points: 8,
+      questions: [
+        {
+          id: "a7", no: 7,
+          stem: "The map was unclear and ___ us into taking the wrong road, so we were an hour late.",
+          options: ["assigned", "misled", "consumed", "assisted"],
+          ans: 1, answer: "misled", pts: 2,
+          ex: {
+            clue: "地圖不清楚，「誤導」我們走錯路，結果遲到了一小時。",
+            words: "mislead [mɪsˋlid] vt. 誤導（過去式 misled）；unclear adj. 不清楚的",
+            grammar: "mislead sb. into + V-ing：誤導某人做某事。",
+            opts_trans: ["指派", "誤導", "消耗", "協助"],
+            why: "唯有 misled 能搭配 into taking the wrong road 且符合遲到因果。",
+            trans: "地圖不清楚，誤導我們走錯了路，所以我們遲到了一小時。"
+          }
+        },
+        {
+          id: "a8", no: 8,
+          stem: "Even though lifestyles have changed greatly, some traditional customs still ___ in modern society.",
+          options: ["behave", "provide", "judge", "exist"],
+          ans: 3, answer: "exist", pts: 2,
+          ex: {
+            clue: "儘管生活方式大幅改變，有些傳統習俗在現代社會仍然「存在」。",
+            words: "exist [ɪgˋzɪst] vi. 存在；traditional custom 傳統習俗；lifestyle n. 生活方式",
+            grammar: "主詞 some traditional customs 為複數，搭配現在式動詞 exist。",
+            opts_trans: ["表現", "提供", "判斷", "存在"],
+            why: "與「改變」對比，習俗仍「存在」於現代，選 exist。",
+            trans: "儘管生活方式已大大改變，有些傳統習俗在現代社會中仍然存在。"
+          }
+        },
+        {
+          id: "a9", no: 9,
+          stem: "The girl’s heavy makeup gave people the <u>false</u> impression that she was older than she actually was.",
+          options: ["native", "certain", "wrong", "correct"],
+          ans: 2, answer: "wrong", pts: 2,
+          ex: {
+            clue: "畫底線字 false 意為「錯誤的；假的」，與 wrong 意思最接近。",
+            words: "false adj. 錯誤的（SYN wrong）；heavy makeup 濃妝；impression n. 印象",
+            grammar: "give sb. the false impression that... 給某人……的錯誤印象。",
+            opts_trans: ["本國的，母語的", "確定的", "錯誤的", "正確的"],
+            why: "濃妝讓人「誤以為」她年紀比較大，false 同義詞為 wrong。",
+            trans: "這女孩的濃妝給人一種錯誤的印象，以為她比實際年齡還大。"
+          }
+        },
+        {
+          id: "a10", no: 10,
+          stem: "The jewelry expert explained how to <u>spot</u> a fake diamond by examining how it reflects light.",
+          options: ["damage", "see", "track", "aid"],
+          ans: 1, answer: "see", pts: 2,
+          ex: {
+            clue: "畫底線字 spot 意為「看出，注意到，辨識出」，與 see 最接近。",
+            words: "spot vt. 看見，察覺；jewelry expert 珠寶專家；reflect vt. 反射",
+            grammar: "how to spot... 如何辨認出……。",
+            opts_trans: ["損害", "看見，看出", "追蹤", "援助"],
+            why: "透過光線反射來「看出」假鑽石，選 see。",
+            trans: "珠寶專家說明如何透過檢視鑽石反射光線的方式來辨識假鑽石。"
+          }
+        }
+      ]
+    },
+    {
+      id: "sec2",
+      shortTitle: "語法測驗",
+      title: "二、語法測驗",
+      subtitle: "每題 2 分，共 16 分（假設語氣、關係副詞 where、one/another/the other）",
+      type: "choice",
+      points: 16,
+      questions: [
+        {
+          id: "g11", no: 11,
+          stem: "If it ___ so hot outside, I would go for a run.",
+          options: ["won’t be", "weren’t", "isn’t", "couldn’t be"],
+          ans: 1, answer: "weren’t", pts: 2,
+          ex: {
+            clue: "由主要子句 would go 可判斷是與現在事實相反的假設語氣，be 動詞否定一律用 weren’t。",
+            words: "go for a run 去跑步",
+            grammar: "If + S + weren’t ..., S + would + VR。",
+            opts_trans: ["未來式否定", "假設語氣 be 動詞否定", "現在式否定", "can 過去式否定"],
+            why: "假設語氣 if 子句中 be 動詞不論主詞為何，一律用 were / weren’t。",
+            trans: "如果外面沒有這麼熱，我就會去跑步了。"
+          }
+        },
+        {
+          id: "g12", no: 12,
+          stem: "That coffee shop was too busy, so we had to find ___.",
+          options: ["another", "the other", "the one", "other"],
+          ans: 0, answer: "another", pts: 2,
+          ex: {
+            clue: "咖啡店不只兩家（不限定範圍），再找「另一家」必須用 another。",
+            words: "had to 必須（have to 的過去式）",
+            grammar: "不限定總數時，單數「另一個／另一家」用 another。",
+            opts_trans: ["（不限定範圍）另一個", "兩者中剩下那個", "那一個（須有限定語）", "其他的（形容詞）"],
+            why: "城市裡咖啡廳眾多，非只有兩家，故選 another。",
+            trans: "那間咖啡店太忙了，所以我們只好再找另一家。"
+          }
+        },
+        {
+          id: "g13", no: 13,
+          stem: "If I didn’t have a headache right now, I ___ focus on my studies.",
+          options: ["can", "will", "could", "may"],
+          ans: 2, answer: "could", pts: 2,
+          ex: {
+            clue: "由 didn’t have a headache right now 判斷為與現在情況相反的假設，主要子句須用過去式助動詞 could。",
+            words: "headache n. 頭痛；focus on 專注於",
+            grammar: "If + S + V-ed ..., S + could/would/might + VR。",
+            opts_trans: ["現在式", "未來式", "過去式（假設語氣）", "現在式"],
+            why: "只有 could 是過去式助動詞，符合與現在事實相反的假設語氣。",
+            trans: "如果我現在沒有頭痛，我就能專注在課業上了。"
+          }
+        },
+        {
+          id: "g14", no: 14,
+          stem: "Social media have become places ___ people connect with others.",
+          options: ["where", "that", "which", "when"],
+          ans: 0, answer: "where", pts: 2,
+          ex: {
+            clue: "先行詞 places 為地點，後方子句 people connect with others 結構完整，須用關係副詞 where。",
+            words: "social media 社群媒體（複數）；connect with 與……聯繫",
+            grammar: "places where (= in which) + 完整子句。",
+            opts_trans: ["關係副詞（表地點）", "關係代名詞", "關係代名詞", "關係副詞（表時間）"],
+            why: "後方子句不缺主詞也不缺受詞，修飾地點 places 須選 where。",
+            trans: "社群媒體已成為人們彼此聯繫的地方。"
+          }
+        },
+        {
+          id: "g15", no: 15,
+          stem: "A: Are you coming to my party tonight?<br>B: If I ___, I would, but I have to study.",
+          options: ["can", "could", "will", "did"],
+          ans: 1, answer: "could", pts: 2,
+          ex: {
+            clue: "本句為口語省略假設結構：If I could (come), I would (come)，表達「如果我可以去，我一定會去」。",
+            words: "have to 必須",
+            grammar: "搭配主要子句 I would，if 子句中表「能夠」的助動詞須用過去式 could。",
+            opts_trans: ["現在式", "過去式（假設語氣）", "未來式", "一般過去助動詞"],
+            why: "表示「能力上的假設（如果我可以）」，故選 could。",
+            trans: "A：你今晚要來我的派對嗎？ B：如果我可以的話我會去，但我必須讀書。"
+          }
+        },
+        {
+          id: "g16", no: 16,
+          stem: "We’ve ordered three kinds of pizza. One is seafood, another is chicken, and ___ is veggie.",
+          options: ["one", "the other", "another", "others"],
+          ans: 1, answer: "the other", pts: 2,
+          ex: {
+            clue: "三種披薩（three kinds of pizza）依序為 One ..., another ..., and the other ...。",
+            words: "seafood n. 海鮮；veggie n./adj. 蔬菜（的）",
+            grammar: "三者列舉句型，最後剩下的特定單數用 the other。",
+            opts_trans: ["一個", "最後剩下的那一個", "另一個（非最後）", "其他（複數）"],
+            why: "總數為 3，扣掉前兩種後只剩最後 1 種，選 the other。",
+            trans: "我們點了三種披薩。一種是海鮮，一種是雞肉，另一種是蔬菜口味。"
+          }
+        },
+        {
+          id: "g17", no: 17,
+          stem: "If the price ___ lower, this house would sell right away.",
+          options: ["is", "to be", "would be", "were"],
+          ans: 3, answer: "were", pts: 2,
+          ex: {
+            clue: "主要子句為 would sell，故為與現在事實相反的假設，if 子句 be 動詞用 were。",
+            words: "lower adj. 較低的；right away 立刻",
+            grammar: "If + S + were ..., S + would + VR。",
+            opts_trans: ["現在式", "不定詞", "不可置於 if 條件子句", "假設語氣過去式"],
+            why: "與現在事實相反的條件子句，be 動詞一律用 were。",
+            trans: "如果價格再低一點，這棟房子立刻就會賣掉。"
+          }
+        },
+        {
+          id: "g18", no: 18,
+          stem: "I found one of my socks, but I couldn’t find ___.",
+          options: ["another", "the other", "any other", "other"],
+          ans: 1, answer: "the other", pts: 2,
+          ex: {
+            clue: "襪子通常成對（兩隻），找到一隻（one），剩下的另一隻用 the other。",
+            words: "sock n. 襪子",
+            grammar: "兩者（成對物品）中「一個……，另一個……」用 one ..., the other。",
+            opts_trans: ["（多者中）另一個", "兩者中剩下那個", "任何其他的", "其他的（形容詞）"],
+            why: "一雙襪子共兩隻，限定唯一剩餘的一隻，故選 the other。",
+            trans: "我找到了其中一隻襪子，但找不到另一隻。"
+          }
+        }
+      ]
+    },
+    {
+      id: "sec3",
+      shortTitle: "綜合測驗",
+      title: "三、綜合測驗",
+      subtitle: "每題 2 分，共 10 分（點擊文章數字標籤跳轉詳解）",
+      type: "cloze",
+      points: 10,
+      passages: [
+        {
+          id: "adv_p1",
+          title: "如何聰明使用 AI 工具",
+          text: "In the digital age, knowing how to use AI tools is an essential skill for high school students. However, asking an AI tool to write an entire __19__ for you is not a smart move. If you blindly copy and paste whatever the AI produces, it may __20__ that you learn nothing at all. __21__, you should use AI to brainstorm ideas or get study tips. Ask the AI to provide its sources, and then fact-check them. Make sure your information comes from reliable places because AI is not always __22__. Whether you master AI or __23__, the choice is yours. Learn to use these modern tools wisely, and don’t let them do all your thinking for you.",
+          questions: [
+            {
+              id: "k19", no: 19,
+              options: ["assistant", "advantage", "assignment", "criticism"],
+              ans: 2, answer: "assignment", pts: 2,
+              ex: {
+                clue: "叫 AI 工具幫高中生寫完整份「作業」，對應名詞 assignment。",
+                words: "essential adj. 不可或缺的；blindly adv. 盲目地；copy and paste 複製貼上",
+                grammar: "write an entire assignment（寫整份作業）。",
+                opts_trans: ["助理", "優點，優勢", "作業，任務", "批評"],
+                why: "搭配動詞 write 且情境為高中生，只有 assignment 合理。",
+                trans: "然而，要求 AI 工具替你寫一整份作業並不是明智之舉。"
+              }
+            },
+            {
+              id: "k20", no: 20,
+              options: ["argue with", "turn out", "break down", "figure out"],
+              ans: 1, answer: "turn out", pts: 2,
+              ex: {
+                clue: "句型 It may turn out that + S + V（結果可能是……），引出最終後果。",
+                words: "turn out 結果是；argue with 與……爭吵；break down 故障；figure out 搞懂",
+                grammar: "情態助動詞 may + 原形動詞片語 turn out。",
+                opts_trans: ["與……爭吵", "結果是", "故障／崩潰", "搞懂，弄明白"],
+                why: "只有 turn out 能搭配虛主詞 it 與 that 子句。",
+                trans: "如果你盲目複製貼上 AI 產生的內容，結果可能什麼都沒學到。"
+              }
+            },
+            {
+              id: "k21", no: 21,
+              options: ["In addition", "Over time", "Finally", "Instead"],
+              ans: 3, answer: "Instead", pts: 2,
+              ex: {
+                clue: "前句說「不要盲目複製」，這句提出替代做法：「相反地／而是」應該用 AI 腦力激盪。",
+                words: "instead adv. 相反地，而是；brainstorm v. 腦力激盪",
+                grammar: "Instead, 放句首引出更好的替代方案。",
+                opts_trans: ["此外", "隨著時間推移", "最後", "相反地，而是"],
+                why: "與前一句錯誤做法形成對比並提出正確建議，故選 Instead。",
+                trans: "相反地，你應該使用 AI 來腦力激盪點子或取得讀書訣竅。"
+              }
+            },
+            {
+              id: "k22", no: 22,
+              options: ["accurate", "private", "weird", "attractive"],
+              ans: 0, answer: "accurate", pts: 2,
+              ex: {
+                clue: "前句提到要 fact-check（查核事實）與 reliable places，因為 AI 並非總是「準確的」。",
+                words: "source n. 來源；reliable adj. 可靠的；accurate adj. 準確的",
+                grammar: "not always + 形容詞（並非總是……的，部分否定）。",
+                opts_trans: ["準確的", "私人的", "奇怪的", "有吸引力的"],
+                why: "直接呼應查核事實與可靠來源，必選 accurate。",
+                trans: "確保你的資訊來自可靠來源，因為 AI 並非總是準確的。"
+              }
+            },
+            {
+              id: "k23", no: 23,
+              options: ["get fooled by it", "save more time", "cause a panic", "create new things"],
+              ans: 0, answer: "get fooled by it", pts: 2,
+              ex: {
+                clue: "句型 Whether you master AI or ___（無論你是駕馭 AI 還是『被它愚弄』），前後為二擇一對比。",
+                words: "whether A or B 無論 A 或 B；master vt. 精通，駕馭；get fooled 被愚弄",
+                grammar: "get + Vpp 被動結構：get fooled by it。",
+                opts_trans: ["被它愚弄", "節省更多時間", "引起恐慌", "創造新事物"],
+                why: "與「駕馭它（master AI）」形成反差對比的唯一選項是 get fooled by it。",
+                trans: "無論你是駕馭 AI 還是被它愚弄，選擇權都在你手上。"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      id: "sec4",
+      shortTitle: "對話",
+      title: "四、對話",
+      subtitle: "每題 3 分，共 15 分",
+      type: "choice",
+      points: 15,
+      questions: [
+        {
+          id: "d24", no: 24,
+          stem: "Olia: Look at this photo. A dog is protecting a baby from falling bricks.<br>Cindy: Oh. I’ve seen it. ___, this photo is AI-generated.<br>Olia: How do you know that?<br>Cindy: I read about it on the website MyGoPen. They have fact-checked it.",
+          options: ["As far as I know", "In my opinion", "To make matters worse", "As you can see"],
+          ans: 0, answer: "As far as I know", pts: 3,
+          ex: {
+            clue: "Cindy 已經在 MyGoPen 查核網站看過資訊，所以說「據我所知」，這張照片是 AI 生成的。",
+            words: "as far as I know 據我所知；brick n. 磚塊；protect A from B 保護 A 免於 B",
+            grammar: "As far as I know, + 陳述事實的子句。",
+            opts_trans: ["據我所知", "依我個人看法", "更糟的是", "正如你所見"],
+            why: "依據已讀到的查核資訊說明事實，選 As far as I know 最準確。",
+            trans: "喔，我看過這張。據我所知，這張照片是 AI 生成的。"
+          }
+        },
+        {
+          id: "d25", no: 25,
+          stem: "Amanda: Look, this text message says I bought a new smartphone, but I didn’t.<br>Eunice: It’s just a guess, but I think it’s a scam.<br>Amanda: Oh, you are probably right. ___<br>Eunice: You can report the text as a scam or just ignore it.",
+          options: ["So what should I do?", "Where did you hear that?", "Shall we go out for dinner?", "What if it is not a scam?"],
+          ans: 0, answer: "So what should I do?", pts: 3,
+          ex: {
+            clue: "Eunice 回答「你可以檢舉這封簡訊是詐騙或直接忽略它」，可知 Amanda 剛問「那我該怎麼辦？」。",
+            words: "scam n. 詐騙；report vt. 檢舉，通報；ignore vt. 忽略",
+            grammar: "What should I do? 詢問建議的常見問句。",
+            opts_trans: ["那我應該怎麼做？", "你從哪裡聽說的？", "我們要出去吃晚餐嗎？", "萬一它不是詐騙呢？"],
+            why: "直接對應 Eunice 提供的兩個處理方式建議。",
+            trans: "喔，妳說得大概沒錯。那我應該怎麼辦呢？"
+          }
+        },
+        {
+          id: "d26", no: 26,
+          stem: "Lori: What do you think of my latest video?<br>Leo: ___, but it looks like it was made with AI.<br>Lori: It was. I was just trying out a new AI tool, not trying to fool anyone.<br>Leo: I see. The video is amazing, but maybe you should say in the post that you used AI.",
+          options: ["Never mind", "No offense", "Thanks for inviting me", "I’d love to"],
+          ans: 1, answer: "No offense", pts: 3,
+          ex: {
+            clue: "Leo 要直言「它看起來像是用 AI 做的」，禮貌上先說「無意冒犯，但……」。",
+            words: "no offense 無意冒犯；try out 試用；fool vt. 愚弄，欺騙",
+            grammar: "No offense, but + 坦率的評論。",
+            opts_trans: ["沒關係，別在意", "無意冒犯", "謝謝邀請我", "我很樂意"],
+            why: "提出可能讓人敏感的觀察前，標準開場白為 No offense。",
+            trans: "無意冒犯，但它看起來像是用 AI 製作的。"
+          }
+        },
+        {
+          id: "d27", no: 27,
+          stem: "Alex: I got a bad grade on my history report because of AI.<br>Chris: ___, but did you copy everything AI gave you?<br>Alex: Yes. It made up a person who doesn’t even exist.<br>Chris: AI sometimes makes things up. You should check the facts before using its answers.",
+          options: ["It’s good to know", "It’s worth a try", "I could be wrong", "You can say that again"],
+          ans: 2, answer: "I could be wrong", pts: 3,
+          ex: {
+            clue: "Chris 提出猜測「我可能會錯，但你是不是把 AI 給的全部照抄了？」。",
+            words: "I could be wrong 我可能會錯；make up 編造，杜撰",
+            grammar: "I could be wrong, but + 推測性提問。",
+            opts_trans: ["很高興知道", "值得一試", "我可能是錯的", "你說得太對了"],
+            why: "搭配 but 引出對對方行為的禮貌推測，選 I could be wrong。",
+            trans: "我可能是錯的，但你是不是把 AI 給的所有東西都複製貼上了？"
+          }
+        },
+        {
+          id: "d28", no: 28,
+          stem: "Laura: Daniel called me last night and apologized for everything.<br>Megan: What are you going to do?<br>Laura: He says he has changed, so I’m thinking about getting back together with him.<br>Megan: Forgive me for saying this, but ___.",
+          options: ["I’m glad you’re giving him another chance", "I think you’re making the same mistake again", "I hope things work out for both of you", "I don’t know what you said to him last night"],
+          ans: 1, answer: "I think you’re making the same mistake again", pts: 3,
+          ex: {
+            clue: "Megan 先說 Forgive me for saying this, but...（原諒我這麼說，但……），表示接下來是較刺耳或反對的忠告。",
+            words: "forgive me for saying this 原諒我直說；get back together 復合；apologize vi. 道歉",
+            grammar: "Forgive me for saying this, but + 坦率的反對意見。",
+            opts_trans: ["我很高興妳再給他一次機會", "我覺得妳又在犯同樣的錯誤了", "我希望你們兩個能順利", "我不知道妳昨晚對他說了什麼"],
+            why: "前有道歉緩衝語 Forgive me for saying this，只有負面提醒 (B) 符合語氣。",
+            trans: "原諒我這麼說，但我覺得妳又在犯同樣的錯誤了。"
+          }
+        }
+      ]
+    },
+    {
+      id: "sec5",
+      shortTitle: "閱讀測驗",
+      title: "五、閱讀測驗",
+      subtitle: "每題 3 分，共 18 分",
+      type: "cloze",
+      points: 18,
+      passages: [
+        {
+          id: "adv_ra",
+          title: "A. 社群貼文閱讀：How to Spot AI-Generated Photos Today",
+          text: "<div style='background:#ffffff;border:1px solid #d8b4fe;border-radius:10px;padding:12px 14px;margin-bottom:10px'><div style='display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;font-size:13px;color:#64748b;border-bottom:1px solid #f1f5f9;padding-bottom:6px;margin-bottom:6px'><strong style='color:#701a75'>📷 Tech_Smart • Follow</strong><span>❤️ 28,900 Likes　💬 850 Comments　➡️ 5,400 Shares</span></div><div style='font-weight:700;font-size:15px;color:#0f172a'>New Tips: How to Spot AI-Generated Photos Today</div></div>In the past, people could often spot AI-made images by checking the number of fingers on people in the picture. However, as AI tools get smarter, this method doesn’t work as well anymore. To find fake AI photos today, you need to look closely at three key areas: Light and Shadows — Pay attention to where the light comes from. In AI photos, shadows often fall in the wrong direction. Also, check the reflections in eyes or mirrors. The reflection in the mirror may not match the real object. The Eyes and Pupils — Look closely at a person’s eyes. Real pupils (the black centers of the eyes) are round, but AI pupils can look crooked or strangely shaped. Background and Blending — Zoom in on the background. AI often makes mistakes where objects meet. For example, a person’s hair might blend into their clothes, or a chair leg might melt into the floor. #AITips #FactCheck #SmartLiving",
+          questions: [
+            {
+              id: "r29", no: 29,
+              stem: "According to the post, which of the following statements is true?",
+              speakText: "According to the post, which of the following statements is true?",
+              options: [
+                "Counting fingers is still the best way to spot AI photos today.",
+                "AI tools are getting smarter and smarter.",
+                "AI-made photos are easier to spot than before.",
+                "The post teaches people how to use AI tools."
+              ],
+              ans: 1, answer: "AI tools are getting smarter and smarter.", pts: 3,
+              ex: {
+                clue: "第二句明確指出 as AI tools get smarter, this method doesn’t work as well anymore。",
+                words: "reflection n. 反射；pupil n. 瞳孔；blend vi. 融合；melt vi. 融化",
+                grammar: "比較級 and 比較級：smarter and smarter（越來越聰明）。",
+                opts_trans: ["數手指仍是現今辨識 AI 照的最佳方法。", "AI 工具變得越來越聰明。", "AI 照片比以前更容易辨識。", "這篇貼文教人如何使用 AI 工具。"],
+                why: "只有 (B) 與文章原句相符。",
+                trans: "根據這篇貼文，下列何者正確？→ AI 工具正變得越來越聰明。"
+              }
+            },
+            {
+              id: "r30", no: 30,
+              stem: "According to the post, what may happen in an AI image?",
+              speakText: "According to the post, what may happen in an AI image?",
+              options: [
+                "A person has eyes of different colors.",
+                "An object disappears in the mirror.",
+                "A shadow falls in the wrong direction.",
+                "A chair or a table has no legs."
+              ],
+              ans: 2, answer: "A shadow falls in the wrong direction.", pts: 3,
+              ex: {
+                clue: "Light and Shadows 段落明確寫著 In AI photos, shadows often fall in the wrong direction.。",
+                words: "shadow n. 陰影；direction n. 方向；disappear vi. 消失",
+                grammar: "fall in the wrong direction 落在錯誤的方向。",
+                opts_trans: ["人有不同顏色的眼睛。", "物體在鏡子裡消失。", "陰影落在錯誤的方向。", "椅子或桌子沒有腳。"],
+                why: "原文直接指出 AI 照片的影子常落在錯誤方向。",
+                trans: "根據貼文，AI 影像中可能會發生什麼事？→ 陰影落在錯誤的方向。"
+              }
+            },
+            {
+              id: "r31", no: 31,
+              stem: "What does the word “crooked” in the second section (The Eyes and Pupils) most likely mean?",
+              speakText: "What does the word crooked in the second section most likely mean?",
+              options: [
+                "Not straight or of the wrong shape.",
+                "Large and heavy.",
+                "Very bright or sparkling.",
+                "Not clear or easy to see."
+              ],
+              ans: 0, answer: "Not straight or of the wrong shape.", pts: 3,
+              ex: {
+                clue: "對比 Real pupils are round, but AI pupils can look crooked or strangely shaped，可推知 crooked 指「不圓、歪斜或形狀怪異的」。",
+                words: "crooked [ˋkrʊkɪd] adj. 彎曲的，歪斜的；sparkling adj. 閃耀的",
+                grammar: "by contrast 語境推測詞義題。",
+                opts_trans: ["不直或形狀不對的。", "又大又重的。", "非常明亮或閃亮的。", "不清楚或不易看見的。"],
+                why: "與 round 對比且與 strangely shaped 並列，必選 (A)。",
+                trans: "第二節中的 crooked 最可能的意思是什麼？→ 不直或形狀不對的。"
+              }
+            }
+          ]
+        },
+        {
+          id: "adv_rb",
+          title: "B. 閱讀測驗：AI Model Collapse（模型崩潰）",
+          text: "Many people believe AI will keep getting smarter by learning from online information. However, scientists have recently warned us about a strange problem called “AI model collapse.” This happens because of what AI “eats.” In the past, AI learned from high-quality data created by humans, such as books and news reports. Today, the Internet is flooded with AI-generated texts. When a new AI model is trained on data made by older AI programs instead of humans, it starts to make mistakes. If this process is repeated, the AI may forget important facts and eventually produce nothing valuable. To fix this, AI companies spend a lot of money buying old printed books. They use them to train AI further. Fortunately, a study published in Physical Review Letters brings new hope. Scientists found that AI does not necessarily need massive amounts of human data. Even a tiny piece of original human knowledge can help. In other words, adding just a single real-world data point into the training process can successfully stop the model from collapsing.",
+          questions: [
+            {
+              id: "r32", no: 32,
+              stem: "What is the main cause of “AI model collapse”?",
+              speakText: "What is the main cause of AI model collapse?",
+              options: [
+                "The lack of machine-made data.",
+                "The bad quality of digital chips.",
+                "The reuse of generated information.",
+                "The high cost of online printing."
+              ],
+              ans: 2, answer: "The reuse of generated information.", pts: 3,
+              ex: {
+                clue: "第二段指出當新 AI 模型使用舊 AI 產生的資料而非人類資料來訓練時（trained on data made by older AI programs），就會開始出錯。",
+                words: "collapse n. vi. 崩潰；flooded with 充斥著；eventually adv. 最終；reuse n. 重複使用",
+                grammar: "main cause of... ……的主要原因。",
+                opts_trans: ["缺乏機器製造的資料。", "數位晶片品質不佳。", "重複使用 AI 生成的資訊。", "線上印刷成本過高。"],
+                why: "正是重複拿 AI 生成資料來訓練導致模型崩潰。",
+                trans: "AI 模型崩潰的主要原因是什麼？→ 重複使用 AI 生成的資訊。"
+              }
+            },
+            {
+              id: "r33", no: 33,
+              stem: "What may happen to an AI model after model collapse?",
+              speakText: "What may happen to an AI model after model collapse?",
+              options: [
+                "It may stop producing any text.",
+                "It may become less accurate.",
+                "Its working speed may increase.",
+                "It may cause computer hardware damage."
+              ],
+              ans: 1, answer: "It may become less accurate.", pts: 3,
+              ex: {
+                clue: "第二段末尾提到 AI 開始出錯（make mistakes）、忘記重要事實（forget important facts）並最終產出沒有價值的內容。",
+                words: "hardware n. 硬體；accurate adj. 準確的；valuable adj. 有價值的",
+                grammar: "become less accurate 變得比較不準確。",
+                opts_trans: ["它可能停止產生任何文字。", "它可能變得較不準確。", "它的運作速度可能會提升。", "它可能造成電腦硬體損壞。"],
+                why: "忘記重要事實與持續犯錯，代表結果變得不準確。",
+                trans: "AI 模型發生崩潰後可能會出現什麼狀況？→ 它可能變得較不準確。"
+              }
+            },
+            {
+              id: "r34", no: 34,
+              stem: "Which of the following is the best conclusion to fit in the last paragraph?",
+              speakText: "Which of the following is the best conclusion to fit in the last paragraph?",
+              options: [
+                "Therefore, AI models will keep improving as long as they are trained on enough information from the Internet.",
+                "As a result, newer AI models can stay reliable by correcting mistakes in older AI-generated data.",
+                "In conclusion, AI will continue to change the way people search for and use information online.",
+                "In short, even as AI advances, original human-created data is still essential to keep its models reliable."
+              ],
+              ans: 3, answer: "In short, even as AI advances, original human-created data is still essential to keep its models reliable.", pts: 3,
+              ex: {
+                clue: "最後一段強調即使只要加入極少量的原始人類知識（original human knowledge），就能防止模型崩潰。",
+                words: "publish vt. 發表；massive adj. 巨量的；original adj. 原始的；essential adj. 不可或缺的",
+                grammar: "In short, 簡言之，總結整段主旨。",
+                opts_trans: ["因此只要用足夠的網路資訊訓練，AI 就會持續進步。", "結果新 AI 能藉由修正舊 AI 資料維持可靠。", "總結 AI 會繼續改變人們搜尋與使用資訊的方式。", "簡言之，即使 AI 進步，原始的人類創作資料對維持模型可靠仍不可或缺。"],
+                why: "只有 (D) 精準總結最後一段關於原始人類資料重要性的論點。",
+                trans: "下列哪一個句子最適合作為最後一段的結尾？→ 簡言之，即使 AI 不斷進步，原始的人類資料仍對維持模型可靠性至關重要。"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      id: "sec6",
+      shortTitle: "填充",
+      title: "六、填充",
+      subtitle: "每格 2 分，共 8 分",
+      type: "fill",
+      points: 8,
+      questions: [
+        {
+          id: "f35", no: 35,
+          cn: "因為智慧型手機已經變得如此普及，多數人不再使用相機了。",
+          en: "Most people ((0)) ((1)) use cameras because smartphones have become so common.",
+          blanks: [
+            {label: "(n)", ans: "no", accept: ["no"]},
+            {label: "", ans: "longer", accept: ["longer"]}
+          ],
+          pts: 2,
+          ex: {
+            clue: "「不再……」用副詞片語 no longer，放在一般動詞 use 之前。",
+            words: "no longer 不再；common adj. 普遍的，普及的",
+            grammar: "Most people + no longer + use cameras。",
+            trans: "因為智慧型手機已經變得如此普及，多數人不再使用相機了。"
+          }
+        },
+        {
+          id: "f36", no: 36,
+          cn: "Lucas 喜歡看各種類型的電影，特別是恐怖片。",
+          en: "Lucas loves watching all kinds of films, ((0)) ((1)) horror movies.",
+          blanks: [
+            {label: "(i)", ans: "in", accept: ["in"]},
+            {label: "", ans: "particular", accept: ["particular"]}
+          ],
+          pts: 2,
+          ex: {
+            clue: "「特別是，尤其是」用片語 in particular。",
+            words: "in particular 尤其，特別；horror movie 恐怖片",
+            grammar: "in particular + 名詞片語（horror movies）。",
+            trans: "Lucas 喜歡看各種類型的電影，特別是恐怖片。"
+          }
+        }
+      ]
+    },
+    {
+      id: "sec7",
+      shortTitle: "句型練習",
+      title: "七、句型練習",
+      subtitle: "第 37～39 題每題 3 分，第 40 題 4 分，共 13 分",
+      type: "sentence",
+      points: 13,
+      questions: [
+        {
+          id: "s37", no: 37,
+          task: "one painting, / and he is working on / Jordan / another / has finished （句子重組）",
+          answer: "Jordan has finished one painting, and he is working on another.",
+          accept: [
+            "Jordan has finished one painting, and he is working on another."
+          ],
+          pts: 3,
+          ex: {
+            clue: "主詞 Jordan 搭配完成式 has finished one painting,，再以 and 連接 he is working on another.。",
+            words: "work on 從事，正在製作（作品）",
+            grammar: "不限定總共畫幾幅時，「另一幅」用 another。",
+            trans: "Jordan 已經完成了一幅畫，而且他正在畫另一幅。"
+          }
+        },
+        {
+          id: "s38", no: 38,
+          task: "Of the two choices of main course, one is chicken, and one is pork. （用「一個……另一個……」改寫句子）",
+          answer: "Of the two choices of main course, one is chicken, and the other is pork.",
+          accept: [
+            "Of the two choices of main course, one is chicken, and the other is pork."
+          ],
+          pts: 3,
+          ex: {
+            clue: "明確限定只有兩種選擇（the two choices），因此第二個 one 須改為 the other。",
+            words: "main course 主餐；pork n. 豬肉",
+            grammar: "兩者列舉句型：one ..., and the other ...。",
+            trans: "在兩種主餐選擇中，一個是雞肉，另一個是豬肉。"
+          }
+        },
+        {
+          id: "s39", no: 39,
+          task: "Emily doesn’t have enough money, so she can’t buy the tablet computer. （用假設語氣 If … 改寫句子）",
+          answer: "If Emily had enough money, she could buy the tablet computer.",
+          accept: [
+            "If Emily had enough money, she could buy the tablet computer."
+          ],
+          pts: 3,
+          ex: {
+            clue: "原事實為否定（doesn’t have / can’t buy），改為與現在事實相反的假設時皆轉為肯定過去式（had / could buy）。",
+            words: "tablet computer 平板電腦",
+            grammar: "If + S + V-ed ..., S + could + VR。",
+            trans: "如果 Emily 有足夠的錢，她就可以買那台平板電腦了。"
+          }
+        },
+        {
+          id: "s40", no: 40,
+          task: "如果我是你，我不會在大家面前批評他。（中譯英）",
+          answer: "If I were you, I wouldn’t criticize him in front of everyone.",
+          accept: [
+            "If I were you, I wouldn't criticize him in front of everyone.",
+            "If I were you, I would not criticize him in front of everyone."
+          ],
+          pts: 4,
+          ex: {
+            clue: "「如果我是你」為假設語氣固定說法 If I were you,，「在大家面前」為 in front of everyone。",
+            words: "criticize vt. 批評；in front of 在……面前",
+            grammar: "If I were you, I wouldn’t + VR。",
+            trans: "如果我是你，我不會在大家面前批評他。"
+          }
+        }
+      ]
+    }
+  ]
+};
+</script>
+<script src="../assets/exam-engine.js"></script>
+</body>
+</html>
