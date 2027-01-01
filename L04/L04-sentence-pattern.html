@@ -1,0 +1,495 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>L04 句型手冊｜Science in the Kitchen｜翰林技英 Choice 第四冊</title>
+<link rel="stylesheet" href="../assets/exam-engine.css">
+</head>
+<body>
+<div id="exam-root"></div>
+<script>
+"use strict";
+window.EXAM_META = {
+  unit: "L04",
+  unitEn: "Science in the Kitchen",
+  unitZh: "句型手冊：小試身手（46 分）＋ 實力測驗（100 分）｜N + Vpp、until / not... until、過去與現在分詞構句",
+  badge: "Lesson 4｜115下 技高英文 Choice 版（四）句型手冊 p.30–36",
+  theme: "teal",
+  mode: "standard",
+  gateKey: null,
+  homeUrl: "../index.html",
+  configUrl: "../config.json",
+  sourceNote: "題目來源：翰林出版 115 下技高英文 Choice 版（四）句型手冊 p.30–36。本頁面為互動教學練習教材，僅供課堂使用。"
+};
+
+window.DATA = {
+  num: 4,
+  en: "Science in the Kitchen",
+  zh: "句型手冊｜小試身手＋實力測驗",
+  sections: [
+    {
+      id: "sp_choice",
+      shortTitle: "停看聽・選擇",
+      title: "句型停看聽｜小試身手（選擇題）",
+      subtitle: "句型 1–4 隨堂選擇（每題 3 分，共 21 分）",
+      type: "choice",
+      points: 21,
+      questions: [
+        {
+          id: "spc1", no: 1,
+          stem: "【句型 1】An ancient city ___ by these explorers is over 2,000 years old.",
+          options: ["discovers", "discovered", "discovering", "discover"],
+          ans: 1, answer: "discovered", pts: 3,
+          ex: {
+            clue: "句中主要動詞為 is，且後方有 by these explorers，表示古城是「被發現的」，須用過去分詞 discovered。",
+            words: "ancient adj. 古老的；explorer n. 探險家；discover vt. 發現",
+            grammar: "An ancient city (which was) discovered by these explorers → N + Vpp。",
+            opts_trans: ["主動單數動詞（雙動詞錯誤）", "過去分詞（表被動修飾）", "現在分詞（主動錯誤）", "原形動詞"],
+            why: "古城無法自己「發現」，簡化被動關係子句後留 Vpp：discovered。",
+            trans: "一座由這些探險家發現的古城已有超過 2,000 年的歷史。"
+          }
+        },
+        {
+          id: "spc2", no: 2,
+          stem: "【句型 1】A new car ___ with a smart safety system is selling like hot cakes.",
+          options: ["equipping", "equip", "equips", "equipped"],
+          ans: 3, answer: "equipped", pts: 3,
+          ex: {
+            clue: "主要動詞為 is selling；汽車是「被配備」智慧安全系統（be equipped with），簡化後留過去分詞 equipped。",
+            words: "equip vt. 配備（be equipped with）；smart safety system 智慧安全系統；sell like hot cakes 熱賣",
+            grammar: "A new car (that is) equipped with ... → N + Vpp。",
+            opts_trans: ["現在分詞（主動錯誤）", "原形動詞", "單數動詞（雙動詞錯誤）", "過去分詞（表被動修飾）"],
+            why: "固定搭配 be equipped with 省略 that is 後只留 equipped。",
+            trans: "一輛配備智慧安全系統的新車正在熱賣中。"
+          }
+        },
+        {
+          id: "spc3", no: 3,
+          stem: "【句型 2】Michelle ___ how to solve the problem until we gave her a clue.",
+          options: ["not know", "didn’t know", "knew", "knows"],
+          ans: 1, answer: "didn’t know", pts: 3,
+          ex: {
+            clue: "後方 gave 為過去式，表「直到我們給她線索，她才知道怎麼解題」，用過去否定 didn’t know ... until。",
+            words: "solve vt. 解決；clue n. 線索",
+            grammar: "not ... until ...（直到……才……）；搭配過去式 gave 須用 didn’t know。",
+            opts_trans: ["缺少助動詞 did", "過去式否定", "肯定語意矛盾（給線索前不知道）", "現在式且語意不合"],
+            why: "與 gave 時態一致，且表「直到那時才知道」，選 didn’t know。",
+            trans: "直到我們給了她一條線索，Michelle 才知道怎麼解決這個問題。"
+          }
+        },
+        {
+          id: "spc4", no: 4,
+          stem: "【句型 3】Once ___, the program will install automatically（自動地）.",
+          options: ["download", "downloads", "downloaded", "downloading"],
+          ans: 2, answer: "downloaded", pts: 3,
+          ex: {
+            clue: "主詞為 the program（程式），程式是「被下載」，保留連接詞 Once 的過去分詞構句用 downloaded。",
+            words: "download vt. 下載；install vi. 安裝；automatically adv. 自動地",
+            grammar: "Once (it is) downloaded, the program ...（保留連接詞的過去分詞構句）。",
+            opts_trans: ["原形動詞", "單數動詞", "過去分詞（被動）", "現在分詞（主動）"],
+            why: "程式是被使用者下載的，被動簡化保留 Vpp：downloaded。",
+            trans: "一旦下載完成，這個程式就會自動安裝。"
+          }
+        },
+        {
+          id: "spc5", no: 5,
+          stem: "【句型 3】Although ___ centuries ago, the famous picture still attracts thousands of visitors.",
+          options: ["painted", "paints", "painting", "paint"],
+          ans: 0, answer: "painted", pts: 3,
+          ex: {
+            clue: "主句主詞為 the famous picture（名畫），畫作是「被繪製」，保留連接詞 Although 後用過去分詞 painted。",
+            words: "century n. 世紀；attract vt. 吸引；visitor n. 訪客",
+            grammar: "Although (it was) painted centuries ago, the famous picture ...",
+            opts_trans: ["過去分詞（被動）", "單數動詞", "現在分詞（主動）", "原形動詞"],
+            why: "畫作是被動完成的，故選 painted。",
+            trans: "雖然是在數世紀前繪製的，這幅名畫仍吸引數千名遊客。"
+          }
+        },
+        {
+          id: "spc6", no: 6,
+          stem: "【句型 4】When ___ the street, you should look both ways.",
+          options: ["crossing", "crossed", "crosses", "cross"],
+          ans: 0, answer: "crossing", pts: 3,
+          ex: {
+            clue: "主句主詞 you 是「主動」過馬路的人，保留連接詞 When 後動詞改為現在分詞 crossing。",
+            words: "cross vt. 橫越，通過；look both ways 看向兩側",
+            grammar: "When (you are) crossing the street, you ...（現在分詞構句）。",
+            opts_trans: ["現在分詞（主動）", "過去分詞（被動）", "單數動詞", "原形動詞"],
+            why: "主詞 you 與動作 cross 為主動關係，簡化為 crossing。",
+            trans: "過馬路時，你應該先左右查看。"
+          }
+        },
+        {
+          id: "spc7", no: 7,
+          stem: "【句型 4】Drivers should use their signals（方向燈）before ___.",
+          options: ["to turn", "turned", "turning", "turn"],
+          ans: 2, answer: "turning", pts: 3,
+          ex: {
+            clue: "主詞 Drivers 主動「轉彎」，且 before 後可簡化為 V-ing 分詞構句（或動名詞）。",
+            words: "signal n. 方向燈，訊號；turn vi. 轉彎",
+            grammar: "before (they) turn → before turning（現在分詞構句）。",
+            opts_trans: ["before 後不接不定詞", "過去分詞（被動）", "現在分詞／動名詞（主動）", "原形動詞"],
+            why: "主動簡化並符合介系詞／連接詞 before 的用法，選 turning。",
+            trans: "駕駛人在轉彎前應該打方向燈。"
+          }
+        }
+      ]
+    },
+    {
+      id: "sp_sent",
+      shortTitle: "停看聽・改寫",
+      title: "句型停看聽｜小試身手（句子改寫）",
+      subtitle: "句型 1–4 隨堂改寫（每題 5 分，共 25 分）",
+      type: "sentence",
+      points: 25,
+      questions: [
+        {
+          id: "sps1", no: 1,
+          task: "【句型 1】將關係子句改寫成分詞片語：The police returned the wallet to the tourist who was robbed at the station.",
+          answer: "The police returned the wallet to the tourist robbed at the station.",
+          accept: ["The police returned the wallet to the tourist robbed at the station."],
+          pts: 5,
+          ex: {
+            clue: "省略關係代名詞 who 與 be 動詞 was，保留過去分詞 robbed 緊接在 the tourist 之後。",
+            words: "return vt. 歸還；wallet n. 錢包；tourist n. 遊客；rob vt. 搶劫",
+            grammar: "the tourist who was robbed → the tourist robbed（N + Vpp）。",
+            trans: "警方把錢包歸還給那位在車站被搶劫的遊客。"
+          }
+        },
+        {
+          id: "sps2", no: 2,
+          task: "【句型 2】用 until 改寫：After his sister knocked on his door, Bill stopped singing.",
+          answer: "Bill sang until his sister knocked on his door.",
+          accept: [
+            "Bill sang until his sister knocked on his door.",
+            "Bill was singing until his sister knocked on his door."
+          ],
+          pts: 5,
+          ex: {
+            clue: "原本的持續動作是「唱歌（sang / was singing）」，終止時間點是「妹妹敲門（his sister knocked on his door）」。",
+            words: "knock on the door 敲門",
+            grammar: "持續動作 + until + 終止子句（直到……為止）。",
+            trans: "Bill 一直唱歌，直到他妹妹敲他的門為止。"
+          }
+        },
+        {
+          id: "sps3", no: 3,
+          task: "【句型 2】用 not ... until 改寫：We can’t leave the classroom before the bell rings.",
+          answer: "We can’t leave the classroom until the bell rings.",
+          accept: [
+            "We can’t leave the classroom until the bell rings.",
+            "We can't leave the classroom until the bell rings.",
+            "We cannot leave the classroom until the bell rings."
+          ],
+          pts: 5,
+          ex: {
+            clue: "主句已經有否定 We can’t leave，只需將連接詞 before 換成 until 即可表示「直到下課鈴響才離開」。",
+            words: "bell n. 鈴；ring vi. 響",
+            grammar: "not ... until ...（直到……才……）。",
+            trans: "我們直到鐘響才能離開教室。"
+          }
+        },
+        {
+          id: "sps4", no: 4,
+          task: "【句型 3】改寫為分詞構句：Because the hikers were frightened by a bear, they ran for their lives.",
+          answer: "Frightened by a bear, the hikers ran for their lives.",
+          accept: ["Frightened by a bear, the hikers ran for their lives."],
+          pts: 5,
+          ex: {
+            clue: "表因果的連接詞 Because 通常省略，主詞相同省略並還原至主句，be 動詞 were 去掉，保留過去分詞 Frightened。",
+            words: "hiker n. 登山客；frighten vt. 使害怕；run for one’s life 拚命逃命",
+            grammar: "Because + S + were + Vpp, they ... → Vpp ..., S + V。",
+            trans: "被熊嚇到了，這些登山客拚命逃跑。"
+          }
+        },
+        {
+          id: "sps5", no: 5,
+          task: "【句型 4】改寫為分詞構句：Because Dorothy loves animals so much, she decided to become a vet.",
+          answer: "Loving animals so much, Dorothy decided to become a vet.",
+          accept: ["Loving animals so much, Dorothy decided to become a vet."],
+          pts: 5,
+          ex: {
+            clue: "省略 Because 與重複主詞（將 Dorothy 移到主句取代 she），主動動詞 loves 改為現在分詞 Loving。",
+            words: "vet n. 獸醫（veterinarian 之縮寫）；decide to VR 決定……",
+            grammar: "Because + S + V, S + V → V-ing ..., S + V。",
+            trans: "非常喜歡動物，Dorothy 決定成為一名獸醫。"
+          }
+        }
+      ]
+    },
+    {
+      id: "pt_choice",
+      shortTitle: "實力・語法",
+      title: "實力測驗｜一、語法測驗",
+      subtitle: "選出一個最適當的答案（每題 4 分，共 40 分）",
+      type: "choice",
+      points: 40,
+      questions: [
+        {
+          id: "pc1", no: 1,
+          stem: "The laptop ___ by Zack stopped working this morning.",
+          options: ["bought", "buys", "was bought", "buying"],
+          ans: 0, answer: "bought", pts: 4,
+          ex: {
+            clue: "句中已有動詞 stopped working，筆電是「被 Zack 買的」，簡化關係子句後留過去分詞 bought。",
+            words: "laptop n. 筆記型電腦；stop working 故障",
+            grammar: "The laptop (which was) bought by Zack → N + Vpp。",
+            opts_trans: ["過去分詞（被動）", "單數動詞（雙動詞）", "缺關代 which", "現在分詞（主動錯誤）"],
+            why: "後有 by Zack 提示被動，選 bought。",
+            trans: "Zack 買的那台筆電今天早上壞掉了。"
+          }
+        },
+        {
+          id: "pc2", no: 2,
+          stem: "The children played in the park ___ their parents called them home.",
+          options: ["because", "until", "if", "after"],
+          ans: 1, answer: "until", pts: 4,
+          ex: {
+            clue: "孩子們一直在公園玩，「直到」爸媽叫他們回家為止。",
+            words: "call sb. home 叫某人回家",
+            grammar: "持續動作（played）+ until + 終止時間子句。",
+            opts_trans: ["因為", "直到……為止", "如果", "在……之後"],
+            why: "前後呈現「持續到某事件發生才停止」，選 until。",
+            trans: "孩子們在公園裡玩，直到父母叫他們回家。"
+          }
+        },
+        {
+          id: "pc3", no: 3,
+          stem: "The novel ___ by Jessica has won a special award.",
+          options: ["writing", "was written", "written", "writes"],
+          ans: 2, answer: "written", pts: 4,
+          ex: {
+            clue: "主要動詞為 has won，小說是「被 Jessica 寫的」，簡化後留過去分詞 written。",
+            words: "novel n. 小說；award n. 獎項",
+            grammar: "The novel (that was) written by Jessica → N + Vpp。",
+            opts_trans: ["現在分詞（主動）", "缺關代 that", "過去分詞（被動）", "單數動詞"],
+            why: "小說是被撰寫的對象，選 written。",
+            trans: "Jessica 寫的那本小說贏得了一項特別獎。"
+          }
+        },
+        {
+          id: "pc4", no: 4,
+          stem: "After ___ her assignments, Sophia can finally take a break.",
+          options: ["finishes", "finishing", "finished", "finish"],
+          ans: 1, answer: "finishing", pts: 4,
+          ex: {
+            clue: "Sophia 主動「完成」作業，保留連接詞 After 後將動詞改為現在分詞 finishing。",
+            words: "assignment n. 作業；take a break 休息一下",
+            grammar: "After (she finishes) her assignments → After finishing her assignments。",
+            opts_trans: ["單數動詞（缺主詞）", "現在分詞（主動）", "過去分詞（被動錯誤）", "原形動詞"],
+            why: "主詞 Sophia 與 finish 為主動關係，選 finishing。",
+            trans: "完成她的作業後，Sophia 終於可以休息一下了。"
+          }
+        },
+        {
+          id: "pc5", no: 5,
+          stem: "The energetic dog ___ around the big yard until it was exhausted.",
+          options: ["ran", "didn’t ran", "running", "not ran"],
+          ans: 0, answer: "ran", pts: 4,
+          ex: {
+            clue: "精力充沛的狗一直在院子裡「跑」，直到牠筋疲力盡為止。搭配後方過去式 was，選肯定過去式 ran。",
+            words: "energetic adj. 精力充沛的；yard n. 院子；exhausted adj. 筋疲力盡的",
+            grammar: "肯定句 + until（持續動作直到筋疲力盡）。",
+            opts_trans: ["過去簡單式肯定", "文法錯誤（didn’t 後接原形 run）", "分詞（缺主要動詞）", "文法錯誤"],
+            why: "只有 (A) ran 語法正確且符合「一直跑到累」的語意。",
+            trans: "那隻精力充沛的狗在大院子裡到處跑，直到筋疲力盡為止。"
+          }
+        },
+        {
+          id: "pc6", no: 6,
+          stem: "___（成立）in 1958 in Taiwan as a cooking oil business, Din Tai Fung began selling xiao long bao（小籠包）in 1972 in Taipei.【統 115 年】",
+          options: ["Founding", "Found", "It founded", "Founded"],
+          ans: 3, answer: "Founded", pts: 4,
+          ex: {
+            clue: "主句主詞為 Din Tai Fung（鼎泰豐），品牌是「被成立」於 1958 年，過去分詞構句用 Founded。",
+            words: "found vt. 創立，成立（found–founded–founded）；cooking oil business 食用油生意",
+            grammar: "(Because it was) Founded in 1958 ..., Din Tai Fung began ...",
+            opts_trans: ["現在分詞（主動錯誤）", "原形（雙動詞錯誤）", "缺連接詞且為主動", "過去分詞（被動）"],
+            why: "統測歷屆考題：品牌為「被成立」，必選過去分詞 Founded。",
+            trans: "鼎泰豐於 1958 年在台灣以食用油生意起家，並在 1972 年開始於台北販售小籠包。"
+          }
+        },
+        {
+          id: "pc7", no: 7,
+          stem: "The child ___ crying until he was given some candy.",
+          options: ["not stop", "didn’t stop", "stopped", "to stop"],
+          ans: 1, answer: "didn’t stop", pts: 4,
+          ex: {
+            clue: "直到拿到糖果，小孩「才停止」哭泣。搭配後方過去式 was given，選過去否定 didn’t stop。",
+            words: "stop + V-ing 停止做某事；candy n. 糖果",
+            grammar: "not ... until ...（直到……才……）。",
+            opts_trans: ["缺過去助動詞", "過去否定式", "肯定語意錯誤（拿到糖前就停？）", "不定詞（缺主要動詞）"],
+            why: "拿到糖前「沒有停」，用過去否定 didn’t stop。",
+            trans: "這個孩子直到拿到一些糖果才停止哭泣。"
+          }
+        },
+        {
+          id: "pc8", no: 8,
+          stem: "According to the store rules, items cannot be returned once ___.",
+          options: ["opened", "opening", "to open", "open"],
+          ans: 0, answer: "opened", pts: 4,
+          ex: {
+            clue: "主句主詞為 items（商品），商品是「被拆封」，保留連接詞 once 後用過去分詞 opened。",
+            words: "according to 根據；item n. 商品，品項；return vt. 退貨",
+            grammar: "once (they are) opened（保留連接詞的過去分詞構句）。",
+            opts_trans: ["過去分詞（被動）", "現在分詞（主動）", "不定詞", "原形／形容詞（語意不如被拆封精準）"],
+            why: "商品是被顧客打開的，標準被動分詞構句選 opened。",
+            trans: "根據店家規定，商品一旦拆封就不能退貨。"
+          }
+        },
+        {
+          id: "pc9", no: 9,
+          stem: "___ well after lunch, Amanda decided to take sick leave.",
+          options: ["Didn’t feel", "Not feel", "Not felt", "Not feeling"],
+          ans: 3, answer: "Not feeling", pts: 4,
+          ex: {
+            clue: "主詞 Amanda 午餐後「主動覺得」不舒服，否定分詞構句須將 Not 放在現在分詞 feeling 前面。",
+            words: "take sick leave 請病假；decide to VR 決定……",
+            grammar: "Because Amanda didn’t feel well → Not feeling well（否定分詞構句）。",
+            opts_trans: ["缺連接詞與主詞", "動詞未轉為分詞", "過去分詞（feel 無被動）", "否定現在分詞構句"],
+            why: "否定詞 not 直接置於 V-ing 前：Not feeling well。",
+            trans: "午餐後感覺不舒服，Amanda 決定請病假。"
+          }
+        },
+        {
+          id: "pc10", no: 10,
+          stem: "You should take regular breaks ___ working on a computer for hours.",
+          options: ["and", "until", "if", "that"],
+          ans: 2, answer: "if", pts: 4,
+          ex: {
+            clue: "「如果」連續使用電腦數小時，你應該定期休息。後接保留連接詞的現在分詞構句 working ...。",
+            words: "regular adj. 規律的，定期的；take breaks 休息",
+            grammar: "if (you are) working on a computer for hours（保留條件連接詞 if 的分詞構句）。",
+            opts_trans: ["對等連接詞不合語意", "直到……（不合邏輯）", "如果（條件連接詞）", "名詞子句連接詞"],
+            why: "表示條件假設「如果長時間用電腦」，選 (C) if。",
+            trans: "如果你連續使用電腦好幾個小時，應該要定期休息。"
+          }
+        }
+      ]
+    },
+    {
+      id: "pt_fill",
+      shortTitle: "實力・填充",
+      title: "實力測驗｜二、填充",
+      subtitle: "依中文提示填入正確字詞（每題 5 分，共 10 分）",
+      type: "fill",
+      points: 10,
+      questions: [
+        {
+          id: "pf1", no: 1,
+          cn: "作為臺灣第一座透過國際設計競賽選出（select）的橋樑，淡江大橋將成為世界上最長的單塔不對稱斜張橋。【統 115 年】",
+          en: "Being the first bridge in Taiwan ((0)) through an international design competition, the Tamkang Bridge will become the world’s longest single-tower asymmetric cable-stayed bridge.",
+          blanks: [
+            {label: "(s)", ans: "selected", accept: ["selected"]}
+          ],
+          pts: 5,
+          ex: {
+            clue: "橋樑是「被選出」的，省略 that was 後保留過去分詞 selected 後位修飾 the first bridge。",
+            words: "select vt. 挑選；international design competition 國際設計競賽；cable-stayed bridge 斜張橋",
+            grammar: "the first bridge in Taiwan (that was) selected ...（N + Vpp）。",
+            trans: "作為臺灣第一座透過國際設計競賽選出的橋樑，淡江大橋將成為世界上最長的單塔不對稱斜張橋。"
+          }
+        },
+        {
+          id: "pf2", no: 2,
+          cn: "許多青少年沉迷於智慧型手機，並且直到深夜才去睡覺。",
+          en: "Many teenagers are addicted to smartphones and won’t go to sleep ((0)) late at night.",
+          blanks: [
+            {label: "(u)", ans: "until", accept: ["until"]}
+          ],
+          pts: 5,
+          ex: {
+            clue: "前句已有否定助動詞 won’t，搭配表示「直到……才……」的連接詞 until。",
+            words: "be addicted to 對……上癮；late at night 深夜",
+            grammar: "won’t + VR + until + 時間副詞片語。",
+            trans: "許多青少年沉迷於智慧型手機，而且直到深夜才去睡覺。"
+          }
+        }
+      ]
+    },
+    {
+      id: "pt_sent",
+      shortTitle: "實力・句型",
+      title: "實力測驗｜三、句型練習",
+      subtitle: "句子重組、改寫與合併（每題 10 分，共 50 分）",
+      type: "sentence",
+      points: 50,
+      questions: [
+        {
+          id: "ps1", no: 1,
+          task: "【句子重組】understanding / Andrew turned to / the question, / Not / a classmate for help",
+          answer: "Not understanding the question, Andrew turned to a classmate for help.",
+          accept: ["Not understanding the question, Andrew turned to a classmate for help."],
+          pts: 10,
+          ex: {
+            clue: "否定現在分詞構句放句首：Not understanding the question,，主句接 Andrew turned to a classmate for help.。",
+            words: "turn to sb. for help 向某人求助",
+            grammar: "Not + V-ing ..., S + V（否定分詞構句）。",
+            trans: "不了解這道題目，Andrew 轉而向同學求助。"
+          }
+        },
+        {
+          id: "ps2", no: 2,
+          task: "【句子重組】for safety checks / Although / not seriously damaged / the old building was closed / by the earthquake,",
+          answer: "Although not seriously damaged by the earthquake, the old building was closed for safety checks.",
+          accept: ["Although not seriously damaged by the earthquake, the old building was closed for safety checks."],
+          pts: 10,
+          ex: {
+            clue: "保留連接詞 Although 的否定過去分詞構句：Although not seriously damaged by the earthquake,，主句接 the old building was closed for safety checks.。",
+            words: "seriously adv. 嚴重地；safety check 安全檢查",
+            grammar: "Although + not + Vpp ..., S + V。",
+            trans: "雖然沒有在地震中嚴重受損，那棟老建築仍為了安全檢查而關閉。"
+          }
+        },
+        {
+          id: "ps3", no: 3,
+          task: "【句子重組】until / Keep / in the refrigerator / ready to serve / the cake",
+          answer: "Keep the cake in the refrigerator until ready to serve.",
+          accept: ["Keep the cake in the refrigerator until ready to serve."],
+          pts: 10,
+          ex: {
+            clue: "祈使句開頭：Keep the cake in the refrigerator，後面用 until 接省略的形容詞片語 ready to serve。",
+            words: "refrigerator n. 冰箱；ready to serve 可以端上桌享用",
+            grammar: "Keep + O + 地方副詞 + until + (it is) adj.。",
+            trans: "將蛋糕放在冰箱冷藏，直到準備端上桌再拿出來。"
+          }
+        },
+        {
+          id: "ps4", no: 4,
+          task: "【句子改寫】This art museum will open after 10 a.m.（用 not ... until 改寫）",
+          answer: "This art museum will not open until 10 a.m.",
+          accept: [
+            "This art museum will not open until 10 a.m.",
+            "This art museum won’t open until 10 a.m.",
+            "This art museum won't open until 10 a.m."
+          ],
+          pts: 10,
+          ex: {
+            clue: "「會在上午 10 點後開門」等價於「直到上午 10 點才會開門」→ will not open until 10 a.m.。",
+            words: "art museum 美術館",
+            grammar: "S + will not + VR + until + 時間點。",
+            trans: "這間美術館直到上午 10 點才會開門。"
+          }
+        },
+        {
+          id: "ps5", no: 5,
+          task: "【句子合併】Surprisingly, the plan works very well. / The plan was made by Chester.（把第二句改成過去分詞片語 Vpp 後合併）",
+          answer: "Surprisingly, the plan made by Chester works very well.",
+          accept: ["Surprisingly, the plan made by Chester works very well."],
+          pts: 10,
+          ex: {
+            clue: "第二句省略 The plan was，把 made by Chester 緊貼在第一句的 the plan 後方當後位修飾。",
+            words: "surprisingly adv. 令人驚訝地",
+            grammar: "the plan (which was) made by Chester works very well。",
+            trans: "令人驚訝的是，Chester 擬定的計畫效果非常好。"
+          }
+        }
+      ]
+    }
+  ]
+};
+</script>
+<script src="../assets/exam-engine.js"></script>
+</body>
+</html>
