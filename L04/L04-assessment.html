@@ -1,0 +1,694 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>L04 Science in the Kitchen｜學習評量卷（G4K）互動測驗（翰林技英 Choice 第四冊）</title>
+<link rel="stylesheet" href="../assets/exam-engine.css">
+</head>
+<body>
+<div id="exam-root"></div>
+<script>
+"use strict";
+window.EXAM_META = {
+  unit: "L04",
+  unitEn: "Science in the Kitchen",
+  unitZh: "G4K 學習評量卷｜完整互動練習：字彙、語法、綜合測驗、對話、食譜卡閱讀與句型",
+  badge: "Lesson 4｜技術型高中 G4K 學習評量卷－英文（4）C 版",
+  theme: "teal",
+  mode: "standard",
+  gateKey: "assessments",
+  homeUrl: "../index.html",
+  configUrl: "../config.json",
+  sourceNote: "題目來源：翰林出版 技術型高中 G4K 學習評量卷－英文（4）C 版 第 4 課。閱讀測驗「Ice Cream in a Bag」食譜卡依原卷忠實重製為無障礙 HTML/CSS 響應式卡片。"
+};
+
+window.DATA = {
+  num: 4,
+  en: "Science in the Kitchen",
+  zh: "G4K 學習評量卷（完整 100 分）",
+  sections: [
+    {
+      id: "sec1a",
+      shortTitle: "文意字彙(填)",
+      title: "一、文意字彙（第 1～4 題：填入適當的字彙）",
+      subtitle: "每題 2 分，共 8 分（依首尾字母提示作答）",
+      type: "word",
+      points: 8,
+      questions: [
+        {
+          id: "a1", no: 1,
+          sent: "Chef Clara shared a low-sugar cookie <span class='hint'>r e</span> on her TV show yesterday.",
+          answer: "recipe", accept: ["recipe"], pts: 2,
+          ex: {
+            clue: "Clara 主廚昨天在電視節目分享了一份低糖餅乾「食譜」。",
+            words: "recipe [ˋrɛsəpɪ] n. [C] 食譜；low-sugar adj. 低糖的；share vt. 分享",
+            grammar: "a low-sugar cookie recipe（一份低糖餅乾食譜）。",
+            trans: "Clara 主廚昨天在她的電視節目上分享了一份低糖餅乾食譜。"
+          }
+        },
+        {
+          id: "a2", no: 2,
+          sent: "Luckily, everyone <span class='hint'>e ped</span> from the building before the fire spread.",
+          answer: "escaped", accept: ["escaped"], pts: 2,
+          ex: {
+            clue: "幸好每個人在火勢蔓延前都從建築物「逃離」了，由 spread（過去式）判斷須用過去式 escaped。",
+            words: "escape [ɪˋskep] vi. 逃離，脫離；luckily adv. 幸運地；spread vi. 蔓延（三態同形）",
+            grammar: "escape from + 地點（從……逃離）。",
+            trans: "幸好，在火勢蔓延之前每個人都從大樓裡逃了出來。"
+          }
+        },
+        {
+          id: "a3", no: 3,
+          sent: "Maria found an <span class='hint'>e e</span> method for removing pen ink from clothing.",
+          answer: "effective", accept: ["effective"], pts: 2,
+          ex: {
+            clue: "Maria 找到了一個清除衣物原子筆墨水的「有效」方法，修飾名詞 method 用形容詞。",
+            words: "effective [ɪˋfɛktɪv] adj. 有效的；method n. [C] 方法；remove vt. 去除；ink n. 墨水",
+            grammar: "an effective method for + V-ing（做……的有效方法）。",
+            trans: "Maria 找到了一個能有效去除衣物上原子筆墨水的方法。"
+          }
+        },
+        {
+          id: "a4", no: 4,
+          sent: "Eggs are an important <span class='hint'>i t</span> in this cake, so we can’t make it without them.",
+          answer: "ingredient", accept: ["ingredient"], pts: 2,
+          ex: {
+            clue: "雞蛋是這個蛋糕的重要「材料／食材」，沒有它們就做不出來。",
+            words: "ingredient [ɪnˋgridɪənt] n. [C] （食品的）材料、成分；important adj. 重要的",
+            grammar: "an important ingredient in + 食物。",
+            trans: "雞蛋是這個蛋糕的重要食材，所以沒有它們我們就做不出來。"
+          }
+        }
+      ]
+    },
+    {
+      id: "sec1b",
+      shortTitle: "文意字彙(選)",
+      title: "一、文意字彙（第 5～10 題：單選與同義字）",
+      subtitle: "每題 2 分，共 12 分（第 9～10 題選與畫底線字意思最接近的答案）",
+      type: "choice",
+      points: 12,
+      questions: [
+        {
+          id: "a5", no: 5,
+          stem: "Follow the ___ on the medicine bottle to make sure you take the right amount.",
+          options: ["priorities", "strips", "instructions", "alerts"],
+          ans: 2, answer: "instructions", pts: 2,
+          ex: {
+            clue: "請遵照藥瓶上的「指示／說明」，以確保你服用正確的劑量。",
+            words: "instruction n. [C] 指示，說明（常用複數）；priority n. 優先事項；strip n. 長條；alert n. 警示",
+            grammar: "follow the instructions on + 物（依照……上的指示）。",
+            opts_trans: ["優先事項", "條狀物", "指示，說明", "警示"],
+            why: "藥瓶上寫明服藥方式與劑量的文字即 instructions。",
+            trans: "請遵照藥瓶上的說明，以確保服用正確的劑量。"
+          }
+        },
+        {
+          id: "a6", no: 6,
+          stem: "Hot oil may ___ when you deep-fry seafood, so be careful not to get burned.",
+          options: ["spit", "spot", "edit", "bet"],
+          ans: 0, answer: "spit", pts: 2,
+          ex: {
+            clue: "油炸海鮮時熱油可能會「濺出」，所以要小心別被燙傷。",
+            words: "spit vi. 濺出；deep-fry vt. 油炸；seafood n. 海鮮；get burned 被燙傷",
+            grammar: "情態助動詞 may 後接原形動詞 spit。",
+            opts_trans: ["濺出", "注意到", "編輯", "打賭"],
+            why: "熱油遇到海鮮水分會噴濺，只有 spit 符合語意。",
+            trans: "油炸海鮮時熱油可能會濺出，所以要小心不要燙傷。"
+          }
+        },
+        {
+          id: "a7", no: 7,
+          stem: "Believe it or not, a sweet potato has fewer calories when ___ than when baked.",
+          options: ["associated", "grabbed", "assisted", "steamed"],
+          ans: 3, answer: "steamed", pts: 2,
+          ex: {
+            clue: "信不信由你，地瓜用「蒸的」比用烤的熱量還低。",
+            words: "steam vt. 蒸；sweet potato 地瓜；calorie n. 卡路里；bake vt. 烘烤",
+            grammar: "when (it is) steamed（地瓜是被蒸熟的，省略主詞與 be 動詞）。",
+            opts_trans: ["與……有關聯", "抓取", "協助", "蒸（熟）"],
+            why: "與 baked（烤的）相對的烹調方式只有 steamed。",
+            trans: "信不信由你，地瓜用蒸的比用烤的熱量更低。"
+          }
+        },
+        {
+          id: "a8", no: 8,
+          stem: "___ the mango and cut it into small pieces, and then put them on the ice cream.",
+          options: ["Argue", "Leak", "Peel", "Ignore"],
+          ans: 2, answer: "Peel", pts: 2,
+          ex: {
+            clue: "把芒果「削皮」並切成小塊，然後放到冰淇淋上。",
+            words: "peel vt. 削（皮），剝（皮）；mango n. 芒果；cut ... into small pieces 切成小塊",
+            grammar: "祈使句句首使用原形動詞 Peel。",
+            opts_trans: ["爭論", "漏出", "削皮，剝皮", "忽略"],
+            why: "切芒果前必須先去皮，故選 Peel。",
+            trans: "將芒果削皮並切成小塊，然後放在冰淇淋上。"
+          }
+        },
+        {
+          id: "a9", no: 9,
+          stem: "The <u>surface</u> of the old backpack was covered with dirt after years of use.",
+          options: ["outside", "wealth", "option", "poverty"],
+          ans: 0, answer: "outside", pts: 2,
+          ex: {
+            clue: "畫底線字 surface 意為「表面」，與選項 outside（外表、外部）意思最接近。",
+            words: "surface n. [C] 表面（SYN outside）；dirt n. [U] 汙垢，泥土；be covered with 覆蓋著",
+            grammar: "the surface of + N（……的表面）。",
+            opts_trans: ["外部，外表", "財富", "選擇", "貧窮"],
+            why: "背包沾滿灰塵的地方就是其「外表／表面」，選 outside。",
+            trans: "這個舊背包的表面在多年使用後沾滿了灰塵。"
+          }
+        },
+        {
+          id: "a10", no: 10,
+          stem: "Coach Dennis told us the game tonight would be very <u>tough</u>, so we should get ready for it.",
+          options: ["prepared", "difficult", "anxious", "valuable"],
+          ans: 1, answer: "difficult", pts: 2,
+          ex: {
+            clue: "畫底線字 tough 在此指比賽非常「棘手、艱難」，與 difficult 最接近。",
+            words: "tough adj. 困難的，棘手的（SYN difficult）；coach n. 教練；get ready for 準備好",
+            grammar: "very + adj. 作補語修飾 the game tonight。",
+            opts_trans: ["準備好的", "困難的", "焦慮的", "有價值的"],
+            why: "提醒大家做好準備，表示比賽很「難打」，選 difficult。",
+            trans: "Dennis 教練告訴我們今晚的比賽會很艱難，所以我們應該做好準備。"
+          }
+        }
+      ]
+    },
+    {
+      id: "sec2",
+      shortTitle: "語法測驗",
+      title: "二、語法測驗",
+      subtitle: "每題 2 分，共 16 分（過去分詞片語與 until 句型）",
+      type: "choice",
+      points: 16,
+      questions: [
+        {
+          id: "g11", no: 11,
+          stem: "The tasks ___ to each student must be completed by Friday.",
+          options: ["assigned", "assigning", "assign", "were assigned"],
+          ans: 0, answer: "assigned", pts: 2,
+          ex: {
+            clue: "主要動詞是 must be completed；任務是「被指派給」每位學生，後位修飾用過去分詞 assigned。",
+            words: "assign vt. 指派；task n. 任務；by Friday 在週五前",
+            grammar: "The tasks (which are) assigned to each student...。",
+            opts_trans: ["過去分詞（被指派）", "現在分詞", "原形動詞", "一般動詞（缺連接詞）"],
+            why: "已有主要動詞且 tasks 為被動，選過去分詞 assigned。",
+            trans: "指派給每位學生的任務必須在星期五之前完成。"
+          }
+        },
+        {
+          id: "g12", no: 12,
+          stem: "A TV show ___ by Mr. Hao invites foreigners to enjoy Taiwanese food.",
+          options: ["hosts", "host", "hosted", "hosting"],
+          ans: 2, answer: "hosted", pts: 2,
+          ex: {
+            clue: "主要動詞是 invites；電視節目是「被 Hao 先生主持的」，用過去分詞 hosted。",
+            words: "host vt. 主持；foreigner n. 外國人；invite sb. to + VR 邀請某人……",
+            grammar: "A TV show (which is) hosted by Mr. Hao...。",
+            opts_trans: ["第三人稱單數", "原形動詞", "過去分詞（被主持）", "現在分詞"],
+            why: "後方有 by Mr. Hao 表被動關係，選 hosted。",
+            trans: "一個由 Hao 先生主持的電視節目邀請外國人品嚐臺灣美食。"
+          }
+        },
+        {
+          id: "g13", no: 13,
+          stem: "That sushi bar is open ___ late at night. Let’s grab some sushi after the concert.",
+          options: ["when", "since", "but", "until"],
+          ans: 3, answer: "until", pts: 2,
+          ex: {
+            clue: "那間壽司店營業「直到」深夜，表示持續到某個時間點為止用 until。",
+            words: "sushi bar 壽司吧，壽司店；late at night 深夜；concert n. 演唱會",
+            grammar: "be open until + 時間（營業至……為止）。",
+            opts_trans: ["當", "自從", "但是", "直到"],
+            why: "肯定句配時間表達「直到深夜仍營業」，選 until。",
+            trans: "那家壽司店營業到深夜。我們演唱會結束後去吃點壽司吧。"
+          }
+        },
+        {
+          id: "g14", no: 14,
+          stem: "The movie ___ until 3:00 p.m., so we can do some shopping first.",
+          options: ["starts", "won’t start", "not start", "started"],
+          ans: 1, answer: "won’t start", pts: 2,
+          ex: {
+            clue: "由「我們可以先去逛街」可知電影還沒開始，「直到下午三點才會開始」用否定未來式 won’t start。",
+            words: "do some shopping 購物，逛街",
+            grammar: "not ... until ...（直到……才……），表示電影在 3:00 之前不會開演。",
+            opts_trans: ["開始（語意不合）", "直到……才會開始（正確）", "文法錯誤（缺助動詞）", "已開始（時態與語意不合）"],
+            why: "搭配 until 3:00 p.m. 且符合先去逛街的推論，選 won’t start。",
+            trans: "電影要到下午三點才會開始，所以我們可以先去買點東西。"
+          }
+        },
+        {
+          id: "g15", no: 15,
+          stem: "The animal shelter takes care of pets ___ by their owners.",
+          options: ["abandoned", "abandon", "abandons", "abandoning"],
+          ans: 0, answer: "abandoned", pts: 2,
+          ex: {
+            clue: "動物收容所照顧「被飼主遺棄的」寵物，過去分詞片語後位修飾 pets。",
+            words: "animal shelter 動物收容所；abandon vt. 遺棄；owner n. 飼主，主人",
+            grammar: "pets (which were) abandoned by their owners。",
+            opts_trans: ["過去分詞（被遺棄）", "原形動詞", "第三人稱單數", "現在分詞"],
+            why: "後方有 by their owners，寵物承受動作「被遺棄」，選 abandoned。",
+            trans: "動物收容所照顧被飼主遺棄的寵物。"
+          }
+        },
+        {
+          id: "g16", no: 16,
+          stem: "Night-shift（夜班）security guards ___ on duty until the day-shift guards arrive.",
+          options: ["not stay", "don’t stay", "must stay", "they stay"],
+          ans: 2, answer: "must stay", pts: 2,
+          ex: {
+            clue: "夜班警衛「必須持續值班直到」早班警衛抵達為止，肯定動詞選 must stay。",
+            words: "security guard 警衛，保全；on duty 值班；day-shift 日班的",
+            grammar: "肯定動作 + until + 時間子句（持續到早班抵達才結束）。",
+            opts_trans: ["缺助動詞", "不值班（語意相反）", "必須值班（正確）", "主詞重複"],
+            why: "若選 don’t stay 會變成「早班來之前不值班」，不合邏輯；(D) 主詞重複，選 must stay。",
+            trans: "夜班警衛必須留守值班，直到早班警衛抵達。"
+          }
+        },
+        {
+          id: "g17", no: 17,
+          stem: "A baseball ___ by Shohei Ohtani（大谷翔平）was sold for a high price.",
+          options: ["signs", "sign", "signing", "signed"],
+          ans: 3, answer: "signed", pts: 2,
+          ex: {
+            clue: "主要動詞是 was sold；這顆棒球是「被大谷翔平簽名的」，用過去分詞 signed。",
+            words: "sign vt. 簽名；be sold for + 價格（以某價格賣出）",
+            grammar: "A baseball (which was) signed by Shohei Ohtani...。",
+            opts_trans: ["第三人稱單數", "原形動詞", "現在分詞", "過去分詞（被簽名）"],
+            why: "棒球被簽名且後方有 by，選 signed。",
+            trans: "一顆由大谷翔平簽名的棒球以高價賣出了。"
+          }
+        },
+        {
+          id: "g18", no: 18,
+          stem: "Ken didn’t realize how expensive the meal was until ___.",
+          options: ["to see the bill", "he didn’t see the bill", "he saw the bill", "saw the bill"],
+          ans: 2, answer: "he saw the bill", pts: 2,
+          ex: {
+            clue: "until 在此作連接詞引導完整子句（S + V），表示「直到他看到帳單才意識到」。",
+            words: "realize vt. 意識到，明白；bill n. 帳單",
+            grammar: "didn’t ... until + 肯定過去式子句（不可重複否定）。",
+            opts_trans: ["不定詞（文法錯）", "雙重否定（語意錯）", "完整肯定子句（正確）", "缺少主詞"],
+            why: "until 後須接主詞＋肯定過去式子句，排除 (A)(B)(D)，選 he saw the bill。",
+            trans: "Ken 直到看到帳單才意識到這頓飯有多貴。"
+          }
+        }
+      ]
+    },
+    {
+      id: "sec3",
+      shortTitle: "綜合測驗",
+      title: "三、綜合測驗",
+      subtitle: "每題 3 分，共 15 分（自製紅紫蘇汁的變色科學）",
+      type: "cloze",
+      points: 15,
+      passages: [
+        {
+          id: "g4k_c",
+          title: "Red Shiso Juice（紅紫蘇汁）",
+          text: "Red shiso（紫蘇）juice is a popular summer drink in Japan, and making it is like a fun science experiment. First, fresh leaves __19__ from the garden are boiled in water. Soon, the water turns dark purple __20__ the natural color in the leaves. When a little lemon juice is added, the purple water quickly changes __21__ bright pink like magic! Many people enjoy the drink’s fresh taste and pleasant smell. __22__, the drink is believed to be good for digestion（消化）. The taste of __23__ shiso juice can be different from family to family. This summer, you can try making your own red shiso juice.",
+          questions: [
+            {
+              id: "k19", no: 19,
+              options: ["were picked", "picks", "picked", "picking"],
+              ans: 2, answer: "picked", pts: 3,
+              ex: {
+                clue: "本句主要動詞是 are boiled；新鮮葉子是「從花園被摘下的」，後位修飾用過去分詞 picked。",
+                words: "pick vt. 採摘；boil vt. 煮沸；experiment n. 實驗",
+                grammar: "fresh leaves (which are) picked from the garden。",
+                opts_trans: ["缺連接詞的被動動詞", "第三人稱單數", "過去分詞（被採摘）", "現在分詞"],
+                why: "葉子與採摘為被動關係且句中已有動詞 are boiled，選 picked。",
+                trans: "首先，從花園摘下的新鮮葉子放進水中煮沸。"
+              }
+            },
+            {
+              id: "k20", no: 20,
+              options: ["in front of", "thanks to", "far from", "next to"],
+              ans: 1, answer: "thanks to", pts: 3,
+              ex: {
+                clue: "水變成深紫色是「由於、多虧」葉子中的天然色素。",
+                words: "thanks to 多虧，由於；natural color 天然色素",
+                grammar: "thanks to + 名詞片語（表達原因）。",
+                opts_trans: ["在……前面", "多虧，由於", "遠離", "在……隔壁"],
+                why: "只有 thanks to 表達變色的原因，選 (B)。",
+                trans: "很快地，由於葉子裡的天然色素，水變成了深紫色。"
+              }
+            },
+            {
+              id: "k21", no: 21,
+              options: ["into", "on", "at", "with"],
+              ans: 0, answer: "into", pts: 3,
+              ex: {
+                clue: "紫色的水迅速「轉變成」鮮豔的粉紅色，change into 表示性質或狀態的轉變。",
+                words: "change into 轉變成……；like magic 像魔術一樣",
+                grammar: "change into + 新顏色／新狀態。",
+                opts_trans: ["變成（正確）", "在……上", "在……", "隨著／和"],
+                why: "表達液體由紫變粉紅的性質轉變，選 into。",
+                trans: "加入一點檸檬汁時，紫色的水會像魔術一樣迅速變成鮮豔的粉紅色！"
+              }
+            },
+            {
+              id: "k22", no: 22,
+              options: ["As a result", "For example", "In Addition", "After all"],
+              ans: 2, answer: "In Addition", pts: 3,
+              ex: {
+                clue: "前句說口感清爽香氣宜人，本句補充它也有助消化，用轉折遞進詞「此外（In Addition）」。",
+                words: "in addition 此外（SYN besides, moreover）；be believed to be 被認為是",
+                grammar: "In addition, 置於句首補充額外優點。",
+                opts_trans: ["結果", "例如", "此外", "畢竟"],
+                why: "兩句皆為紅紫蘇汁的優點，屬累加補充關係，選 In Addition。",
+                trans: "此外，這種飲料被認為對消化很有幫助。"
+              }
+            },
+            {
+              id: "k23", no: 23,
+              options: ["crispy", "homemade", "tough", "negative"],
+              ans: 1, answer: "homemade", pts: 3,
+              ex: {
+                clue: "每個家庭做的「自製」紫蘇汁味道各有不同，呼應最後一句 try making your own。",
+                words: "homemade adj. 自製的；from family to family 因家庭而異",
+                grammar: "形容詞 homemade 修飾不可數名詞 shiso juice。",
+                opts_trans: ["酥脆的", "自製的", "堅硬的", "負面的"],
+                why: "飲品不會用酥脆或堅硬形容，呼應各家手作選 homemade。",
+                trans: "自製紫蘇汁的味道可能因家庭而異。"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      id: "sec4",
+      shortTitle: "對話",
+      title: "四、對話",
+      subtitle: "每題 3 分，共 15 分",
+      type: "choice",
+      points: 15,
+      questions: [
+        {
+          id: "d24", no: 24,
+          stem: "Greg: I finally figured out how to save money on our trip next month.<br>Nina: What’s your plan? ___<br>Greg: We can stay at my uncle’s house instead of a hotel.<br>Nina: That sounds great! Have you asked your uncle yet?",
+          options: ["I’m in.", "I’m all ears.", "I’m on my way.", "I’m fine."],
+          ans: 1, answer: "I’m all ears.", pts: 3,
+          ex: {
+            clue: "Greg 想到省錢方法，Nina 問「你的計畫是什麼？我洗耳恭聽！」。",
+            words: "figure out 想出；I’m all ears. 我洗耳恭聽；instead of 而不是",
+            grammar: "常見聽取他人想法的慣用語：I’m all ears.",
+            opts_trans: ["我參加。", "我洗耳恭聽。", "我在路上了。", "我很好。"],
+            why: "詢問對方計畫並表達專心傾聽，選 I’m all ears.",
+            trans: "你的計畫是什麼？我洗耳恭聽。"
+          }
+        },
+        {
+          id: "d25", no: 25,
+          stem: "Ethan: Hey, Chloe, I have an idea for our group report.<br>Chloe: ___<br>Ethan: I think we should include a few real-life examples.<br>Chloe: Good idea! It will make the information easier to understand.",
+          options: ["It’s not my business.", "Go ahead, I’m listening.", "Talk to you later.", "Never mind."],
+          ans: 1, answer: "Go ahead, I’m listening.", pts: 3,
+          ex: {
+            clue: "Ethan 說對小組報告有想法，Chloe 邀請他往下說，接著 Ethan 才提出加入真實案例。",
+            words: "group report 小組報告；Go ahead. 說吧／繼續；real-life example 真實案例",
+            grammar: "Go ahead, I’m listening.（請說，我在聽。）",
+            opts_trans: ["不關我的事。", "說吧，我在聽。", "回頭聊。", "沒關係／算了。"],
+            why: "只有 (B) 能鼓勵對方繼續分享提案。",
+            trans: "說吧，我在聽。"
+          }
+        },
+        {
+          id: "d26", no: 26,
+          stem: "Oliver: Guess what. Frank and I found a hidden waterfall while hiking last Saturday.<br>Ava: Sounds amazing. I’d love to hear about it.<br>Oliver: ___<br>Ava: Wow. Too bad I couldn’t join you.",
+          options: [
+            "I haven’t decided where to go hiking yet.",
+            "We spent the whole afternoon shopping at the mall.",
+            "It was a two-hour climb, but the view was worth it.",
+            "I think we should go hiking together next weekend."
+          ],
+          ans: 2, answer: "It was a two-hour climb, but the view was worth it.", pts: 3,
+          ex: {
+            clue: "Ava 表示想聽秘境瀑布的細節，接著回應「真可惜我沒能跟你們一起去」。",
+            words: "hidden waterfall 隱藏瀑布；climb n. 攀爬，路程；be worth it 值得",
+            grammar: "a two-hour climb（複合形容詞，hour 不加 s）。",
+            opts_trans: ["我還沒決定要去哪健行。", "我們整下午都在商場逛街。", "爬了兩個小時，但風景非常值得。", "我覺得我們下週末可以一起去健行。"],
+            why: "唯有 (C) 實際描述上週六爬山看瀑布的經驗。",
+            trans: "那趟攀爬花了兩小時，但風景很值得。"
+          }
+        },
+        {
+          id: "d27", no: 27,
+          stem: "Adam: Did you hear about the new student exchange program to Singapore?<br>Zoe: No, not really, but ___.<br>Adam: The school will cover half of our travel and living costs.<br>Zoe: That’s nice. When can we sign up?",
+          options: ["you have my attention", "you are not alone", "you’re wasting your time", "you owe me an apology"],
+          ans: 0, answer: "you have my attention", pts: 3,
+          ex: {
+            clue: "Zoe 說「沒聽說過，但你引起我的興趣了（請多告訴我）」，Adam 隨即說明補助細節。",
+            words: "exchange program 交換計畫；cover vt. 負擔，支付；sign up 報名",
+            grammar: "you have my attention（你吸引我的注意了／我想聽）。",
+            opts_trans: ["你引起我的注意了（我想聽）", "你不孤單", "你在浪費時間", "你欠我一個道歉"],
+            why: "搭配前後文轉折 but 以及隨後想報名，選 (A)。",
+            trans: "沒有，不太清楚，不過你引起我的興趣了。"
+          }
+        },
+        {
+          id: "d28", no: 28,
+          stem: "Clerk: We just got a new type of running shoe that might be perfect for you.<br>Customer: ___ Tell me more.<br>Clerk: They’re light and comfortable and good for long walks.<br>Customer: Sounds great! Can I try them on?",
+          options: [
+            "That might be just what I need.",
+            "No, thanks. I’m just looking.",
+            "How many colors do they come in?",
+            "Do you have these in a bigger size?"
+          ],
+          ans: 0, answer: "That might be just what I need.", pts: 3,
+          ex: {
+            clue: "顧客接著說「Tell me more.（多跟我介紹一下）」，表示對店員推薦的新跑鞋很感興趣。",
+            words: "clerk n. 店員；try on 試穿；comfortable adj. 舒適的",
+            grammar: "what I need 為名詞子句（我所需要的東西）。",
+            opts_trans: ["那可能正是我需要的。", "不用謝謝，我隨便看看。", "這有幾種顏色？", "有大一號的尺寸嗎？"],
+            why: "與後續店員直接介紹功能（輕巧舒適適合長走）最順暢銜接的是 (A)。",
+            trans: "那可能正是我需要的。跟我多介紹一點吧。"
+          }
+        }
+      ]
+    },
+    {
+      id: "sec5",
+      shortTitle: "閱讀測驗",
+      title: "五、閱讀測驗",
+      subtitle: "每題 3 分，共 18 分（A 篇為自製袋裝冰淇淋科學食譜卡，B 篇為食物口感科普）",
+      type: "cloze",
+      points: 18,
+      passages: [
+        {
+          id: "g4k_ra",
+          title: "A. Ice Cream in a Bag（科學小點心食譜卡）",
+          text: "<p style='margin:0 0 12px'>Want a cold snack in 15 minutes? Science can help.</p><div style='background:#f8fafc;border:2px solid #0f766e;border-radius:12px;overflow:hidden;color:#0f172a;font-size:14px;line-height:1.6'><div style='background:#0f766e;color:#ffffff;text-align:center;font-weight:800;font-size:17px;padding:10px 14px;letter-spacing:0.02em'>Ice Cream in a Bag</div><div style='display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));border-bottom:1.5px solid #cbd5e1'><div style='padding:14px 16px;border-right:1px solid #cbd5e1;background:#ffffff'><div style='font-weight:800;color:#0f766e;margin-bottom:8px'>&#9678; What You Need:</div><ul style='margin:0;padding-left:20px'><li>1 cup of milk</li><li>1 tbsp sugar</li><li>4 cups of ice</li><li>half a cup of salt</li><li>1 small ziplock bag (密封袋) and 1 big ziplock bag</li><li>gloves or a towel</li></ul></div><div style='padding:14px 16px;background:#ffffff'><div style='font-weight:800;color:#0f766e;margin-bottom:8px'>&#9678; Steps:</div><ol style='margin:0;padding-left:20px'><li>Mix the milk and sugar in the small bag. Push out the air and close the bag tightly.</li><li>Put the ice and salt into the big bag.</li><li>Put the small bag into the big bag and close the big bag.</li><li>Wear gloves or hold the big bag with a towel (because it will get very cold). Shake the bag well for about 5 minutes until the milk mixture turns into ice cream.</li><li>Open the small bag and pour the ice cream into a bowl. Enjoy!</li></ol></div></div><div style='padding:11px 16px;background:#f0fdfa;font-size:13.5px'><strong style='color:#0f766e'>&#9678; Tip:</strong> Salt plays a key role in the process. When salt is added to ice, the temperature of the mixture drops quickly and helps the milk freeze faster.</div></div>",
+          questions: [
+            {
+              id: "r29", no: 29,
+              stem: "Where would you most likely see this information?",
+              speakText: "Where would you most likely see this information?",
+              options: ["In a daily newspaper.", "In a science magazine.", "On a restaurant menu.", "In a business report."],
+              ans: 1, answer: "In a science magazine.", pts: 3,
+              ex: {
+                clue: "開頭說「Science can help.」，底部 Tip 說明加鹽降溫結冰的科學原理，最可能出現在科學雜誌。",
+                words: "most likely 最有可能；magazine n. 雜誌；freeze vi. 結冰",
+                grammar: "would + most likely + see（推測最可能看到的地方）。",
+                opts_trans: ["在日報上。", "在科學雜誌上。", "在餐廳菜單上。", "在商業報告裡。"],
+                why: "這是一份結合科學原理的簡易製作食譜，故選 (B)。",
+                trans: "你最有可能在哪裡看到這份資訊？→ 在科學雜誌上。"
+              }
+            },
+            {
+              id: "r30", no: 30,
+              stem: "What should you do right before closing the small bag?",
+              speakText: "What should you do right before closing the small bag?",
+              options: ["Remove the extra air.", "Put some ice into it.", "Add some salt to the bag.", "Put the bag inside the big bag."],
+              ans: 0, answer: "Remove the extra air.", pts: 3,
+              ex: {
+                clue: "Steps 第 1 點明確提到：Push out the air and close the bag tightly.",
+                words: "right before 就在……之前；remove vt. 移除；extra adj. 多餘的",
+                grammar: "push out the air = remove the extra air（把多餘空氣擠出去）。",
+                opts_trans: ["擠出多餘的空氣。", "放一些冰塊進去。", "加一些鹽到袋子裡。", "把袋子放進大袋子裡。"],
+                why: "關閉小密封袋前的動作就是 push out the air，選 (A)。",
+                trans: "在把小密封袋關緊之前應該做什麼？→ 排出多餘空氣。"
+              }
+            },
+            {
+              id: "r31", no: 31,
+              stem: "What may happen if you forget to add salt to the big bag?",
+              speakText: "What may happen if you forget to add salt to the big bag?",
+              options: [
+                "The big bag will break very easily.",
+                "It will take longer to freeze the milk.",
+                "The ice cream will get too cold.",
+                "The ice cream will taste sweeter."
+              ],
+              ans: 1, answer: "It will take longer to freeze the milk.", pts: 3,
+              ex: {
+                clue: "Tip 指出：冰塊加鹽能讓混合溫度迅速下降，幫助牛奶「更快結冰（freeze faster）」。",
+                words: "forget to + VR 忘記要做……；temperature n. 溫度；drop vi. 下降",
+                grammar: "It takes longer to + VR（花費更長時間做某事）。",
+                opts_trans: ["大袋子很容易破。", "牛奶結冰會需要更長的時間。", "冰淇淋會變得太冷。", "冰淇淋會變得更甜。"],
+                why: "少了幫助加速結冰的鹽，製作結冰時間就會變長，選 (B)。",
+                trans: "如果忘記在大袋子裡加鹽，可能會發生什麼事？→ 牛奶結冰需要更久時間。"
+              }
+            }
+          ]
+        },
+        {
+          id: "g4k_rb",
+          title: "B. Why We Love Certain Food Textures（食物的口感）",
+          text: "When thinking of our favorite food, we probably think of its taste. However, scientists say that texture, or how food feels in our mouth, is just as important. There are three reasons why we love certain textures.<br><br>First, our brains enjoy two different textures in one bite. For example, breaking through the hard sugar layer on top of a crème brûlée（烤布蕾）to reach the soft part below makes eating it more exciting.<br><br>Second, our love for some textures started long ago. Thousands of years ago, a crunchy（脆的）sound could tell people that a plant was fresh. A creamy texture often meant the food had lots of fat, which gave people energy.<br><br>Finally, culture also <strong>matters</strong>. Different cultures enjoy different textures. In Taiwan, for example, people love the “Q” texture of boba and noodles. These foods are soft but chewy（有嚼勁的）when you chew them. The right texture can make eating more fun.",
+          questions: [
+            {
+              id: "r32", no: 32,
+              stem: "What is the passage mainly about?",
+              speakText: "What is the passage mainly about?",
+              options: [
+                "The secrets to making food taste better.",
+                "The reasons why food textures are important.",
+                "The best way to cook boba and noodles.",
+                "The flavors that Taiwanese people prefer."
+              ],
+              ans: 1, answer: "The reasons why food textures are important.", pts: 3,
+              ex: {
+                clue: "首段點出「There are three reasons why we love certain textures.」，後面三段依序說明大腦喜好、演化歷史與文化因素。",
+                words: "texture n. 口感，質地；bite n. 一口；creamy adj. 綿密的；chewy adj. 有嚼勁的",
+                grammar: "the reasons why + S + V（……的理由）。",
+                opts_trans: ["讓食物更美味的祕訣。", "食物口感為何很重要的理由。", "烹煮粉圓與麵條的最佳方式。", "臺灣人偏愛的口味。"],
+                why: "整篇文章結構環繞三個喜愛特定口感的理由，選 (B)。",
+                trans: "這篇文章主要是關於什麼？→ 食物口感為何重要的理由。"
+              }
+            },
+            {
+              id: "r33", no: 33,
+              stem: "Why did people long ago like food that made a crunchy sound?",
+              speakText: "Why did people long ago like food that made a crunchy sound?",
+              options: [
+                "It meant the food was fresh.",
+                "It meant the food was safe.",
+                "It meant the food was easy to bite.",
+                "It meant the food was high in sugar."
+              ],
+              ans: 0, answer: "It meant the food was fresh.", pts: 3,
+              ex: {
+                clue: "第三段提到：a crunchy sound could tell people that a plant was fresh.",
+                words: "crunchy adj. 脆的；fresh adj. 新鮮的；energy n. 能量",
+                grammar: "mean (that) + S + V（意味著……）。",
+                opts_trans: ["它代表食物是新鮮的。", "它代表食物是安全的。", "它代表食物容易咬。", "它代表食物含糖量高。"],
+                why: "文中直接對應新鮮植物（a plant was fresh），選 (A)。",
+                trans: "為什麼古時候的人喜歡發出清脆聲音的食物？→ 那代表食物是新鮮的。"
+              }
+            },
+            {
+              id: "r34", no: 34,
+              stem: "What does the word “matter” in the last paragraph mean?",
+              speakText: "What does the word matter in the last paragraph mean?",
+              options: [
+                "To change one’s eating habits.",
+                "To solve a problem.",
+                "To be important and meaningful.",
+                "To become popular."
+              ],
+              ans: 2, answer: "To be important and meaningful.", pts: 3,
+              ex: {
+                clue: "最後一段舉臺灣人喜歡「Q」彈口感為例，說明文化也扮演關鍵角色，故 matter 為動詞「重要、有關係」。",
+                words: "matter vi. 重要，要緊；eating habits 飲食習慣；solve vt. 解決",
+                grammar: "culture also matters（文化也很重要）。",
+                opts_trans: ["改變飲食習慣。", "解決問題。", "重要且有意義。", "變得受歡迎。"],
+                why: "上文舉出兩個重點後，以 Finally, culture also matters 總結第三個重要因素，選 (C)。",
+                trans: "最後一段中的「matter」是什麼意思？→ 重要且有意義。"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      id: "sec6",
+      shortTitle: "填充",
+      title: "六、填充",
+      subtitle: "每格 2 分，共 8 分",
+      type: "fill",
+      points: 8,
+      questions: [
+        {
+          id: "f35", no: 35,
+          cn: "Dylan 到處尋找他遺失的錢包，最後在冰箱裡找到了。",
+          en: "Dylan searched everywhere for his missing wallet and found it in the fridge ((0)) the ((1)).",
+          blanks: [
+            {label: "", ans: "in", accept: ["in"]},
+            {label: "(e)", ans: "end", accept: ["end"]}
+          ],
+          pts: 2,
+          ex: {
+            clue: "「最後，終於」用固定片語 in the end（題幹已提供中間的 the）。",
+            words: "in the end 最後；search for 尋找；missing adj. 遺失的；fridge n. 冰箱",
+            grammar: "副詞片語 in the end 放句尾修飾前面找到錢包的動作。",
+            trans: "Dylan 到處找他不見的錢包，最後在冰箱裡找到了。"
+          }
+        },
+        {
+          id: "f36", no: 36,
+          cn: "雖然這個工作看起來很困難，但我們可以把它分解成小一點的任務。",
+          en: "Although this job may seem difficult, we can ((0)) it ((1)) into smaller tasks.",
+          blanks: [
+            {label: "(b)", ans: "break", accept: ["break"]},
+            {label: "", ans: "down", accept: ["down"]}
+          ],
+          pts: 2,
+          ex: {
+            clue: "「把……分解成」用動詞片語 break + O + down（受詞為代名詞 it 時必放兩字之間）。",
+            words: "break down 分解，拆解；although conj. 雖然；task n. 任務",
+            grammar: "可分動詞片語 break down，代名詞 it 必須插在 break 與 down 中間。",
+            trans: "雖然這份工作可能看起來很難，但我們可以把它拆解成較小的任務。"
+          }
+        }
+      ]
+    },
+    {
+      id: "sec7",
+      shortTitle: "句子重組",
+      title: "七、句子重組",
+      subtitle: "每題 4 分，共 8 分",
+      type: "sentence",
+      points: 8,
+      questions: [
+        {
+          id: "s37", no: 37,
+          task: "you can get a discount / As long as / on the ticket / you have / a student ID,（句子重組）",
+          answer: "As long as you have a student ID, you can get a discount on the ticket.",
+          accept: [
+            "As long as you have a student ID, you can get a discount on the ticket."
+          ],
+          pts: 4,
+          ex: {
+            clue: "句首大寫 As long as 引導條件子句「只要你有學生證」，逗號後接主句「買票就能打折」。",
+            words: "as long as 只要；student ID 學生證；get a discount 打折",
+            grammar: "As long as + S + V（現在式）, S + can + VR。",
+            trans: "只要你有學生證，就能享有票價折扣。"
+          }
+        },
+        {
+          id: "s38", no: 38,
+          task: "Sandra / until / she crossed the finish line / kept running / with pain in her legs（句子重組）",
+          answer: "Sandra kept running with pain in her legs until she crossed the finish line.",
+          accept: [
+            "Sandra kept running with pain in her legs until she crossed the finish line."
+          ],
+          pts: 4,
+          ex: {
+            clue: "先寫主句持續動作 Sandra kept running with pain in her legs，再以 until 引導結束時間點 she crossed the finish line.。",
+            words: "keep + V-ing 持續做；pain n. 疼痛；finish line 終點線",
+            grammar: "主句（持續動作）+ until + 時間子句（停止的時間點）。",
+            trans: "Sandra 雙腿疼痛仍堅持跑下去，直到她衝過終點線。"
+          }
+        }
+      ]
+    }
+  ]
+};
+</script>
+<script src="../assets/exam-engine.js"></script>
+</body>
+</html>
