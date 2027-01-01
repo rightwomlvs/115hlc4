@@ -1,0 +1,679 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>L03 習作互動練習｜Your Job, Your Choice: No Gender Limits｜翰林技英 Choice 第四冊</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link data-b4-fonts="1" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600;700&family=Noto+Sans+TC:wght@400;500;700&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/exam-engine.css">
+<style>
+  .sec-head .sub.rc-wrap { flex-basis: 100%; order: 3; margin-top: 8px; }
+  .rc-card { display: block; background: #fff; border: 1.5px solid var(--accent-border); border-radius: 12px; padding: 14px 16px; color: #1e293b; font-size: 14.5px; line-height: 1.75; }
+  .rc-p { display: block; margin-bottom: 8px; }
+  .rc-p:last-child { margin-bottom: 0; }
+  .rc-note { display: block; font-size: 12.5px; color: #64748b; margin-top: 8px; border-top: 1px dashed #cbd5e1; padding-top: 6px; }
+  .posters-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin: 12px 0 6px; }
+  .poster { border-radius: 12px; padding: 14px 12px; display: flex; flex-direction: column; justify-content: space-between; text-align: center; border: 1.5px solid #e2e8f0; }
+  .poster-box { background: linear-gradient(180deg, #fef3c7 0%, #fde68a 100%); border-color: #d97706; }
+  .poster-equal { background: linear-gradient(180deg, #eff6ff 0%, #f8fafc 100%); border-color: #2563eb; }
+  .poster-head { font-family: "Plus Jakarta Sans", "Noto Sans TC", sans-serif; font-weight: 800; font-size: 18px; line-height: 1.15; letter-spacing: -0.02em; color: #0f172a; margin-bottom: 4px; }
+  .poster-sub { font-size: 11px; font-weight: 800; letter-spacing: 0.04em; color: #1e3a8a; margin-bottom: 10px; }
+  .box-tags { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px; margin: 8px 0 10px; }
+  .box-tag { background: rgba(255,255,255,0.9); border: 1.5px dashed #92400e; color: #78350f; font-size: 11px; font-weight: 800; padding: 3px 8px; border-radius: 6px; transform: rotate(-2deg); }
+  .box-tag:nth-child(even) { transform: rotate(2deg); }
+  .box-caption { font-size: 12px; color: #78350f; background: rgba(255,255,255,0.7); border-radius: 8px; padding: 6px 8px; margin-bottom: 8px; font-weight: 600; }
+  .doors-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; margin: 6px 0 10px; }
+  .door { border-radius: 8px; padding: 8px 4px; color: #fff; font-size: 11px; font-weight: 700; display: flex; flex-direction: column; align-items: center; gap: 2px; }
+  .door-ico { font-size: 18px; line-height: 1.1; }
+  .d1 { background: #ea580c; }
+  .d2 { background: #ca8a04; }
+  .d3 { background: #0284c7; }
+  .d4 { background: #16a34a; }
+  .d5 { background: #4f46e5; }
+  .d6 { background: #dc2626; }
+  .poster-foot { background: #0f172a; color: #fff; font-size: 11.5px; font-weight: 800; letter-spacing: 0.03em; padding: 6px 8px; border-radius: 8px; margin-top: 6px; }
+  .poster-tag-lbl { font-size: 11px; font-weight: 700; color: #475569; margin-bottom: 4px; }
+  @media (max-width: 580px) {
+    .posters-grid { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+<body>
+<div id="exam-root"></div>
+<script>
+"use strict";
+window.EXAM_META = {
+  unit: "L03",
+  unitEn: "Your Job, Your Choice: No Gender Limits",
+  unitZh: "職業無性別界線｜習作 Workbook 完整互動練習（含雙海報與四類詳解，100 分）",
+  badge: "Lesson 3｜115下 技高英文 Choice 版（四）習作 p.18–24",
+  theme: "amber",
+  mode: "standard",
+  gateKey: null,
+  homeUrl: "../index.html",
+  configUrl: "../config.json",
+  sourceNote: "題目來源：翰林出版 115 下技高英文 Choice 版（四）習作 p.18–24（解答 p.50）。本頁面為互動教學練習教材，僅供課堂使用。"
+};
+
+window.DATA = {
+  num: 3,
+  en: "Your Job, Your Choice: No Gender Limits",
+  zh: "習作 Workbook 完整練習",
+  sections: [
+    {
+      id: "sec1a",
+      shortTitle: "字彙 1–4",
+      title: "I. 文意字彙（第 1–4 題）",
+      subtitle: "依文意與首尾字母提示填入最適當的字（每題 3 分，共 12 分；與 5–10 題合佔 30 分）",
+      type: "word",
+      points: 12,
+      questions: [
+        {
+          id: "w1", no: 1,
+          sent: "Driving under the influence of drugs or alcohol is a serious social problem that should not be <span class='hint'>i ed</span>.",
+          answer: "ignored", accept: ["ignored"], pts: 3,
+          ex: {
+            clue: "酒駕／毒駕是嚴重的社會問題，不應該被「忽視」，前有 be，須用過去分詞 ignored。",
+            words: "ignore [ɪgˋnor] vt. 忽視；under the influence of 受……影響；alcohol n. 酒精",
+            grammar: "被動語態情態句：should not be + Vpp（ignored）。",
+            trans: "酒駕或毒駕是一個不該被忽視的嚴重社會問題。"
+          }
+        },
+        {
+          id: "w2", no: 2,
+          sent: "It takes a lot of training in cutting and styling hair to become a <span class='hint'>q d</span> barber.",
+          answer: "qualified", accept: ["qualified"], pts: 3,
+          ex: {
+            clue: "需要大量剪髮與造型訓練才能成為一名「合格的」理髮師，首尾字母 q、d。",
+            words: "qualified [ˋkwɑlə͵faɪd] adj. 合格的；barber n. 理髮師；training n. 訓練",
+            grammar: "冠詞 a + 形容詞 qualified + 名詞 barber。",
+            trans: "成為一名合格的理髮師需要大量的剪髮與造型訓練。"
+          }
+        },
+        {
+          id: "w3", no: 3,
+          sent: "Warren is addicted to online gaming, but he is trying to <span class='hint'>o e</span> his problem.",
+          answer: "overcome", accept: ["overcome"], pts: 3,
+          ex: {
+            clue: "沈迷網路遊戲，但正在努力「克服」問題，to 後接原形動詞 overcome。",
+            words: "overcome [͵ovɚˋkʌm] vt. 克服，戰勝；be addicted to 對……上癮",
+            grammar: "try to + VR（努力去做某事）。",
+            trans: "Warren 沈迷於網路遊戲，但他正努力克服這個問題。"
+          }
+        },
+        {
+          id: "w4", no: 4,
+          sent: "In many parts of the world, people <span class='hint'>a e</span> fireworks displays with the arrival of a New Year.",
+          answer: "associate", accept: ["associate"], pts: 3,
+          ex: {
+            clue: "後方有介系詞 with，固定搭配 associate A with B（把煙火秀與新年到來「聯想在一起」）。",
+            words: "associate [əˋsoʃɪet] vt. 與……聯想；fireworks display 煙火秀；arrival n. 到來",
+            grammar: "associate A with B（複數主詞 people 配原形 associate）。",
+            trans: "在世界許多地方，人們將煙火秀與新年的到來聯想在一起。"
+          }
+        }
+      ]
+    },
+    {
+      id: "sec1b",
+      shortTitle: "字彙 5–10",
+      title: "I. 文意字彙（第 5–10 題）",
+      subtitle: "5–8 題選出最適當答案；9–10 題選出與底線字詞意思最接近的答案（每題 3 分，共 18 分）",
+      type: "choice",
+      points: 18,
+      questions: [
+        {
+          id: "w5", no: 5,
+          stem: "Claire usually gets off work at 5 p.m. and picks up her baby from the ___’s house.",
+          options: ["patient", "assignment", "nanny", "plumber"],
+          ans: 2, answer: "nanny", pts: 3,
+          ex: {
+            clue: "下班後去接寶寶（picks up her baby），地點應是「保姆」家。",
+            words: "nanny n. 保姆；pick up 接送；patient n. 病患；assignment n. 作業；plumber n. 水管工",
+            grammar: "所有格 the nanny’s house。",
+            opts_trans: ["病患", "作業／任務", "保姆（正確）", "水管工人"],
+            why: "只有保姆負責照顧嬰幼兒，故選 (C) nanny。",
+            trans: "Claire 通常下午五點下班，然後去保姆家接她的寶寶。"
+          }
+        },
+        {
+          id: "w6", no: 6,
+          stem: "Incorrect information in this TV program has led to ___ reactions from many angry viewers.",
+          options: ["positive", "negative", "accurate", "tender"],
+          ans: 1, answer: "negative", pts: 3,
+          ex: {
+            clue: "錯誤資訊引發「憤怒觀眾」的「負面」反應。",
+            words: "negative adj. 負面的；incorrect adj. 不正確的；reaction n. 反應；viewer n. 觀眾",
+            grammar: "lead to + 名詞片語（negative reactions）。",
+            opts_trans: ["正面的", "負面的（正確）", "準確的", "溫柔的"],
+            why: "angry viewers 與 incorrect information 對應負面反應 (B) negative。",
+            trans: "這個電視節目中的錯誤資訊導致許多憤怒觀眾的負面反應。"
+          }
+        },
+        {
+          id: "w7", no: 7,
+          stem: "Luckily, the rescue team found some people still alive after the building ___.",
+          options: ["inspired", "collapsed", "regretted", "edited"],
+          ans: 1, answer: "collapsed", pts: 3,
+          ex: {
+            clue: "搜救隊（rescue team）在建築物「倒塌」後找到生還者。",
+            words: "collapse vi. 倒塌；rescue team 搜救隊；alive adj. 活著的",
+            grammar: "不及物動詞 collapsed，不加 be 動詞。",
+            opts_trans: ["啟發", "倒塌（正確）", "後悔", "編輯"],
+            why: "building 搭配救難情境的動詞為 (B) collapsed。",
+            trans: "幸運的是，搜救隊在建築物倒塌後發現仍有人活著。"
+          }
+        },
+        {
+          id: "w8", no: 8,
+          stem: "Certain vegetables like cabbage and lettuce are ___ grown in cooler climates.",
+          options: ["typically", "immediately", "digitally", "cruelly"],
+          ans: 0, answer: "typically", pts: 3,
+          ex: {
+            clue: "高麗菜與萵苣「通常／一般」種植在較涼爽的氣候中。",
+            words: "typically adv. 通常，一般地；cabbage n. 高麗菜；lettuce n. 萵苣；climate n. 氣候",
+            grammar: "副詞置於 be 動詞與過去分詞之間：are typically grown。",
+            opts_trans: ["通常地，一般地（正確）", "立即地", "數位地", "殘忍地"],
+            why: "描述農作物生長的普遍規律，選 (A) typically。",
+            trans: "某些蔬菜如高麗菜和萵苣通常種植在較涼爽的氣候中。"
+          }
+        },
+        {
+          id: "w9", no: 9,
+          stem: "Percy enjoys playing the guitar; <u>likewise</u>, his brother enjoys playing the drums.",
+          options: ["however", "especially", "still", "similarly"],
+          ans: 3, answer: "similarly", pts: 3,
+          ex: {
+            clue: "兄弟兩人都喜歡樂器（吉他與鼓），likewise 意為「同樣地」，同義字為 similarly。",
+            words: "likewise adv. 同樣地（SYN similarly）；drums n. 爵士鼓",
+            grammar: "分號後接轉承副詞：; likewise, S + V。",
+            opts_trans: ["然而（轉折）", "特別是", "仍然", "相似地，同樣地（正確）"],
+            why: "前後句為類似興趣之類比，選 (D) similarly。",
+            trans: "Percy 喜歡彈吉他；同樣地，他的弟弟喜歡打鼓。"
+          }
+        },
+        {
+          id: "w10", no: 10,
+          stem: "The country <u>abandoned</u> its plan to build more nuclear power plants（核電廠）.",
+          options: ["threw out", "paid off", "relied on", "looked into"],
+          ans: 0, answer: "threw out", pts: 3,
+          ex: {
+            clue: "abandoned its plan 意為「放棄／捨棄計畫」，同義片語為 threw out。",
+            words: "abandon vt. 拋棄，放棄（SYN throw out）；nuclear power plant 核電廠",
+            grammar: "過去式動詞 abandoned 對應 threw out。",
+            opts_trans: ["捨棄，拋棄（正確）", "獲得回報／還清", "依賴", "調查"],
+            why: "課本 p.67 明確列出 abandon（拋棄思想／計畫）SYN throw out。",
+            trans: "這個國家放棄了興建更多核電廠的計畫。"
+          }
+        }
+      ]
+    },
+    {
+      id: "sec2",
+      shortTitle: "語法測驗",
+      title: "II. 語法測驗",
+      subtitle: "選出一個最適當的答案（每題 2 分，共 10 分）",
+      type: "choice",
+      points: 10,
+      questions: [
+        {
+          id: "g1", no: 1,
+          stem: "These people ___ in the park mostly live nearby.",
+          options: ["jogging", "is jogging", "they jog", "jog"],
+          ans: 0, answer: "jogging", pts: 2,
+          ex: {
+            clue: "主要動詞為 live，修飾 These people 的關係子句（who are jogging）簡化為現在分詞 jogging。",
+            words: "jog vi. 慢跑；mostly adv. 大多數；nearby adv. 在附近",
+            grammar: "N + (who are) + V-ing → N + V-ing。",
+            opts_trans: ["現在分詞後位修飾（正確）", "缺關代且單數錯誤", "雙主詞錯誤", "缺關代，雙動詞錯誤"],
+            why: "唯有 (A) jogging 能正確作為後位修飾片語。",
+            trans: "這些在公園慢跑的人大多住在附近。"
+          }
+        },
+        {
+          id: "g2", no: 2,
+          stem: "Some desserts in the café are made in-house, and ___ are supplied by a local bakery.",
+          options: ["still others", "another", "the other", "the others"],
+          ans: 3, answer: "the others", pts: 2,
+          ex: {
+            clue: "限定範圍為「咖啡廳裡的甜點（in the café）」，只分為自製與委外烘焙兩類，用 some ... the others ...。",
+            words: "dessert n. 甜點；in-house adv. 自製地／內部；supply vt. 供應；bakery n. 烘焙坊",
+            grammar: "限定範圍兩類複數：some ... and the others ...。",
+            opts_trans: ["用於不限定三類", "單數", "單數（配 is）", "剩下的全部複數（正確）"],
+            why: "咖啡廳甜點範圍明確且接複數動詞 are，故選 (D) the others。",
+            trans: "這間咖啡廳的一些甜點是店內自製的，而剩下的則由當地烘焙坊供應。"
+          }
+        },
+        {
+          id: "g3", no: 3,
+          stem: "A kind woman found a bag ___ a large amount of cash and took it to a police station.",
+          options: ["to contain", "contains", "containing", "contained"],
+          ans: 2, answer: "containing", pts: 2,
+          ex: {
+            clue: "修飾 a bag 的主動片語（which contained a large amount of cash）簡化為現在分詞 containing。",
+            words: "contain vt. 包含，裝有；a large amount of 大量的（接不可數）；cash n. [U] 現金",
+            grammar: "a bag (which contained ...) → a bag containing ...。",
+            opts_trans: ["不定詞誤用", "單數動詞缺關代", "現在分詞主動修飾（正確）", "過去分詞被動（誤）"],
+            why: "包包主動「裝著」現金，選 (C) containing。",
+            trans: "一位好心的女子發現一個裝有大量現金的包包，並把它送到警察局。"
+          }
+        },
+        {
+          id: "g4", no: 4,
+          stem: "That department store is the place ___ Minnie usually shops on weekends.",
+          options: ["when", "where", "what", "which"],
+          ans: 1, answer: "where", pts: 2,
+          ex: {
+            clue: "先行詞為地點 the place，後方子句 Minnie usually shops on weekends 結構完整，須用關係副詞 where（＝at which）。",
+            words: "department store 百貨公司；shop vi. 購物（不直接接受詞）",
+            grammar: "地點先行詞 + where + 完整子句。",
+            opts_trans: ["關係副詞（修飾時間）", "關係副詞（修飾地點，正確）", "複合關係代名詞", "須補介系詞 at/in which"],
+            why: "shop 為不及物動詞，後方缺的是地點副詞而非受詞，故選 (B) where。",
+            trans: "那間百貨公司是 Minnie 週末通常去購物的地方。"
+          }
+        },
+        {
+          id: "g5", no: 5,
+          stem: "Some of Jamie’s friends agreed with his suggestion, others didn’t, and ___ made no comment on it.",
+          options: ["other one", "the other", "still others", "other"],
+          ans: 2, answer: "still others", pts: 2,
+          ex: {
+            clue: "三類平行結構：Some ..., others ..., and still others ...。",
+            words: "suggestion n. 建議；make no comment 不置可否，不發表評論",
+            grammar: "不限定數量列舉三類：some ..., others ..., and still others ...。",
+            opts_trans: ["單數且結構怪異", "單數限定", "還有一些（正確）", "形容詞，後須接名詞"],
+            why: "搭配前面的 Some 與 others，第三組須用 (C) still others。",
+            trans: "Jamie 的一些朋友同意他的建議，另一些不同意，還有一些沒有發表任何意見。"
+          }
+        }
+      ]
+    },
+    {
+      id: "sec3",
+      shortTitle: "綜合測驗",
+      title: "III. 綜合測驗",
+      subtitle: "<span class='rc-wrap'><span class='rc-card'><span class='rc-p'>It was once believed that only men could become engineers, but attitudes<sup>※</sup> have changed over the past century. For example, in 1919, a group of women <b><u>&nbsp;1.&nbsp;</u></b> in engineering and technology founded the Women’s Engineering Society (WES). The society supports <b><u>&nbsp;2.&nbsp;</u></b> between men and women in the workplace and provides female engineers with professional guidance. It also encourages more young women to <b><u>&nbsp;3.&nbsp;</u></b> gender barriers and work in these fields. Today, the WES <b><u>&nbsp;4.&nbsp;</u></b> making engineering and technology more welcoming to women. Because of its efforts, the skills and talents of more women are now <b><u>&nbsp;5.&nbsp;</u></b> in these fields. Its work shows that jobs should not be limited by gender.</span><span class='rc-note'>※ attitude n. 態度，看法</span></span></span>每題 2 分，共 10 分",
+      type: "choice",
+      points: 10,
+      questions: [
+        {
+          id: "c1", no: 1,
+          stem: "For example, in 1919, a group of women (1) in engineering and technology founded the Women’s Engineering Society (WES).",
+          options: ["working", "work", "worked", "are working"],
+          ans: 0, answer: "working", pts: 2,
+          ex: {
+            clue: "主要動詞為 founded，修飾 women 的關係子句（who worked）簡化為現在分詞 working。",
+            words: "found vt. 創立（found-founded-founded）；engineering n. 工程學",
+            grammar: "women (who worked in...) → women working in...。",
+            opts_trans: ["現在分詞主動修飾（正確）", "原形動詞", "過去分詞被動誤用", "缺關代"],
+            why: "女性主動「從事」工程工作，簡化後用 (A) working。",
+            trans: "例如在 1919 年，一群從事工程與科技業的女性創立了女性工程協會（WES）。"
+          }
+        },
+        {
+          id: "c2", no: 2,
+          stem: "The society supports (2) between men and women in the workplace.",
+          options: ["equal", "equally", "equalize", "equality"],
+          ans: 3, answer: "equality", pts: 2,
+          ex: {
+            clue: "動詞 supports 後須接受詞「名詞」：「男女之間的平等」→ equality。",
+            words: "equality n. 平等；equal adj. 平等的；equally adv. 平等地；equalize v. 使平等",
+            grammar: "vt. supports + 名詞 equality。",
+            opts_trans: ["形容詞", "副詞", "動詞", "名詞（正確）"],
+            why: "空格為及物動詞 supports 的受詞，選名詞 (D) equality。",
+            trans: "該協會支持職場上的男女平等。"
+          }
+        },
+        {
+          id: "c3", no: 3,
+          stem: "It also encourages more young women to (3) gender barriers and work in these fields.",
+          options: ["break down", "figure out", "care for", "turn out"],
+          ans: 0, answer: "break down", pts: 2,
+          ex: {
+            clue: "固定搭配本課片語 break down gender barriers（打破性別障礙）。",
+            words: "break down barriers 突破限制／障礙；figure out 搞懂；care for 照顧；turn out 結果是",
+            grammar: "encourage sb. to + VR。",
+            opts_trans: ["打破，突破（正確）", "弄清楚", "照顧", "結果是"],
+            why: "與 gender barriers 搭配的唯一正確片語為 (A) break down。",
+            trans: "它也鼓勵更多年輕女性打破性別障礙並進入這些領域工作。"
+          }
+        },
+        {
+          id: "c4", no: 4,
+          stem: "Today, the WES (4) making engineering and technology more welcoming to women.",
+          options: ["cuts down on", "plays a key role in", "watches out for", "has an argument over"],
+          ans: 1, answer: "plays a key role in", pts: 2,
+          ex: {
+            clue: "後接動名詞 making，表示 WES 在讓工程科技領域更歡迎女性方面「扮演重要角色」。",
+            words: "play a key role in + N/V-ing 在……扮演重要角色；cut down on 減少；watch out for 提防",
+            grammar: "單數主詞 the WES + plays a key role in + V-ing（making）。",
+            opts_trans: ["減少", "在……扮演重要角色（正確）", "小心提防", "就……爭吵"],
+            why: "符合語意與介系詞 in + V-ing 結構的唯有 (B)。",
+            trans: "如今，WES 在使工程與科技對女性更加友善方面扮演著關鍵角色。"
+          }
+        },
+        {
+          id: "c5", no: 5,
+          stem: "Because of its efforts, the skills and talents of more women are now (5) in these fields.",
+          options: ["value", "valuing", "to value", "valued"],
+          ans: 3, answer: "valued", pts: 2,
+          ex: {
+            clue: "主詞為「更多女性的技能與才能」，與動詞 value（重視）為被動關係，須用過去分詞 valued。",
+            words: "talent n. 才能；value vt. 重視，珍惜",
+            grammar: "被動語態：are now + Vpp（valued）。",
+            opts_trans: ["原形動詞", "主動進行", "不定詞", "過去分詞被動（正確）"],
+            why: "技能與才能是「被重視」的，故選 (D) valued。",
+            trans: "因為它的努力，更多女性的技能與才華現在在這些領域受到重視。"
+          }
+        }
+      ]
+    },
+    {
+      id: "sec4",
+      shortTitle: "對話",
+      title: "IV. 對話",
+      subtitle: "根據對話內容，選出一個最適當的答案（每題 4 分，共 12 分）",
+      type: "choice",
+      points: 12,
+      questions: [
+        {
+          id: "d1", no: 1,
+          stem: "Terry: Why aren’t you driving? Is something wrong with your car?<br>Vince: I think so. The car won’t move. Oh, ___. I thought I was pressing the gas pedal, but I was pressing the brake instead.<br>Terry: Relax, man. You’ll get used to it with more practice.",
+          options: ["glad you found it", "take a look", "it’s worn out", "never mind"],
+          ans: 3, answer: "never mind", pts: 4,
+          ex: {
+            clue: "Vince 發現只是自己踩錯踏板（油門踩成煞車），想請對方「別在意／當我沒說」。",
+            words: "gas pedal 油門；brake n. 煞車；never mind 沒關係，當我沒說",
+            grammar: "課本 Speaking Tips 表「請對方忽略剛才的話」。",
+            opts_trans: ["很高興你找到了", "看一眼", "它磨損壞掉了", "沒關係，當我沒說（正確）"],
+            why: "誤以為車壞了後來發現是自己的烏龍，最符合 (D) never mind。",
+            trans: "Terry：你怎麼不開？車怎麼了嗎？Vince：我想是喔，車不動。喔，沒事了。我以為我在踩油門，結果我踩到煞車了。"
+          }
+        },
+        {
+          id: "d2", no: 2,
+          stem: "(Paula calls Ken.)<br>Paula: Hi, Ken. It’s Paula. Can I borrow your camping stove this weekend?<br>Ken: Sorry, my brother took it on his hiking trip. He won’t be back until Monday.<br>Paula: ___ I’ll ask someone else. Thanks anyway.",
+          options: ["No worries.", "You’re talking to him.", "Let me check it.", "I’ll never forget it."],
+          ans: 0, answer: "No worries.", pts: 4,
+          ex: {
+            clue: "Ken 道歉說露營爐被弟弟帶去爬山，Paula 回應「沒關係，我再問別人」。",
+            words: "camping stove 露營爐；hiking trip 健行之旅；no worries 不用放在心上，沒關係",
+            grammar: "課本 Speaking Tips：No worries. / Forget it. / Never mind. / It’s fine.",
+            opts_trans: ["沒關係／別擔心（正確）", "你正在跟他說話", "讓我檢查一下", "我永遠不會忘記"],
+            why: "對應道歉的禮貌回覆且接「我問別人」，選 (A) No worries.。",
+            trans: "Paula：沒關係，我再去問別人。還是謝謝你。"
+          }
+        },
+        {
+          id: "d3", no: 3,
+          stem: "Johnny: I want to become a kindergarten teacher. Is it hard for a man to get this job?<br>Chloe: In fact, ___. If you really enjoy working with children and have the right skills, just go for it.<br>Johnny: OK. I’ll give it a try, then. Thanks for your encouragement.",
+          options: [
+            "I didn’t expect it to be your dream job",
+            "it sounds like you are enjoying your job",
+            "I think gender shouldn’t be a problem",
+            "many people prefer indoor jobs"
+          ],
+          ans: 2, answer: "I think gender shouldn’t be a problem", pts: 4,
+          ex: {
+            clue: "Johnny 擔心「男性當幼兒園老師會不會很難」，Chloe 鼓勵他說只要喜歡小孩且有能力就去做，因此應說「性別不該是問題」。",
+            words: "kindergarten teacher 幼兒園老師；go for it 放手去做；encouragement n. 鼓勵",
+            grammar: "扣合本課核心句：gender shouldn’t be a problem。",
+            opts_trans: ["我沒想到這是你的夢想職業", "聽起來你很享受你的工作", "我認為性別不應該是問題（正確）", "很多人偏好室內工作"],
+            why: "唯有 (C) 同時呼應前句疑問與後句鼓勵語意。",
+            trans: "Chloe：事實上，我認為性別不應該是問題。如果你真的喜歡與小孩相處又有合適技能，就放手去做吧！"
+          }
+        }
+      ]
+    },
+    {
+      id: "sec5a",
+      shortTitle: "閱讀 (一)",
+      title: "V. 閱讀測驗（一）臺灣性別平等教育日與雙海報",
+      subtitle: "<span class='rc-wrap'><span class='rc-card'><span class='rc-p'>April 20 is Gender Equality Education Day in Taiwan. In 2023, Taiwan made it a special day to remember Yeh Yung-chih. He was bullied<sup>※</sup> because he did not act the way some people thought a boy should. This day reminds everyone to respect different ways of acting, dressing, and expressing oneself. It also encourages<sup>※</sup> schools to provide a safe and friendly place for every student. This year, Vicky and Gary are both entering a poster design contest at school. Each of them has designed a poster showing a different idea about gender equality.</span><span class='posters-grid'><span class='poster poster-box'><span class='poster-tag-lbl'>Poster 1（Vicky）</span><span class='poster-head'>DON’T BOX US IN</span><span class='box-tags'><span class='box-tag'>BOYS DON’T CRY</span><span class='box-tag'>GIRLS CAN’T LEAD</span><span class='box-tag'>FOR BOYS</span><span class='box-tag'>FOR GIRLS</span></span><span class='box-caption'>圖示：一男一女合力衝破貼滿性別標籤的紙箱</span><span class='poster-foot'>LET US BE OURSELVES.</span></span><span class='poster poster-equal'><span class='poster-tag-lbl'>Poster 2（Gary）</span><span class='poster-head'>EQUAL CHANCES</span><span class='poster-sub'>EVERY PATH IS OPEN TO EVERY GENDER.</span><span class='doors-grid'><span class='door d1'><span class='door-ico'>⚙</span><span>機械工程</span></span><span class='door d2'><span class='door-ico'>🖌</span><span>藝術設計</span></span><span class='door d3'><span class='door-ico'>🩺</span><span>醫療護理</span></span><span class='door d4'><span class='door-ico'>📖</span><span>文學研究</span></span><span class='door d5'><span class='door-ico'>👨‍🍳</span><span>餐飲廚藝</span></span><span class='door d6'><span class='door-ico'>🎵</span><span>音樂表演</span></span></span><span class='poster-foot'>YOUR FUTURE, YOUR CHOICE.</span></span></span><span class='rc-note'>※ bully v. 霸凌　encourage v. 鼓勵</span></span></span>每題 3 分，共 9 分",
+      type: "choice",
+      points: 9,
+      questions: [
+        {
+          id: "r1", no: 1,
+          stem: "What is true about Gender Equality Education Day in Taiwan?",
+          options: [
+            "It was first held in 2000.",
+            "It falls on April 20 every year.",
+            "It remembers a female teacher.",
+            "It tells students to follow their interests."
+          ],
+          ans: 1, answer: "It falls on April 20 every year.", pts: 3,
+          ex: {
+            clue: "第一句即說明：April 20 is Gender Equality Education Day in Taiwan. In 2023, Taiwan made it a special day to remember Yeh Yung-chih.",
+            words: "fall on + 日期（適逢、訂在……）；Gender Equality Education Day 性別平等教育日",
+            grammar: "細節題逐項比對年份與紀念對象。",
+            opts_trans: ["2000 年首辦（錯，2023 年）", "每年訂於 4 月 20 日（正確）", "紀念一位女老師（錯，紀念葉永鋕）", "叫學生追求興趣（未以此為主）"],
+            why: "唯有 (B) 符合第一句事實。",
+            trans: "關於臺灣的性別平等教育日，下列何者為真？→ (B) 它在每年的 4 月 20 日。"
+          }
+        },
+        {
+          id: "r2", no: 2,
+          stem: "Which statement best compares the two posters?",
+          options: [
+            "Both posters express exactly the same idea.",
+            "Both posters focus mainly on future careers.",
+            "One is about boys, but the other is mainly about girls.",
+            "One breaks gender labels, while the other is about equality."
+          ],
+          ans: 3, answer: "One breaks gender labels, while the other is about equality.", pts: 3,
+          ex: {
+            clue: "Poster 1（DON'T BOX US IN）衝破貼滿男生不能哭、女生不能領導的標籤箱子；Poster 2（EQUAL CHANCES）六扇門象徵每種職業機會平等。",
+            words: "label n. 標籤；equality n. 平等；compare v. 比較",
+            grammar: "one ..., while the other ...（兩張海報的對比）。",
+            opts_trans: ["想法完全相同（錯，文中說 different idea）", "都只聚焦未來職業（錯，第一張談標籤與做自己）", "一張講男生一張講女生（錯，都涵蓋兩性）", "一張打破性別標籤，另一張談平等機會（正確）"],
+            why: "精準對應兩張海報標語與視覺意涵的是 (D)。",
+            trans: "哪一個陳述最能比較這兩張海報？→ (D) 一張打破性別標籤，而另一張談論平等。"
+          }
+        },
+        {
+          id: "r3", no: 3,
+          stem: "What does the word “box” in the first poster refer to?",
+          options: [
+            "Pressure from schoolwork.",
+            "Making a safe environment.",
+            "Bullying at school.",
+            "Applying gender stereotypes."
+          ],
+          ans: 3, answer: "Applying gender stereotypes.", pts: 3,
+          ex: {
+            clue: "海報紙箱上貼滿「BOYS DON’T CRY / GIRLS CAN’T LEAD / FOR BOYS / FOR GIRLS」等性別刻板印象標籤。",
+            words: "box sb. in 把某人框限住；apply vt. 套用；stereotype n. 刻板印象",
+            grammar: "refer to 指稱／意指。",
+            opts_trans: ["課業壓力", "營造安全環境", "校園霸凌", "套用性別刻板印象（正確）"],
+            why: "「Don’t box us in」即是不要用性別刻板印象框住我們，選 (D)。",
+            trans: "第一張海報中的「box」一詞指的是什麼？→ (D) 套用性別刻板印象。"
+          }
+        }
+      ]
+    },
+    {
+      id: "sec5b",
+      shortTitle: "閱讀 (二)",
+      title: "V. 閱讀測驗（二）吳季剛與東信的跨界成功",
+      subtitle: "<span class='rc-wrap'><span class='rc-card'><span class='rc-p'>For a long time, people believed that boys were naturally better at math, science, and sports. Girls, on the other hand, were often thought to be better at languages, art, and other creative activities. Because of these ideas, boys who had a passion for art or other creative fields sometimes had to face questions about their choices.</span><span class='rc-p'>Today, however, some men have become successful in fields that are often seen as more suitable for women. Jason Wu is a fashion designer from Taiwan. Many <b>celebrities</b> around the world have worn his dresses, including Michelle Obama and some Hollywood stars. In Japan, Makoto Azuma has become well known as a flower artist. His creative works with flowers have been displayed in many countries. Azuma shows that flowers are not just for decoration. They can become works of art.</span><span class='rc-p'>Their success reminds us that we should not let gender stereotypes decide what we can or cannot do. Boys and girls can explore art, science, sports, cooking, or any other interests they enjoy. <b><u>&nbsp;6.&nbsp;</u></b></span></span></span>每題 3 分，共 9 分",
+      type: "choice",
+      points: 9,
+      questions: [
+        {
+          id: "r4", no: 4,
+          stem: "What does “celebrities” mean in the second paragraph?",
+          options: ["Famous people.", "Experienced people.", "Co-workers.", "Company owners."],
+          ans: 0, answer: "Famous people.", pts: 3,
+          ex: {
+            clue: "後面接舉例 including Michelle Obama and some Hollywood stars（蜜雪兒．歐巴馬與好萊塢明星），可知是指「名人」。",
+            words: "celebrity n. 名人（Famous people）；fashion designer 時裝設計師",
+            grammar: "利用 including 後的例子推敲字義。",
+            opts_trans: ["名人（正確）", "有經驗的人", "同事", "公司老闆"],
+            why: "Michelle Obama 與 Hollywood stars 皆為名人，故選 (A)。",
+            trans: "第二段的「celebrities」是什麼意思？→ (A) 名人。"
+          }
+        },
+        {
+          id: "r5", no: 5,
+          stem: "What opinion does the author express in this passage?",
+          options: [
+            "There are more boys who are interested in art than girls now.",
+            "Jason Wu and Makoto Azuma chose their jobs because of their families’ support.",
+            "Modern examples show that men’s abilities are not limited to traditional male fields.",
+            "Most people still hold traditional beliefs about men’s and women’s jobs."
+          ],
+          ans: 2, answer: "Modern examples show that men’s abilities are not limited to traditional male fields.", pts: 3,
+          ex: {
+            clue: "第二段以吳季剛（服裝設計）與東信（花藝）證明「現代例子顯示男性的能力不受限於傳統男性領域」。",
+            words: "be limited to 受限於；traditional adj. 傳統的；field n. 領域",
+            grammar: "主旨／作者觀點題。",
+            opts_trans: ["現在對藝術有興趣的男生比女生多（未比較）", "因為家人支持而選工作（文中未提）", "現代例子證明男性能力不限於傳統男性領域（正確）", "大多數人仍抱持傳統觀念（非作者強調觀點）"],
+            why: "與文中兩個例證及結論完全吻合的是 (C)。",
+            trans: "作者在這篇文章中表達了什麼觀點？→ (C) 現代例子顯示男性的能力不限於傳統男性領域。"
+          }
+        },
+        {
+          id: "r6", no: 6,
+          stem: "What could be the author’s concluding sentence?",
+          options: [
+            "More creative jobs should be made available to young people.",
+            "Gender should not decide what they can do or become.",
+            "People should think carefully when choosing their future careers.",
+            "They should learn to respect each other’s feelings."
+          ],
+          ans: 1, answer: "Gender should not decide what they can do or become.", pts: 3,
+          ex: {
+            clue: "末段首句說「不該讓性別刻板印象決定我們能做什麼」，第二句講男孩女孩可自由探索各種興趣，接續最自然的結論為「性別不該決定他們能做或成為什麼」。",
+            words: "concluding sentence 結論句；decide v. 決定",
+            grammar: "呼應前句主詞 Boys and girls（用代名詞 they）。",
+            opts_trans: ["應提供更多創意工作給年輕人", "性別不應該決定他們能做或成為什麼（正確）", "選未來職業應謹慎思考", "應學會尊重彼此感受"],
+            why: "扣合全文核心主題「No Gender Limits」，選 (B)。",
+            trans: "作者的結論句可能是什麼？→ (B) 性別不應該決定他們能做或成為什麼。"
+          }
+        }
+      ]
+    },
+    {
+      id: "sec6",
+      shortTitle: "填充",
+      title: "VI. 填充",
+      subtitle: "依中文與字首提示完成片語（每格 2 分，共 8 分）",
+      type: "fill",
+      points: 8,
+      questions: [
+        {
+          id: "f1", no: 1,
+          cn: "Molly 很勇敢，總是願意接受新挑戰。",
+          en: "Molly is very brave and is always ((0)) ((1)) take on new challenges.",
+          blanks: [
+            { label: "(w)", ans: "willing", accept: ["willing"] },
+            { label: "", ans: "to", accept: ["to"] }
+          ],
+          pts: 2,
+          ex: {
+            clue: "「願意接受」對應本課片語 be willing to + VR（take on 承擔、接受）。",
+            words: "willing to 願意；take on challenges 接受挑戰",
+            grammar: "is always willing to + 原形動詞 take。",
+            trans: "Molly 很勇敢，總是願意接受新挑戰。"
+          }
+        },
+        {
+          id: "f2", no: 2,
+          cn: "Jesse 正將箱中腐爛的梨子與新鮮的分開來。",
+          en: "Jesse is ((0)) the rotten pears ((1)) the fresh ones in the box.",
+          blanks: [
+            { label: "(s)", ans: "separating", accept: ["separating"] },
+            { label: "", ans: "from", accept: ["from"] }
+          ],
+          pts: 2,
+          ex: {
+            clue: "「正將 A 與 B 分開」，前有 is 表現在進行式，去 e 加 -ing → separating；搭配介系詞 from。",
+            words: "separate A from B 把 A 與 B 分開；rotten adj. 腐爛的；pear n. 梨子",
+            grammar: "現在進行式：is + separating ... from ...。",
+            trans: "Jesse 正將箱子裡腐爛的梨子與新鮮的分開來。"
+          }
+        }
+      ]
+    },
+    {
+      id: "sec7",
+      shortTitle: "句型練習",
+      title: "VII. 句型練習",
+      subtitle: "重組、合併與中譯英（每題 3 分，共 12 分）",
+      type: "sentence",
+      points: 12,
+      questions: [
+        {
+          id: "s1", no: 1,
+          task: "【句子重組】used to / The man / serve / in the military / sitting over there",
+          answer: "The man sitting over there used to serve in the military.",
+          accept: [
+            "The man sitting over there used to serve in the military."
+          ],
+          pts: 3,
+          ex: {
+            clue: "主詞 The man 後接現在分詞片語 sitting over there，主要動詞片語為 used to serve in the military。",
+            words: "serve in the military 服兵役，在軍中服役",
+            grammar: "The man (who is sitting over there) + used to + VR。",
+            trans: "坐在那邊的那位男士以前曾在軍中服役。"
+          }
+        },
+        {
+          id: "s2", no: 2,
+          task: "【句子重組】while / the pens in the pen holder / are blue / Some of / others are red",
+          answer: "Some of the pens in the pen holder are blue while others are red.",
+          accept: [
+            "Some of the pens in the pen holder are blue while others are red.",
+            "Some of the pens in the pen holder are blue, while others are red."
+          ],
+          pts: 3,
+          ex: {
+            clue: "先寫主詞 Some of the pens in the pen holder，接 are blue，再以對比連接詞 while 接 others are red。",
+            words: "pen holder 筆筒；while 然而",
+            grammar: "Some of ... are ..., while others are ...。",
+            trans: "筆筒裡的一些筆是藍色的，而另一些是紅色的。"
+          }
+        },
+        {
+          id: "s3", no: 3,
+          task: "【合併句子】用 Some ..., others ..., and still others ... 合併：Some children are running around the playground. / Some children are playing on the swings. / Some children are riding on the seesaws.",
+          answer: "Some children are running around the playground, others are playing on the swings, and still others are riding on the seesaws.",
+          accept: [
+            "Some children are running around the playground, others are playing on the swings, and still others are riding on the seesaws."
+          ],
+          pts: 3,
+          ex: {
+            clue: "將第二、三句的 Some children 依序改為 others 與 and still others，並用逗號串連三個平行子句。",
+            words: "swing n. 鞦韆；seesaw n. 蹺蹺板；playground n. 操場",
+            grammar: "Some ..., others ..., and still others ...。",
+            trans: "有些孩子在操場跑來跑去，另一些在盪鞦韆，還有一些在玩蹺蹺板。"
+          }
+        },
+        {
+          id: "s4", no: 4,
+          task: "【中譯英】除了化妝品以外，這間店還有一個販售日常用品的專區（section）。（分詞片語 N+V-ing）",
+          answer: "In addition to cosmetics, the store has a section selling everyday items.",
+          accept: [
+            "In addition to cosmetics, the store has a section selling everyday items.",
+            "Besides cosmetics, the store has a section selling everyday items.",
+            "In addition to cosmetics, this store has a section selling everyday items."
+          ],
+          pts: 3,
+          ex: {
+            clue: "「除了……以外（還有）」用 In addition to + N；「販售日常用品的專區」用分詞片語 a section selling everyday items。",
+            words: "in addition to 除……之外；cosmetics n. 化妝品；section n. 專區；everyday items 日常用品",
+            grammar: "a section (which sells ...) → a section selling ...。",
+            trans: "除了化妝品以外，這間店還有一個販售日常用品的專區。"
+          }
+        }
+      ]
+    }
+  ]
+};
+</script>
+<script src="../assets/exam-engine.js"></script>
+</body>
+</html>
