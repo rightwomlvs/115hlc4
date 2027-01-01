@@ -1,0 +1,687 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>L04 習作互動練習｜Science in the Kitchen｜翰林技英 Choice 第四冊</title>
+<link rel="stylesheet" href="../assets/exam-engine.css">
+<style>
+  .sec-head .sub.rc-wrap { flex-basis: 100%; order: 3; margin-top: 8px; }
+  .rc-card { display: block; background: #fff; border: 1.5px solid var(--accent-border); border-radius: 12px; padding: 14px 16px; color: #1e293b; font-size: 14.5px; line-height: 1.75; }
+  .rc-title { display: block; font-size: 16px; font-weight: 800; color: var(--accent-dark); margin: 10px 0 8px; text-align: center; }
+  .rc-p { display: block; margin-bottom: 8px; }
+  .rc-p:last-child { margin-bottom: 0; }
+  .rc-note { display: block; font-size: 12.5px; color: #64748b; margin-top: 10px; border-top: 1px dashed #cbd5e1; padding-top: 6px; }
+  .flow-wrap { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 8px; margin: 12px 0 6px; }
+  .flow-step { display: flex; flex-direction: column; align-items: center; text-align: center; background: #f8fafc; border: 1.5px solid #cbd5e1; border-radius: 12px; padding: 10px 8px; position: relative; }
+  .flow-num { display: inline-flex; align-items: center; justify-content: center; width: 24px; height: 24px; border-radius: 999px; font-size: 12px; font-weight: 800; color: #fff; margin-bottom: 6px; font-family: "JetBrains Mono", monospace; }
+  .flow-s1 { border-color: #93c5fd; background: #eff6ff; }
+  .flow-s1 .flow-num { background: #1d4ed8; }
+  .flow-s2 { border-color: #86efac; background: #f0fdf4; }
+  .flow-s2 .flow-num { background: #15803d; }
+  .flow-s3 { border-color: #fdba74; background: #fff7ed; }
+  .flow-s3 .flow-num { background: #c2410c; }
+  .flow-s4 { border-color: #d8b4fe; background: #faf5ff; }
+  .flow-s4 .flow-num { background: #7e22ce; }
+  .flow-s5 { border-color: #67e8f9; background: #ecfeff; }
+  .flow-s5 .flow-num { background: #0e7490; }
+  .flow-text { font-size: 12px; font-weight: 600; color: #0f172a; line-height: 1.4; }
+  .flow-icon { font-size: 20px; margin-top: 6px; }
+  .flow-banner { display: block; text-align: center; background: #fef9c3; border: 1px solid #fde047; color: #854d0e; font-weight: 800; font-size: 14px; border-radius: 10px; padding: 6px 12px; margin-top: 8px; }
+  @media (max-width: 720px) {
+    .flow-wrap { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  }
+  @media (max-width: 440px) {
+    .flow-wrap { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+<body>
+<div id="exam-root"></div>
+<script>
+"use strict";
+window.EXAM_META = {
+  unit: "L04",
+  unitEn: "Science in the Kitchen",
+  unitZh: "廚房裡的科學｜習作 Workbook 完整互動練習（含分子料理流程圖與四類詳解）",
+  badge: "Lesson 4｜115下 技高英文 Choice 版（四）習作 p.25–31",
+  theme: "amber",
+  mode: "standard",
+  gateKey: null,
+  homeUrl: "../index.html",
+  configUrl: "../config.json",
+  sourceNote: "題目來源：翰林出版 115 下技高英文 Choice 版（四）習作 p.25–31（解答 p.51）。本頁面為互動教學練習教材，僅供課堂使用。"
+};
+
+window.DATA = {
+  num: 4,
+  en: "Science in the Kitchen",
+  zh: "習作 Workbook 完整練習",
+  sections: [
+    {
+      id: "sec1a",
+      shortTitle: "字彙 1–4",
+      title: "I. 文意字彙（第 1–4 題）",
+      subtitle: "依文意與首尾字母提示填入最適當的字（每題 3 分，共 12 分；與 5–10 題合佔 30 分）",
+      type: "word",
+      points: 12,
+      questions: [
+        {
+          id: "w1", no: 1,
+          sent: "Mom fried the bacon until it was <span class='hint'>c y</span> and then put it on a plate.",
+          answer: "crispy", accept: ["crispy"], pts: 3,
+          ex: {
+            clue: "媽媽把培根煎到「酥脆」再放到盤子上，首尾字母 c、y。",
+            words: "crispy [ˋkrɪspɪ] adj. 酥脆的；bacon n. 培根；plate n. 盤子",
+            grammar: "fry ... until it was crispy（持續動作直到達到形容詞狀態）。",
+            trans: "媽媽把培根煎到酥脆，然後放在盤子上。"
+          }
+        },
+        {
+          id: "w2", no: 2,
+          sent: "The pizza is covered with a thick <span class='hint'>l r</span> of melted cheese and smells great.",
+          answer: "layer", accept: ["layer"], pts: 3,
+          ex: {
+            clue: "披薩上覆蓋著厚厚一「層」融化的起司，聞起來很香。",
+            words: "layer [ˋleɚ] n. [C] 層；be covered with 被……覆蓋；melted cheese 融化的起司",
+            grammar: "a thick layer of + 不可數名詞（厚厚一層……）。",
+            trans: "這個披薩覆蓋著厚厚一層融化的起司，聞起來很香。"
+          }
+        },
+        {
+          id: "w3", no: 3,
+          sent: "Although it was hot, Eddie kept running and was the first to <span class='hint'>c e</span> the race.",
+          answer: "complete", accept: ["complete"], pts: 3,
+          ex: {
+            clue: "雖然天氣很熱，Eddie 還是繼續跑，成為第一個「完成」比賽的人。",
+            words: "complete [kəmˋplit] vt. 完成（SYN finish）；race n. 賽跑，比賽",
+            grammar: "the first to + VR（第一個做某事的人）。",
+            trans: "雖然天氣炎熱，Eddie 仍持續奔跑，並成為第一個完成比賽的人。"
+          }
+        },
+        {
+          id: "w4", no: 4,
+          sent: "Tina uses <span class='hint'>h e</span> soap instead of buying it from stores.",
+          answer: "homemade", accept: ["homemade"], pts: 3,
+          ex: {
+            clue: "後句說 instead of buying it from stores（而不是從商店買），代表她使用「自製的」肥皂。",
+            words: "homemade [ˋhomˋmed] adj. 自製的；soap n. 肥皂；instead of 而不是",
+            grammar: "形容詞 homemade 修飾不可數名詞 soap。",
+            trans: "Tina 使用自製肥皂，而不是去商店購買。"
+          }
+        }
+      ]
+    },
+    {
+      id: "sec1b",
+      shortTitle: "字彙 5–10",
+      title: "I. 文意字彙（第 5–10 題）",
+      subtitle: "5–8 題選出最適當答案；9–10 題選出與底線字詞意思最接近的答案（每題 3 分，共 18 分）",
+      type: "choice",
+      points: 18,
+      questions: [
+        {
+          id: "w5", no: 5,
+          stem: "You can see the ___ in a food product by checking the label on the package.",
+          options: ["reactions", "ingredients", "priorities", "opinions"],
+          ans: 1, answer: "ingredients", pts: 3,
+          ex: {
+            clue: "查看包裝上的標籤可以看到食品裡的「成分／材料」。",
+            words: "ingredient [ɪnˋgridɪənt] n. [C] 成分，材料；label n. 標籤；package n. 包裝",
+            grammar: "by + V-ing（藉由……）。",
+            opts_trans: ["反應", "成分，材料", "優先事項", "意見"],
+            why: "包裝標籤上列出的是食品成分 ingredients。",
+            trans: "你可以藉由查看包裝上的標籤，得知食品中的成分。"
+          }
+        },
+        {
+          id: "w6", no: 6,
+          stem: "Before you cook carrots, first wash off the dirt and then ___ them.",
+          options: ["edit", "peel", "leak", "spit"],
+          ans: 1, answer: "peel", pts: 3,
+          ex: {
+            clue: "煮紅蘿蔔前，先洗掉泥土再幫它們「削皮」。",
+            words: "peel [pil] vt. 剝皮，削皮；carrot n. 紅蘿蔔；dirt n. 泥土",
+            grammar: "wash off ... and then peel them（祈使句連接兩個對等動詞）。",
+            opts_trans: ["編輯", "剝皮，削皮", "漏出", "濺出"],
+            why: "紅蘿蔔烹調前的處理步驟為 wash off → peel。",
+            trans: "煮紅蘿蔔前，先洗掉泥土，然後幫它們削皮。"
+          }
+        },
+        {
+          id: "w7", no: 7,
+          stem: "The restaurant received several complaints about its ___, dry beef.",
+          options: ["tough", "tender", "alert", "qualified"],
+          ans: 0, answer: "tough", pts: 3,
+          ex: {
+            clue: "餐廳收到客訴（complaints），且搭配 dry beef（又乾的牛肉），指的是肉質「老硬難咬的」。",
+            words: "tough [tʌf] adj. （食物）堅硬的；complaint n. 客訴，抱怨；tender adj. 軟嫩的",
+            grammar: "tough, dry beef（兩個並列負面形容詞修飾 beef）。",
+            opts_trans: ["堅硬的（難咬）", "軟嫩的（正面）", "警覺的", "合格的"],
+            why: "引起客訴的負面肉質描述是 tough。",
+            trans: "這家餐廳收到數件客訴，抱怨他們的牛肉又老又乾。"
+          }
+        },
+        {
+          id: "w8", no: 8,
+          stem: "The ___ says you roast the chicken wings at 220°C for twenty minutes.",
+          options: ["spot", "strip", "issue", "recipe"],
+          ans: 3, answer: "recipe", pts: 3,
+          ex: {
+            clue: "寫明雞翅要以 220°C 烤 20 分鐘的是「食譜」。",
+            words: "recipe [ˋrɛsəpɪ] n. [C] 食譜；roast vt. 烘烤；chicken wings 雞翅",
+            grammar: "The recipe says (that) + 完整子句。",
+            opts_trans: ["地點", "細長條", "議題", "食譜"],
+            why: "包含烹調溫度與時間的說明來源為 recipe。",
+            trans: "這份食譜寫著你要把雞翅用 220°C 烤 20 分鐘。"
+          }
+        },
+        {
+          id: "w9", no: 9,
+          stem: "Our teacher told us carefully to follow the <u>instructions</u> during the experiment.",
+          options: ["directions", "reviews", "discussions", "industries"],
+          ans: 0, answer: "directions", pts: 3,
+          ex: {
+            clue: "題目問與 instructions（指示，說明）最接近的同義字 → directions。",
+            words: "instruction [ɪnˋstrʌkʃən] n. [usu. pl.] 指示，說明（SYN directions）；experiment n. 實驗",
+            grammar: "follow the instructions/directions（遵循指示）。",
+            opts_trans: ["指示，說明", "評論", "討論", "產業"],
+            why: "directions 在操作情境中與 instructions 完全同義。",
+            trans: "老師告訴我們實驗期間要仔細遵循指示。"
+          }
+        },
+        {
+          id: "w10", no: 10,
+          stem: "The man who <u>escaped</u> from jail has been caught at an airport.",
+          options: ["took off", "showed up", "got away", "turned out"],
+          ans: 2, answer: "got away", pts: 3,
+          ex: {
+            clue: "從監獄「逃脫」（escaped from jail）的同義片語是 got away。",
+            words: "escape [əˋskep] vi. 逃離（SYN get away）；jail n. 監獄",
+            grammar: "has been caught（現在完成被動式：已經被抓到）。",
+            opts_trans: ["起飛／脫下", "出現", "逃脫，離開", "結果是"],
+            why: "escaped 的同義片語為 got away。",
+            trans: "那名從監獄逃脫的男子已經在機場被抓住了。"
+          }
+        }
+      ]
+    },
+    {
+      id: "sec2",
+      shortTitle: "語法測驗",
+      title: "II. 語法測驗",
+      subtitle: "選出一個最適當的答案（每題 2 分，共 10 分）",
+      type: "choice",
+      points: 10,
+      questions: [
+        {
+          id: "g1", no: 1,
+          stem: "The event has been delayed ___ next month due to stadium repairs.",
+          options: ["before", "since", "for", "until"],
+          ans: 3, answer: "until", pts: 2,
+          ex: {
+            clue: "因為體育館整修，這項活動被延後「直到」下個月。",
+            words: "delay vt. 延後，推遲；due to 由於；stadium n. 體育館；repair n. 整修",
+            grammar: "be delayed until + 時間點（延後到……為止）。",
+            opts_trans: ["在……之前", "自從", "持續（接一段時間）", "直到……為止"],
+            why: "延後狀態持續到特定時間點 next month，選 until。",
+            trans: "由於體育館整修，這項活動已延後至下個月。"
+          }
+        },
+        {
+          id: "g2", no: 2,
+          stem: "A YouTuber ___ by over a million fans posts new videos every week.",
+          options: ["followed", "following", "who follows", "follow"],
+          ans: 0, answer: "followed", pts: 2,
+          ex: {
+            clue: "主要動詞為 posts；後方有 by over a million fans，表示 YouTuber 是「被追蹤」，簡化後用過去分詞 followed。",
+            words: "follow vt. 追蹤；over 超過",
+            grammar: "A YouTuber (who is) followed by ... posts ...（N + Vpp）。",
+            opts_trans: ["過去分詞（被動）", "現在分詞（主動）", "主動關係子句（語意相反）", "原形動詞"],
+            why: "受超過百萬粉絲追蹤屬於被動關係，選 followed。",
+            trans: "一位有超過百萬粉絲追蹤的 YouTuber 每週都會發布新影片。"
+          }
+        },
+        {
+          id: "g3", no: 3,
+          stem: "Shelly locked the cupboard to stop her children ___ those expensive cups.",
+          options: ["by touching", "touch", "from touching", "to touch"],
+          ans: 2, answer: "from touching", pts: 2,
+          ex: {
+            clue: "課文高頻句型：stop/keep/prevent + 人 + from + V-ing（阻止某人做……）。",
+            words: "cupboard n. 碗櫃；lock vt. 鎖上；touch vt. 觸碰",
+            grammar: "stop sb. from doing sth.（阻止某人做某事）。",
+            opts_trans: ["by 介系詞錯誤", "缺介系詞", "from + V-ing（正確句型）", "stop to V 表停下來去做"],
+            why: "固定搭配 stop ... from touching。",
+            trans: "Shelly 鎖上碗櫃，防止她的孩子碰觸那些昂貴的杯子。"
+          }
+        },
+        {
+          id: "g4", no: 4,
+          stem: "Max ___ out how to use this device until his uncle taught him.",
+          options: ["could figure", "couldn’t figure", "figured", "not figured"],
+          ans: 1, answer: "couldn’t figure", pts: 2,
+          ex: {
+            clue: "後方 taught 為過去式，表「直到叔叔教他，Max 才能弄懂」，須用過去否定 couldn’t figure out。",
+            words: "figure out 搞懂，弄明白；device n. 裝置",
+            grammar: "not ... until ...（直到……才……）。",
+            opts_trans: ["肯定語意矛盾", "過去式否定", "肯定語意矛盾", "缺助動詞 did"],
+            why: "只有 (B) 符合「教他之前不會」的否定語意與過去時態。",
+            trans: "直到叔叔教他，Max 才搞懂如何使用這個裝置。"
+          }
+        },
+        {
+          id: "g5", no: 5,
+          stem: "In the basement, Colin discovered a box ___ with old photo albums.",
+          options: ["fills", "was filled", "filling", "filled"],
+          ans: 3, answer: "filled", pts: 2,
+          ex: {
+            clue: "主要動詞為 discovered，箱子是「裝滿了（被填滿）」舊相簿（be filled with），省略 which was 後保留 filled。",
+            words: "basement n. 地下室；photo album 相簿；fill with 裝滿",
+            grammar: "a box (which was) filled with old photo albums（N + Vpp）。",
+            opts_trans: ["單數動詞（雙動詞）", "缺關代 which", "現在分詞（主動錯誤）", "過去分詞（被動修飾）"],
+            why: "過去分詞片語 filled with 修飾名詞 a box。",
+            trans: "在地下室，Colin 發現了一個裝滿舊相簿的箱子。"
+          }
+        }
+      ]
+    },
+    {
+      id: "sec3",
+      shortTitle: "綜合測驗",
+      title: "III. 綜合測驗",
+      subtitle: "根據文意選出一個最適當的答案（每題 2 分，共 10 分）",
+      type: "cloze",
+      points: 10,
+      passages: [
+        {
+          id: "p1",
+          title: "The Secret to Great Fried Rice",
+          text: "Freshly cooked rice contains a lot of water, so it is often too soft to fry well. __1__, leftover<sup>※</sup> rice is perfect for making fried rice. Rice __2__ in the refrigerator overnight becomes drier. With less water __3__ the surface of the grains, they separate more easily during cooking. The heat in the pan also has a(n) __4__ the rice’s texture<sup>※</sup>, making the grains firmer. As a result, the fried rice is less likely to become sticky. Don’t forget to break up any large pieces of cold rice before adding it to the pan so that the grains can cook evenly. __5__, yesterday’s leftover rice can become a delicious dish instead of going to waste. A little knowledge can make a big difference in the kitchen. <br><span style='font-size:12.5px;color:#64748b'>※ leftover adj. 剩下的　texture n. 口感</span>",
+          questions: [
+            {
+              id: "c1", no: 1,
+              options: ["Even better", "On purpose", "For this reason", "For short"],
+              ans: 2, answer: "For this reason", pts: 2,
+              ex: {
+                clue: "前句說剛煮好的飯含水量太高不好炒，因此「基於這個原因」，隔夜飯最適合炒飯。",
+                words: "for this reason 由於這個原因；even better 更好的是；on purpose 故意地；for short 簡稱",
+                grammar: "For this reason 放在句首加逗號，引出前句造成的結果。",
+                opts_trans: ["更好的是", "故意地", "基於這個原因", "簡稱"],
+                why: "前後句為明顯因果推論，選 (C) For this reason。",
+                trans: "基於這個原因，隔夜飯非常適合拿來做炒飯。"
+              }
+            },
+            {
+              id: "c2", no: 2,
+              options: ["kept", "keeping", "to keep", "keeps"],
+              ans: 0, answer: "kept", pts: 2,
+              ex: {
+                clue: "主要動詞為 becomes，米飯是「被保存在」冰箱過夜，簡化關係子句後留過去分詞 kept。",
+                words: "keep–kept–kept 保存；overnight adv. 過夜",
+                grammar: "Rice (that is) kept in the refrigerator overnight becomes drier.（N + Vpp）。",
+                opts_trans: ["過去分詞（被動）", "現在分詞（主動錯誤）", "不定詞（不合語意）", "單數動詞（雙動詞）"],
+                why: "米飯是被放進冰箱的，選 kept。",
+                trans: "放在冰箱冷藏過夜的米飯會變得比較乾。"
+              }
+            },
+            {
+              id: "c3", no: 3,
+              options: ["to", "on", "by", "in"],
+              ans: 1, answer: "on", pts: 2,
+              ex: {
+                clue: "固定介系詞搭配：on the surface of ...（在……的表面上）。",
+                words: "surface n. 表面；grain n. 穀粒，米粒",
+                grammar: "With + O + 介系詞片語（表附帶狀況）。",
+                opts_trans: ["向／給", "在……表面上", "藉由／在……旁", "在……裡面"],
+                why: "surface 搭配介系詞 on。",
+                trans: "米粒表面的水分較少，烹煮時更容易粒粒分明。"
+              }
+            },
+            {
+              id: "c4", no: 4,
+              options: ["argument over", "passion for", "effect on", "master of"],
+              ans: 2, answer: "effect on", pts: 2,
+              ex: {
+                clue: "鍋中的熱度也會對米飯的口感產生「影響」→ have an effect on。",
+                words: "have an effect on 對……有影響；argument over 對……的爭執；passion for 對……的熱情；master of ……的大師",
+                grammar: "has an effect on + N（此處因母音開頭用 an）。",
+                opts_trans: ["對……的爭執", "對……的熱情", "對……的影響／效果", "……的大師"],
+                why: "搭配前面的 has a(n) 且表熱度影響口感，選 (C) effect on。",
+                trans: "鍋裡的熱度也會對米飯的口感產生影響，讓米粒更結實。"
+              }
+            },
+            {
+              id: "c5", no: 5,
+              options: ["By accident", "For instance", "On the other hand", "In the end"],
+              ans: 3, answer: "In the end", pts: 2,
+              ex: {
+                clue: "經過上述步驟與原理，「最後」，昨天的隔夜飯就能變成美味佳餚而不會浪費。",
+                words: "in the end 最後（SYN finally）；by accident 意外地；for instance 例如；on the other hand 另一方面",
+                grammar: "In the end 放在句首加逗號，總結最終結果。",
+                opts_trans: ["意外地", "例如", "另一方面", "最後"],
+                why: "文章收尾描述最終成果，選本課片語 (D) In the end。",
+                trans: "最後，昨天的剩飯就能變成一道美味的料理，而不是被浪費掉。"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      id: "sec4",
+      shortTitle: "對話測驗",
+      title: "IV. 對話",
+      subtitle: "根據對話內容選出一個最適當的答案（每題 4 分，共 12 分）",
+      type: "choice",
+      points: 12,
+      questions: [
+        {
+          id: "d1", no: 1,
+          stem: "Eric: I have some ideas about how to attract more freshmen to join our cooking club.<br>Fiona: Really? ___<br>Eric: We could let students make simple dishes and hold a fun cooking challenge at the club fair.<br>Fiona: Sounds great. We can give small prizes to the winners.",
+          options: [
+            "That makes sense.",
+            "I’m all ears.",
+            "That’s not what I mean.",
+            "I get it."
+          ],
+          ans: 1, answer: "I’m all ears.", pts: 4,
+          ex: {
+            clue: "Eric 說自己有好點子，Fiona 接著表示準備好聽他說明 → 本課 Speaking Tips「I’m all ears.（我洗耳恭聽）」。",
+            words: "freshman n. 新生；club fair 社團博覽會；I’m all ears 我洗耳恭聽",
+            grammar: "準備傾聽對方的常用回應：I’m all ears. / Tell me more. / You have my attention.",
+            opts_trans: ["那很合理。", "我洗耳恭聽。", "那不是我的意思。", "我懂了。"],
+            why: "Eric 還沒說出點子，Fiona 應該表達「請說，我在聽」，選 (B)。",
+            trans: "Fiona：真的嗎？我洗耳恭聽。"
+          }
+        },
+        {
+          id: "d2", no: 2,
+          stem: "Sue: There’s a weekend market at Central Square this Sunday. Are you interested?<br>Greta: Yes. ___<br>Sue: They’re selling clothes, bags, and other handmade items. You’ll definitely find something you like.",
+          options: [
+            "I just brought it up.",
+            "I need your attention.",
+            "Tell me more about that.",
+            "What time should we meet?"
+          ],
+          ans: 2, answer: "Tell me more about that.", pts: 4,
+          ex: {
+            clue: "Sue 下一句開始詳細介紹市集賣什麼東西，代表 Greta 剛才說「跟我多說一些吧！」。",
+            words: "weekend market 週末市集；handmade adj. 手工做的；definitely adv. 肯定地",
+            grammar: "Tell me more about that.（本課 Speaking Tips 句型）。",
+            opts_trans: ["我剛才才提到這件事。", "我需要你的注意。", "跟我多說一些吧。", "我們應該幾點見面？"],
+            why: "對應下句對市集內容的細節說明，選 (C)。",
+            trans: "Greta：有興趣。跟我多說一些吧。"
+          }
+        },
+        {
+          id: "d3", no: 3,
+          stem: "Polly: Are you making cupcakes for the party?<br>Harvey: Yeah. I’m beating these egg whites and adding baking powder.<br>Polly: ___<br>Harvey: Beating the egg whites adds air, and baking powder produces gas when heated. These help make the cupcakes light and soft.",
+          options: [
+            "Exactly. How do you know that?",
+            "I’m curious. What does that do?",
+            "So, what’s your favorite flavor?",
+            "I’m ready. What’s the next step?"
+          ],
+          ans: 1, answer: "I’m curious. What does that do?", pts: 4,
+          ex: {
+            clue: "Harvey 回答「打蛋白會混入空氣、泡打粉加熱會產生氣體，讓杯子蛋糕蓬鬆柔軟」，顯然 Polly 問的是「那樣做有什麼作用？」。",
+            words: "cupcake n. 杯子蛋糕；beat egg whites 打發蛋白；baking powder 泡打粉；curious adj. 好奇的",
+            grammar: "What does that do?（詢問某個動作或步驟的科學／實際效果）。",
+            opts_trans: ["沒錯。你怎麼知道的？", "我很好奇。那樣做有什麼作用？", "那麼，你最喜歡什麼口味？", "我準備好了。下一步是什麼？"],
+            why: "回應解釋了兩個動作的功能與效果，故問句必為 (B)。",
+            trans: "Polly：我很好奇。那樣做有什麼作用呢？"
+          }
+        }
+      ]
+    },
+    {
+      id: "sec5a",
+      shortTitle: "閱讀 (一)",
+      title: "V. 閱讀測驗（一）分子料理流程圖",
+      subtitle: "<span class='rc-wrap'><span class='rc-card'><span class='rc-p'>Molecular gastronomy<sup>※</sup> is a way of using science to create new kinds of food. One example is making small balls from fruit juice. The balls look like tiny eggs, but they are filled with liquid. To make them, chefs mix fruit juice with sodium alginate<sup>※</sup>. Then they drop the mixture into water containing calcium<sup>※</sup>. When the two substances meet, a thin skin forms around each drop and keeps the juice inside. Chefs can use all kinds of liquids, from sweet fruit juices to rich sauces and even soups, to create balls with surprising flavors. Here is a flow chart showing how juice balls are made.</span><span class='flow-wrap'><span class='flow-step flow-s1'><span class='flow-num'>1</span><span class='flow-text'>Mix the juice with sodium alginate.</span><span class='flow-icon'>🥤</span></span><span class='flow-step flow-s2'><span class='flow-num'>2</span><span class='flow-text'>Prepare a calcium solution.</span><span class='flow-icon'>🧪</span></span><span class='flow-step flow-s3'><span class='flow-num'>3</span><span class='flow-text'>Drop the mixture into the calcium solution.</span><span class='flow-icon'>💧</span></span><span class='flow-step flow-s4'><span class='flow-num'>4</span><span class='flow-text'>Let a thin skin form.</span><span class='flow-icon'>🟠</span></span><span class='flow-step flow-s5'><span class='flow-num'>5</span><span class='flow-text'>Take out the balls and wash them with clean water.</span><span class='flow-icon'>🫧</span></span></span><span class='flow-banner'>→ Juice Balls（分子果汁球完成）</span><span class='rc-note'>※ molecular gastronomy 分子料理　sodium alginate 海藻酸鈉　calcium n. 鈣</span></span></span>每題 3 分，共 9 分",
+      type: "choice",
+      points: 9,
+      questions: [
+        {
+          id: "r1", no: 1,
+          stem: "How does the juice stay inside the balls?",
+          options: [
+            "A thin skin forms around the juice.",
+            "The juice becomes thicker inside the balls.",
+            "Clean water holds the juice inside.",
+            "The juice dries out during the process."
+          ],
+          ans: 0, answer: "A thin skin forms around the juice.", pts: 3,
+          ex: {
+            clue: "短文明確說明：When the two substances meet, a thin skin forms around each drop and keeps the juice inside。",
+            words: "liquid n. 液體；substance n. 物質；form vi. 形成",
+            grammar: "keep + O + inside（把……留在裡面）。",
+            opts_trans: ["果汁周圍形成一層薄膜（對）", "果汁在球內變濃稠", "清水把果汁包在裡面", "過程中果汁變乾"],
+            why: "唯有 (A) 符合原文與步驟 4 的敘述。",
+            trans: "果汁是怎麼留在球體裡面的？→ (A) 一層薄膜在果汁周圍形成。"
+          }
+        },
+        {
+          id: "r2", no: 2,
+          stem: "Which of the following could chefs also use to make these balls?",
+          options: [
+            "Bread.",
+            "A cookie.",
+            "A nut.",
+            "Tomato sauce."
+          ],
+          ans: 3, answer: "Tomato sauce.", pts: 3,
+          ex: {
+            clue: "倒數第二句提到：Chefs can use all kinds of liquids, from sweet fruit juices to rich sauces and even soups。",
+            words: "rich sauce 濃郁的醬汁；tomato sauce 番茄醬",
+            grammar: "from A to B and even C（從 A 到 B 甚至 C）。",
+            opts_trans: ["麵包（固體）", "餅乾（固體）", "堅果（固體）", "番茄醬（液體醬汁）"],
+            why: "只有 (D) 屬於 liquids / sauces，符合製作條件。",
+            trans: "主廚也可以使用下列哪一項來製作這些球體？→ (D) 番茄醬。"
+          }
+        },
+        {
+          id: "r3", no: 3,
+          stem: "According to the flow chart, which of the following shows the correct order of steps for making juice balls?",
+          options: [
+            "Drop → Mix → Wash → Wait → Take out",
+            "Mix → Drop → Wait → Take out → Wash",
+            "Drop → Mix → Wait → Take out → Wash",
+            "Mix → Wash → Drop → Wait → Take out"
+          ],
+          ans: 1, answer: "Mix → Drop → Wait → Take out → Wash", pts: 3,
+          ex: {
+            clue: "對照五步驟流程圖：1 Mix → 3 Drop → 4 Let a thin skin form (Wait) → 5 Take out → Wash。",
+            words: "flow chart 流程圖；order n. 順序",
+            grammar: "掌握表示步驟先後的流程判讀。",
+            opts_trans: ["順序錯誤（先滴後混）", "Mix → Drop → Wait → Take out → Wash（對）", "順序錯誤（先滴後混）", "順序錯誤（未成形先洗）"],
+            why: "完全符合流程圖 1 → 3 → 4 → 5 的順序，選 (B)。",
+            trans: "根據流程圖，下列何者顯示製作果汁球的正確步驟順序？→ (B) 混合 → 滴入 → 等待成形 → 取出 → 沖洗。"
+          }
+        }
+      ]
+    },
+    {
+      id: "sec5b",
+      shortTitle: "閱讀 (二)",
+      title: "V. 閱讀測驗（二）切割大小與料理科學",
+      subtitle: "<span class='rc-wrap'><span class='rc-card'><span class='rc-p'>When we prepare food, we often think about how to cook it. However, how we handle ingredients can also make a difference. Even a small change in the size of food pieces may affect their flavor or cooking time.</span><span class='rc-p'>For example, before cooking meat, people often place it in a mixture of soy sauce and spices. The size of the meat pieces can influence how much flavor they take in. Smaller pieces have more surface area for their size, allowing the seasonings<sup>※</sup> to flavor more of the meat. Therefore, if you want the meat to take in flavor more quickly, try cutting it into smaller pieces.</span><span class='rc-p'>The size of food can also affect how quickly it cooks. Small pieces of vegetables usually become soft faster than large pieces because heat passes through <strong>them</strong> more quickly. As a result, cooks often cut vegetables into pieces of similar size so that they cook evenly.</span><span class='rc-p'>These examples show that how we cut food is more important than it may seem. Paying attention to this small detail can help us prepare food more easily and enjoy better results.</span><span class='rc-note'>※ seasoning n. 調味料</span></span></span>每題 3 分，共 9 分",
+      type: "choice",
+      points: 9,
+      questions: [
+        {
+          id: "r4", no: 4,
+          stem: "What is this passage mainly about?",
+          options: [
+            "How to choose the right ingredients for a dish.",
+            "What to consider when choosing a restaurant.",
+            "Why cutting food into pieces of the right size is important.",
+            "How cooking methods change the flavor of food."
+          ],
+          ans: 2, answer: "Why cutting food into pieces of the right size is important.", pts: 3,
+          ex: {
+            clue: "全文圍繞食材切割大小如何影響入味程度與烹調時間，結論句點出：how we cut food is more important than it may seem。",
+            words: "handle vt. 處理；surface area 表面積；evenly adv. 均勻地",
+            grammar: "mainly about（主旨題）。",
+            opts_trans: ["如何挑選正確食材", "選餐廳該考量什麼", "為什麼把食材切成合適大小很重要", "烹調方式如何改變風味"],
+            why: "唯有 (C) 完整涵蓋全篇主題。",
+            trans: "本文主要在討論什麼？→ (C) 為什麼將食物切成合適大小很重要。"
+          }
+        },
+        {
+          id: "r5", no: 5,
+          stem: "According to the passage, what should we do to shorten cooking time?",
+          options: [
+            "Use more spices.",
+            "Cook on high heat.",
+            "Cut food into similar sizes.",
+            "Cut food into smaller pieces."
+          ],
+          ans: 3, answer: "Cut food into smaller pieces.", pts: 3,
+          ex: {
+            clue: "第三段第二句：Small pieces of vegetables usually become soft faster than large pieces because heat passes through them more quickly。",
+            words: "shorten vt. 縮短；spice n. 香料；similar adj. 相似的",
+            grammar: "faster than（比……更快）。",
+            opts_trans: ["使用更多香料", "用大火煮", "切成相似大小（目的為受熱均勻）", "切成較小塊（縮短烹調時間）"],
+            why: "切得較小塊可加快熱穿透速度，縮短烹煮時間；切成相似大小則是為了「均勻熟成」。",
+            trans: "根據文章，我們應該怎麼做來縮短烹調時間？→ (D) 把食物切成較小塊。"
+          }
+        },
+        {
+          id: "r6", no: 6,
+          stem: "What does the word “them” in the third paragraph refer to?",
+          options: [
+            "Stoves.",
+            "Cooks.",
+            "Large pieces of vegetables.",
+            "Small pieces of vegetables."
+          ],
+          ans: 3, answer: "Small pieces of vegetables.", pts: 3,
+          ex: {
+            clue: "原句：Small pieces of vegetables usually become soft faster than large pieces because heat passes through them more quickly. 因為熱穿過「小塊蔬菜」的速度較快，所以它們較快變軟。",
+            words: "refer to 指稱；pass through 穿過",
+            grammar: "代名詞指稱題：依據因果邏輯判斷受詞 them 所指的主體。",
+            opts_trans: ["爐灶", "廚師", "大塊蔬菜", "小塊蔬菜"],
+            why: "more quickly 解釋的是為什麼「小塊蔬菜」比較快軟，故 them = Small pieces of vegetables。",
+            trans: "第三段的「them」指的是什麼？→ (D) 小塊的蔬菜。"
+          }
+        }
+      ]
+    },
+    {
+      id: "sec6",
+      shortTitle: "填充",
+      title: "VI. 填充",
+      subtitle: "依中文與首字母提示完成片語（每格 2 分，共 8 分）",
+      type: "fill",
+      points: 8,
+      questions: [
+        {
+          id: "f1", no: 1,
+          cn: "由於那筆獎學金，Nora 得以到法國研讀藝術。",
+          en: "((0)) ((1)) the scholarship, Nora was able to study art in France.",
+          blanks: [
+            {label: "(T)", ans: "Thanks", accept: ["thanks", "Thanks"]},
+            {label: "", ans: "to", accept: ["to"]}
+          ],
+          pts: 2,
+          ex: {
+            clue: "表示「由於，幸虧」的本課片語是 Thanks to（句首大寫 T）。",
+            words: "thanks to 由於，幸虧；scholarship n. 獎學金；be able to 能夠",
+            grammar: "Thanks to + 名詞片語（the scholarship）。",
+            trans: "由於那筆獎學金，Nora 得以到法國研讀藝術。"
+          }
+        },
+        {
+          id: "f2", no: 2,
+          cn: "我們的胃會分泌強酸，幫助分解我們吃下肚的食物。",
+          en: "Our stomachs produce strong acid to help ((0)) ((1)) the food we eat.",
+          blanks: [
+            {label: "(b)", ans: "break", accept: ["break"]},
+            {label: "", ans: "down", accept: ["down"]}
+          ],
+          pts: 2,
+          ex: {
+            clue: "表示「分解」的本課片語是 break down。",
+            words: "break down 分解；stomach n. 胃；produce vt. 產生；acid n. 酸",
+            grammar: "help (to) + VR（break down）；the food (that) we eat。",
+            trans: "我們的胃會分泌強酸，以幫助分解我們吃下的食物。"
+          }
+        }
+      ]
+    },
+    {
+      id: "sec7",
+      shortTitle: "句型練習",
+      title: "VII. 句型練習",
+      subtitle: "重組、合併與中譯英（每題 3 分，共 12 分）",
+      type: "sentence",
+      points: 12,
+      questions: [
+        {
+          id: "s1", no: 1,
+          task: "【句子重組】Wallace didn’t / the project / Saturday afternoon / finish / until",
+          answer: "Wallace didn’t finish the project until Saturday afternoon.",
+          accept: [
+            "Wallace didn’t finish the project until Saturday afternoon.",
+            "Wallace didn't finish the project until Saturday afternoon."
+          ],
+          pts: 3,
+          ex: {
+            clue: "否定句結構：Wallace didn’t finish the project，後接 until Saturday afternoon。",
+            words: "project n. 專題，計畫",
+            grammar: "not ... until ...（直到……才……）。",
+            trans: "Wallace 直到週六下午才完成這個計畫。"
+          }
+        },
+        {
+          id: "s2", no: 2,
+          task: "【句子重組】named / a boy / My favorite character / Jonas / in this story is",
+          answer: "My favorite character in this story is a boy named Jonas.",
+          accept: ["My favorite character in this story is a boy named Jonas."],
+          pts: 3,
+          ex: {
+            clue: "主詞為 My favorite character in this story，後接 is a boy，再以過去分詞片語 named Jonas 後位修飾 a boy。",
+            words: "character n. 角色；named ... 名叫……的",
+            grammar: "a boy (who is) named Jonas → N + Vpp。",
+            trans: "這個故事中我最喜歡的角色是一個名叫 Jonas 的男孩。"
+          }
+        },
+        {
+          id: "s3", no: 3,
+          task: "【合併】用 until 合併句子：Kylie left the cookies on the baking sheet. / The cookies were cool.",
+          answer: "Kylie left the cookies on the baking sheet until they were cool.",
+          accept: [
+            "Kylie left the cookies on the baking sheet until they were cool.",
+            "Kylie left the cookies on the baking sheet until the cookies were cool."
+          ],
+          pts: 3,
+          ex: {
+            clue: "第二句重複的 the cookies 可改寫為代名詞 they，用 until 連接表示「直到餅乾冷卻為止」。",
+            words: "baking sheet 烤盤；cool adj. 涼的，冷卻的",
+            grammar: "持續狀態 + until + 子句。",
+            trans: "Kylie 把餅乾留在烤盤上，直到它們冷卻為止。"
+          }
+        },
+        {
+          id: "s4", no: 4,
+          task: "【中譯英】只要住客於本月預訂一間房間，他們就能享用由這家飯店提供 (provide) 的一份免費晚餐。（分詞片語 N + Vpp）",
+          answer: "As long as guests book a room this month, they can enjoy a free dinner provided by the hotel.",
+          accept: ["As long as guests book a room this month, they can enjoy a free dinner provided by the hotel."],
+          pts: 3,
+          ex: {
+            clue: "「只要」用本課片語 As long as，「由飯店提供的免費晚餐」用過去分詞片語 a free dinner provided by the hotel。",
+            words: "as long as 只要；book a room 訂房；provide vt. 提供",
+            grammar: "As long as + S + 現在簡單式, S + can + VR；N + Vpp（provided by the hotel）。",
+            trans: "只要住客於本月預訂一間房間，就能享用由這家飯店提供的一份免費晚餐。"
+          }
+        }
+      ]
+    }
+  ]
+};
+</script>
+<script src="../assets/exam-engine.js"></script>
+</body>
+</html>
