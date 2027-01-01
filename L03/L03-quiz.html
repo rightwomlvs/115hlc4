@@ -1,0 +1,621 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>L03 Your Job, Your Choice: No Gender Limits｜隨堂測驗互動評量（翰林技英 Choice 第四冊）</title>
+<link rel="stylesheet" href="../assets/exam-engine.css">
+</head>
+<body>
+<div id="exam-root"></div>
+<script>
+"use strict";
+window.EXAM_META = {
+  unit: "L03",
+  unitEn: "Your Job, Your Choice: No Gender Limits",
+  unitZh: "性別平等教育（打破職場性別刻板印象）｜互動隨堂測驗：作答、計分、四類詳解與 A4 列印",
+  badge: "Lesson 3｜115下 技高英文 Choice 版（四）隨堂測驗（測驗 1＋2）",
+  theme: "violet",
+  mode: "standard",
+  gateKey: "quizzes",
+  homeUrl: "../index.html",
+  configUrl: "../config.json",
+  sourceNote: "題目來源：翰林出版 115 下技高英文 Choice 版（四）隨堂測驗卷（測驗 1 與測驗 2）。本頁面為互動教學練習教材，僅供課堂使用。"
+};
+
+window.DATA = {
+  num: 3,
+  en: "Your Job, Your Choice: No Gender Limits",
+  zh: "性別平等教育（打破職場性別刻板印象）",
+  sections: [
+    {
+      id: "sec1",
+      shortTitle: "中翻英",
+      title: "測驗 1｜一、單字中翻英",
+      subtitle: "每題 2 分，共 10 分",
+      type: "vocab",
+      points: 10,
+      questions: [
+        {
+          id: "v1", no: 1, word: "ignore", answer: "忽視，忽略 (v.)", pts: 2,
+          ex: {
+            clue: "及物動詞「忽視、不理會」，常接建議、警告或他人言論。",
+            words: "ignore [ɪgˋnɔr] vt. 忽視，忽略（SYN overlook, neglect）；ignorant adj. 無知的",
+            grammar: "直接接名詞受詞：ignore sb./sth.，不加介系詞。",
+            trans: "他選擇忽略那些負面的評論。→ He chose to ignore those negative comments."
+          }
+        },
+        {
+          id: "v2", no: 2, word: "leak", answer: "（導致液體或氣體外洩的）漏洞，裂縫 (n.)", pts: 2,
+          ex: {
+            clue: "名詞指水管或容器的「漏洞、裂縫」；也可作動詞表「外洩、洩漏」。",
+            words: "leak [lik] n. [C] 漏洞，裂縫；v. 外洩，洩漏",
+            grammar: "常見搭配：fix a leak（修補漏水）、a water/gas leak（漏水／漏氣）。",
+            trans: "水管工來修補水槽底下的漏水處。→ The plumber came to fix the leak under the sink."
+          }
+        },
+        {
+          id: "v3", no: 3, word: "abandon", answer: "拋棄（特定思想等）；遺棄 (v.)", pts: 2,
+          ex: {
+            clue: "動詞「拋棄、放棄（舊觀念或計畫）」或「遺棄（人、寵物）」。",
+            words: "abandon [əˋbændən] vt. 拋棄，遺棄（SYN desert, give up）",
+            grammar: "常用被動式：be abandoned by sb.（被某人拋棄／捨棄）。",
+            trans: "許多職場正在拋棄傳統的性別刻板印象。→ Many workplaces are abandoning gender stereotypes."
+          }
+        },
+        {
+          id: "v4", no: 4, word: "qualified", answer: "合格的 (adj.)", pts: 2,
+          ex: {
+            clue: "形容詞「合格的、有資格的」，表示具備從事某工作所需的條件或能力。",
+            words: "qualified [ˋkwɑlə͵faɪd] adj. 合格的，有資格的；qualify v. 使具有資格",
+            grammar: "be qualified to + VR（有資格做……）；be qualified for + N（符合……的資格）。",
+            trans: "任何合格且願意的人都可以成為護理師。→ Anyone who is qualified and willing can be a nurse."
+          }
+        },
+        {
+          id: "v5", no: 5, word: "likewise", answer: "同樣地 (adv.)", pts: 2,
+          ex: {
+            clue: "轉折副詞「同樣地」，用於舉出相似或平行的例子。",
+            words: "likewise [ˋlaɪk͵waɪz] adv. 同樣地（SYN similarly）",
+            grammar: "常置於句首並加逗號：Likewise, + S + V。",
+            trans: "女性投入消防工作。同樣地，男性也擔任保姆與彩妝銷售員。→ Likewise, men are embracing roles like nannies."
+          }
+        }
+      ]
+    },
+    {
+      id: "sec2",
+      shortTitle: "文意字彙",
+      title: "測驗 1｜二、文意字彙",
+      subtitle: "每題 5 分，共 50 分（依首尾字母提示填入單字）",
+      type: "word",
+      points: 50,
+      questions: [
+        {
+          id: "w1", no: 1,
+          sent: "Don’t be so <span class='hint'>n e</span>. Try to look on the bright side of things.",
+          answer: "negative", accept: ["negative"], pts: 5,
+          ex: {
+            clue: "後句勸人「試著看事情光明的一面」，可見前句是說別這麼「消極／負面」。",
+            words: "negative [ˋnɛgətɪv] adj. 負面的，消極的（ANT positive）；look on the bright side 往好處想",
+            grammar: "be + so + 形容詞 negative（如此消極）。",
+            trans: "別這麼負面了。試著看看事情光明的一面。"
+          }
+        },
+        {
+          id: "w2", no: 2,
+          sent: "The sink is blocked, so I just called a <span class='hint'>p r</span>.",
+          answer: "plumber", accept: ["plumber"], pts: 5,
+          ex: {
+            clue: "水槽（sink）堵塞了，需要叫「水管工」來處理。",
+            words: "plumber [ˋplʌmɚ] n. [C] 水管工人；sink n. 水槽；blocked adj. 堵塞的",
+            grammar: "注意發音：plumber 中的字母 b 不發音 [ˋplʌmɚ]。",
+            trans: "水槽堵住了，所以我剛叫了水管工來。"
+          }
+        },
+        {
+          id: "w3", no: 3,
+          sent: "The speed limit on Taiwan’s freeways is <span class='hint'>t lly</span> 100-110 kilometers per hour.",
+          answer: "typically", accept: ["typically"], pts: 5,
+          ex: {
+            clue: "台灣高速公路的速限「通常／一般」是時速 100 到 110 公里。",
+            words: "typically [ˋtɪpɪklɪ] adv. 通常地，一般地（SYN generally, usually）；speed limit 速限；freeway n. 高速公路",
+            grammar: "副詞 typically 置於 be 動詞之後，修飾整個陳述。",
+            trans: "台灣高速公路的速限通常為每小時 100 到 110 公里。"
+          }
+        },
+        {
+          id: "w4", no: 4,
+          sent: "A huge wall suddenly <span class='hint'>c ed</span> and damaged several parked cars.",
+          answer: "collapsed", accept: ["collapsed"], pts: 5,
+          ex: {
+            clue: "一面巨大的牆突然「倒塌」並壓壞了幾輛停著的車，需配合過去式 damaged。",
+            words: "collapse [kəˋlæps] vi. 倒塌，崩潰；damage vt. 損壞",
+            grammar: "collapsed 與 damaged 為對等過去式動詞，以 and 連接。",
+            trans: "一面巨大的牆突然倒塌，損壞了好幾輛停放的汽車。"
+          }
+        },
+        {
+          id: "w5", no: 5,
+          sent: "Companies should ensure gender <span class='hint'>e y</span> in the workplace.",
+          answer: "equality", accept: ["equality"], pts: 5,
+          ex: {
+            clue: "公司應該確保職場中的性別「平等」。",
+            words: "equality [ɪˋkwɑlətɪ] n. [U] 平等；equal adj. 平等的；ensure vt. 確保；workplace n. 職場",
+            grammar: "gender equality 為複合名詞片語，作 ensure 的受詞。",
+            trans: "公司應該確保職場中的性別平等。"
+          }
+        },
+        {
+          id: "w6", no: 6,
+          sent: "Weeks after the accident, Alison <span class='hint'>o e</span> her physical challenges and was able to walk again.",
+          answer: "overcame", accept: ["overcame"], pts: 5,
+          ex: {
+            clue: "意外數週後，Alison「克服」身體上的挑戰又能走路，搭配 was 須用過去式 overcame。",
+            words: "overcome [͵ovɚˋkʌm] vt. 克服，戰勝（三態 overcome–overcame–overcome）；physical challenge 身體挑戰",
+            grammar: "不規則動詞變化：現在式 overcome，過去式 overcame，過去分詞 overcome。",
+            trans: "在意外發生幾週後，Alison 克服了身體上的挑戰，能夠再次行走了。"
+          }
+        },
+        {
+          id: "w7", no: 7,
+          sent: "Russia is often <span class='hint'>a ed</span> with ice and snow.",
+          answer: "associated", accept: ["associated"], pts: 5,
+          ex: {
+            clue: "俄羅斯常被「聯想」到冰雪，使用被動片語 be associated with。",
+            words: "associate [əˋsoʃɪ͵et] vt. 與……聯想，聯結；be associated with 與……有關聯",
+            grammar: "is often + associated（被動語態 be + Vpp）。",
+            trans: "俄羅斯經常讓人聯想到冰與雪。"
+          }
+        },
+        {
+          id: "w8", no: 8,
+          sent: "When James heard that the smartwatch was on sale, he <span class='hint'>i ely</span> ordered one.",
+          answer: "immediately", accept: ["immediately"], pts: 5,
+          ex: {
+            clue: "聽到智慧手錶在特價，他「立刻」訂購了一支。",
+            words: "immediately [ɪˋmidɪɪtlɪ] adv. 立即，馬上（SYN right away）；on sale 特價中",
+            grammar: "副詞 immediately 修飾動詞 ordered。",
+            trans: "當 James 聽說那款智慧手錶在特價時，他立刻訂購了一支。"
+          }
+        },
+        {
+          id: "w9", no: 9,
+          sent: "The students were <span class='hint'>s ed</span> into six groups for different activities.",
+          answer: "separated", accept: ["separated"], pts: 5,
+          ex: {
+            clue: "學生們被「分成」六組進行不同活動，搭配 be separated into。",
+            words: "separate [ˋsɛpə͵ret] vt. 劃分，分開；separate ... into ... 將……分成……",
+            grammar: "were + separated（過去被動式）。注意拼字 s-e-p-a-r-a-t-e（中間是 a 不是 e）。",
+            trans: "學生們被分成六組去進行不同的活動。"
+          }
+        },
+        {
+          id: "w10", no: 10,
+          sent: "Emily spends little money on <span class='hint'>c cs</span> because she seldom wears makeup.",
+          answer: "cosmetics", accept: ["cosmetics"], pts: 5,
+          ex: {
+            clue: "因為她很少化妝（seldom wears makeup），所以幾乎不花錢買「化妝品」。",
+            words: "cosmetics [kɑzˋmɛtɪks] n. [pl.] 化妝品；makeup n. [U] 妝容，化妝品",
+            grammar: "cosmetics 表化妝品時常用複數形；spend money on sth. 在某物上花錢。",
+            trans: "Emily 很少花錢買化妝品，因為她幾乎不化妝。"
+          }
+        }
+      ]
+    },
+    {
+      id: "sec3",
+      shortTitle: "翻譯填充",
+      title: "測驗 1｜三、翻譯填充",
+      subtitle: "每格 4 分，共 40 分（依中文與提示字母完成片語）",
+      type: "fill",
+      points: 40,
+      questions: [
+        {
+          id: "f1", no: 1,
+          cn: "Albert 不喜歡皮蛋，他連嘗試一顆都不願意。",
+          en: "Albert doesn’t like century eggs, and he is not ((0)) ((1)) try one.",
+          blanks: [
+            {label: "(w)", ans: "willing", accept: ["willing"]},
+            {label: "", ans: "to", accept: ["to"]}
+          ],
+          pts: 4,
+          ex: {
+            clue: "片語「願意做某事」為 be willing to + VR。",
+            words: "be willing to + VR 願意做某事；century egg 皮蛋",
+            grammar: "否定句型：be not willing to + VR（不願意……）。",
+            trans: "Albert 不喜歡皮蛋，他連試吃一顆都不願意。"
+          }
+        },
+        {
+          id: "f2", no: 2,
+          cn: "Daphne 的父母今天出遠門，所以她得照顧她的妹妹們。",
+          en: "Daphne’s parents are out of town today, so she has to ((0)) ((1)) her sisters.",
+          blanks: [
+            {label: "(c)", ans: "care", accept: ["care"]},
+            {label: "", ans: "for", accept: ["for"]}
+          ],
+          pts: 4,
+          ex: {
+            clue: "本課核心片語「照顧（某人）」為 care for（＝take care of / look after）。",
+            words: "care for (sb.) 照顧（某人）；out of town 出遠門，不在城裡",
+            grammar: "has to + 原形動詞 care。",
+            trans: "Daphne 的父母今天出遠門了，所以她必須照顧她的妹妹們。"
+          }
+        },
+        {
+          id: "f3", no: 3,
+          cn: "現今，社群媒體在人們的日常生活中扮演重要角色。",
+          en: "Nowadays, social media ((0)) a key ((1)) in people’s daily lives.",
+          blanks: [
+            {label: "", ans: "plays", accept: ["plays"]},
+            {label: "(r)", ans: "role", accept: ["role"]}
+          ],
+          pts: 4,
+          ex: {
+            clue: "固定片語「在……扮演重要角色」是 play a key role in ...；social media 視為單數概念時動詞加 -s。",
+            words: "play a key role (in ...) 在……扮演重要角色；nowadays adv. 現今",
+            grammar: "注意 social media 在此當單數主詞，現在式動詞用 plays。",
+            trans: "現今，社群媒體在人們的日常生活中扮演著關鍵角色。"
+          }
+        },
+        {
+          id: "f4", no: 4,
+          cn: "無論年紀，任何喜歡跳舞的人都能報名這門課。",
+          en: "Anyone who enjoys dancing can sign up for this class ((0)) ((1)) age.",
+          blanks: [
+            {label: "(r)", ans: "regardless", accept: ["regardless"]},
+            {label: "", ans: "of", accept: ["of"]}
+          ],
+          pts: 4,
+          ex: {
+            clue: "「無論，不管」對應片語 regardless of（後接名詞）。",
+            words: "regardless of 無論，不管；sign up for 報名參加",
+            grammar: "regardless of + 名詞／名詞片語（age）。",
+            trans: "無論年齡大小，任何喜歡跳舞的人都可以報名這堂課。"
+          }
+        },
+        {
+          id: "f5", no: 5,
+          cn: "在人行道增設坡道，有助於替輪椅使用者排除障礙。",
+          en: "Adding ramps to sidewalks can help break ((0)) ((1)) for people who use wheelchairs.",
+          blanks: [
+            {label: "", ans: "down", accept: ["down"]},
+            {label: "(b)", ans: "barriers", accept: ["barriers"]}
+          ],
+          pts: 4,
+          ex: {
+            clue: "「突破／排除障礙」為片語 break down barriers，泛指各種障礙故用複數 barriers。",
+            words: "break down barriers 突破限制／排除障礙；ramp n. 斜坡道；sidewalk n. 人行道；wheelchair n. 輪椅",
+            grammar: "help + (to) VR：幫助做某事。",
+            trans: "在人行道增設坡道，能幫助使用輪椅的人排除障礙。"
+          }
+        }
+      ]
+    },
+    {
+      id: "sec4",
+      shortTitle: "語法測驗",
+      title: "測驗 2｜一、語法測驗",
+      subtitle: "每題 4 分，共 20 分（核心文法：不定代名詞 some/others/the others/still others、現在分詞片語後位修飾）",
+      type: "choice",
+      points: 20,
+      questions: [
+        {
+          id: "g1", no: 1,
+          stem: "Some of the candies are sweet, and ___ taste sour.",
+          options: ["other", "another", "the others", "still ones"],
+          ans: 2, answer: "the others", pts: 4,
+          ex: {
+            clue: "the candies 為明確的限定範圍，分成兩類（甜的 vs. 酸的），故用 Some ..., and the others ...。",
+            words: "sour adj. 酸的；candy n. 糖果",
+            grammar: "限定範圍兩群：some ... (and) the others ...（指剩下的全部）。",
+            opts_trans: ["其他的（形容詞，後須接複數名詞）", "另一個（單數）", "剩下的全部（正確）", "無此用法（應為 still others）"],
+            why: "sugar/candies 有特定範圍，且動詞 taste 為複數，只有 the others 正確。",
+            trans: "這些糖果有些是甜的，其餘的嘗起來則是酸的。"
+          }
+        },
+        {
+          id: "g2", no: 2,
+          stem: "The girl ___ a purple bow in her hair is Lori.",
+          options: ["wearing", "wore", "wears", "is wearing"],
+          ans: 0, answer: "wearing", pts: 4,
+          ex: {
+            clue: "句子已有主要動詞 is Lori，且無連接詞，故空格需用現在分詞 wearing 後位修飾 the girl（簡化自 who is wearing / who wears）。",
+            words: "bow [bo] n. 蝴蝶結；purple adj. 紫色的",
+            grammar: "現在分詞片語（N + V-ing）：修飾表主動進行的先行詞。",
+            opts_trans: ["現在分詞（正確）", "過去式動詞（句中動詞重複）", "現在式動詞（句中動詞重複）", "進行式動詞（缺關代 who）"],
+            why: "girl 主動「戴著」蝴蝶結，且不可出現第二個主要動詞，故選 wearing。",
+            trans: "頭髮上戴著紫色蝴蝶結的那個女孩是 Lori。"
+          }
+        },
+        {
+          id: "g3", no: 3,
+          stem: "Some fans enjoy the band’s fast songs while ___ prefer its slow ones.",
+          options: ["another", "others", "the other", "other"],
+          ans: 1, answer: "others", pts: 4,
+          ex: {
+            clue: "fans（歌迷）未限定總數，舉出其中兩類偏好時使用 some ..., while others ...。",
+            words: "prefer vt. 較喜歡；while conj. 然而（表對比）",
+            grammar: "不限定範圍兩群：some ... (while) others ...（動詞 prefer 為複數）。",
+            opts_trans: ["另一個（單數）", "其他人／事物（不限定範圍複數）", "兩者中剩下的另一個（單數限定）", "其他的（形容詞，後須接名詞）"],
+            why: "歌迷是不限定範圍的群體且動詞 prefer 為複數，只有 others 正確。",
+            trans: "有些歌迷喜歡這個樂團的快歌，而其他歌迷則偏好他們的慢歌。"
+          }
+        },
+        {
+          id: "g4", no: 4,
+          stem: "A video ___ possible life in the future caught Joel’s eye.",
+          options: ["showed", "shows", "shown", "showing"],
+          ans: 3, answer: "showing", pts: 4,
+          ex: {
+            clue: "主要動詞是 caught（吸引），影片「展示」未來生活為主動關係，簡化關係子句 which showed 成為現在分詞 showing。",
+            words: "catch one’s eye 吸引某人的目光；possible adj. 可能的",
+            grammar: "N + V-ing（主動關係之分詞片語後位修飾）。",
+            opts_trans: ["過去式（動詞重複）", "現在式（動詞重複）", "過去分詞（表被動，不合語意）", "現在分詞（主動修飾）"],
+            why: "video 主動呈現未來生活，且句中已有 caught，故選 showing。",
+            trans: "一支展示未來可能生活的影片吸引了 Joel 的目光。"
+          }
+        },
+        {
+          id: "g5", no: 5,
+          stem: "There are many packages in the mailroom. Some have just arrived, others are ready for pickup, and ___ are waiting to be returned.",
+          options: ["some other", "another", "still others", "the other"],
+          ans: 2, answer: "still others", pts: 4,
+          ex: {
+            clue: "many packages 為不限定範圍，列舉三種類型時使用固定搭配：Some ..., others ..., and still others ...。",
+            words: "package n. 包裹；mailroom n. 收發室；pickup n. 領取；return vt. 退回",
+            grammar: "不限定範圍三群以上：some ..., others ..., (and) still others ...。",
+            opts_trans: ["some other 後須接名詞", "another 為單數", "still others（還有一些，正確）", "the other 為單數限定"],
+            why: "承接前面 Some ... 和 others ...，且後方接複數動詞 are，只有 still others 正確。",
+            trans: "收發室裡有許多包裹。有些剛到，有些準備好可以領取，還有一些正在等待退回。"
+          }
+        }
+      ]
+    },
+    {
+      id: "sec5",
+      shortTitle: "綜合測驗",
+      title: "測驗 2｜二、綜合測驗",
+      subtitle: "每題 4 分，共 40 分（點擊文章中的數字標籤可跳轉詳解）",
+      type: "cloze",
+      points: 40,
+      passages: [
+        {
+          id: "p1",
+          title: "綜合測驗 I",
+          text: "People have always associated certain jobs with men or women. In fact, gender __1__ in many workplaces have changed over time. For example, some women work as firefighters, and __2__ are boxers. __3__, there are men taking roles like nannies or cosmetics salespeople, which were once seen as only for women. The barriers that stop people from choosing certain jobs have been __4__. Anyone with talent and passion can do what they love __5__ gender. In this way, people can create a world with more choices and opportunities.",
+          questions: [
+            {
+              id: "k1", no: 1,
+              options: ["leaks", "stereotypes", "qualities", "assignments"],
+              ans: 1, answer: "stereotypes", pts: 4,
+              ex: {
+                clue: "前句提到人們把特定工作聯想成男性或女性專屬，這正是職場上的「性別刻板印象（gender stereotypes）」。",
+                words: "stereotype [ˋstɛrɪə͵taɪp] n. 刻板印象；over time 隨著時間推移",
+                grammar: "複數名詞 stereotypes 搭配複數動詞 have changed。",
+                opts_trans: ["漏洞", "刻板印象", "特質，品質", "作業，任務"],
+                why: "gender stereotypes（性別刻板印象）為本課核心搭配。",
+                trans: "事實上，許多職場中的性別刻板印象已經隨著時間改變。"
+              }
+            },
+            {
+              id: "k2", no: 2,
+              options: ["another", "still ones", "others", "the other"],
+              ans: 2, answer: "others", pts: 4,
+              ex: {
+                clue: "前文有 some women（不限定範圍），對應複數動詞 are boxers，故用 others。",
+                words: "firefighter n. 消防員；boxer n. 拳擊手",
+                grammar: "some ..., and others ...（不限定範圍舉兩類）。",
+                opts_trans: ["另一個（單數）", "錯誤搭配", "其他人（複數不限定）", "另一個（單數限定）"],
+                why: "配合複數動詞 are 與 some women，只能選 others。",
+                trans: "例如，有些女性擔任消防員，另一些則是拳擊手。"
+              }
+            },
+            {
+              id: "k3", no: 3,
+              options: ["In short", "Likewise", "After all", "Instead"],
+              ans: 1, answer: "Likewise", pts: 4,
+              ex: {
+                clue: "前句舉女性從事傳統男性工作，此句舉男性從事傳統女性工作，兩者為平行對稱例子，選「同樣地（Likewise）」。",
+                words: "likewise adv. 同樣地；in short 簡而言之；after all 畢竟；instead 反而",
+                grammar: "Likewise 置於句首並加逗號，引導平行對比論點。",
+                opts_trans: ["簡而言之", "同樣地", "畢竟", "相反地"],
+                why: "女性打破限制，「同樣地」男性也投入保姆與彩妝銷售。",
+                trans: "同樣地，也有男性擔任像是保姆或化妝品銷售員的角色。"
+              }
+            },
+            {
+              id: "k4", no: 4,
+              options: ["broken down", "run into", "cared for", "stepped into"],
+              ans: 0, answer: "broken down", pts: 4,
+              ex: {
+                clue: "主詞是 The barriers（障礙），搭配被動語態 have been ___，表示「已經被打破」。",
+                words: "break down 打破，排除；run into 偶然遇到；care for 照顧；step into 踏入",
+                grammar: "現在完成被動式：have been + Vpp（broken down）。",
+                opts_trans: ["被打破／排除", "遇到", "被照顧", "踏入"],
+                why: "與 barriers 最精準的搭配為 break down。",
+                trans: "阻礙人們選擇特定工作的限制已經被打破了。"
+              }
+            },
+            {
+              id: "k5", no: 5,
+              options: ["as for", "according to", "due to", "regardless of"],
+              ans: 3, answer: "regardless of", pts: 4,
+              ex: {
+                clue: "有才能與熱情的人都可以做自己熱愛的事，「無論」性別。",
+                words: "regardless of 無論，不管；as for 至於；according to 根據；due to 因為",
+                grammar: "regardless of + 名詞（gender）。",
+                opts_trans: ["至於", "根據", "由於，因為", "無論，不管"],
+                why: "打破刻板印象即是不受性別限制，故選 regardless of。",
+                trans: "任何有才華與熱情的人都可以做他們熱愛的事，無論性別。"
+              }
+            }
+          ]
+        },
+        {
+          id: "p2",
+          title: "綜合測驗 II",
+          text: "Ideas about suitable jobs for men and women have changed. In the past, people used to separate “men’s work” __6__ “women’s work.” Today, however, more people are willing __7__ traditional gender roles. Chang Chien-wen is one example. Chang knows people often have __8__ opinions about male nurses, but that has not kept him from following his dream. In addition to __9__ good care of patients, he works hard to help improve healthcare. Chang has shown that gender doesn’t have to be a factor __10__ people’s career (職業) choices. His story is an inspiration to others.",
+          questions: [
+            {
+              id: "k6", no: 6,
+              options: ["from", "with", "for", "to"],
+              ans: 0, answer: "from", pts: 4,
+              ex: {
+                clue: "固定片語 separate A from B（把 A 和 B 分開／區分）。",
+                words: "separate A from B 將 A 與 B 劃分開來；suitable adj. 合適的",
+                grammar: "介系詞固定搭配 from。",
+                opts_trans: ["from（搭配 separate）", "with", "for", "to"],
+                why: "區隔「男人的工作」與「女人的工作」必用 separate ... from ...。",
+                trans: "過去，人們習慣將「男人的工作」與「女人的工作」劃分開來。"
+              }
+            },
+            {
+              id: "k7", no: 7,
+              options: ["challenged", "challenging", "to challenge", "challenge"],
+              ans: 2, answer: "to challenge", pts: 4,
+              ex: {
+                clue: "固定片語 be willing to + 原形動詞（願意做某事）。",
+                words: "be willing to + VR 願意……；challenge vt. 挑戰",
+                grammar: "形容詞 willing 後接不定詞 to + VR。",
+                opts_trans: ["過去式／過去分詞", "動名詞／現在分詞", "不定詞（正確）", "原形動詞"],
+                why: "are willing 後必接不定詞 to challenge。",
+                trans: "然而，現今有更多人願意挑戰傳統的性別角色。"
+              }
+            },
+            {
+              id: "k8", no: 8,
+              options: ["positive", "negative", "physical", "equal"],
+              ans: 1, answer: "negative", pts: 4,
+              ex: {
+                clue: "後句用 but 轉折「但那並沒有阻止他追夢」，可見前面是指人們常對男護理師抱持「負面的」看法。",
+                words: "negative adj. 負面的；positive adj. 正面的；keep sb. from V-ing 阻止某人……",
+                grammar: "but 引導轉折語氣，前後評價相反。",
+                opts_trans: ["正面的", "負面的", "身體的", "平等的"],
+                why: "與「沒有阻止他追夢」形成轉折的是 negative opinions。",
+                trans: "張建文知道人們常對男護理師抱持負面看法，但那並未阻止他追尋夢想。"
+              }
+            },
+            {
+              id: "k9", no: 9,
+              options: ["taking", "take", "took", "takes"],
+              ans: 0, answer: "taking", pts: 4,
+              ex: {
+                clue: "in addition to 裡的 to 是「介系詞」，後面須接名詞或動名詞 V-ing。",
+                words: "in addition to + N/V-ing 除……之外；take good care of 好好照顧",
+                grammar: "注意區別 to 為介系詞的片語：in addition to / be used to / look forward to + V-ing。",
+                opts_trans: ["動名詞（正確）", "原形動詞", "過去式", "第三人稱單數"],
+                why: "in addition to 後接動名詞 taking，形成 taking good care of patients。",
+                trans: "除了好好照顧病患之外，他也努力協助改善醫療照護。"
+              }
+            },
+            {
+              id: "k10", no: 10,
+              options: ["influence", "influenced", "influences", "influencing"],
+              ans: 3, answer: "influencing", pts: 4,
+              ex: {
+                clue: "that 子句已有動詞 doesn’t have to be，且 factor「影響」職業選擇為主動關係，用現在分詞 influencing 後位修飾 factor。",
+                words: "factor n. 因素；influence vt. 影響；career choice 職業選擇",
+                grammar: "N + V-ing（簡化自 a factor which influences people’s career choices）。",
+                opts_trans: ["原形動詞", "過去分詞（被動，不合語意）", "三單動詞（動詞重複）", "現在分詞（主動修飾）"],
+                why: "因素主動「影響」選擇，且句中已有主要動詞，故選 influencing。",
+                trans: "張建文展現了性別不必然成為影響人們職業選擇的因素。"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      id: "sec6",
+      shortTitle: "句型練習",
+      title: "測驗 2｜三、句型練習",
+      subtitle: "每題 8 分，共 40 分（分詞片語改寫、合併句子與重組）",
+      type: "sentence",
+      points: 40,
+      questions: [
+        {
+          id: "s1", no: 1,
+          task: "The castle <u>which stands on the hill</u> looks like a huge hat.（畫底線部分用現在分詞片語 N + V-ing 改寫）",
+          answer: "The castle standing on the hill looks like a huge hat.",
+          accept: [
+            "The castle standing on the hill looks like a huge hat."
+          ],
+          pts: 8,
+          ex: {
+            clue: "刪去關代 which，把主動動詞 stands 改成現在分詞 standing。",
+            words: "castle n. 城堡；hill n. 山丘；look like 看起來像",
+            grammar: "限定關係子句主動簡化：N + who/which + V → N + V-ing。",
+            trans: "佇立在山丘上的那座城堡看起來像一頂巨大的帽子。"
+          }
+        },
+        {
+          id: "s2", no: 2,
+          task: "Some of my classmates passed the course. / Some of my classmates failed the course.（用 Some … while the others … 合併）",
+          answer: "Some of my classmates passed the course while the others failed the course.",
+          accept: [
+            "Some of my classmates passed the course while the others failed the course.",
+            "Some of my classmates passed the course while the others failed."
+          ],
+          pts: 8,
+          ex: {
+            clue: "班上同學是限定範圍，分成通過與沒通過兩群，用 Some ... while the others ... 連接。",
+            words: "pass the course 通過課程；fail the course 不及格／沒通過；while conj. 而（表對比）",
+            grammar: "Some of + 限定複數名詞 + V1 + while + the others + V2。",
+            trans: "我的一些同學通過了這門課，而其餘的同學則沒通過。"
+          }
+        },
+        {
+          id: "s3", no: 3,
+          task: "colorful feathers / in that tree / A bird / has / singing（句子重組）",
+          answer: "A bird singing in that tree has colorful feathers.",
+          accept: [
+            "A bird singing in that tree has colorful feathers."
+          ],
+          pts: 8,
+          ex: {
+            clue: "主詞 A bird 後接現在分詞片語 singing in that tree（正在那棵樹上唱歌的），主要動詞為 has colorful feathers。",
+            words: "feather n. 羽毛；colorful adj. 色彩繽紛的",
+            grammar: "N + V-ing 後位修飾主詞，主要動詞 has 與單數主詞 A bird 一致。",
+            trans: "那棵樹上正在唱歌的一隻鳥擁有色彩繽紛的羽毛。"
+          }
+        },
+        {
+          id: "s4", no: 4,
+          task: "don’t / provide toilet paper / others / Some public restrooms / while（句子重組）",
+          answer: "Some public restrooms provide toilet paper while others don’t.",
+          accept: [
+            "Some public restrooms provide toilet paper while others don't."
+          ],
+          pts: 8,
+          ex: {
+            clue: "前半句 Some public restrooms provide toilet paper，對比連接詞 while，後半句 others don’t（省略重複的 provide toilet paper）。",
+            words: "public restroom 公共廁所；provide vt. 提供；toilet paper 衛生紙",
+            grammar: "不限定範圍對比句型：Some ... while others ...。",
+            trans: "有些公共廁所提供衛生紙，而其他公廁則沒有提供。"
+          }
+        },
+        {
+          id: "s5", no: 5,
+          task: "for no good reason / will / pressing the emergency button / be fined / Anyone（句子重組）",
+          answer: "Anyone pressing the emergency button for no good reason will be fined.",
+          accept: [
+            "Anyone pressing the emergency button for no good reason will be fined."
+          ],
+          pts: 8,
+          ex: {
+            clue: "主詞 Anyone 後接現在分詞片語 pressing the emergency button for no good reason，動詞為被動未來式 will be fined。",
+            words: "emergency button 緊急按鈕；for no good reason 無正當理由；fine vt. 罰款",
+            grammar: "Anyone + V-ing ... + will be fined（任何人……都會被罰款）。",
+            trans: "任何無正當理由按下緊急按鈕的人都會被罰款。"
+          }
+        }
+      ]
+    }
+  ]
+};
+</script>
+<script src="../assets/exam-engine.js"></script>
+</body>
+</html>
