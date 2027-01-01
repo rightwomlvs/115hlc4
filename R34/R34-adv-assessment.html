@@ -1,0 +1,785 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>R34 第 3～4 課複習｜進階評量（翰林技英 Choice 第四冊）</title>
+<link rel="stylesheet" href="../assets/exam-engine.css">
+<style>
+  .passage .ptitle:has(.rc-body) > span{width:100%}
+  .passage p:empty{display:none}
+  .rc-title{font-weight:700;color:var(--accent-dark);font-size:15px;margin-bottom:8px;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:6px}
+  .rc-body{font-weight:400;color:#1f2430;font-size:14.8px;line-height:1.8}
+  .rc-body p{margin:0 0 8px}
+  .rc-body p:last-child{margin-bottom:0}
+  .form-card{background:#fff;border:2px solid #334155;border-radius:10px;overflow:hidden;margin:10px 0 8px;box-shadow:0 2px 8px rgba(15,23,42,.06)}
+  .form-banner{background:#1e293b;color:#fff;text-align:center;font-weight:800;font-size:15.5px;letter-spacing:.05em;padding:9px 12px}
+  .form-body{padding:12px 14px;font-size:13.5px;line-height:1.55;color:#1e293b}
+  .form-sec-tag{display:inline-block;background:#0f172a;color:#fff;font-size:12px;font-weight:800;padding:2px 8px;border-radius:3px;margin:8px 0 6px;letter-spacing:.03em}
+  .form-sec-tag:first-child{margin-top:0}
+  .form-table{width:100%;border-collapse:collapse;font-size:13.2px;margin-bottom:4px}
+  .form-table th,.form-table td{border:1px solid #cbd5e1;padding:6px 8px;text-align:left;vertical-align:middle}
+  .form-table th{background:#f1f5f9;font-weight:700;color:#334155;width:19%;white-space:nowrap}
+  .form-table td{font-style:italic;color:#0f172a;width:31%}
+  .form-table td.plain{font-style:normal}
+  .form-opt{border:1px solid #cbd5e1;border-radius:8px;padding:8px 10px;margin:6px 0;background:#f8fafc}
+  .form-opt-title{font-weight:800;color:#0f172a;margin-bottom:3px}
+  .form-opt-sub{padding-left:20px;display:flex;flex-wrap:wrap;gap:6px 18px;font-size:13px;color:#334155}
+  .chk{display:inline-block;font-family:ui-monospace,SFMono-Regular,Consolas,monospace;font-weight:700;font-style:normal;margin-right:3px;color:#0f172a}
+  .chk.on{color:var(--accent-dark)}
+  .form-policy{font-size:13px;line-height:1.6;color:#334155;background:#f8fafc;border:1px solid #e2e8f0;border-radius:6px;padding:8px 10px;margin-top:4px}
+  .form-sign-row{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;margin-top:10px;padding-top:8px;border-top:1px dashed #cbd5e1;font-size:13.2px}
+  .form-sign-val{display:inline-block;border-bottom:1.5px solid #334155;min-width:130px;text-align:center;font-style:italic;font-weight:600;padding:0 8px}
+  @media (max-width:640px){
+    .form-table,.form-table tbody,.form-table tr,.form-table th,.form-table td{display:block;width:100%}
+    .form-table th{border-bottom:none;padding:4px 8px 2px}
+    .form-table td{padding:3px 8px 6px}
+  }
+  @media print{
+    .form-card{border-color:#000 !important;box-shadow:none !important}
+    .form-banner,.form-sec-tag{background:#f3f4f6 !important;color:#000 !important;border:1px solid #000}
+    .form-opt,.form-policy{background:#fff !important;border-color:#666 !important}
+  }
+</style>
+</head>
+<body>
+<div id="exam-root"></div>
+<script>
+"use strict";
+window.EXAM_META = {
+  unit: "R34",
+  unitEn: "Review: Lessons 3–4",
+  unitZh: "第 3～4 課複習（L03 打破性別刻板＋L04 廚房裡的科學）｜進階評量卷：作答、計分、四類詳解與 A4 列印",
+  badge: "Review L3–L4｜115下 技高英文 Choice 版（四）進階評量（第 6 回）",
+  theme: "fuchsia",
+  mode: "standard",
+  gateKey: "assessments_adv",
+  homeUrl: "../index.html",
+  configUrl: "../config.json",
+  sourceNote: "題目來源：翰林出版 115 下技高英文 Choice 版（四）進階評量 L03～L04（第 3～4 課複習）。本頁面為互動教學練習教材，僅供課堂使用。"
+};
+
+window.DATA = {
+  num: 6,
+  en: "Review: Lessons 3–4",
+  zh: "第 3～4 課複習（L03 Your Job, Your Choice / L04 Science in the Kitchen）",
+  sections: [
+    {
+      id: "sec1",
+      shortTitle: "文意字彙",
+      title: "一、文意字彙",
+      subtitle: "每題 2 分，共 20 分（1～7 題依句意選字；8～10 題選出與畫底線字意思最接近的答案）",
+      type: "choice",
+      points: 20,
+      questions: [
+        {
+          id: "v1", no: 1,
+          stem: "Cathy followed the ___ and made a delicious（美味的）birthday cake for her sister.",
+          options: ["steam", "recipe", "leak", "collapse"],
+          ans: 1, answer: "recipe", pts: 2,
+          ex: {
+            clue: "Cathy 照著「食譜」做了美味的生日蛋糕。",
+            words: "recipe [ˋrɛsəpɪ] n. [C] 食譜；delicious adj. 美味的；follow the recipe 照著食譜做",
+            grammar: "followed ... and made ... 為對等過去式動詞。",
+            opts_trans: ["蒸氣", "食譜", "漏洞", "倒塌"],
+            why: "製作蛋糕需依據食譜，只有 recipe 符合語意。",
+            trans: "Cathy 照著食譜，替妹妹做了一個美味的生日蛋糕。"
+          }
+        },
+        {
+          id: "v2", no: 2,
+          stem: "To use the washing machines in a self-service laundry（自助洗衣店）, just follow the ___ on the wall.",
+          options: ["strips", "stereotypes", "escapes", "instructions"],
+          ans: 3, answer: "instructions", pts: 2,
+          ex: {
+            clue: "在自助洗衣店使用洗衣機時，只要照著牆上的「說明／指示」操作。",
+            words: "instruction [ɪnˋstrʌkʃən] n. [C] 使用說明，指示（常用複數）；self-service laundry 自助洗衣店",
+            grammar: "To use ... 句首不定詞表目的。",
+            opts_trans: ["細條", "刻板印象", "逃脫", "指示，使用說明"],
+            why: "follow the instructions（依照說明）為常見固定搭配。",
+            trans: "要在自助洗衣店使用洗衣機，只要依照牆上的使用說明就好。"
+          }
+        },
+        {
+          id: "v3", no: 3,
+          stem: "Gabriel made the fries ___ by double-frying them at different temperatures.",
+          options: ["crispy", "qualified", "negative", "cosmetic"],
+          ans: 0, answer: "crispy", pts: 2,
+          ex: {
+            clue: "藉由不同溫度回鍋油炸兩次，讓薯條變得「酥脆」。",
+            words: "crispy [ˋkrɪspɪ] adj. 酥脆的；fries n. 薯條；double-fry vt. 複炸",
+            grammar: "make + 受詞 + 形容詞（使薯條變酥脆）；by + V-ing 表方法。",
+            opts_trans: ["酥脆的", "合格的", "負面的", "化妝的"],
+            why: "形容炸薯條口感只有 crispy 最恰當。",
+            trans: "Gabriel 藉由在不同溫度下油炸兩次，讓薯條變得酥脆。"
+          }
+        },
+        {
+          id: "v4", no: 4,
+          stem: "The teacher quickly ___ the two boys who were fighting.",
+          options: ["abandoned", "pretended", "separated", "completed"],
+          ans: 2, answer: "separated", pts: 2,
+          ex: {
+            clue: "老師趕緊把正在打架的兩個男生「拉開／分開」。",
+            words: "separate [ˋsɛpə͵ret] vt. 分開，隔開",
+            grammar: "who were fighting 為關係子句修飾 the two boys。",
+            opts_trans: ["拋棄", "假裝", "分開，拉開", "完成"],
+            why: "勸阻打架學生須將兩人分開，選 separated。",
+            trans: "老師很快地將兩個正在打架的男孩拉開。"
+          }
+        },
+        {
+          id: "v5", no: 5,
+          stem: "After weeks of practice, Sue ___ her fear of public speaking and gave a great speech at school.",
+          options: ["spit", "overcame", "peeled", "associated"],
+          ans: 1, answer: "overcame", pts: 2,
+          ex: {
+            clue: "經過數週練習，Sue「克服」了上台演講的恐懼。",
+            words: "overcome [͵ovɚˋkʌm] vt. 克服，戰勝（過去式 overcame）；public speaking 公開演說",
+            grammar: "配合後句過去式 gave，須選過去式 overcame。",
+            opts_trans: ["吐（口水）", "克服，戰勝", "削皮", "聯想"],
+            why: "搭配 her fear（恐懼），固定動詞為 overcome。",
+            trans: "經過數週的練習後，Sue 克服了對公開演說的恐懼，並在學校發表了很棒的演講。"
+          }
+        },
+        {
+          id: "v6", no: 6,
+          stem: "A car has hit a passerby（行人）right outside our store! Please call the emergency services ___!",
+          options: ["digitally", "likewise", "typically", "immediately"],
+          ans: 3, answer: "immediately", pts: 2,
+          ex: {
+            clue: "店門口發生車禍撞到行人，請「立刻」撥打緊急救援電話！",
+            words: "immediately [ɪˋmidɪɪtlɪ] adv. 立即，馬上；passerby n. 行人；emergency services 緊急救援單位",
+            grammar: "祈使句句尾用副詞 immediately 加強急迫感。",
+            opts_trans: ["數位地", "同樣地", "通常地", "立即地，馬上"],
+            why: "緊急車禍現場需馬上求救，選 immediately。",
+            trans: "有一輛車剛在我們店門口撞到行人！請立刻叫緊急救援！"
+          }
+        },
+        {
+          id: "v7", no: 7,
+          stem: "Melody found the dish less flavorful because she missed out one important ___.",
+          options: ["surface", "ingredient", "association", "plumber"],
+          ans: 1, answer: "ingredient", pts: 2,
+          ex: {
+            clue: "這道菜沒那麼夠味，因為她漏掉了一項重要的「食材」。",
+            words: "ingredient [ɪnˋgridɪənt] n. [C] 食材，成分；flavorful adj. 美味夠味的；miss out 漏掉",
+            grammar: "find + O + adj.（覺得這道菜比較沒味道）。",
+            opts_trans: ["表面", "食材，原料", "關聯，協會", "水管工"],
+            why: "影響料理風味的要素是 ingredient（食材）。",
+            trans: "Melody 覺得這道菜比較沒味道，因為她漏掉了一項重要的食材。"
+          }
+        },
+        {
+          id: "v8", no: 8,
+          stem: "（同義字）Noah became a <u>master</u> of wood carving（雕刻）after years of learning from his grandfather.",
+          options: ["a manager", "an expert", "a victim", "an immigrant"],
+          ans: 1, answer: "an expert", pts: 2,
+          ex: {
+            clue: "畫底線字 master（大師，高手）等同於 an expert（專家，行家）。",
+            words: "master [ˋmæstɚ] n. 大師，高手（SYN expert）；wood carving 木雕",
+            grammar: "become a master of ... 成為……的大師。",
+            opts_trans: ["經理", "專家，高手", "受害者", "移民"],
+            why: "向祖父學習多年後成為木雕大師，與 expert 最接近。",
+            trans: "Noah 向祖父學習多年後，成為了一名木雕大師。"
+          }
+        },
+        {
+          id: "v9", no: 9,
+          stem: "（同義字）No matter how <u>tough</u> the training got, Benjamin refused to give up.",
+          options: ["difficult", "false", "common", "distant"],
+          ans: 0, answer: "difficult", pts: 2,
+          ex: {
+            clue: "畫底線字 tough（艱苦的，困難的）在此同義字為 difficult。",
+            words: "tough [tʌf] adj. 艱苦的，困難的（SYN difficult）；refuse to + VR 拒絕做……",
+            grammar: "no matter how + adj. + S + V（無論多麼……）。",
+            opts_trans: ["困難的，艱苦的", "假的", "常見的", "遙遠的"],
+            why: "形容訓練很艱辛，tough = difficult。",
+            trans: "無論訓練變得多麼艱苦，Benjamin 都拒絕放棄。"
+          }
+        },
+        {
+          id: "v10", no: 10,
+          stem: "（同義字）Mom took a break from work to <u>care for</u> me when I was ill.",
+          options: ["rely on", "turn around", "look after", "stand for"],
+          ans: 2, answer: "look after", pts: 2,
+          ex: {
+            clue: "畫底線片語 care for（照顧）最接近 look after（照料，照顧）。",
+            words: "care for 照顧（SYN look after, take care of）；take a break 休息，請假",
+            grammar: "to + 原形動詞片語表目的。",
+            opts_trans: ["依賴", "轉身", "照顧", "代表"],
+            why: "我生病時媽媽請假來照顧我，care for = look after。",
+            trans: "我生病時，媽媽從工作中抽空休息來照顧我。"
+          }
+        }
+      ]
+    },
+    {
+      id: "sec2",
+      shortTitle: "語法測驗",
+      title: "二、語法測驗",
+      subtitle: "每題 2 分，共 16 分（核心文法：現在／過去分詞片語後位修飾、some/others/the others/still others、not ... until ...）",
+      type: "choice",
+      points: 16,
+      questions: [
+        {
+          id: "g11", no: 11,
+          stem: "The woman ___ the ticket machine over there is my aunt.",
+          options: ["who using", "using", "used", "is using"],
+          ans: 1, answer: "using", pts: 2,
+          ex: {
+            clue: "主要動詞為 is，The woman 主動「使用」售票機，簡化 who is using 為現在分詞 using。",
+            words: "ticket machine 售票機；over there 在那邊",
+            grammar: "N + V-ing（主動進行後位修飾）。",
+            opts_trans: ["錯誤結構（缺 be 動詞）", "現在分詞（正確）", "過去分詞（被動）", "進行式（缺關代 who）"],
+            why: "句子已有動詞 is 且無連接詞，女士主動操作售票機，選 using。",
+            trans: "在那邊使用售票機的那位女士是我的阿姨。"
+          }
+        },
+        {
+          id: "g12", no: 12,
+          stem: "When choosing a restaurant, some people read reviews, ___ ask their friends, and still others simply walk in the first place they find.",
+          options: ["others", "another", "the others", "other"],
+          ans: 0, answer: "others", pts: 2,
+          ex: {
+            clue: "選餐廳的人群為不限定範圍，列舉三類時使用 some ..., others ..., and still others ...。",
+            words: "review n. 評論；simply adv. 乾脆，只是",
+            grammar: "不限定範圍三群以上：some → others → still others。",
+            opts_trans: ["others（正確）", "單數泛指", "限定複數", "形容詞"],
+            why: "承接 some 並銜接 and still others，故選 others。",
+            trans: "選餐廳時，有些人會看評論，另一些人問朋友，還有一些人乾脆走進他們看到的第一家店。"
+          }
+        },
+        {
+          id: "g13", no: 13,
+          stem: "The bikes ___ in front of the hotel are free for guests to use during their stay.",
+          options: ["parking", "parks", "parked", "park"],
+          ans: 2, answer: "parked", pts: 2,
+          ex: {
+            clue: "主要動詞是 are free，腳踏車是「被停放」在飯店前面，簡化 which are parked 為過去分詞 parked。",
+            words: "park vt. 停放；in front of 在……前面；guest n. 房客",
+            grammar: "N + Vpp（被動後位修飾）。",
+            opts_trans: ["現在分詞（主動）", "三單動詞", "過去分詞（被動，正確）", "原形動詞"],
+            why: "腳踏車是被停放在門口的，故選過去分詞 parked。",
+            trans: "停在飯店門口的腳踏車可供房客在住宿期間免費使用。"
+          }
+        },
+        {
+          id: "g14", no: 14,
+          stem: "I ___ food waste was a problem until Ms. Chen told us in class.",
+          options: ["didn’t realize", "realized", "not realized", "was realizing"],
+          ans: 0, answer: "didn’t realize", pts: 2,
+          ex: {
+            clue: "句型 not ... until ...（直到陳老師課堂上告訴我們，我「才」意識到食物浪費是個問題）。",
+            words: "food waste 食物浪費；realize vt. 了解，察覺；not ... until ... 直到……才……",
+            grammar: "配合後句過去式 told，須用過去否定式 didn’t realize。",
+            opts_trans: ["didn’t realize（正確）", "肯定句語意不合", "缺助動詞 didn’t", "過去進行式語意不合"],
+            why: "直到老師告知才明白，必須用否定過去式 didn’t realize。",
+            trans: "直到陳老師在課堂上告訴我們，我才意識到食物浪費是個問題。"
+          }
+        },
+        {
+          id: "g15", no: 15,
+          stem: "The girl ___ to the cashier（收銀員）seems to have a problem with her bill.",
+          options: ["talked", "talking", "who talking", "is talking"],
+          ans: 1, answer: "talking", pts: 2,
+          ex: {
+            clue: "主要動詞是 seems，女孩主動「正在和收銀員說話」，簡化 who is talking 為現在分詞 talking。",
+            words: "cashier n. 收銀員；bill n. 帳單",
+            grammar: "N + V-ing（主動後位修飾名詞 The girl）。",
+            opts_trans: ["過去分詞（被動）", "現在分詞（正確）", "錯誤結構（缺 be）", "進行式（缺關代 who）"],
+            why: "the girl 與 talk 為主動關係，選 talking。",
+            trans: "正在跟收銀員說話的那個女孩，似乎對她的帳單有問題。"
+          }
+        },
+        {
+          id: "g16", no: 16,
+          stem: "To prepare for the midterm exam, we stayed in the school library ___ it closed.",
+          options: ["as soon as", "though", "until", "what if"],
+          ans: 2, answer: "until", pts: 2,
+          ex: {
+            clue: "為了準備期中考，我們待在學校圖書館「直到」它關門。",
+            words: "midterm exam 期中考；until conj. 直到；as soon as 一……就……",
+            grammar: "延續性動詞 stay + until + 時間子句（直到……為止）。",
+            opts_trans: ["一……就……", "雖然", "直到", "萬一……怎麼辦"],
+            why: "stayed in the library 表持續狀態，結束點由 until 引導。",
+            trans: "為了準備期中考，我們待在學校圖書館直到它閉館。"
+          }
+        },
+        {
+          id: "g17", no: 17,
+          stem: "The food ___ in my fridge（冰箱）is usually milk, cheese, or meat.",
+          options: ["storing", "stores", "store", "stored"],
+          ans: 3, answer: "stored", pts: 2,
+          ex: {
+            clue: "主要動詞為 is，食物是「被存放」在冰箱裡，簡化 which is stored 為過去分詞 stored。",
+            words: "store vt. 存放，儲藏；fridge n. 冰箱",
+            grammar: "N + Vpp（被動後位修飾 The food）。",
+            opts_trans: ["現在分詞（主動）", "三單動詞", "原形動詞", "過去分詞（被動，正確）"],
+            why: "食物無法自己存放，為被動關係，故選 stored。",
+            trans: "存放在我冰箱裡的食物通常是牛奶、起司或肉類。"
+          }
+        },
+        {
+          id: "g18", no: 18,
+          stem: "There aren’t enough chairs, so some students are sitting, and ___ are standing.",
+          options: ["other", "the other", "the others", "still others"],
+          ans: 2, answer: "the others", pts: 2,
+          ex: {
+            clue: "教室裡椅子不夠坐，這裡的學生是現場明確限定範圍，分成「坐著的」和「剩下的全部站著的」兩群，故選 the others。",
+            words: "enough adj. 足夠的；stand vi. 站立",
+            grammar: "限定範圍兩群：some ..., and the others ...（搭配複數動詞 are）。",
+            opts_trans: ["形容詞", "單數限定", "其餘全部（複數限定，正確）", "用於不限定三群以上"],
+            why: "現場學生人數限定且只分坐／站兩類，必選 the others。",
+            trans: "椅子不夠，所以有些學生坐著，其餘的則站著。"
+          }
+        }
+      ]
+    },
+    {
+      id: "sec3",
+      shortTitle: "綜合測驗",
+      title: "三、綜合測驗",
+      subtitle: "每題 2 分，共 10 分（依短文文意選出最適合空格的答案，點擊數字可跳轉詳解）",
+      type: "cloze",
+      points: 10,
+      passages: [
+        {
+          id: "p1",
+          title: "綜合測驗（第 19～23 題）",
+          text: "Gender equality is not just about encouraging（鼓勵）women to have a job; it also means encouraging men to share family responsibilities. In the past, many people used to associate childcare mainly __19__ women. Today, however, the number of fathers __20__ parental leave (育嬰假) from work is increasing. They stay home to care for their newborns. __21__, more companies are changing their policies to help employees balance work and family life, regardless of gender. By sharing family duties, parents can __22__ created by traditional gender roles. They can also follow their career goals while __23__. In the end, a truly fair society allows everyone to succeed without being held back by traditional expectations（期待）.",
+          questions: [
+            {
+              id: "k19", no: 19,
+              options: ["from", "with", "until", "in"],
+              ans: 1, answer: "with", pts: 2,
+              ex: {
+                clue: "固定片語 associate A with B（將 A 與 B 聯想在一起）。",
+                words: "associate A with B 把 A 與 B 連結／聯想；childcare n. [U] 育兒",
+                grammar: "介系詞固定搭配 with。",
+                opts_trans: ["from", "with（搭配 associate）", "until", "in"],
+                why: "過去人們把育兒主要聯想到女性，必選 with。",
+                trans: "過去，許多人習慣把育兒主要與女性聯想在一起。"
+              }
+            },
+            {
+              id: "k20", no: 20,
+              options: ["taken", "took", "taking", "are taken"],
+              ans: 2, answer: "taking", pts: 2,
+              ex: {
+                clue: "主要動詞是 is increasing，父親主動「請（育嬰假）」，簡化 who take/are taking 為現在分詞 taking。",
+                words: "take parental leave 請育嬰假；the number of + 複數名詞 ……的數量（配單數動詞 is）",
+                grammar: "N + V-ing 後位修飾名詞 fathers。",
+                opts_trans: ["過去分詞（被動）", "過去式", "現在分詞（主動，正確）", "現在被動式"],
+                why: "父親主動請育嬰假，且句中已有主要動詞 is increasing，選 taking。",
+                trans: "然而，現今請育嬰假的父親人數正在增加。"
+              }
+            },
+            {
+              id: "k21", no: 21,
+              options: ["Likewise", "For example", "After all", "Properly"],
+              ans: 0, answer: "Likewise", pts: 2,
+              ex: {
+                clue: "前句談個人（父親）改變做法，「同樣地」，越來越多企業也在調整政策協助員工平衡工作與家庭。",
+                words: "likewise adv. 同樣地；policy n. 政策；balance vt. 平衡",
+                grammar: "Likewise 置於句首並加逗號，引導平行例證。",
+                opts_trans: ["同樣地", "例如", "畢竟", "適當地"],
+                why: "由父親轉變平行延伸至公司政策轉變，選 Likewise 最恰當。",
+                trans: "同樣地，越來越多公司正在改變政策，協助員工平衡工作與家庭生活。"
+              }
+            },
+            {
+              id: "k22", no: 22,
+              options: ["play a key role", "break down barriers", "hit the roof", "go into detail"],
+              ans: 1, answer: "break down barriers", pts: 2,
+              ex: {
+                clue: "後面有 created by traditional gender roles（由傳統性別角色所造成的），對應「打破障礙（break down barriers）」。",
+                words: "break down barriers 打破障礙／限制；hit the roof 勃然大怒；go into detail 詳述",
+                grammar: "created by ... 為過去分詞片語被動修飾 barriers。",
+                opts_trans: ["扮演重要角色", "打破障礙／限制", "大發雷霆", "詳細說明"],
+                why: "由傳統性別角色所「製造出的」負面對象當然是 barriers，選 (B)。",
+                trans: "藉由分擔家庭責任，父母能打破傳統性別角色所造成的障礙。"
+              }
+            },
+            {
+              id: "k23", no: 23,
+              options: ["ignoring childcare responsibilities", "increasing daily office hours", "avoiding doing housework", "building stronger family bonds"],
+              ans: 3, answer: "building stronger family bonds", pts: 2,
+              ex: {
+                clue: "前文強調平衡工作與家庭、共同分擔責任，故在追求職涯目標的同時也能「建立更緊密的家庭連結」。",
+                words: "bond n. 連結，情感紐帶；hold back 阻礙",
+                grammar: "while + V-ing（同時……）。",
+                opts_trans: ["忽視育兒責任", "增加每天的辦公時間", "避免做家事", "建立更緊密的家庭連結"],
+                why: "唯有 (D) 符合性別平權與家庭和諧的正面結論。",
+                trans: "他們也能在建立更緊密的家庭連結的同時，追求自己的職涯目標。"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      id: "sec4",
+      shortTitle: "對話測驗",
+      title: "四、對話",
+      subtitle: "每題 3 分，共 15 分（根據對話選出最適當的答案）",
+      type: "choice",
+      points: 15,
+      questions: [
+        {
+          id: "d24", no: 24,
+          stem: "Lily: We watched a movie about penguins in class today, and I learned something surprising.<br>Mom: Oh? What did you learn? ___<br>Lily: After the female leaves to find food, the male keeps the egg warm on his feet for several weeks.",
+          options: ["I already knew that.", "You’d better calm down.", "Tell me more.", "You saved my life."],
+          ans: 2, answer: "Tell me more.", pts: 3,
+          ex: {
+            clue: "媽媽先驚訝地問「喔？你學到了什麼？」，接著表達興趣「多跟我說一點（Tell me more.）」，引出 Lily 說明企鵝爸爸孵蛋。",
+            words: "Tell me more. 多告訴我一點。；penguin n. 企鵝",
+            grammar: "祈使句表達高度聆聽興趣。",
+            opts_trans: ["我早就知道了。", "你最好冷靜點。", "多告訴我一點。", "你救了我一命。"],
+            why: "接續 What did you learn? 並帶出下一句詳細說明，選 (C)。",
+            trans: "Lily：我們今天在課堂上看了一部關於企鵝的電影，我學到一件令人驚訝的事。<br>媽媽：喔？你學到什麼了？多告訴我一點。<br>Lily：雌企鵝離開去覓食後，雄企鵝會把蛋放在腳背上保暖好幾個星期。"
+          }
+        },
+        {
+          id: "d25", no: 25,
+          stem: "Larry: Could you check if we have to bring our own ingredients for the cooking contest?<br>Sasha: Sure. I’ll look for the contest rules.<br>Larry: Oh, ___. I found them. The school will provide the ingredients, but we need to bring our own utensils（器具）.",
+          options: ["go ahead", "never mind", "count me in", "same here"],
+          ans: 1, answer: "never mind", pts: 3,
+          ex: {
+            clue: "Larry 接著說「我找到了（I found them.）」，所以請 Sasha 不用幫忙查了，「沒關係／不用了（never mind）」。",
+            words: "never mind 沒關係／不用在意；utensil n. 器具；provide vt. 提供",
+            grammar: "Could you check if ...（禮貌請求查詢是否……）。",
+            opts_trans: ["去吧", "沒關係，不用了", "算我一份", "我也是"],
+            why: "自己已經找到答案請對方不必再找，選 (B) never mind。",
+            trans: "Larry：你能幫我確認烹飪比賽是不是要自備食材嗎？<br>Sasha：好，我去找比賽規則。<br>Larry：喔，不用了，我找到了。學校會提供食材，但我們要自備器具。"
+          }
+        },
+        {
+          id: "d26", no: 26,
+          stem: "Chloe: You know what? Our school is changing its uniform policy next semester（學期）. Want me to tell you about it?<br>Ian: ___<br>Chloe: Students can choose pants or a skirt, regardless of gender.",
+          options: ["I guess you didn’t expect that.", "Where did you hear that?", "What does it look like?", "I’m all ears."],
+          ans: 3, answer: "I’m all ears.", pts: 3,
+          ex: {
+            clue: "Chloe 問「想不想聽我說？（Want me to tell you about it?）」，Ian 回應「我洗耳恭聽（I’m all ears.）」，Chloe 便說出新規定。",
+            words: "I’m all ears. 我洗耳恭聽；uniform policy 制服規定；semester n. 學期",
+            grammar: "regardless of gender（無論性別）。",
+            opts_trans: ["我猜你沒預料到。", "你在哪裡聽到的？", "它看起來怎麼樣？", "我洗耳恭聽。"],
+            why: "正面回應對方問要不要聽消息，選 (D) 最道地。",
+            trans: "Chloe：你知道嗎？我們學校下學期要改制服規定了。想聽嗎？<br>Ian：我洗耳恭聽。<br>Chloe：學生可以自由選擇長褲或裙子，無論性別。"
+          }
+        },
+        {
+          id: "d27", no: 27,
+          stem: "Evan: (On the phone) Hey sis. Could you pick up some garlic on your way home?<br>Nina: Sure. I’ll stop by the supermarket later.<br>Evan: Actually, no need. ___<br>Nina: Great. I’ll see you later, then.",
+          options: [
+            "I just found some in the kitchen.",
+            "I picked some up on my way home.",
+            "We’ve run out of fresh vegetables.",
+            "Everybody loves homemade cookies."
+          ],
+          ans: 0, answer: "I just found some in the kitchen.", pts: 3,
+          ex: {
+            clue: "Evan 臨時改口「其實不用了（Actually, no need.）」，最合理的原因是「我剛在廚房找到一些大蒜」。",
+            words: "garlic n. [U] 大蒜；pick up 順便買；no need 不用了",
+            grammar: "some 代指前面不可數名詞 garlic。",
+            opts_trans: ["我剛在廚房找到一些（正確）。", "我在回家的路上買了一些（與人在家不符）。", "我們的新鮮蔬菜用完了。", "每個人都喜歡自製餅乾。"],
+            why: "Evan 正請妹妹在回家路上買，只有在家「剛找到」符合改口不用買的原因，選 (A)。",
+            trans: "Evan：（電話中）嘿老妹，回家路上能順便買點大蒜嗎？<br>Nina：好啊，我待會順道去超市。<br>Evan：其實不用了，我剛在廚房找到一些。<br>Nina：太好了，那待會見囉。"
+          }
+        },
+        {
+          id: "d28", no: 28,
+          stem: "Chef: Turn the heat down before putting the eggs into the pan.<br>Assistant: Is that so they’ll cook more gently and stay soft?<br>Chef: Exactly. ___<br>Assistant: I see. I’ll keep the heat low and stir them slowly.",
+          options: [
+            "Water can help lower the temperature.",
+            "I’d like them well done.",
+            "High heat can make them go hard quickly.",
+            "Remember to pat them dry with a paper towel."
+          ],
+          ans: 2, answer: "High heat can make them go hard quickly.", pts: 3,
+          ex: {
+            clue: "助理問「調小火是為了讓蛋溫和地熟且保持軟嫩嗎？」，主廚答「沒錯」，接著補充說明「大火會讓它們很快變硬」。",
+            words: "turn the heat down 轉小火；gently adv. 溫和地；stir vt. 攪拌；go hard 變硬",
+            grammar: "make + 受詞 + 原形動詞（go hard）。",
+            opts_trans: ["水可以幫助降溫。", "我想要全熟的。", "大火會讓它們很快變硬。", "記得用餐巾紙拍乾。"],
+            why: "直接解釋為何不能用大火而要維持低溫慢炒，唯有 (C) 符合科學邏輯。",
+            trans: "主廚：下蛋前先把火轉小。<br>助理：是為了讓它們溫和烹煮並保持軟嫩嗎？<br>主廚：沒錯。大火會讓蛋很快變硬。<br>助理：我懂了，我會保持小火慢慢攪拌。"
+          }
+        }
+      ]
+    },
+    {
+      id: "sec5a",
+      shortTitle: "閱讀 A",
+      title: "五、閱讀測驗（A 篇：第 29～31 題）",
+      subtitle: "每題 3 分，共 9 分（閱讀健身房報名表後作答）",
+      type: "cloze",
+      points: 9,
+      passages: [
+        {
+          id: "ra",
+          title: "<div class='rc-title'><span>Reading A｜Vortex Fitness Club 報名表</span></div><div class='rc-body'><p><i>Alex wants to start working out at a gym, and he has just filled out the registration form（報名表）below.</i></p><div class='form-card'><div class='form-banner'>VORTEX FITNESS CLUB — REGISTRATION FORM</div><div class='form-body'><div class='form-sec-tag'>1. MEMBER INFORMATION</div><table class='form-table'><tbody><tr><th>Name</th><td>Alex Ko</td><th>Gender</th><td class='plain'><span class='chk on'>[✓]</span>Male &nbsp;&nbsp; <span class='chk'>[ ]</span>Female</td></tr><tr><th>Phone No.</th><td>090-00-123</td><th>Date of Birth</th><td>02/01</td></tr><tr><th>Emergency Contact</th><td>Mei Lin</td><th>Relationship / Phone</th><td>Mother / 090-00-456</td></tr></tbody></table><div class='form-sec-tag'>2. SERVICE SELECTION</div><div class='form-opt'><div class='form-opt-title'><span class='chk'>[ ]</span>Option A: Equipment <b>access</b> only</div><div class='form-opt-sub'><span><span class='chk'>[ ]</span>Monthly pass ($60 / month)</span><span><span class='chk'>[ ]</span><b>Annual contract</b> ($50 / month)</span></div></div><div class='form-opt'><div class='form-opt-title'><span class='chk on'>[✓]</span>Option B: 1-on-1 personal training</div><div class='form-opt-sub'><span><b>Plan:</b> <span class='chk on'>[✓]</span>10-Class pack ($700) &nbsp; <span class='chk'>[ ]</span>20-Class pack ($1,300)</span><span><b>Preferred gender of trainer:</b> <span class='chk'>[ ]</span>No preference &nbsp; <span class='chk'>[ ]</span>Female &nbsp; <span class='chk on'>[✓]</span>Male</span><span><b>Preferred days:</b> <span class='chk on'>[✓]</span>Weekdays &nbsp; <span class='chk'>[ ]</span>Weekends &nbsp; <span class='chk'>[ ]</span>Specific days: ___________</span><span><b>Preferred time:</b> <span class='chk'>[ ]</span>Morning (8am–12pm) &nbsp; <span class='chk'>[ ]</span>Afternoon (12pm–5pm) &nbsp; <span class='chk on'>[✓]</span>Evening (5pm–9pm)</span></div></div><div class='form-sec-tag'>3. TERMS &amp; BOOKING POLICY</div><div class='form-policy'>While we accept gender preference requests for client comfort, professional qualifications always come first. If a client’s preferred gender is not available, <b>staff</b> will offer another qualified trainer or suggest a different time.</div><div class='form-sign-row'><span>Member Signature: <span class='form-sign-val'>Alex Ko</span></span><span>Date: <span class='form-sign-val'>March 12</span></span></div></div></div></div>",
+          text: "",
+          questions: [
+            {
+              id: "r29", no: 29,
+              stem: "What is the main difference between Option A and Option B?",
+              options: [
+                "The use of equipment.",
+                "Having a personal trainer.",
+                "The gifts for new members.",
+                "The age limit for members."
+              ],
+              ans: 1, answer: "Having a personal trainer.", pts: 3,
+              ex: {
+                clue: "表格第 2 部分：Option A 是 Equipment access only（僅限使用器材）；Option B 是 1-on-1 personal training（一對一個人教練課）。",
+                words: "access n. 使用權；annual adj. 年度的；contract n. 合約；personal trainer 私人教練",
+                grammar: "main difference between A and B（A 與 B 的主要差異）。",
+                opts_trans: ["器材使用。", "擁有私人教練。", "新會員贈品。", "會員年齡限制。"],
+                why: "兩個方案最關鍵的區別是有無一對一私人教練課程，選 (B)。",
+                trans: "方案 A 和方案 B 之間的主要差異是什麼？→ 是否擁有私人教練。"
+              }
+            },
+            {
+              id: "r30", no: 30,
+              stem: "Which of the following statements is true about Alex?",
+              options: [
+                "He hasn’t decided whether to join the club or not.",
+                "He chose Mei Lin as his personal trainer.",
+                "He prefers to train on weekends.",
+                "He plans to take ten lessons in the evenings."
+              ],
+              ans: 3, answer: "He plans to take ten lessons in the evenings.", pts: 3,
+              ex: {
+                clue: "檢查表單勾選項目：Plan 勾選 10-Class pack ($700)、Preferred days 勾選 Weekdays（平日）、Preferred time 勾選 Evening (5pm–9pm)。",
+                words: "emergency contact 緊急聯絡人；preferred adj. 偏好的；sign v. 簽名",
+                grammar: "plan to + VR（計畫做某事）。",
+                opts_trans: ["他還沒決定要不要加入（已簽名填表）。", "他選 Mei Lin 當教練（Mei Lin 是緊急聯絡人／母親）。", "他偏好週末訓練（勾選的是平日 Weekdays）。", "他計畫在晚上上十堂課（正確）。"],
+                why: "10-Class pack 搭配 Evening，完全符合 (D)。",
+                trans: "關於 Alex 下列哪項敘述正確？→ 他計畫在晚上上十堂課。"
+              }
+            },
+            {
+              id: "r31", no: 31,
+              stem: "What will the club do if a male trainer is not available at Alex’s preferred time?",
+              options: [
+                "Give Alex a refund immediately.",
+                "Ask Alex to choose Option A instead.",
+                "Suggest another trainer or time.",
+                "Put Alex on a waiting list."
+              ],
+              ans: 2, answer: "Suggest another trainer or time.", pts: 3,
+              ex: {
+                clue: "表單第 3 條款：If a client’s preferred gender is not available, staff will offer another qualified trainer or suggest a different time.",
+                words: "staff n. 工作人員；available adj. 有空的，可提供的；refund n. 退款；waiting list 候補名單",
+                grammar: "If + 現在簡單式, S + will + VR。",
+                opts_trans: ["立刻退費給 Alex。", "請 Alex 改選方案 A。", "建議另一位教練或另一個時段（正確）。", "將 Alex 排入候補名單。"],
+                why: "直接對應條款原文內容，故選 (C)。",
+                trans: "如果 Alex 偏好的時段沒有男教練，俱樂部會怎麼做？→ 建議另一位教練或時段。"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      id: "sec5b",
+      shortTitle: "閱讀 B",
+      title: "五、閱讀測驗（B 篇：第 32～34 題）",
+      subtitle: "每題 3 分，共 9 分（閱讀短文後作答）",
+      type: "cloze",
+      points: 9,
+      passages: [
+        {
+          id: "rb",
+          title: "Reading B｜法式馬鈴薯韭蔥湯裡的廚房科學",
+          text: "Understanding kitchen science means knowing how heating time, heat, and ingredients interact. Once you understand why a recipe calls for certain steps, you can cook with confidence instead of strictly following the recipe.<br><br>An example is classic French potato leek (韭蔥) soup. Leeks look similar to green onions, but they have a much sweeter and gentler flavor. Making this dish <b>involves</b> two techniques. First, gently stir-frying the <b>sliced</b> leeks in butter breaks down their firm plant cells, releasing their natural sugars. Next, add potatoes and broth (高湯) and let them cook together. As the potatoes heat up, the starch inside them <b>absorbs</b> liquid and helps thicken the soup. To make the soup even smoother, you can use a blender (攪拌器). <b>That</b> can thicken the soup without the need to add any extra flour or heavy cream. For the best flavor, let the soup rest in the refrigerator overnight so the flavors have time to come together.<br><br>In this recipe, every step serves a clear purpose. With just a few basic techniques like these, you can easily bring out the best flavors in everyday foods.",
+          questions: [
+            {
+              id: "r32", no: 32,
+              stem: "What is the main idea of this passage?",
+              options: [
+                "How to make a meal in two steps.",
+                "How to make perfect soup.",
+                "How science helps in cooking.",
+                "How to use kitchen devices wisely."
+              ],
+              ans: 2, answer: "How science helps in cooking.", pts: 3,
+              ex: {
+                clue: "首段點題 Understanding kitchen science，中間用法式馬鈴薯韭蔥湯作為例子，末段總結每個步驟背後都有科學目的，幫助引出食材最佳風味。",
+                words: "involve vt. 包含；absorb vt. 吸收；starch n. 澱粉；thicken vt. 使變濃稠",
+                grammar: "main idea 須涵蓋全文而非僅止於單一食譜例子。",
+                opts_trans: ["如何用兩步驟做一頓飯。", "如何煮出完美的湯（只是例子）。", "科學如何在烹飪中發揮幫助（正確）。", "如何聰明使用廚房電器。"],
+                why: "湯品是為了說明「廚房科學如何幫助烹飪」的舉例，故選 (C)。",
+                trans: "這篇文章的主旨是什麼？→ 科學如何幫助烹飪。"
+              }
+            },
+            {
+              id: "r33", no: 33,
+              stem: "What is the correct order of steps when making French potato leek soup?<br><span style='font-size:13.8px;color:#334155'>a. Add potatoes and broth into the pot.　b. Put the soup into the refrigerator.　c. Stir fry the leeks.</span>",
+              options: ["a → b → c", "c → a → b", "c → b → a", "a → c → b"],
+              ans: 1, answer: "c → a → b", pts: 3,
+              ex: {
+                clue: "依第二段步驟順序：① First, gently stir-frying the sliced leeks (c) → ② Next, add potatoes and broth (a) → ③ let the soup rest in the refrigerator overnight (b)。",
+                words: "sliced adj. 切片的；broth n. 高湯；refrigerator n. 冰箱；overnight adv. 隔夜",
+                grammar: "First → Next → For the best flavor 依序排列時間軸。",
+                opts_trans: ["a → b → c", "c → a → b（正確）", "c → b → a", "a → c → b"],
+                why: "只有 (B) 與文章明確描述的烹煮先後順序完全一致。",
+                trans: "製作法式馬鈴薯韭蔥湯的正確步驟順序是什麼？→ c → a → b。"
+              }
+            },
+            {
+              id: "r34", no: 34,
+              stem: "What does “that” in the second paragraph refer to?",
+              options: [
+                "Serving the soup.",
+                "Using a blender.",
+                "Adding some cream.",
+                "Following the recipe."
+              ],
+              ans: 1, answer: "Using a blender.", pts: 3,
+              ex: {
+                clue: "前一句：To make the soup even smoother, you can use a blender (攪拌器). 緊接著 That can thicken the soup ...，故 That 指的是「使用攪拌器」。",
+                words: "blender n. 攪拌機，果汁機；heavy cream 鮮奶油；flour n. 麵粉",
+                grammar: "代名詞 That 指代前句提到的動作（using a blender）。",
+                opts_trans: ["盛湯上桌。", "使用攪拌器（正確）。", "加入一些鮮奶油。", "照著食譜做。"],
+                why: "不用加麵粉或鮮奶油就能讓湯變濃稠的方法，正是前一句的 use a blender。",
+                trans: "第二段中的「that」指的是什麼？→ 使用攪拌器。"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      id: "sec6",
+      shortTitle: "翻譯填充",
+      title: "六、填充",
+      subtitle: "每格 2 分，共 8 分（依中文與提示字母完成片語）",
+      type: "fill",
+      points: 8,
+      questions: [
+        {
+          id: "f35", no: 35,
+          cn: "大多數乘客都願意換座位，好讓另一個家庭能坐在一起。",
+          en: "Most passengers are ((0)) ((1)) switch seats so that another family can sit together.",
+          blanks: [
+            {label: "(w)", ans: "willing", accept: ["willing"]},
+            {label: "", ans: "to", accept: ["to"]}
+          ],
+          pts: 2,
+          ex: {
+            clue: "第三課核心片語「願意做某事」為 be willing to + VR。",
+            words: "be willing to + VR 願意做……；switch seats 換座位；so that 以便",
+            grammar: "are + willing to + 原形動詞 switch。",
+            trans: "大多數乘客都願意換座位，好讓另一個家庭能坐在一起。"
+          }
+        },
+        {
+          id: "f36", no: 36,
+          cn: "多虧一位好心路人指路，我們順利找到了餐廳。",
+          en: "((0)) ((1)) a kind passerby’s directions, we found the restaurant without any trouble.",
+          blanks: [
+            {label: "(T)", ans: "Thanks", accept: ["thanks"]},
+            {label: "", ans: "to", accept: ["to"]}
+          ],
+          pts: 2,
+          ex: {
+            clue: "第四課核心片語「多虧，幸虧」為 Thanks to（句首大寫）。",
+            words: "thanks to 多虧，由於（後接名詞或名詞片語）；direction n. 方向，指引",
+            grammar: "Thanks to + 名詞片語，置於句首時首字母大寫。",
+            trans: "多虧一位好心路人的指路，我們毫不費力地找到了餐廳。"
+          }
+        }
+      ]
+    },
+    {
+      id: "sec7a",
+      shortTitle: "句型練習",
+      title: "七、句型練習（第 37～39 題）",
+      subtitle: "每題 3 分，共 9 分（句子重組、分詞改寫與合併）",
+      type: "sentence",
+      points: 9,
+      questions: [
+        {
+          id: "s37", no: 37,
+          task: "its surface / Keep / turns brown / until / heating the bread（句子重組）",
+          answer: "Keep heating the bread until its surface turns brown.",
+          accept: [
+            "Keep heating the bread until its surface turns brown."
+          ],
+          pts: 3,
+          ex: {
+            clue: "祈使句 Keep heating the bread（持續加熱麵包）+ until its surface turns brown（直到表面變褐色）。",
+            words: "keep + V-ing 持續做……；surface n. 表面；turn brown 變成褐色",
+            grammar: "祈使句 + until + 現在簡單式子句（連綴動詞 turn + 形容詞 brown）。",
+            trans: "持續加熱麵包直到它的表面變成褐色。"
+          }
+        },
+        {
+          id: "s38", no: 38,
+          task: "The photos <u>which were shared in the group chat</u> were taken yesterday.（將關係子句改寫為分詞片語 V-ing/Vpp）",
+          answer: "The photos shared in the group chat were taken yesterday.",
+          accept: [
+            "The photos shared in the group chat were taken yesterday."
+          ],
+          pts: 3,
+          ex: {
+            clue: "關係子句為被動語態 which were shared，刪去 which were 保留過去分詞 shared 即可。",
+            words: "group chat 群組聊天室；share vt. 分享",
+            grammar: "限定關係子句被動簡化：N + which/who + be + Vpp → N + Vpp。",
+            trans: "在群組聊天室中分享的那些照片是昨天拍的。"
+          }
+        },
+        {
+          id: "s39", no: 39,
+          task: "Some passengers read books. / Some passengers slept. / Some passengers watched movies.（用 some … others … still others … 合併）<br>The passengers spent their time differently: ___",
+          answer: "some read books, others slept, and still others watched movies.",
+          accept: [
+            "some read books, others slept, and still others watched movies.",
+            "The passengers spent their time differently: some read books, others slept, and still others watched movies."
+          ],
+          pts: 3,
+          ex: {
+            clue: "列舉乘客打發時間的三種方式，套用 some ..., others ..., and still others ...（三句動詞皆為過去式）。",
+            words: "differently adv. 不同地；passenger n. 乘客",
+            grammar: "注意 read 的過去式同形（讀作 [rɛd]），slept 與 watched 皆為過去式。",
+            trans: "乘客們用不同方式打發時間：有些人看書，有些人睡覺，還有一些人看電影。"
+          }
+        }
+      ]
+    },
+    {
+      id: "sec7b",
+      shortTitle: "中譯英",
+      title: "七、中譯英（第 40 題）",
+      subtitle: "每題 4 分，共 4 分（依中文翻譯成完整英文句子）",
+      type: "sentence",
+      points: 4,
+      questions: [
+        {
+          id: "s40", no: 40,
+          task: "只要你每天練習，你很快就會感受到效果。",
+          answer: "As long as you practice every day, you will soon feel the effects.",
+          accept: [
+            "As long as you practice every day, you will soon feel the effects.",
+            "As long as you practice every day, you will soon feel the effect.",
+            "You will soon feel the effects as long as you practice every day.",
+            "You will soon feel the effect as long as you practice every day."
+          ],
+          pts: 4,
+          ex: {
+            clue: "核心片語「只要」As long as；條件句用現在簡單式 practice，主要子句用未來式 will soon feel the effects。",
+            words: "as long as 只要；effect n. [C, U] 效果，影響",
+            grammar: "As long as + S + 現在式, S + will + VR。",
+            trans: "只要你每天練習，你很快就會感受到效果。"
+          }
+        }
+      ]
+    }
+  ]
+};
+</script>
+<script src="../assets/exam-engine.js"></script>
+</body>
+</html>
