@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>L03 教學影片｜Your Job, Your Choice: No Gender Limits｜翰林技英 Choice 第四冊</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link data-b4-fonts="1" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600;700&family=Noto+Sans+TC:wght@400;500;700&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+  tailwind.config = { theme: { extend: { fontFamily: { sans: ['Inter','Noto Sans TC','sans-serif'], display: ['Plus Jakarta Sans','Noto Sans TC','sans-serif'], mono: ['JetBrains Mono','monospace'] } } } };
+</script>
+</head>
+<body class="bg-slate-50 min-h-screen text-slate-900 font-sans antialiased">
+<div class="max-w-5xl mx-auto p-4 md:p-6">
+    <div class="flex flex-wrap items-center justify-between gap-3 mb-5">
+        <a href="../index.html" class="inline-flex items-center gap-1.5 text-sm font-semibold text-slate-700 hover:text-blue-700 bg-white px-3.5 py-2 rounded-xl border border-slate-300 transition">← 返回首頁總覽</a>
+        <div class="text-xs font-mono text-slate-500">L03 · 教學影片專區</div>
+    </div>
+
+    <header class="bg-white rounded-2xl border border-slate-200 p-6 mb-5 shadow-sm">
+        <div class="flex flex-wrap items-start justify-between gap-3">
+            <div>
+                <h1 class="font-display text-2xl md:text-3xl font-extrabold tracking-tight text-slate-900">Your Job, Your Choice: No Gender Limits</h1>
+                <p class="text-slate-600 mt-1 text-sm md:text-base">課文導讀動畫（楊韻璇×張建文×打破職業性別刻板印象）與兩大核心文法微課程</p>
+            </div>
+            <span class="bg-amber-50 border border-amber-200 text-amber-800 text-xs font-bold px-3 py-1.5 rounded-full shrink-0">影片即將上線</span>
+        </div>
+    </header>
+
+    <div id="tabs" class="flex flex-wrap gap-2 mb-5"></div>
+
+    <section class="bg-white rounded-2xl border border-slate-200 overflow-hidden mb-5 shadow-sm">
+        <div class="aspect-video bg-slate-900 w-full relative">
+            <iframe id="ytFrame" class="w-full h-full hidden" src="" title="教學影片播放器" frameborder="0"
+                referrerpolicy="strict-origin-when-cross-origin"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                allowfullscreen></iframe>
+            <div id="ytPlaceholder" class="w-full h-full flex flex-col items-center justify-center text-center px-6 bg-slate-900 text-white">
+                <span id="phStatus" class="inline-block text-xs font-bold px-3 py-1 rounded-full bg-slate-800 text-amber-300 border border-slate-700 mb-3">影片後製中</span>
+                <h3 id="phTitle" class="font-display text-lg md:text-2xl font-extrabold max-w-2xl mb-2"></h3>
+                <p id="phDesc" class="text-slate-300 text-sm md:text-base max-w-xl leading-relaxed"></p>
+                <p class="mt-4 text-xs text-slate-400">可先點擊下方章節卡片瀏覽各段劇情與文法重點，或前往字卡、S+V 句構挑戰與面試自介工坊預習。</p>
+            </div>
+        </div>
+        <div class="p-5 md:p-6">
+            <div class="flex flex-wrap items-start justify-between gap-3 mb-2">
+                <h2 id="vidTitle" class="font-display text-lg md:text-xl font-bold text-slate-900"></h2>
+                <a id="ytExtLink" href="#" target="_blank" rel="noopener"
+                    class="hidden inline-flex items-center gap-1.5 text-sm font-bold text-red-700 hover:bg-red-100 bg-red-50 border border-red-200 px-3.5 py-1.5 rounded-lg transition shrink-0">前往 YouTube 觀看 ↗</a>
+            </div>
+            <p id="vidSummary" class="text-slate-600 text-sm md:text-base mb-5 leading-relaxed"></p>
+
+            <div class="border-t border-slate-100 pt-4">
+                <h3 class="text-xs font-bold text-slate-500 mb-2.5">章節段落導覽</h3>
+                <div id="chapters" class="flex flex-wrap gap-2"></div>
+                <div id="chapterPreview" class="hidden mt-3 bg-blue-50 border border-blue-200 text-blue-900 text-sm rounded-xl px-4 py-3"></div>
+            </div>
+        </div>
+    </section>
+
+    <section class="bg-white rounded-2xl border border-slate-200 p-5 md:p-6 shadow-sm">
+        <h3 class="font-display font-bold text-slate-900 text-base mb-3">影片上線前的建議預習順序</h3>
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-2.5 text-sm font-semibold">
+            <a href="L03-flashcards.html" class="px-3.5 py-2.5 rounded-xl bg-blue-600 text-white hover:bg-blue-700 transition text-center">1. 單字字卡</a>
+            <a href="L03-SV-challenge.html" class="px-3.5 py-2.5 rounded-xl bg-blue-50 text-blue-700 hover:bg-blue-100 border border-blue-200 transition text-center">2. S+V 句構挑戰</a>
+            <a href="L03-sentence-pattern.html" class="px-3.5 py-2.5 rounded-xl bg-white text-slate-800 hover:border-blue-600 hover:text-blue-700 border border-slate-300 transition text-center">3. 句型手冊練習</a>
+            <a href="../ESP/lh1-interview.html" class="px-3.5 py-2.5 rounded-xl bg-white text-slate-800 hover:border-blue-600 hover:text-blue-700 border border-slate-300 transition text-center">4. 面試自介工坊</a>
+        </div>
+    </section>
+
+    <footer class="text-center text-slate-500 text-xs mt-8 pb-6">
+        翰林技英 Choice 第四冊 · L03 教學影片專區
+    </footer>
+</div>
+
+<script>
+"use strict";
+const VIDEOS = [
+  {
+    id: "",
+    tab: "課文導讀動畫：打破職業性別框架",
+    duration: "預估 2:40",
+    status: "影片即將上線",
+    title: "Your Job, Your Choice: No Gender Limits｜打破職業性別框架",
+    summary: "從腦海中的六種職業印象出發，跟著亞洲首位阿帕契直升機女飛官楊韻璇與臺灣男護理師張建文的真實故事，看見性別高牆如何一步步瓦解。",
+    chapters: [
+      { sec: 0, time: "Ch.1", label: "Warm-up｜職業與性別聯想", note: "卡車司機、護理師、水管工、飛行員、保姆、化妝品銷售員——你第一個想到男性還是女性？（associate some... with men and the others with women）" },
+      { sec: 35, time: "Ch.2", label: "Example 1｜楊韻璇（女飛官）", note: "曾獲選美冠軍卻不只是一張漂亮臉蛋，歷經五年嚴格訓練成為亞洲首位阿帕契直升機女性飛行員。" },
+      { sec: 75, time: "Ch.3", label: "Example 2｜張建文（男護理師）", note: "臺灣男性護理師僅約 4%。他無視負面標籤，強調只要合格且願意付出，任何人都能勝任護理工作。" },
+      { sec: 115, time: "Ch.4", label: "Conclusion｜高牆正在瓦解", note: "女消防員衝進火場、女拳擊手在擂臺奮戰、男保姆與全職爸爸日益普遍——無論性別，都能做自己熱愛且擅長的事。" }
+    ]
+  },
+  {
+    id: "",
+    tab: "文法微課 1：Some... others / the others",
+    duration: "預估 1:40",
+    status: "規劃製作中",
+    title: "不定代名詞對比：Some ... others / the others / still others",
+    summary: "用一張圖徹底搞懂「要不要加 the」！區分限定範圍兩分法（some ... the others）與不限定範圍多段列舉（some ... others ... still others）。",
+    chapters: [
+      { sec: 0, time: "00:00", label: "關鍵問題：有沒有限定總數？", note: "看到 two types / fifteen computers / in this basket → 限定範圍！最後一類必加 the。" },
+      { sec: 25, time: "00:25", label: "限定兩類：some ... the others", note: "例句：Some apples in this basket have gone bad, but the others are still good." },
+      { sec: 50, time: "00:50", label: "不限定兩類或三類", note: "不限定總類時一律不加 the：兩類用 some ... others；三類用 some ..., others ..., and still others ...。" },
+      { sec: 75, time: "01:15", label: "統測高頻陷阱速解", note: "搭配複數動詞（others / the others）；單數才用 another / the other。" }
+    ]
+  },
+  {
+    id: "",
+    tab: "文法微課 2：分詞片語後位修飾",
+    duration: "預估 1:40",
+    status: "規劃製作中",
+    title: "關係子句簡化成現在分詞片語（N + V-ing）",
+    summary: "學會把冗長的 who / which / that 關係子句兩步驟瘦身成精煉的現在分詞片語，並搭配課文消防員、拳擊手與水管工實例演練。",
+    chapters: [
+      { sec: 0, time: "00:00", label: "課文原句拆解", note: "Another person (who ignores →) ignoring gender roles is Chang Chien-wen." },
+      { sec: 25, time: "00:25", label: "簡化兩步驟口訣", note: "① 刪關代（who/which/that）② 主動動詞改 V-ing（若為 be + V-ing 直接刪 be）。" },
+      { sec: 50, time: "00:50", label: "三組平行經典例句", note: "firefighters running / boxers fighting / plumbers fixing leaks——全都是主動動作。" },
+      { sec: 75, time: "01:15", label: "雙動詞陷阱快篩", note: "先找句子的主要動詞！已有主要動詞時，修飾名詞的空格要填分詞而非原形／單數動詞。" }
+    ]
+  }
+];
+
+let currentIdx = 0;
+
+function renderTabs() {
+  const tabsEl = document.getElementById('tabs');
+  tabsEl.innerHTML = '';
+  VIDEOS.forEach((v, i) => {
+    const btn = document.createElement('button');
+    btn.type = 'button';
+    btn.className = (i === currentIdx)
+      ? 'px-4 py-2 rounded-xl font-bold text-sm bg-slate-900 text-white transition cursor-pointer'
+      : 'px-4 py-2 rounded-xl font-semibold text-sm bg-white text-slate-700 border border-slate-300 hover:border-blue-600 transition cursor-pointer';
+    btn.textContent = v.tab + '（' + v.duration + '）';
+    btn.addEventListener('click', () => selectVideo(i, 0, false));
+    tabsEl.appendChild(btn);
+  });
+}
+
+function buildEmbedUrl(id, startSec, autoplay) {
+  const params = new URLSearchParams({ rel: '0', playsinline: '1' });
+  if (startSec > 0) params.set('start', String(startSec));
+  if (autoplay) params.set('autoplay', '1');
+  return 'https://www.youtube.com/embed/' + id + '?' + params.toString();
+}
+
+function selectVideo(idx, startSec, autoplay) {
+  currentIdx = idx;
+  const v = VIDEOS[idx];
+  renderTabs();
+  document.getElementById('vidTitle').textContent = v.title;
+  document.getElementById('vidSummary').textContent = v.summary;
+  const frame = document.getElementById('ytFrame');
+  const ph = document.getElementById('ytPlaceholder');
+  const ext = document.getElementById('ytExtLink');
+  const preview = document.getElementById('chapterPreview');
+  preview.classList.add('hidden');
+
+  if (v.id) {
+    frame.classList.remove('hidden');
+    ph.classList.add('hidden');
+    ext.classList.remove('hidden');
+    frame.src = buildEmbedUrl(v.id, startSec, autoplay);
+    ext.href = 'https://www.youtube.com/watch?v=' + v.id + (startSec > 0 ? '&t=' + startSec + 's' : '');
+  } else {
+    frame.classList.add('hidden');
+    ph.classList.remove('hidden');
+    ext.classList.add('hidden');
+    document.getElementById('phStatus').textContent = v.status;
+    document.getElementById('phTitle').textContent = v.title;
+    document.getElementById('phDesc').textContent = v.summary;
+  }
+
+  const chEl = document.getElementById('chapters');
+  chEl.innerHTML = '';
+  v.chapters.forEach((ch, ci) => {
+    const b = document.createElement('button');
+    b.type = 'button';
+    b.className = 'px-3 py-1.5 rounded-lg text-xs md:text-sm font-semibold bg-slate-100 hover:bg-blue-50 hover:text-blue-700 text-slate-700 border border-slate-200 transition cursor-pointer';
+    b.innerHTML = '<span class="font-mono text-slate-500 mr-1.5">' + ch.time + '</span>' + ch.label;
+    b.addEventListener('click', () => {
+      if (v.id) {
+        selectVideo(idx, ch.sec, true);
+      } else {
+        chEl.querySelectorAll('button').forEach((x, xi) => {
+          x.className = xi === ci
+            ? 'px-3 py-1.5 rounded-lg text-xs md:text-sm font-bold bg-blue-600 text-white border border-blue-600 transition cursor-pointer'
+            : 'px-3 py-1.5 rounded-lg text-xs md:text-sm font-semibold bg-slate-100 hover:bg-blue-50 hover:text-blue-700 text-slate-700 border border-slate-200 transition cursor-pointer';
+        });
+        preview.textContent = ch.time + ' ' + ch.label + '：' + (ch.note || '');
+        preview.classList.remove('hidden');
+      }
+    });
+    chEl.appendChild(b);
+  });
+}
+
+selectVideo(0, 0, false);
+</script>
+</body>
+</html>
