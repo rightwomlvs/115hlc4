@@ -1,0 +1,737 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>L03 Your Job, Your Choice: No Gender Limits｜學習評量卷（翰林技英 Choice 第四冊）</title>
+<link rel="stylesheet" href="../assets/exam-engine.css">
+<style>
+  .passage .ptitle:has(.rc-body) > span{width:100%}
+  .passage p:empty{display:none}
+  .rc-title{font-weight:700;color:var(--accent-dark);font-size:15px;margin-bottom:8px;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:6px}
+  .rc-body{font-weight:400;color:#1f2430;font-size:14.8px;line-height:1.8}
+  .rc-body p{margin:0 0 10px}
+  .rc-body p:last-child{margin-bottom:0}
+  .ad-card{background:#fff;border:2.5px solid #0f172a;border-radius:12px;overflow:hidden;margin:10px 0 8px;box-shadow:0 3px 10px rgba(15,23,42,.08)}
+  .ad-headline{background:#0f172a;color:#fff;text-align:center;font-weight:800;font-size:16.5px;letter-spacing:.04em;padding:10px 14px;text-transform:uppercase}
+  .ad-stage{display:grid;grid-template-columns:1fr .82fr 1fr;gap:0;align-items:stretch;background:#f8fafc}
+  .ad-panel{padding:14px 12px;display:flex;flex-direction:column;justify-content:space-between;align-items:center;text-align:center;gap:8px}
+  .ad-panel.left{background:linear-gradient(180deg,#eff6ff 0%,#e0f2fe 100%);border-right:1.5px dashed #94a3b8}
+  .ad-panel.right{background:linear-gradient(180deg,#fff1f2 0%,#ffe4e6 100%);border-left:1.5px dashed #94a3b8}
+  .ad-icons{font-size:22px;letter-spacing:4px;line-height:1.2}
+  .ad-figure{font-size:44px;line-height:1}
+  .ad-bubble{background:#fff;border:1.5px solid #0f172a;border-radius:12px;padding:7px 10px;font-size:12.8px;font-weight:600;color:#0f172a;line-height:1.4;max-width:210px}
+  .ad-role-badge{border:1.5px solid #0f172a;background:#fff;border-radius:8px;padding:5px 10px;font-weight:800;font-size:12.5px;color:#0f172a;line-height:1.3;width:100%;max-width:190px}
+  .ad-phone-col{display:flex;align-items:center;justify-content:center;padding:14px 8px;background:#ffffff}
+  .ad-phone{width:132px;border:3px solid #0f172a;border-radius:18px;padding:12px 8px 10px;background:linear-gradient(180deg,#f1f5f9 0%,#e2e8f0 100%);text-align:center;display:flex;flex-direction:column;align-items:center;gap:4px}
+  .ad-phone-notch{width:34px;height:4px;border-radius:999px;background:#334155;margin-bottom:4px}
+  .ad-phone-screen{background:#fff;border:1px solid #cbd5e1;border-radius:10px;padding:12px 8px;width:100%}
+  .ad-phone-only{font-size:11.5px;font-weight:600;color:#334155}
+  .ad-phone-price{font-size:22px;font-weight:900;color:#0f172a;line-height:1.15;margin:2px 0}
+  .ad-phone-sub{font-size:11px;color:#475569;line-height:1.3;font-weight:600}
+  .ad-phone-btn{width:14px;height:14px;border:2px solid #0f172a;border-radius:999px;margin-top:4px;background:#fff}
+  .ad-slogan{background:#fff;border-top:2px solid #0f172a;text-align:center;padding:9px 12px;font-weight:800;font-size:14.2px;color:#0f172a;font-style:italic}
+  @media (max-width:700px){
+    .ad-stage{grid-template-columns:1fr}
+    .ad-panel.left{border-right:none;border-bottom:1.5px dashed #94a3b8}
+    .ad-panel.right{border-left:none;border-top:1.5px dashed #94a3b8}
+    .ad-phone{width:150px}
+  }
+  @media print{
+    .ad-card{border-color:#000 !important;box-shadow:none !important}
+    .ad-headline{background:#f3f4f6 !important;color:#000 !important;border-bottom:1.5px solid #000}
+    .ad-stage{grid-template-columns:1fr .82fr 1fr !important}
+    .ad-panel.left,.ad-panel.right{background:#fff !important;border-color:#666 !important}
+  }
+</style>
+</head>
+<body>
+<div id="exam-root"></div>
+<script>
+"use strict";
+window.EXAM_META = {
+  unit: "L03",
+  unitEn: "Your Job, Your Choice: No Gender Limits",
+  unitZh: "性別平等教育（打破職場性別刻板印象）｜G4K 學習評量卷：作答、計分、四類詳解與 A4 列印",
+  badge: "Lesson 3｜115下 技高英文 Choice 版（四）學習評量卷（第 3 課）",
+  theme: "teal",
+  mode: "standard",
+  gateKey: "assessments",
+  homeUrl: "../index.html",
+  configUrl: "../config.json",
+  sourceNote: "題目來源：翰林出版 115 下技術型高中 G4K 學習評量卷－英文（4）C 版（第 3 課）。本頁面為互動教學練習教材，僅供課堂使用。"
+};
+
+window.DATA = {
+  num: 3,
+  en: "Your Job, Your Choice: No Gender Limits",
+  zh: "性別平等教育（打破職場性別刻板印象）",
+  sections: [
+    {
+      id: "sec1a",
+      shortTitle: "字彙填空",
+      title: "一、文意字彙（第 1～4 題：字彙填空）",
+      subtitle: "每題 2 分，共 8 分（依首尾字母提示填入適當的字彙）",
+      type: "word",
+      points: 8,
+      questions: [
+        {
+          id: "w1", no: 1,
+          sent: "Carl took Spanish classes to <span class='hint'>o e</span> the language barrier（障礙）when he first came to Spain.",
+          answer: "overcome", accept: ["overcome"], pts: 2,
+          ex: {
+            clue: "為了「克服」語言障礙去上西班牙文課，to 後接原形動詞 overcome。",
+            words: "overcome [͵ovɚˋkʌm] vt. 克服，戰勝；barrier n. 障礙",
+            grammar: "to + 原形動詞 overcome 表目的。",
+            trans: "Carl 剛到西班牙時，為了克服語言障礙而去上西班牙語課。"
+          }
+        },
+        {
+          id: "w2", no: 2,
+          sent: "Ms. Adams warned students not to <span class='hint'>i e</span> safety rules during science experiments（實驗）.",
+          answer: "ignore", accept: ["ignore"], pts: 2,
+          ex: {
+            clue: "老師警告學生做實驗時不要「忽視」安全規則。",
+            words: "ignore [ɪgˋnɔr] vt. 忽視，忽略；warn sb. not to VR 警告某人不要……；experiment n. 實驗",
+            grammar: "not to + 原形動詞 ignore。",
+            trans: "Adams 老師警告學生在科學實驗期間不要忽視安全規則。"
+          }
+        },
+        {
+          id: "w3", no: 3,
+          sent: "Chef Mario hired more waiters after receiving <span class='hint'>n e</span> comments about the slow service.",
+          answer: "negative", accept: ["negative"], pts: 2,
+          ex: {
+            clue: "收到關於服務太慢的「負面」評論後，主廚雇用了更多服務生。",
+            words: "negative [ˋnɛgətɪv] adj. 負面的（ANT positive）；hire vt. 雇用；comment n. 評論",
+            grammar: "形容詞 negative 修飾複數名詞 comments。",
+            trans: "Mario 主廚在收到關於服務緩慢的負面評價後，雇用了更多服務生。"
+          }
+        },
+        {
+          id: "w4", no: 4,
+          sent: "Mom built a fence to <span class='hint'>s e</span> her vegetable garden from our neighbor’s yard.",
+          answer: "separate", accept: ["separate"], pts: 2,
+          ex: {
+            clue: "築圍籬是為了把自家菜園和鄰居院子「隔開／分開」，搭配介系詞 from。",
+            words: "separate [ˋsɛpə͵ret] vt. 分開，隔開；separate A from B 將 A 與 B 分隔開；fence n. 圍籬",
+            grammar: "to + 原形動詞 separate 表目的。",
+            trans: "媽媽建了一道圍籬，把她的菜園跟鄰居的院子隔開。"
+          }
+        }
+      ]
+    },
+    {
+      id: "sec1b",
+      shortTitle: "字彙選擇",
+      title: "一、文意字彙（第 5～10 題：字彙選擇與同義字）",
+      subtitle: "每題 2 分，共 12 分（5～8 題依句意選字；9～10 題選出與畫底線字意思最接近的答案）",
+      type: "choice",
+      points: 12,
+      questions: [
+        {
+          id: "v5", no: 5,
+          stem: "The store manager called an experienced ___ to fix the broken sink（水槽）in the restroom.",
+          options: ["container", "gender", "plumber", "survivor"],
+          ans: 2, answer: "plumber", pts: 2,
+          ex: {
+            clue: "修理洗手間壞掉的水槽，需要叫經驗豐富的「水管工（plumber）」。",
+            words: "plumber [ˋplʌmɚ] n. 水管工人；sink n. 水槽；experienced adj. 有經驗的",
+            grammar: "an experienced + 單數可數名詞。",
+            opts_trans: ["容器", "性別", "水管工人", "倖存者"],
+            why: "只有 plumber（水管工）負責修理水槽漏水或損壞。",
+            trans: "店長叫了一位經驗豐富的水管工來修理洗手間裡壞掉的水槽。"
+          }
+        },
+        {
+          id: "v6", no: 6,
+          stem: "Doctor Miller suggested that Ryan take the medicine ___ if he felt pain.",
+          options: ["similarly", "digitally", "equally", "immediately"],
+          ans: 3, answer: "immediately", pts: 2,
+          ex: {
+            clue: "如果覺得疼痛，醫生建議「立刻」吃藥。",
+            words: "immediately [ɪˋmidɪɪtlɪ] adv. 立即，馬上；suggest that S + (should) + VR 建議某人做某事",
+            grammar: "suggest 後面的 that 子句動詞用原形 take（省略 should）。",
+            opts_trans: ["相似地", "數位地", "平等地", "立即地，馬上"],
+            why: "疼痛時需馬上服藥，只有 immediately 符合醫囑情境。",
+            trans: "Miller 醫生建議 Ryan 如果感到疼痛就立刻吃藥。"
+          }
+        },
+        {
+          id: "v7", no: 7,
+          stem: "Our school is looking for a ___ teacher with experience in engineering.",
+          options: ["qualified", "realistic", "messy", "cruel"],
+          ans: 0, answer: "qualified", pts: 2,
+          ex: {
+            clue: "學校正在徵求具有工程經驗的「合格」老師。",
+            words: "qualified [ˋkwɑlə͵faɪd] adj. 合格的，有資格的；engineering n. 工程學；look for 尋找",
+            grammar: "a + 形容詞 + 名詞 teacher + with 介系詞片語修飾。",
+            opts_trans: ["合格的，勝任的", "逼真的，務實的", "髒亂的", "殘忍的"],
+            why: "徵聘教師最重視「合格（qualified）」，其他選項不符語意。",
+            trans: "我們學校正在尋找一位具有工程經驗的合格教師。"
+          }
+        },
+        {
+          id: "v8", no: 8,
+          stem: "The store sells a wide variety of ___ and skin-care products for different skin types.",
+          options: ["spices", "priorities", "cosmetics", "stereotypes"],
+          ans: 2, answer: "cosmetics", pts: 2,
+          ex: {
+            clue: "搭配後面的「護膚產品（skin-care products）」與「不同膚質」，空格為「化妝品」。",
+            words: "cosmetics [kɑzˋmɛtɪks] n. [pl.] 化妝品；a wide variety of 各式各樣的；skin-care product 護膚產品",
+            grammar: "a wide variety of + 複數名詞。",
+            opts_trans: ["香料", "優先事項", "化妝品", "刻板印象"],
+            why: "與護膚品並列銷售的同類商品只有 cosmetics。",
+            trans: "這家店販售各式各樣適合不同膚質的化妝品與護膚產品。"
+          }
+        },
+        {
+          id: "v9", no: 9,
+          stem: "（同義字）People usually <u>associate</u> the color green with nature and the environment.",
+          options: ["bear", "link", "frighten", "pat"],
+          ans: 1, answer: "link", pts: 2,
+          ex: {
+            clue: "畫底線字 associate（將……聯想／連結）與 link（連結，聯繫）最接近。",
+            words: "associate [əˋsoʃɪ͵et] vt. 與……聯想（SYN link, connect）；environment n. 環境",
+            grammar: "associate/link A with B（把 A 與 B 聯結在一起）。",
+            opts_trans: ["忍受；熊", "連結，聯繫", "使害怕", "輕拍"],
+            why: "associate ... with ... 最接近 link ... with ...，故選 (B)。",
+            trans: "人們通常會將綠色與大自然和環境聯想在一起。"
+          }
+        },
+        {
+          id: "v10", no: 10,
+          stem: "（同義字）The heavy rain caused our camping tent to <u>collapse</u> overnight（一夜之間）.",
+          options: ["leak out", "fall down", "beat up", "link to"],
+          ans: 1, answer: "fall down", pts: 2,
+          ex: {
+            clue: "大雨導致露營帳篷一夜之間「倒塌（collapse）」，等同於 fall down（倒下，倒塌）。",
+            words: "collapse [kəˋlæps] vi. 倒塌（SYN fall down）；camping tent 露營帳篷；overnight adv. 一夜之間",
+            grammar: "cause + 受詞 + to + VR：導致……去做……。",
+            opts_trans: ["洩漏出來", "倒塌，倒下", "痛打", "連結到"],
+            why: "帳篷因大雨倒塌，collapse 同義片語為 fall down。",
+            trans: "大雨導致我們的露營帳篷在一夜之間倒塌了。"
+          }
+        }
+      ]
+    },
+    {
+      id: "sec2",
+      shortTitle: "語法測驗",
+      title: "二、語法測驗",
+      subtitle: "每題 2 分，共 16 分（核心文法：some/others/the others/still others、現在分詞片語後位修飾）",
+      type: "choice",
+      points: 16,
+      questions: [
+        {
+          id: "g11", no: 11,
+          stem: "Some people prefer black coffee, others drink cafe latte, and ___ enjoy tea.",
+          options: ["another", "other", "still others", "the other"],
+          ans: 2, answer: "still others", pts: 2,
+          ex: {
+            clue: "不限定範圍的群體中，列舉三個項目時使用 some ..., others ..., (and) still others ...。",
+            words: "black coffee 黑咖啡；cafe latte 拿鐵咖啡",
+            grammar: "不限定範圍三群：some → others → still others（搭配複數動詞 enjoy）。",
+            opts_trans: ["另一個（單數）", "其他的（形容詞）", "還有一些人（正確）", "兩者中剩下的另一個（單數限定）"],
+            why: "承接 Some 與 others，且後接複數動詞 enjoy，故選 still others。",
+            trans: "有些人喜歡黑咖啡，有些人喝拿鐵，還有一些人喜歡喝茶。"
+          }
+        },
+        {
+          id: "g12", no: 12,
+          stem: "The bakery offers discounts to customers ___ bread after 8:00 p.m.",
+          options: ["buy", "buys", "bought", "buying"],
+          ans: 3, answer: "buying", pts: 2,
+          ex: {
+            clue: "句中已有主要動詞 offers，空格修飾 customers（主動「買」麵包），由 who buy 簡化為現在分詞 buying。",
+            words: "bakery n. 麵包店；offer discounts 提供折扣",
+            grammar: "N + V-ing（主動關係之現在分詞片語後位修飾）。",
+            opts_trans: ["原形動詞（重複）", "三單動詞（重複）", "過去分詞（被動，不合語意）", "現在分詞（主動修飾）"],
+            why: "customers 主動買麵包，故選 buying。",
+            trans: "這家麵包店對晚上八點後買麵包的顧客提供折扣。"
+          }
+        },
+        {
+          id: "g13", no: 13,
+          stem: "Thomas showed a photo of his son ___ happily in the park.",
+          options: ["smiles", "smile", "smiling", "smiled"],
+          ans: 2, answer: "smiling", pts: 2,
+          ex: {
+            clue: "句子主要動詞為 showed，his son「開心地微笑」為主動關係，簡化 who smiled 成為現在分詞 smiling。",
+            words: "happily adv. 開心地；in the park 在公園裡",
+            grammar: "N + V-ing 後位修飾名詞 his son。",
+            opts_trans: ["三單動詞", "原形動詞", "現在分詞（正確）", "過去式／過去分詞"],
+            why: "son 主動微笑且句中無連接詞，故選 smiling。",
+            trans: "Thomas 展示了一張他兒子在公園裡開心微笑的照片。"
+          }
+        },
+        {
+          id: "g14", no: 14,
+          stem: "Of the eight electric bicycles, some are still charging, but all ___ are ready.",
+          options: ["the others", "some", "other", "another"],
+          ans: 0, answer: "the others", pts: 2,
+          ex: {
+            clue: "句首明確限定範圍「這八輛電動腳踏車（Of the eight electric bicycles）」，分為兩群時第二群用 the others。",
+            words: "electric bicycle 電動腳踏車；charge v. 充電",
+            grammar: "限定範圍兩群：some ..., but (all) the others ...。",
+            opts_trans: ["其餘全部的（限定複數）", "一些（語意重複）", "形容詞，後須接名詞", "另一個（單數）"],
+            why: "總數已知為 8 輛，剩下的全部用 the others。",
+            trans: "在這八輛電動腳踏車中，有些還在充電，但其他全部都準備好了。"
+          }
+        },
+        {
+          id: "g15", no: 15,
+          stem: "Most history books ___ to the national library can be borrowed by the public.",
+          options: ["belonged", "belonging", "belongs", "belong"],
+          ans: 1, answer: "belonging", pts: 2,
+          ex: {
+            clue: "主要動詞是 can be borrowed，片語 belong to（屬於）無被動式，簡化 which belong to 為現在分詞 belonging。",
+            words: "belong to 屬於；national library 國家圖書館；borrow vt. 借入",
+            grammar: "belong to 為不及物動詞片語，絕無被動語態，分詞永遠用主動 belonging。",
+            opts_trans: ["過去分詞（誤用被動）", "現在分詞（正確）", "三單動詞", "原形動詞"],
+            why: "由關係子句 which belong to 簡化為主動分詞 belonging to。",
+            trans: "大多數屬於國家圖書館的歷史書籍都可以被大眾借閱。"
+          }
+        },
+        {
+          id: "g16", no: 16,
+          stem: "When traveling, some tourists like shopping while ___ prefer tasting local food.",
+          options: ["the other", "other", "another", "others"],
+          ans: 3, answer: "others", pts: 2,
+          ex: {
+            clue: "旅客（tourists）不計其數，屬於不限定範圍的群體，列舉兩類時用 some ..., while others ...。",
+            words: "tourist n. 旅客；local food 當地美食；prefer vt. 較喜歡",
+            grammar: "不限定範圍兩群：some ... while others ...（搭配複數動詞 prefer）。",
+            opts_trans: ["單數限定", "形容詞", "單數泛指", "不限定複數代名詞（正確）"],
+            why: "不限定範圍且動詞 prefer 為複數，故選 others。",
+            trans: "旅行時，有些旅客喜歡購物，而另一些旅客則偏好品嘗當地美食。"
+          }
+        },
+        {
+          id: "g17", no: 17,
+          stem: "The people ___ the concert were asked to turn off their phones.",
+          options: ["attended", "attending", "attends", "attend"],
+          ans: 1, answer: "attending", pts: 2,
+          ex: {
+            clue: "主要動詞為 were asked，人們主動「參加」音樂會，由 who attended 簡化為現在分詞 attending。",
+            words: "attend vt. 出席，參加；concert n. 音樂會；turn off 關掉",
+            grammar: "N + V-ing（簡化自 who attended the concert）。",
+            opts_trans: ["過去分詞（被動，錯）", "現在分詞（正確）", "三單動詞", "原形動詞"],
+            why: "people 主動參加音樂會，故選 attending。",
+            trans: "參加這場音樂會的人都被要求關掉手機。"
+          }
+        },
+        {
+          id: "g18", no: 18,
+          stem: "Sophia kindly gave a bottle of water to the man ___ her package.",
+          options: ["delivering", "delivered", "delivers", "deliver"],
+          ans: 0, answer: "delivering", pts: 2,
+          ex: {
+            clue: "主要動詞為 gave，該男子主動「遞送」包裹，由 who delivered 簡化為現在分詞 delivering。",
+            words: "deliver vt. 遞送；package n. 包裹；kindly adv. 親切地",
+            grammar: "N + V-ing（主動進行後位修飾）。",
+            opts_trans: ["現在分詞（正確）", "過去分詞（被動）", "三單動詞", "原形動詞"],
+            why: "the man 是主動送包裹的人，故選 delivering。",
+            trans: "Sophia 親切地給了那位幫她送包裹的男子一瓶水。"
+          }
+        }
+      ]
+    },
+    {
+      id: "sec3",
+      shortTitle: "綜合測驗",
+      title: "三、綜合測驗",
+      subtitle: "每題 3 分，共 15 分（依短文文意選出最適合空格的答案，點擊數字可跳轉詳解）",
+      type: "cloze",
+      points: 15,
+      passages: [
+        {
+          id: "p1",
+          title: "綜合測驗（第 19～23 題）",
+          text: "What we call people is important in many languages. In English, titles __19__ in how we see others. __20__, men are called “Mr.” whether they are married or not. For women, however, “Miss” is used for unmarried women while “Mrs.” is used for married women. This difference shows that women’s titles are more closely __21__ to marriage. Titles can also influence how people see someone’s job. For example, a woman __22__ as a doctor may be called “Ms.” instead of “Dr.” while male doctors are called “Dr.” This may make people pay less attention to __23__. Using the right titles is a small but important step toward treating everyone equally.",
+          questions: [
+            {
+              id: "k19", no: 19,
+              options: ["care for", "play a role", "break down barriers", "stop by"],
+              ans: 1, answer: "play a role", pts: 3,
+              ex: {
+                clue: "後接介系詞 in（在我們如何看待他人方面），表示「扮演角色／發揮作用」，故選 play a role。",
+                words: "title n. 稱謂，頭銜；play a role in ... 在……中扮演角色／發揮作用",
+                grammar: "主詞 titles 為複數，搭配原形動詞片語 play a role。",
+                opts_trans: ["照顧", "扮演角色（發揮作用）", "突破限制", "順道停留"],
+                why: "搭配 in how we see others，只有 play a role 語意通順。",
+                trans: "在英語中，稱謂在我們如何看待他人方面扮演著角色。"
+              }
+            },
+            {
+              id: "k20", no: 20,
+              options: ["Instead", "Similarly", "Typically", "Likewise"],
+              ans: 2, answer: "Typically", pts: 3,
+              ex: {
+                clue: "說明英文中的一般慣例：「通常」，男性不論已婚未婚都稱為 Mr.。",
+                words: "typically adv. 通常，一般地；whether ... or not 無論是否……",
+                grammar: "Typically 放句首並加逗號，表示一般情況。",
+                opts_trans: ["取而代之", "同樣地", "通常，一般地", "同樣地"],
+                why: "此处剛開始舉出男性稱謂的慣例，並非對照前一句，故選 Typically。",
+                trans: "通常，男性無論已婚或未婚都稱為「Mr.」。"
+              }
+            },
+            {
+              id: "k21", no: 21,
+              options: ["connection", "connected", "connect", "connector"],
+              ans: 1, answer: "connected", pts: 3,
+              ex: {
+                clue: "前有 be 動詞 are，後有介系詞 to，表示「與婚姻更緊密地連結在一起」，採被動語態 be connected to。",
+                words: "be connected to 與……有關聯／連結；marriage n. 婚姻",
+                grammar: "are + more closely + connected（過去分詞構成被動）。",
+                opts_trans: ["名詞：連結", "過去分詞／形容詞：被連結的", "原形動詞", "名詞：連接器"],
+                why: "女性稱謂是「被連結」到婚姻狀態，故選 connected。",
+                trans: "這項差異顯示女性的稱謂與婚姻有著更密切的關聯。"
+              }
+            },
+            {
+              id: "k22", no: 22,
+              options: ["works", "worked", "work", "working"],
+              ans: 3, answer: "working", pts: 3,
+              ex: {
+                clue: "主要動詞是 may be called，故空格需用分詞片語修飾 a woman（主動「擔任」醫生），選 working。",
+                words: "work as + 職業 擔任……；instead of 而不是",
+                grammar: "a woman working as a doctor（簡化自 who works as a doctor）。",
+                opts_trans: ["三單動詞", "過去式／過去分詞", "原形動詞", "現在分詞（正確）"],
+                why: "woman 主動擔任醫生且句子已有動詞，故選 working。",
+                trans: "例如，一位擔任醫生的女性可能會被稱為「Ms.」而不是「Dr.」。"
+              }
+            },
+            {
+              id: "k23", no: 23,
+              options: ["her skills and hard work", "her marriage and family", "her gender and age", "her appearance"],
+              ans: 0, answer: "her skills and hard work", pts: 3,
+              ex: {
+                clue: "把女醫師稱為 Ms. 而非專業頭銜 Dr.，會讓人忽略她作為醫生的「專業能力與努力」。",
+                words: "pay attention to 注意；skill n. 技能；equally adv. 平等地",
+                grammar: "pay less attention to + 名詞片語。",
+                opts_trans: ["她的技能與努力", "她的婚姻與家庭", "她的性別與年齡", "她的外表"],
+                why: "沒用專業稱謂 Dr. 會弱化其專業層面，最合理的是 (A)。",
+                trans: "這可能會讓人較少關注她的專業能力與努力。"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      id: "sec4",
+      shortTitle: "對話測驗",
+      title: "四、對話",
+      subtitle: "每題 3 分，共 15 分（根據對話選出最適當的答案）",
+      type: "choice",
+      points: 15,
+      questions: [
+        {
+          id: "d24", no: 24,
+          stem: "Elaine: Hi, George. May I borrow your highlighter?<br>George: Sure. Let me see ... Oh, I don’t have a highlighter today. Do you need a red pen?<br>Elaine: ___ I can ask someone else.<br>George: You can ask Yvonne. She uses at least three highlighters in her notes.",
+          options: ["How nice.", "Be careful.", "Never mind.", "Well done."],
+          ans: 2, answer: "Never mind.", pts: 3,
+          ex: {
+            clue: "George 說沒有螢光筆但可以借紅筆，Elaine 回應「沒關係，我可以問別人」。",
+            words: "Never mind. 沒關係，不用在意；highlighter n. 螢光筆；at least 至少",
+            grammar: "委婉謝絕他人替代方案的常用語：Never mind.",
+            opts_trans: ["真好。", "小心點。", "沒關係，別在意。", "做得好。"],
+            why: "承接「我可以去問別人」，最自然的是 (C) Never mind.。",
+            trans: "Elaine：嗨，George，我可以借你的螢光筆嗎？<br>George：好啊，我看看……喔，我今天沒帶。你需要紅筆嗎？<br>Elaine：沒關係，我可以問別人。<br>George：你可以問 Yvonne，她做筆記至少用三支螢光筆。"
+          }
+        },
+        {
+          id: "d25", no: 25,
+          stem: "Brian: Hi, I’m looking for David. He called about a problem with the copy machine.<br>David: That’s me! Thanks for coming.<br>Brian: ___<br>David: The copy machine can’t connect to our computers.",
+          options: ["What seems to be the problem?", "What do you suggest?", "How much did it cost?", "When did you get it?"],
+          ans: 0, answer: "What seems to be the problem?", pts: 3,
+          ex: {
+            clue: "David 回答「影印機無法連上我們的電腦」，可見 Brian 詢問的是「似乎是什麼問題？」。",
+            words: "copy machine 影印機；connect to 連接到；What seems to be the problem? 似乎有什麼問題？",
+            grammar: "seem to be + 名詞（看起來／似乎是……）。",
+            opts_trans: ["似乎是什麼問題？", "你建議什麼？", "這個多少錢？", "你什麼時候拿到的？"],
+            why: "Brian 前來排除故障，第一句自然是詢問故障狀況，選 (A)。",
+            trans: "Brian：嗨，我在找 David，他打電話來回報影印機有問題。<br>David：就是我！謝謝你過來。<br>Brian：似乎是什麼問題？<br>David：影印機連不上我們的電腦。"
+          }
+        },
+        {
+          id: "d26", no: 26,
+          stem: "Martha: That coat hanging over there looks really nice. How much is it?<br>Justin: Let me check. Oh, wow! It’s NT$3,000. Do you still want to try it on?<br>Martha: ___ I don’t want to spend that much on a coat.",
+          options: ["Count me in.", "Forget it.", "That’s fair.", "Perfect."],
+          ans: 1, answer: "Forget it.", pts: 3,
+          ex: {
+            clue: "聽到價錢要 3,000 元後，Martha 說「我不想花那麼多錢買一件外套」，表示放棄試穿「算了吧！」。",
+            words: "Forget it. 算了吧！；try on 試穿；Count me in. 算我一份。",
+            grammar: "spend + 金錢 + on + 商品。",
+            opts_trans: ["算我一份。", "算了吧。", "很合理。", "完美。"],
+            why: "覺得太貴決定不試穿，只有 (B) Forget it. 符合語意。",
+            trans: "Martha：掛在那邊的那件外套好好看，多少錢？<br>Justin：我看看。喔哇！新台幣三千元。你還想試穿嗎？<br>Martha：算了吧，我不想花那麼多錢買外套。"
+          }
+        },
+        {
+          id: "d27", no: 27,
+          stem: "Clara: Excuse me. I need to talk to Lisa about the new product design. ___<br>Frank: Lisa just stepped out for a minute.<br>Clara: I see. Could you tell her to call me when she’s back?<br>Frank: No problem.",
+          options: ["Do you know her phone number?", "Don’t overthink it.", "Nice to meet you.", "Can you get her for me?"],
+          ans: 3, answer: "Can you get her for me?", pts: 3,
+          ex: {
+            clue: "Frank 回答「Lisa 剛剛出去一下下」，可見 Clara 前一句請 Frank「幫我叫她一下」。",
+            words: "get sb. for me 幫我叫某人；step out 暫時外出，出去一下",
+            grammar: "Can you + VR ...?（請求協助）。",
+            opts_trans: ["你知道她的電話號碼嗎？", "別想太多了。", "很高興見到你。", "你能幫我叫她一下嗎？"],
+            why: "得知對方剛離開、接著請他回來後回電，前句最適合是 (D)。",
+            trans: "Clara：不好意思，我需要跟 Lisa 談新產品設計。你能幫我叫她一下嗎？<br>Frank：Lisa 剛走出去一下下。<br>Clara：了解。她回來時你能請她回電給我嗎？<br>Frank：沒問題。"
+          }
+        },
+        {
+          id: "d28", no: 28,
+          stem: "Freda: I’m sorry. My shopping cart（購物車）bumped into you. Are you all right?<br>Jacob: ___ I’m fine.<br>Freda: That’s good to hear. I wasn’t looking where I was going.<br>Jacob: It’s okay. Accidents happen.",
+          options: ["That’s terrible.", "Wish me luck.", "Worth a shot.", "No worries."],
+          ans: 3, answer: "No worries.", pts: 3,
+          ex: {
+            clue: "Freda 道歉後，Jacob 說「別放在心上，我沒事（No worries. I’m fine.）」，Freda 才安心說太好了。",
+            words: "No worries. 別擔心／沒關係；bump into 撞上；shopping cart 購物車",
+            grammar: "Accidents happen.（意外難免會發生。）用來寬慰對方。",
+            opts_trans: ["太糟糕了。", "祝我好運。", "值得一試。", "沒關係，別放在心上。"],
+            why: "接受道歉且表明沒事，選 (D) No worries.。",
+            trans: "Freda：對不起，我的購物車撞到你了。你還好嗎？<br>Jacob：沒關係，我沒事。<br>Freda：聽到你沒事真好，我剛剛沒在看路。<br>Jacob：沒事，意外難免。"
+          }
+        }
+      ]
+    },
+    {
+      id: "sec5a",
+      shortTitle: "閱讀 A",
+      title: "五、閱讀測驗（A 篇：第 29～31 題）",
+      subtitle: "每題 3 分，共 9 分（閱讀說明與智慧型手機廣告後作答）",
+      type: "cloze",
+      points: 9,
+      passages: [
+        {
+          id: "ra",
+          title: "<div class='rc-title'><span>Reading A｜智慧型手機平面廣告與性別角色</span></div><div class='rc-body'><p>In the past, some advertisements used traditional gender roles to attract customers. For example, men were often shown as successful workers while women were shown taking care of their homes. However, more and more people now see these ideas as <b>old-fashioned</b> and unfair. The smartphone ad below is an example of this kind of advertising. Read the ad and answer the questions.</p><div class='ad-card'><div class='ad-headline'>THE SMARTPHONE THAT FITS YOUR TRUE ROLE</div><div class='ad-stage'><div class='ad-panel left'><div class='ad-icons' aria-hidden='true'>📈 💵 💼</div><div class='ad-figure' aria-hidden='true'>👨‍💼📱</div><div class='ad-bubble'>Helps the <b>ambitious*</b> man build a great career!</div><div class='ad-role-badge'>For the smart businessman</div></div><div class='ad-phone-col'><div class='ad-phone'><div class='ad-phone-notch'></div><div class='ad-phone-screen'><div class='ad-phone-only'>Only</div><div class='ad-phone-price'>$599</div><div class='ad-phone-sub'>with a<br>1-year<br>contract</div></div><div class='ad-phone-btn'></div></div></div><div class='ad-panel right'><div class='ad-icons' aria-hidden='true'>👗 🧴 🍳</div><div class='ad-figure' aria-hidden='true'>👩‍🍳📱</div><div class='ad-bubble'>Helps the busy housewife manage a sweet home!</div><div class='ad-role-badge'>For the beautiful housewife</div></div></div><div class='ad-slogan'>A phone for <u>his</u> great success, a phone for <u>her</u> comfortable life.</div></div></div>",
+          text: "",
+          questions: [
+            {
+              id: "r29", no: 29,
+              stem: "What is the main problem with this advertisement?",
+              options: [
+                "It offers different prices for men and women.",
+                "It tells people that only men need a phone.",
+                "It shows men and women in fixed roles.",
+                "It only tries to attract rich customers."
+              ],
+              ans: 2, answer: "It shows men and women in fixed roles.", pts: 3,
+              ex: {
+                clue: "廣告標語寫著 fits your true role，左側把男性塑造成 smart businessman（聰明商務人士），右側把女性塑造成 beautiful housewife（美麗家庭主婦），明顯呈現刻板的固定性別角色。",
+                words: "advertisement n. 廣告；old-fashioned adj. 過時的；fixed role 固定角色",
+                grammar: "main problem 主要問題；both ... and ...。",
+                opts_trans: ["它對男女提供不同價格（統一只有 $599）。", "它告訴人們只有男性需要手機。", "它將男性與女性塑造成固定的角色。", "它只試圖吸引有錢的顧客。"],
+                why: "導言已指出這類廣告套用傳統性別刻板印象，故選 (C)。",
+                trans: "這則廣告的主要問題是什麼？→ 它把男性與女性描繪在固定的角色中。"
+              }
+            },
+            {
+              id: "r30", no: 30,
+              stem: "According to the slogan（標語）at the bottom, what does the phone bring to women?",
+              options: [
+                "An easier stay-at-home life.",
+                "A chance to get a better job.",
+                "A higher income every month.",
+                "More time with friends."
+              ],
+              ans: 0, answer: "An easier stay-at-home life.", pts: 3,
+              ex: {
+                clue: "廣告底部標語：A phone for his great success, a phone for her comfortable life.（為他的巨大成功而生，為她的舒適生活而生），對應更輕鬆的居家生活。",
+                words: "slogan n. 標語；comfortable adj. 舒適的；stay-at-home life 居家生活",
+                grammar: "according to 根據……。",
+                opts_trans: ["更輕鬆的居家生活。", "獲得更好工作的機會。", "每月更高的收入。", "更多和朋友相處的時間。"],
+                why: "廣告中女性區塊完全未提到工作、收入或社交時間，只談居家舒適生活，故選 (A)。",
+                trans: "根據底部的標語，這支手機為女性帶來什麼？→ 更輕鬆的居家生活。"
+              }
+            },
+            {
+              id: "r31", no: 31,
+              stem: "In the advertisement, what does the word “ambitious” mean?",
+              options: [
+                "Feeling relaxed, safe, and comfortable.",
+                "Having a strong desire for power and wealth.",
+                "Being responsible for daily cooking and cleaning.",
+                "Offering a special discount for a smartphone plan."
+              ],
+              ans: 1, answer: "Having a strong desire for power and wealth.", pts: 3,
+              ex: {
+                clue: "從左側對話框 Helps the ambitious* man build a great career! 以及鈔票、上升折線圖、金錢符號可推知，ambitious 意為「有野心的、雄心壯志的」。",
+                words: "ambitious [æmˋbɪʃəs] adj. 有野心的，雄心壯志的；desire n. 渴望；wealth n. 財富",
+                grammar: "a strong desire for + 名詞（對……的強烈渴望）。",
+                opts_trans: ["感到放鬆、安全且舒適。", "對權力與財富懷有強烈渴望。", "負責日常烹飪與打掃。", "提供智慧型手機方案的特別折扣。"],
+                why: "搭配 build a great career 與 smart businessman，ambitious 指追求成就、權力與財富，選 (B)。",
+                trans: "在這則廣告中，「ambitious」這個字是什麼意思？→ 對權力與財富有強烈渴望。"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      id: "sec5b",
+      shortTitle: "閱讀 B",
+      title: "五、閱讀測驗（B 篇：第 32～34 題）",
+      subtitle: "每題 3 分，共 9 分（閱讀短文後作答）",
+      type: "cloze",
+      points: 9,
+      passages: [
+        {
+          id: "rb",
+          title: "Reading B｜台灣修法保障夜間工作性別平權",
+          text: "Should laws decide whether men and women can work late at night? For many years, Taiwan’s Labor Standards Act (《勞動基準法》) did not allow women to work <b>night shifts</b> from 10 p.m. to 6 a.m. The rule was meant to keep women safe. However, some companies chose not to hire women because following the rule could cost them more money.<br><br>When looking at the law, judges pointed out several problems. First, keeping people safe is the government’s job. Second, working at night can affect everyone’s health, not just women’s. Moreover, the rule supported the old idea that women should stay home and take care of their families and housework. For these reasons, in August 2021, the Taiwanese government canceled this rule.<br><br>Today, both men and women in Taiwan can choose to work night shifts. However, special rules still protect women who are pregnant or have recently given birth. This change has made a move toward equal rights in the workplace.",
+          questions: [
+            {
+              id: "r32", no: 32,
+              stem: "What is the main idea of this passage?",
+              options: [
+                "People need a safer working environment.",
+                "More and more people are losing their jobs.",
+                "Taiwan has the longest working hours in the world.",
+                "Taiwan changed a law to promote gender equality."
+              ],
+              ans: 3, answer: "Taiwan changed a law to promote gender equality.", pts: 3,
+              ex: {
+                clue: "文章說明台灣《勞動基準法》原本禁止女性上大夜班，經過法官檢討後於 2021 年 8 月廢除該規定，朝職場性別平權邁進一步。",
+                words: "promote vt. 促進；night shift 夜班；judge n. 法官；pregnant adj. 懷孕的",
+                grammar: "to promote gender equality 表達修法目的。",
+                opts_trans: ["人們需要更安全的工作環境。", "越來越多的人正在失業。", "台灣擁有世界上最長的工時。", "台灣修法以促進性別平等。"],
+                why: "末句直接點題 This change has made a move toward equal rights in the workplace.，故選 (D)。",
+                trans: "這篇文章的主旨是什麼？→ 台灣修改法規以促進性別平等。"
+              }
+            },
+            {
+              id: "r33", no: 33,
+              stem: "Which of the following was NOT a reason for changing the law about night shifts?",
+              options: [
+                "Working at night could affect both men’s and women’s health.",
+                "The law supported old ideas about women’s roles at home.",
+                "The law gave women fewer chances to get jobs.",
+                "Many businesses were short of workers."
+              ],
+              ans: 3, answer: "Many businesses were short of workers.", pts: 3,
+              ex: {
+                clue: "文章提到的理由包含：公司為了省成本而不僱用女性 (C)、夜班影響所有人健康 (A)、延續女性該顧家的舊觀念 (B)，完全沒提到「企業缺工 (D)」。",
+                words: "be short of 缺乏；cancel vt. 取消，廢除；give birth 生產",
+                grammar: "NOT a reason 須找出文中未提及或錯誤的選項。",
+                opts_trans: ["上夜班會影響男女雙方的健康（文中提及）。", "該法律強化女性應顧家的舊觀念（文中提及）。", "該法律讓女性獲得工作的機會變少（文中提及）。", "許多企業面臨缺工（文中未提及）。"],
+                why: "僅 (D) 未出現在文章所列修法原因中。",
+                trans: "下列哪一項不是修改夜班法規的原因？→ 許多企業缺工。"
+              }
+            },
+            {
+              id: "r34", no: 34,
+              stem: "According to the new law, who are not allowed to work night shifts?",
+              options: [
+                "Mothers with newborn babies.",
+                "Men with health conditions.",
+                "People living far from work.",
+                "All female workers."
+              ],
+              ans: 0, answer: "Mothers with newborn babies.", pts: 3,
+              ex: {
+                clue: "最後一段明確指出：special rules still protect women who are pregnant or have recently given birth.（懷孕或剛生產的女性仍受特別規範保障）。",
+                words: "newborn baby 新生兒；recently adv. 最近；allow vt. 允許",
+                grammar: "who are pregnant or have recently given birth（關係子句限定保護對象）。",
+                opts_trans: ["剛生下新生兒的母親。", "有健康狀況的男性。", "住得離公司遠的人。", "所有女性員工。"],
+                why: "have recently given birth 直接對應 Mothers with newborn babies，故選 (A)。",
+                trans: "根據新規定，誰不被允許上夜班？→ 剛生下新生兒的母親。"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      id: "sec6",
+      shortTitle: "翻譯填充",
+      title: "六、填充",
+      subtitle: "每格 2 分，共 8 分（依中文與提示字母完成片語）",
+      type: "fill",
+      points: 8,
+      questions: [
+        {
+          id: "f35", no: 35,
+          cn: "一位好的經理人總是願意傾聽來自他或她團隊的不同意見。",
+          en: "A good manager is always ((0)) ((1)) listen to different opinions from his or her team.",
+          blanks: [
+            {label: "(w)", ans: "willing", accept: ["willing"]},
+            {label: "", ans: "to", accept: ["to"]}
+          ],
+          pts: 2,
+          ex: {
+            clue: "「願意做某事」的固定片語是 be willing to + VR。",
+            words: "be willing to + VR 願意做……；opinion n. 意見",
+            grammar: "is always willing to + 原形動詞 listen。",
+            trans: "一位好的經理人總是願意傾聽來自團隊的不同意見。"
+          }
+        },
+        {
+          id: "f36", no: 36,
+          cn: "Matthew 決定無論面臨多少困難都要追求自己的夢想。",
+          en: "Matthew decided to pursue his dream ((0)) ((1)) all the difficulties he would face.",
+          blanks: [
+            {label: "(r)", ans: "regardless", accept: ["regardless"]},
+            {label: "", ans: "of", accept: ["of"]}
+          ],
+          pts: 2,
+          ex: {
+            clue: "「無論，不管」對應片語 regardless of（後接名詞片語）。",
+            words: "regardless of 無論，不管；pursue vt. 追求；difficulty n. 困難",
+            grammar: "regardless of + 名詞片語 all the difficulties。",
+            trans: "Matthew 決定無論會面臨多少困難，都要追求自己的夢想。"
+          }
+        }
+      ]
+    },
+    {
+      id: "sec7",
+      shortTitle: "句子重組",
+      title: "七、句子重組",
+      subtitle: "每題 4 分，共 8 分（重組以下字詞成為文法正確的句子）",
+      type: "sentence",
+      points: 8,
+      questions: [
+        {
+          id: "s37", no: 37,
+          task: "and / Some stray animals（流浪動物）are / others / run away from home / abandoned by their owners,",
+          answer: "Some stray animals are abandoned by their owners, and others run away from home.",
+          accept: [
+            "Some stray animals are abandoned by their owners, and others run away from home."
+          ],
+          pts: 4,
+          ex: {
+            clue: "不限定範圍群體列舉兩項用 some ... and others ...；第一句採被動式 Some stray animals are abandoned by their owners,，第二句接 and others run away from home.。",
+            words: "stray animal 流浪動物；abandon vt. 遺棄；owner n. 主人",
+            grammar: "some ... and others ...（不限定範圍的對比列舉句型）。",
+            trans: "有些流浪動物是被主人遺棄的，有些則是從家裡逃出來的。"
+          }
+        },
+        {
+          id: "s38", no: 38,
+          task: "driving at night / road safety / People / must / pay close attention to",
+          answer: "People driving at night must pay close attention to road safety.",
+          accept: [
+            "People driving at night must pay close attention to road safety."
+          ],
+          pts: 4,
+          ex: {
+            clue: "主詞 People 後接現在分詞片語 driving at night（主動修飾），主要動詞片語為 must pay close attention to road safety.。",
+            words: "pay close attention to 密切注意；road safety 道路安全",
+            grammar: "N + V-ing 後位修飾主詞（簡化自 People who drive at night）。",
+            trans: "在夜間開車的人必須密切注意道路安全。"
+          }
+        }
+      ]
+    }
+  ]
+};
+</script>
+<script src="../assets/exam-engine.js"></script>
+</body>
+</html>
