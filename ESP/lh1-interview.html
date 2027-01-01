@@ -1,0 +1,1221 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Language Highlights 1｜面試英文自我介紹互動工坊（翰林技英 Choice 第四冊）</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link data-b4-fonts="1" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600;700&family=Noto+Sans+TC:wght@400;500;700&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg-canvas: #F8FAFC;
+    --bg-surface: #FFFFFF;
+    --bg-subtle: #F1F5F9;
+    --border-default: #E2E8F0;
+    --border-strong: #CBD5E1;
+    --text-primary: #0F172A;
+    --text-secondary: #475569;
+    --text-muted: #64748B;
+    --accent: #2563EB;
+    --accent-hover: #1D4ED8;
+    --accent-soft: #EFF6FF;
+    --accent-border: #BFDBFE;
+    --success: #16A34A;
+    --success-soft: #F0FDF4;
+    --danger: #DC2626;
+    --danger-soft: #FEF2F2;
+    --amber: #D97706;
+    --amber-soft: #FFFBEB;
+  }
+
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; width: 100%; overflow-x: clip; }
+  body {
+    background: var(--bg-canvas);
+    color: var(--text-primary);
+    font-family: 'Inter', 'Noto Sans TC', system-ui, -apple-system, sans-serif;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+  .wrap { max-width: 1040px; margin: 0 auto; padding: 16px; }
+  @media (min-width: 768px) { .wrap { padding: 24px; } }
+
+  /* Top nav */
+  .topbar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 16px; }
+  .back-link {
+    display: inline-flex; align-items: center; gap: 6px;
+    font-size: 13.5px; font-weight: 600; color: var(--text-secondary); text-decoration: none;
+    background: var(--bg-surface); border: 1px solid var(--border-strong);
+    padding: 8px 14px; border-radius: 10px; transition: border-color .15s, color .15s;
+  }
+  .back-link:hover { border-color: var(--accent); color: var(--accent); }
+  .unit-tag { font-family: 'JetBrains Mono', monospace; font-size: 12px; color: var(--text-muted); font-weight: 600; }
+
+  /* Hero */
+  .hero {
+    background: var(--bg-surface);
+    border: 1px solid var(--border-default);
+    border-radius: 16px;
+    padding: 20px 22px;
+    margin-bottom: 16px;
+    box-shadow: 0 1px 2px rgba(15, 23, 42, 0.05);
+  }
+  .hero-row { display: flex; flex-wrap: wrap; align-items: flex-start; justify-content: space-between; gap: 12px; }
+  .hero h1 {
+    font-family: 'Plus Jakarta Sans', 'Noto Sans TC', sans-serif;
+    font-size: clamp(22px, 3vw, 28px); font-weight: 800; letter-spacing: -0.02em;
+    margin: 0 0 6px; color: var(--text-primary); line-height: 1.25;
+  }
+  .hero p { margin: 0; font-size: 14.5px; color: var(--text-secondary); max-width: 700px; }
+  .hero-badge {
+    background: var(--accent-soft); border: 1px solid var(--accent-border); color: var(--accent);
+    font-size: 12px; font-weight: 700; padding: 5px 12px; border-radius: 9999px; white-space: nowrap;
+  }
+
+  /* Module Tabs */
+  .module-nav {
+    display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; margin-bottom: 18px;
+  }
+  @media (min-width: 720px) { .module-nav { grid-template-columns: repeat(4, 1fr); } }
+  .mod-btn {
+    border: 1px solid var(--border-default); background: var(--bg-surface); color: var(--text-secondary);
+    border-radius: 12px; padding: 11px 12px; text-align: left; cursor: pointer;
+    font-family: inherit; transition: border-color .15s, background-color .15s, color .15s;
+    display: flex; flex-direction: column; gap: 2px;
+  }
+  .mod-btn:hover { border-color: var(--accent); color: var(--text-primary); }
+  .mod-btn.active {
+    background: var(--accent); border-color: var(--accent); color: #FFFFFF;
+  }
+  .mod-num { font-family: 'JetBrains Mono', monospace; font-size: 11px; font-weight: 700; opacity: 0.85; }
+  .mod-lbl { font-size: 13.5px; font-weight: 700; line-height: 1.3; }
+
+  .module-panel { display: none; }
+  .module-panel.active { display: block; }
+
+  .card {
+    background: var(--bg-surface);
+    border: 1px solid var(--border-default);
+    border-radius: 16px;
+    padding: 20px;
+    margin-bottom: 16px;
+    box-shadow: 0 1px 2px rgba(15, 23, 42, 0.05);
+  }
+  .card-head {
+    display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px;
+    margin-bottom: 14px;
+  }
+  .card-head h2 {
+    font-family: 'Plus Jakarta Sans', 'Noto Sans TC', sans-serif;
+    font-size: 18px; font-weight: 800; letter-spacing: -0.015em; margin: 0; color: var(--text-primary);
+  }
+  .card-sub { margin: 2px 0 0; font-size: 13.5px; color: var(--text-secondary); }
+
+  /* Buttons */
+  .btn {
+    display: inline-flex; align-items: center; justify-content: center; gap: 6px;
+    font-family: inherit; font-size: 13px; font-weight: 600;
+    padding: 8px 13px; border-radius: 9px; border: 1px solid var(--border-strong);
+    background: var(--bg-surface); color: var(--text-primary); cursor: pointer;
+    transition: background-color .15s, border-color .15s, color .15s;
+  }
+  .btn:hover { border-color: var(--accent); color: var(--accent); }
+  .btn-primary { background: var(--accent); border-color: var(--accent); color: #FFFFFF; }
+  .btn-primary:hover { background: var(--accent-hover); border-color: var(--accent-hover); color: #FFFFFF; }
+  .btn-soft { background: var(--accent-soft); border-color: var(--accent-border); color: var(--accent); }
+  .btn-soft:hover { background: #DBEAFE; color: var(--accent-hover); }
+  .btn-sm { padding: 5px 10px; font-size: 12px; border-radius: 8px; }
+
+  /* Filter Pills */
+  .pill-row { display: flex; flex-wrap: wrap; gap: 7px; margin-bottom: 14px; }
+  .pill {
+    padding: 6px 13px; border-radius: 9999px; font-size: 12.5px; font-weight: 600;
+    border: 1px solid var(--border-default); background: var(--bg-subtle); color: var(--text-secondary);
+    cursor: pointer; font-family: inherit; transition: all .15s;
+  }
+  .pill:hover { border-color: var(--accent); color: var(--accent); }
+  .pill.active { background: var(--text-primary); border-color: var(--text-primary); color: #FFFFFF; }
+
+  /* Module 1: Vocab Grid */
+  .vocab-grid {
+    display: grid; grid-template-columns: repeat(1, minmax(0, 1fr)); gap: 10px;
+  }
+  @media (min-width: 520px) { .vocab-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  @media (min-width: 860px) { .vocab-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+
+  .v-card {
+    border: 1px solid var(--border-default); background: var(--bg-canvas);
+    border-radius: 12px; padding: 12px 14px;
+    display: flex; flex-direction: column; justify-content: space-between; gap: 8px;
+    transition: border-color .15s, background-color .15s;
+  }
+  .v-card:hover { border-color: var(--accent-border); background: var(--bg-surface); }
+  .v-top { display: flex; align-items: flex-start; justify-content: space-between; gap: 8px; }
+  .v-en { font-weight: 700; font-size: 15px; color: var(--text-primary); line-height: 1.3; word-break: break-word; }
+  .v-zh { font-size: 13px; color: var(--text-secondary); margin-top: 2px; }
+  .v-cat {
+    display: inline-block; font-size: 10.5px; font-weight: 700; padding: 2px 8px; border-radius: 9999px;
+    border: 1px solid transparent; align-self: flex-start;
+  }
+  .cat-personality { background: #E0F2FE; color: #0369A1; border-color: #BAE6FD; }
+  .cat-major { background: #FEF3C7; color: #92400E; border-color: #FDE68A; }
+  .cat-achievement { background: #DCFCE7; color: #166534; border-color: #BBF7D0; }
+  .cat-experience { background: #EEF2FF; color: #3730A3; border-color: #C7D2FE; }
+
+  .tts-ico {
+    width: 30px; height: 30px; border-radius: 8px; border: 1px solid var(--border-default);
+    background: var(--bg-surface); color: var(--text-secondary); cursor: pointer;
+    display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0; font-size: 14px;
+    transition: border-color .15s, color .15s, background-color .15s;
+  }
+  .tts-ico:hover { border-color: var(--accent); color: var(--accent); background: var(--accent-soft); }
+
+  .starter-list { display: grid; gap: 8px; }
+  .starter-item {
+    display: flex; align-items: center; justify-content: space-between; gap: 10px;
+    background: var(--bg-subtle); border: 1px solid var(--border-default); border-radius: 10px;
+    padding: 10px 14px;
+  }
+  .starter-en { font-size: 14px; font-weight: 600; color: var(--text-primary); }
+  .starter-zh { font-size: 12.5px; color: var(--text-secondary); margin-top: 2px; }
+
+  /* Module 2: Sample Breakdown */
+  .toggle-row { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-bottom: 14px; }
+  .chip-toggle {
+    display: inline-flex; align-items: center; gap: 6px; padding: 5px 10px; border-radius: 9999px;
+    font-size: 12px; font-weight: 600; border: 1px solid var(--border-strong); background: var(--bg-surface);
+    color: var(--text-secondary); cursor: pointer; font-family: inherit;
+  }
+  .chip-dot { width: 9px; height: 9px; border-radius: 9999px; display: inline-block; }
+  .chip-toggle.on { color: var(--text-primary); background: var(--bg-subtle); border-color: var(--text-primary); }
+
+  .sample-table { display: grid; gap: 10px; }
+  .sample-row {
+    display: grid; grid-template-columns: 1fr; gap: 8px;
+    border: 1px solid var(--border-default); border-radius: 12px; padding: 14px 16px;
+    background: var(--bg-surface); transition: background-color .15s, border-color .15s;
+  }
+  @media (min-width: 680px) { .sample-row { grid-template-columns: 170px 1fr; gap: 14px; align-items: start; } }
+  .sample-label-col { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+  @media (min-width: 680px) { .sample-label-col { flex-direction: column; align-items: flex-start; gap: 6px; } }
+  .part-badge { font-size: 12.5px; font-weight: 700; padding: 3px 10px; border-radius: 8px; }
+  .sample-en { font-size: 15px; line-height: 1.7; color: var(--text-primary); margin: 0; }
+  .sample-zh { font-size: 13.5px; line-height: 1.6; color: var(--text-secondary); margin: 8px 0 0; padding-top: 8px; border-top: 1px dashed var(--border-default); display: none; }
+  .sample-zh.show { display: block; }
+  .sample-tip { font-size: 12px; color: var(--text-muted); margin-top: 6px; }
+
+  /* Part highlight colors (restrained, high contrast) */
+  .hl-on .sample-row[data-part="opening"] { background: #EFF6FF; border-color: #93C5FD; }
+  .hl-on .sample-row[data-part="personality"] { background: #F0F9FF; border-color: #7DD3FC; }
+  .hl-on .sample-row[data-part="major"] { background: #FFFBEB; border-color: #FCD34D; }
+  .hl-on .sample-row[data-part="achievement"] { background: #F0FDF4; border-color: #86EFAC; }
+  .hl-on .sample-row[data-part="experience"] { background: #EEF2FF; border-color: #A5B4FC; }
+  .hl-on .sample-row[data-part="ending"] { background: #F8FAFC; border-color: #94A3B8; }
+
+  .pb-opening { background: #DBEAFE; color: #1E40AF; }
+  .pb-personality { background: #E0F2FE; color: #0369A1; }
+  .pb-major { background: #FEF3C7; color: #92400E; }
+  .pb-achievement { background: #DCFCE7; color: #166534; }
+  .pb-experience { background: #E0E7FF; color: #3730A3; }
+  .pb-ending { background: #E2E8F0; color: #334155; }
+
+  /* Module 3: Generator */
+  .gen-layout { display: grid; grid-template-columns: 1fr; gap: 16px; }
+  @media (min-width: 900px) { .gen-layout { grid-template-columns: 1.2fr 0.8fr; align-items: start; } }
+
+  .form-section {
+    border: 1px solid var(--border-default); border-radius: 12px; padding: 14px; margin-bottom: 12px;
+    background: var(--bg-canvas);
+  }
+  .form-section:last-child { margin-bottom: 0; }
+  .fs-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 10px; }
+  .fs-title { font-size: 13.5px; font-weight: 700; color: var(--text-primary); display: flex; align-items: center; gap: 6px; }
+  .field-grid { display: grid; grid-template-columns: 1fr; gap: 10px; }
+  @media (min-width: 560px) { .field-grid.two { grid-template-columns: 1fr 1fr; } }
+  .field label { display: block; font-size: 12px; font-weight: 600; color: var(--text-secondary); margin-bottom: 4px; }
+  .field input, .field select, .field textarea {
+    width: 100%; font-family: inherit; font-size: 13.5px; color: var(--text-primary);
+    background: var(--bg-surface); border: 1px solid var(--border-strong); border-radius: 8px;
+    padding: 8px 10px; outline: none; transition: border-color .15s, box-shadow .15s;
+  }
+  .field input:focus, .field select:focus, .field textarea:focus {
+    border-color: var(--accent); box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12);
+  }
+  .field textarea { resize: vertical; min-height: 54px; }
+  .tense-switch { display: inline-flex; background: var(--bg-subtle); border: 1px solid var(--border-default); border-radius: 9px; padding: 3px; gap: 3px; }
+  .tense-btn {
+    border: none; background: transparent; font-family: inherit; font-size: 12px; font-weight: 600;
+    color: var(--text-secondary); padding: 5px 10px; border-radius: 7px; cursor: pointer;
+  }
+  .tense-btn.active { background: var(--bg-surface); color: var(--accent); box-shadow: 0 1px 2px rgba(15, 23, 42, 0.08); }
+
+  .preview-sticky { position: sticky; top: 16px; }
+  .preview-box {
+    background: var(--bg-surface); border: 1.5px solid var(--accent-border); border-radius: 14px;
+    padding: 16px;
+  }
+  .preview-stats {
+    display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 12px;
+    font-family: 'JetBrains Mono', monospace; font-size: 11.5px; color: var(--text-secondary);
+  }
+  .stat-pill { background: var(--bg-subtle); border: 1px solid var(--border-default); border-radius: 8px; padding: 3px 9px; font-weight: 600; }
+  .script-output {
+    font-size: 14px; line-height: 1.75; color: var(--text-primary);
+    background: var(--bg-canvas); border: 1px solid var(--border-default); border-radius: 10px;
+    padding: 14px; white-space: pre-wrap; margin-bottom: 12px;
+  }
+  .script-output p { margin: 0 0 10px; }
+  .script-output p:last-child { margin-bottom: 0; }
+  .script-blank { color: var(--accent); font-weight: 600; text-decoration: underline dashed var(--accent-border); }
+  .action-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; }
+
+  /* Quick multi-select chips for Personality */
+  .trait-chips { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 6px; }
+  .trait-chip {
+    font-size: 12px; font-weight: 600; padding: 4px 10px; border-radius: 9999px;
+    border: 1px solid var(--border-strong); background: var(--bg-surface); color: var(--text-secondary);
+    cursor: pointer; font-family: inherit;
+  }
+  .trait-chip.sel { background: var(--accent-soft); border-color: var(--accent); color: var(--accent); }
+
+  /* Module 4: Quiz */
+  .quiz-score-bar {
+    display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px;
+    background: var(--bg-subtle); border: 1px solid var(--border-default); border-radius: 12px;
+    padding: 10px 14px; margin-bottom: 14px;
+  }
+  .q-card {
+    border: 1px solid var(--border-default); border-radius: 12px; padding: 14px 16px; margin-bottom: 12px;
+    background: var(--bg-surface);
+  }
+  .q-stem { font-size: 14.5px; font-weight: 600; color: var(--text-primary); margin: 0 0 10px; line-height: 1.55; }
+  .q-no { font-family: 'JetBrains Mono', monospace; color: var(--accent); margin-right: 6px; font-weight: 700; }
+  .opt-grid { display: grid; gap: 7px; }
+  @media (min-width: 600px) { .opt-grid { grid-template-columns: repeat(2, 1fr); } }
+  .opt-btn {
+    text-align: left; font-family: inherit; font-size: 13.5px; padding: 9px 12px;
+    border-radius: 9px; border: 1px solid var(--border-strong); background: var(--bg-canvas);
+    color: var(--text-primary); cursor: pointer; transition: border-color .15s, background-color .15s;
+  }
+  .opt-btn:hover:not(:disabled) { border-color: var(--accent); background: var(--accent-soft); }
+  .opt-btn.correct { background: var(--success-soft); border-color: var(--success); color: #14532D; font-weight: 700; }
+  .opt-btn.wrong { background: var(--danger-soft); border-color: var(--danger); color: #7F1D1D; }
+  .opt-btn:disabled { cursor: default; }
+  .q-ex {
+    margin-top: 10px; padding: 10px 12px; border-radius: 9px;
+    font-size: 13px; line-height: 1.55; background: var(--bg-subtle); border-left: 3px solid var(--accent);
+    display: none;
+  }
+  .q-ex.show { display: block; }
+  .q-ex.ok { background: var(--success-soft); border-left-color: var(--success); }
+  .q-ex.bad { background: var(--danger-soft); border-left-color: var(--danger); }
+
+  /* Toast */
+  .toast {
+    position: fixed; bottom: 20px; left: 50%; transform: translateX(-50%);
+    background: var(--text-primary); color: #FFFFFF; font-size: 13px; font-weight: 600;
+    padding: 9px 16px; border-radius: 10px; box-shadow: 0 6px 20px rgba(15, 23, 42, 0.25);
+    opacity: 0; pointer-events: none; transition: opacity .2s; z-index: 50;
+  }
+  .toast.show { opacity: 1; }
+
+  footer { text-align: center; font-size: 12px; color: var(--text-muted); margin-top: 24px; padding-bottom: 12px; }
+
+  /* Print-only A4 Learning Portfolio Worksheet */
+  .print-worksheet { display: none; }
+  @media print {
+    @page { size: A4 portrait; margin: 14mm 15mm; }
+    body { background: #FFFFFF !important; color: #000000 !important; font-size: 11pt; }
+    .topbar, .hero, .module-nav, .module-panel, footer, .toast { display: none !important; }
+    .wrap { max-width: 100%; padding: 0; }
+    .print-worksheet { display: block !important; }
+    .pw-title { font-size: 16pt; font-weight: 800; margin: 0 0 2px; border-bottom: 2px solid #0F172A; padding-bottom: 6px; }
+    .pw-sub { font-size: 9.5pt; color: #475569; margin: 4px 0 10px; }
+    .pw-meta { display: flex; flex-wrap: wrap; gap: 14px; font-size: 10pt; margin-bottom: 12px; }
+    .pw-table { width: 100%; border-collapse: collapse; margin-bottom: 14px; }
+    .pw-table th, .pw-table td { border: 1px solid #334155; padding: 7px 10px; vertical-align: top; text-align: left; font-size: 10pt; line-height: 1.55; }
+    .pw-table th { width: 25%; background: #F1F5F9 !important; -webkit-print-color-adjust: exact; print-color-adjust: exact; font-weight: 700; }
+    .pw-box { border: 1px solid #334155; padding: 10px 12px; border-radius: 4px; margin-bottom: 12px; }
+    .pw-box h3 { font-size: 10.5pt; margin: 0 0 6px; }
+    .pw-script { font-size: 10pt; line-height: 1.7; white-space: pre-wrap; margin: 0; }
+    .pw-feedback { min-height: 58px; font-size: 9.5pt; color: #475569; }
+    .pw-sig { display: flex; justify-content: space-between; font-size: 9.5pt; margin-top: 8px; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="topbar">
+    <a class="back-link" href="../index.html">← 返回首頁總覽</a>
+    <span class="unit-tag">ESP · Language Highlights 1 · 搭配 L03</span>
+  </div>
+
+  <header class="hero">
+    <div class="hero-row">
+      <div>
+        <h1>Self-introduction in an Interview</h1>
+        <p>面試英文自我介紹互動工坊 — 從技高群科特質詞彙、Rick Chen 範文拆解，到親手產出可列印的 A4 學習歷程自介單。</p>
+      </div>
+      <span class="hero-badge">課本 p.163–165</span>
+    </div>
+  </header>
+
+  <nav class="module-nav" aria-label="工坊模組切換">
+    <button type="button" class="mod-btn active" data-mod="m1">
+      <span class="mod-num">MODULE 1</span>
+      <span class="mod-lbl">群科與特質詞彙卡</span>
+    </button>
+    <button type="button" class="mod-btn" data-mod="m2">
+      <span class="mod-num">MODULE 2</span>
+      <span class="mod-lbl">範文六段結構拆解</span>
+    </button>
+    <button type="button" class="mod-btn" data-mod="m3">
+      <span class="mod-num">MODULE 3</span>
+      <span class="mod-lbl">自介產生器＆學習單</span>
+    </button>
+    <button type="button" class="mod-btn" data-mod="m4">
+      <span class="mod-num">MODULE 4</span>
+      <span class="mod-lbl">面試表達隨堂檢核</span>
+    </button>
+  </nav>
+
+  <!-- ===== MODULE 1: VOCABULARY ===== -->
+  <section id="m1" class="module-panel active">
+    <div class="card">
+      <div class="card-head">
+        <div>
+          <h2>1. 技高專業群科與個人特質詞彙卡（共 29 張）</h2>
+          <p class="card-sub">依課本 p.163 完整收錄四大面向，點擊喇叭即可聆聽美式發音。</p>
+        </div>
+      </div>
+      <div class="pill-row" id="vocabFilters"></div>
+      <div class="vocab-grid" id="vocabGrid"></div>
+    </div>
+
+    <div class="card">
+      <div class="card-head">
+        <div>
+          <h2>升學／求職面試五大核心句型</h2>
+          <p class="card-sub">課本 p.163 ② Introducing Yourself in a College or Job Interview</p>
+        </div>
+      </div>
+      <div class="starter-list" id="starterList"></div>
+    </div>
+  </section>
+
+  <!-- ===== MODULE 2: SAMPLE BREAKDOWN ===== -->
+  <section id="m2" class="module-panel">
+    <div class="card">
+      <div class="card-head">
+        <div>
+          <h2>2. 面試自介範文結構拆解（Rick Chen）</h2>
+          <p class="card-sub">課本 p.164 — <em>“Remember, you never get a second chance to make a first impression.”</em></p>
+        </div>
+        <div style="display:flex;flex-wrap:wrap;gap:8px;">
+          <button type="button" class="btn btn-soft btn-sm" id="toggleAllZhBtn">顯示中文翻譯</button>
+          <button type="button" class="btn btn-primary btn-sm" id="playFullSampleBtn">▶ 朗讀全文</button>
+          <button type="button" class="btn btn-sm" id="stopSampleBtn">■ 停止</button>
+        </div>
+      </div>
+
+      <div class="toggle-row" id="hlToggles">
+        <span style="font-size:12px;font-weight:700;color:var(--text-muted);">高亮標記：</span>
+        <button type="button" class="chip-toggle on" id="toggleHighlightBtn">
+          <span class="chip-dot" style="background:#2563EB;"></span>色彩區塊標示：開
+        </button>
+      </div>
+
+      <div class="sample-table hl-on" id="sampleTable"></div>
+    </div>
+  </section>
+
+  <!-- ===== MODULE 3: GENERATOR ===== -->
+  <section id="m3" class="module-panel">
+    <div class="card">
+      <div class="card-head">
+        <div>
+          <h2>3. Your Turn 互動自介產生器＆學習歷程單</h2>
+          <p class="card-sub">依課本 p.165 六段架構自由填寫或快選，右側即時組裝完整英文稿，並可直接列印成 A4 學習單。</p>
+        </div>
+        <div class="tense-switch" role="group" aria-label="身分時態切換">
+          <button type="button" class="tense-btn active" data-tense="current">在校生（現在式）</button>
+          <button type="button" class="tense-btn" data-tense="grad">畢業生（過去式）</button>
+        </div>
+      </div>
+
+      <div class="gen-layout">
+        <div id="genForm">
+          <!-- 1. Opening -->
+          <div class="form-section">
+            <div class="fs-head">
+              <span class="fs-title"><span class="part-badge pb-opening">1. Opening</span> 開場問候</span>
+            </div>
+            <div class="field-grid two">
+              <div class="field">
+                <label for="fGreeting">問候語</label>
+                <select id="fGreeting">
+                  <option value="Good morning.">Good morning.</option>
+                  <option value="Good afternoon.">Good afternoon.</option>
+                  <option value="Hello.">Hello.</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="fName">英文姓名（Your Name）</label>
+                <input id="fName" type="text" placeholder="例如：Amy Lin">
+              </div>
+            </div>
+            <div class="field" style="margin-top:8px;">
+              <label for="fSchool">學校名稱（Vocational High School）</label>
+              <input id="fSchool" type="text" placeholder="例如：Han-Lin Vocational High School">
+            </div>
+          </div>
+
+          <!-- 2. Personality -->
+          <div class="form-section">
+            <div class="fs-head">
+              <span class="fs-title"><span class="part-badge pb-personality">2. Personality</span> 個人特質</span>
+            </div>
+            <div class="field">
+              <label>點選 2 個代表你的特質形容詞（亦可自行於下方修改）</label>
+              <div class="trait-chips" id="traitChips"></div>
+              <input id="fTraits" type="text" placeholder="例如：adaptable and adventurous">
+            </div>
+            <div class="field-grid two" style="margin-top:8px;">
+              <div class="field">
+                <label for="fEnjoy">I enjoy ...（喜歡做的事 / V-ing）</label>
+                <input id="fEnjoy" type="text" placeholder="例如：challenges and learning new things">
+              </div>
+              <div class="field">
+                <label for="fGoodAt">I’m also good at ...（擅長 / V-ing）</label>
+                <input id="fGoodAt" type="text" placeholder="例如：working with others to come up with ideas">
+              </div>
+            </div>
+          </div>
+
+          <!-- 3. Major -->
+          <div class="form-section">
+            <div class="fs-head">
+              <span class="fs-title"><span class="part-badge pb-major">3. Major</span> 專業科別</span>
+            </div>
+            <div class="field-grid two">
+              <div class="field">
+                <label for="fMajorSelect">快選科別（課本群科）</label>
+                <select id="fMajorSelect">
+                  <option value="">-- 選擇科別 --</option>
+                  <option value="information management">Information Management（資管）</option>
+                  <option value="design">Design（設計）</option>
+                  <option value="foreign languages">Foreign Languages（外語）</option>
+                  <option value="computer science">Computer Science（電腦科學）</option>
+                  <option value="chemical engineering">Chemical Engineering（化工）</option>
+                  <option value="electrical engineering">Electrical Engineering（電機）</option>
+                  <option value="mechanical engineering">Mechanical Engineering（機械）</option>
+                  <option value="restaurant management">Restaurant Management（餐飲管理）</option>
+                  <option value="commerce and management">Commerce and Management（商業管理）</option>
+                  <option value="early childhood care and education">Early Childhood Care and Education（幼保）</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="fMajor">科別英文（可自行輸入）</label>
+                <input id="fMajor" type="text" placeholder="例如：electrical engineering">
+              </div>
+            </div>
+          </div>
+
+          <!-- 4. Achievement / Certification -->
+          <div class="form-section">
+            <div class="fs-head">
+              <span class="fs-title"><span class="part-badge pb-achievement">4. Achievement / Certification</span> 證照與成就</span>
+            </div>
+            <div class="field-grid two">
+              <div class="field">
+                <label for="fCert">I have passed ...（檢定／證照）</label>
+                <input id="fCert" type="text" placeholder="例如：the APCS test / TOEIC 650">
+              </div>
+              <div class="field">
+                <label for="fBesides">Besides, ...（比賽／得獎經歷）</label>
+                <input id="fBesides" type="text" placeholder="例如：I led my team to win a national contest">
+              </div>
+            </div>
+            <div class="field-grid two" style="margin-top:8px;">
+              <div class="field">
+                <label for="fImproved">not only improved my ...</label>
+                <input id="fImproved" type="text" placeholder="例如：coding skills / hands-on skills">
+              </div>
+              <div class="field">
+                <label for="fButAlso">but also ...（動詞片語）</label>
+                <input id="fButAlso" type="text" placeholder="例如：broadened my horizons">
+              </div>
+            </div>
+          </div>
+
+          <!-- 5. Other Experience -->
+          <div class="form-section">
+            <div class="fs-head">
+              <span class="fs-title"><span class="part-badge pb-experience">5. Other Experience</span> 幹部／社團／活動經驗</span>
+            </div>
+            <div class="field-grid two">
+              <div class="field">
+                <label for="fRole">擔任角色（I have been ...）</label>
+                <input id="fRole" type="text" placeholder="例如：class secretary for two years">
+              </div>
+              <div class="field">
+                <label for="fHelped">I helped ...（具體行動）</label>
+                <input id="fHelped" type="text" placeholder="例如：arrange a gift exchange party last Christmas">
+              </div>
+            </div>
+            <div class="field" style="margin-top:8px;">
+              <label for="fAlso">Also, I ...（校隊／志工／實習）</label>
+              <input id="fAlso" type="text" placeholder="例如：play on the school basketball team">
+            </div>
+            <div class="field-grid two" style="margin-top:8px;">
+              <div class="field">
+                <label for="fEnhanced">enhanced my ...（提升的能力）</label>
+                <input id="fEnhanced" type="text" placeholder="例如：organizational skills">
+              </div>
+              <div class="field">
+                <label for="fTaught">and taught me ...（學到的價值）</label>
+                <input id="fTaught" type="text" placeholder="例如：the importance of teamwork">
+              </div>
+            </div>
+          </div>
+
+          <!-- 6. Ending -->
+          <div class="form-section">
+            <div class="fs-head">
+              <span class="fs-title"><span class="part-badge pb-ending">6. Ending</span> 結尾收束</span>
+            </div>
+            <div class="field">
+              <label for="fTargetDept">（選填）申請系所／應徵單位（空白則使用範本預設 I look forward to joining you here.）</label>
+              <input id="fTargetDept" type="text" placeholder="例如：the Department of Information Management">
+            </div>
+          </div>
+        </div>
+
+        <!-- Live Preview -->
+        <div class="preview-sticky">
+          <div class="preview-box">
+            <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:8px;">
+              <strong style="font-size:15px;">即時英文自介預覽</strong>
+              <button type="button" class="btn btn-sm" id="loadSampleBtn">載入範例</button>
+            </div>
+            <div class="preview-stats">
+              <span class="stat-pill" id="wordCountPill">0 words</span>
+              <span class="stat-pill" id="timeEstPill">≈ 0 sec</span>
+            </div>
+            <div class="script-output" id="scriptOutput"></div>
+            <div class="action-grid">
+              <button type="button" class="btn btn-primary" id="copyScriptBtn">📋 複製全文</button>
+              <button type="button" class="btn btn-soft" id="speakScriptBtn">🔊 語音試聽</button>
+              <button type="button" class="btn" id="printWorksheetBtn">🖨 列印 A4 學習單</button>
+              <button type="button" class="btn" id="resetGenBtn">↺ 清空重填</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== MODULE 4: QUIZ ===== -->
+  <section id="m4" class="module-panel">
+    <div class="card">
+      <div class="card-head">
+        <div>
+          <h2>4. 面試表達隨堂檢核（5 題）</h2>
+          <p class="card-sub">即時判分並附上語法與情境詳解，檢驗你是否掌握面試自我介紹關鍵用法。</p>
+        </div>
+        <button type="button" class="btn btn-sm" id="resetQuizBtn">↺ 重新作答</button>
+      </div>
+      <div class="quiz-score-bar">
+        <span style="font-size:13.5px;font-weight:700;">目前得分：<span id="quizScore" style="font-family:'JetBrains Mono',monospace;color:var(--accent);">0</span> / 100</span>
+        <span id="quizProgress" style="font-size:12.5px;color:var(--text-secondary);">已答 0 / 5 題</span>
+      </div>
+      <div id="quizContainer"></div>
+    </div>
+  </section>
+
+  <footer>翰林技英 Choice 第四冊 · Language Highlights 1（ESP）· 本頁面為互動教學練習教材，僅供課堂使用。</footer>
+
+  <!-- Print-only Clean A4 Learning Portfolio Worksheet -->
+  <div class="print-worksheet" id="printWorksheet">
+    <h1 class="pw-title">Learning Portfolio Worksheet｜面試英文自我介紹學習單</h1>
+    <div class="pw-sub">翰林技英 Choice 第四冊 · Language Highlights 1（Self-introduction in an Interview）</div>
+    <div class="pw-meta">
+      <span>班級：____________</span>
+      <span>座號：______</span>
+      <span>姓名：________________</span>
+      <span>科別：________________</span>
+      <span>日期：____/____/____</span>
+    </div>
+    <table class="pw-table" id="pwTable">
+      <tbody></tbody>
+    </table>
+    <div class="pw-box">
+      <h3>Complete Self-introduction Script（完整自我介紹口說稿）</h3>
+      <p class="pw-script" id="pwScript"></p>
+    </div>
+    <div class="pw-box">
+      <h3>自我檢核與教師回饋（Teacher’s Feedback）</h3>
+      <div style="font-size:9.5pt;margin-bottom:6px;">
+        □ 已包含六大架構　□ 動詞時態一致（在校／畢業）　□ 具體舉出證照或經驗　□ 口語流暢度練習完成（建議 60–90 秒）
+      </div>
+      <div class="pw-feedback">教師評語／建議修正處：</div>
+      <div class="pw-sig">
+        <span>預估字數：<strong id="pwWords">0</strong> words</span>
+        <span>預估時間：<strong id="pwTime">0</strong> sec</span>
+        <span>教師簽章：__________________</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+"use strict";
+
+/* ===== 1. DATA: PDF P163 VOCABULARY (EXACT 29 ITEMS) ===== */
+const VOCAB_CATEGORIES = [
+  { id: "all", label: "全部（29）" },
+  { id: "personality", label: "Personality 個人特質（7）" },
+  { id: "major", label: "Major 專業群科（9）" },
+  { id: "achievement", label: "Achievement 成就證照（8）" },
+  { id: "experience", label: "Other Experience 經驗（5）" }
+];
+
+const VOCAB_ITEMS = [
+  // Personality (7)
+  { cat: "personality", catLabel: "Personality", en: "adventurous", zh: "愛冒險的", speak: "adventurous" },
+  { cat: "personality", catLabel: "Personality", en: "active", zh: "主動的", speak: "active" },
+  { cat: "personality", catLabel: "Personality", en: "adaptable", zh: "適應力強的", speak: "adaptable" },
+  { cat: "personality", catLabel: "Personality", en: "independent", zh: "獨立的", speak: "independent" },
+  { cat: "personality", catLabel: "Personality", en: "responsible", zh: "有責任感的", speak: "responsible" },
+  { cat: "personality", catLabel: "Personality", en: "easygoing", zh: "隨和的", speak: "easygoing" },
+  { cat: "personality", catLabel: "Personality", en: "practical / realistic", zh: "務實的", speak: "practical, realistic" },
+  // Major (9)
+  { cat: "major", catLabel: "Major", en: "Design", zh: "設計", speak: "Design" },
+  { cat: "major", catLabel: "Major", en: "Foreign Languages", zh: "外語", speak: "Foreign Languages" },
+  { cat: "major", catLabel: "Major", en: "Computer Science", zh: "電腦科學", speak: "Computer Science" },
+  { cat: "major", catLabel: "Major", en: "Chemical Engineering", zh: "化工", speak: "Chemical Engineering" },
+  { cat: "major", catLabel: "Major", en: "Electrical Engineering", zh: "電機", speak: "Electrical Engineering" },
+  { cat: "major", catLabel: "Major", en: "Mechanical Engineering", zh: "機械", speak: "Mechanical Engineering" },
+  { cat: "major", catLabel: "Major", en: "Restaurant Management", zh: "餐飲管理", speak: "Restaurant Management" },
+  { cat: "major", catLabel: "Major", en: "Commerce and Management", zh: "商業管理", speak: "Commerce and Management" },
+  { cat: "major", catLabel: "Major", en: "Early Childhood Care and Education", zh: "幼保", speak: "Early Childhood Care and Education" },
+  // Achievement (8)
+  { cat: "achievement", catLabel: "Achievement", en: "scholarship", zh: "獎學金", speak: "scholarship" },
+  { cat: "achievement", catLabel: "Achievement", en: "test", zh: "檢定", speak: "test" },
+  { cat: "achievement", catLabel: "Achievement", en: "contest", zh: "比賽", speak: "contest" },
+  { cat: "achievement", catLabel: "Achievement", en: "internship", zh: "實習", speak: "internship" },
+  { cat: "achievement", catLabel: "Achievement", en: "certification", zh: "專業證照", speak: "certification" },
+  { cat: "achievement", catLabel: "Achievement", en: "language certificate", zh: "語言證書", speak: "language certificate" },
+  { cat: "achievement", catLabel: "Achievement", en: "volunteer work", zh: "志願服務", speak: "volunteer work" },
+  { cat: "achievement", catLabel: "Achievement", en: "extracurricular activity", zh: "課外活動", speak: "extracurricular activity" },
+  // Other Experience (5)
+  { cat: "experience", catLabel: "Other Experience", en: "class / club leader", zh: "班長 / 社長", speak: "class leader, club leader" },
+  { cat: "experience", catLabel: "Other Experience", en: "class secretary", zh: "學藝股長", speak: "class secretary" },
+  { cat: "experience", catLabel: "Other Experience", en: "teacher’s assistant", zh: "小老師", speak: "teacher's assistant" },
+  { cat: "experience", catLabel: "Other Experience", en: "school team", zh: "校隊", speak: "school team" },
+  { cat: "experience", catLabel: "Other Experience", en: "intern", zh: "實習生", speak: "intern" }
+];
+
+const CORE_STARTERS = [
+  { en: "I am / graduated from Han-Lin Vocational High School.", zh: "我目前就讀於／畢業於翰林高工（高職）。" },
+  { en: "I would describe myself as adaptable and adventurous.", zh: "我會形容自己適應力強且樂於接受挑戰。" },
+  { en: "My major is / was information management, and I have passed the APCS test.", zh: "我的主修是／曾是資訊管理，且我已通過 APCS 檢定。" },
+  { en: "I have / had been class secretary for two years.", zh: "我已／曾擔任學藝股長兩年。" },
+  { en: "I look forward to joining the Department of Information Management.", zh: "我期待能加入資訊管理學系。" }
+];
+
+/* ===== 2. DATA: PDF P164 SAMPLE BREAKDOWN ===== */
+const SAMPLE_PARTS = [
+  {
+    id: "opening",
+    label: "Opening",
+    zhLabel: "開場問候",
+    badgeCls: "pb-opening",
+    en: "Good morning. / Hello. My name is Rick Chen. I am / graduated from Han-Lin Vocational High School.",
+    zh: "早安／您好。我叫陳瑞克（Rick Chen）。我目前就讀於／畢業於翰林高級職業學校。",
+    tip: "重點：清楚報出姓名與學校，在校生用 I am from；畢業生用 I graduated from。"
+  },
+  {
+    id: "personality",
+    label: "Personality",
+    zhLabel: "個人特質",
+    badgeCls: "pb-personality",
+    en: "I would describe myself as adaptable and adventurous. I enjoy challenges and learning new things. I’m also good at working with others to come up with ideas.",
+    zh: "我會形容自己是個適應力強且勇於冒險的人。我喜歡接受挑戰並學習新事物。我也擅長與他人合作激盪出好點子。",
+    tip: "重點：先給 2 個核心形容詞，再用 enjoy 與 good at 補充具體行為。"
+  },
+  {
+    id: "major",
+    label: "Major",
+    zhLabel: "專業科別",
+    badgeCls: "pb-major",
+    en: "My major is / was information management, and I work / worked really hard on my studies.",
+    zh: "我的主修是／曾是資訊管理，我在課業學習上非常努力。",
+    tip: "重點：注意時態與開場一致（is/work 或 was/worked）。"
+  },
+  {
+    id: "achievement",
+    label: "Achievement / Certification",
+    zhLabel: "證照與成就",
+    badgeCls: "pb-achievement",
+    en: "I have passed the APCS test. Besides, I led my team to win a national programming contest. These experiences not only improved my coding skills but also broadened my horizons.",
+    zh: "我已通過 APCS 檢定。此外，我曾帶領團隊贏得全國程式設計比賽。這些經驗不僅提升了我的程式能力，也拓展了我的視野。",
+    tip: "重點：善用 not only ... but also ... 同時呈現「專業技能」與「軟實力／視野」。"
+  },
+  {
+    id: "experience",
+    label: "Other Experience",
+    zhLabel: "其他經歷",
+    badgeCls: "pb-experience",
+    en: "I have / had been class secretary for two years. I helped arrange a gift exchange party last Christmas and worked closely with my classmates on a classroom decoration project. Also, I play / played on the school basketball team. These roles enhanced my organizational skills and taught me the importance of teamwork.",
+    zh: "我已／曾擔任學藝股長兩年。去年聖誕節我協助籌辦交換禮物派對，並與同學密切合作完成教室布置專案。此外，我也是／曾是學校籃球隊隊員。這些角色提升了我的組織能力，並教會我團隊合作的重要性。",
+    tip: "重點：最後一句總結學到的能力（enhanced ... and taught me ...）。"
+  },
+  {
+    id: "ending",
+    label: "Ending",
+    zhLabel: "結尾收束",
+    badgeCls: "pb-ending",
+    en: "I’m confident that my background and skills can meet your requirements. I look forward to joining you here. Thank you for considering my application.",
+    zh: "我有信心我的背景與技能能符合貴校／貴公司的要求。我期待能加入你們。感謝您審閱我的申請。",
+    tip: "重點：look forward to 後方必須接 V-ing（joining）！"
+  }
+];
+
+/* ===== 3. DATA: QUIZ (5 QUESTIONS) ===== */
+const QUIZ_QUESTIONS = [
+  {
+    no: 1,
+    stem: "I look forward to ___ the Department of Electrical Engineering next semester.",
+    opts: ["join", "joining", "joined", "to join"],
+    ans: 1,
+    ex: "look forward to 中的 to 是介系詞，後方必須接動名詞 V-ing 或名詞，故選 joining。"
+  },
+  {
+    no: 2,
+    stem: "If you want to say you have a strong sense of duty and finish tasks on time, which adjective best describes you?",
+    opts: ["easygoing", "adventurous", "responsible", "independent"],
+    ans: 2,
+    ex: "responsible 意為「有責任感的」；easygoing（隨和的）、adventurous（愛冒險的）、independent（獨立的）。"
+  },
+  {
+    no: 3,
+    stem: "These experiences not only improved my coding skills ___ broadened my horizons.",
+    opts: ["and also", "but also", "or also", "so also"],
+    ans: 1,
+    ex: "對等連接詞固定搭配為 not only A but also B（不僅 A 而且 B）。"
+  },
+  {
+    no: 4,
+    stem: "A student from a culinary program who wants to introduce their major should say: “My major is ___.”",
+    opts: ["Restaurant Management", "Mechanical Engineering", "Chemical Engineering", "Early Childhood Care and Education"],
+    ans: 0,
+    ex: "餐飲管理為 Restaurant Management；其餘分別為機械（Mechanical Engineering）、化工（Chemical Engineering）、幼保（Early Childhood Care and Education）。"
+  },
+  {
+    no: 5,
+    stem: "Which sentence is grammatically CORRECT for a current vocational high school senior?",
+    opts: [
+      "I am good at work with others.",
+      "I have been class secretary for two years.",
+      "I would describe myself as adapt and active.",
+      "I worked as teacher’s assistant since last year."
+    ],
+    ans: 1,
+    ex: "for two years 搭配現在完成式 have been 最正確；(A) good at 後應接 working；(C) as 後應接形容詞 adaptable；(D) since 應搭配現在完成式 have worked。"
+  }
+];
+
+/* ===== HELPERS ===== */
+function esc(s) {
+  return String(s == null ? "" : s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+}
+
+function showToast(msg) {
+  const t = document.getElementById("toast");
+  t.textContent = msg;
+  t.classList.add("show");
+  clearTimeout(showToast._tid);
+  showToast._tid = setTimeout(() => t.classList.remove("show"), 2200);
+}
+
+function speakText(text) {
+  if (!window.speechSynthesis) {
+    showToast("此瀏覽器不支援語音朗讀");
+    return;
+  }
+  try {
+    window.speechSynthesis.cancel();
+    const u = new SpeechSynthesisUtterance(text);
+    u.lang = "en-US";
+    u.rate = 0.9;
+    const vs = window.speechSynthesis.getVoices ? window.speechSynthesis.getVoices() : [];
+    const pref = vs.find(v => (v.name || "").includes("Google US English")) ||
+                 vs.find(v => /^en[-_]?US/i.test(v.lang || ""));
+    if (pref) u.voice = pref;
+    window.speechSynthesis.speak(u);
+  } catch (e) {
+    showToast("無法播放語音");
+  }
+}
+
+/* ===== MODULE SWITCHING ===== */
+document.querySelectorAll(".mod-btn").forEach(btn => {
+  btn.addEventListener("click", () => {
+    const id = btn.dataset.mod;
+    document.querySelectorAll(".mod-btn").forEach(b => b.classList.toggle("active", b === btn));
+    document.querySelectorAll(".module-panel").forEach(p => p.classList.toggle("active", p.id === id));
+    if (window.speechSynthesis) window.speechSynthesis.cancel();
+  });
+});
+
+/* ===== MODULE 1 RENDER ===== */
+let curVocabCat = "all";
+function renderVocabFilters() {
+  const el = document.getElementById("vocabFilters");
+  el.innerHTML = "";
+  VOCAB_CATEGORIES.forEach(c => {
+    const b = document.createElement("button");
+    b.type = "button";
+    b.className = "pill" + (c.id === curVocabCat ? " active" : "");
+    b.textContent = c.label;
+    b.addEventListener("click", () => {
+      curVocabCat = c.id;
+      renderVocabFilters();
+      renderVocabGrid();
+    });
+    el.appendChild(b);
+  });
+}
+
+function renderVocabGrid() {
+  const grid = document.getElementById("vocabGrid");
+  const list = curVocabCat === "all" ? VOCAB_ITEMS : VOCAB_ITEMS.filter(v => v.cat === curVocabCat);
+  grid.innerHTML = list.map(v => `
+    <div class="v-card">
+      <div class="v-top">
+        <div>
+          <div class="v-en">${esc(v.en)}</div>
+          <div class="v-zh">${esc(v.zh)}</div>
+        </div>
+        <button type="button" class="tts-ico" data-speak="${esc(v.speak)}" title="朗讀 ${esc(v.en)}" aria-label="朗讀 ${esc(v.en)}">🔊</button>
+      </div>
+      <span class="v-cat cat-${esc(v.cat)}">${esc(v.catLabel)}</span>
+    </div>
+  `).join("");
+  grid.querySelectorAll("[data-speak]").forEach(btn => {
+    btn.addEventListener("click", () => speakText(btn.dataset.speak));
+  });
+}
+
+function renderStarters() {
+  const el = document.getElementById("starterList");
+  el.innerHTML = CORE_STARTERS.map(s => `
+    <div class="starter-item">
+      <div>
+        <div class="starter-en">${esc(s.en)}</div>
+        <div class="starter-zh">${esc(s.zh)}</div>
+      </div>
+      <button type="button" class="tts-ico" data-speak="${esc(s.en)}" title="朗讀句型" aria-label="朗讀句型">🔊</button>
+    </div>
+  `).join("");
+  el.querySelectorAll("[data-speak]").forEach(btn => {
+    btn.addEventListener("click", () => speakText(btn.dataset.speak));
+  });
+}
+
+/* ===== MODULE 2 RENDER ===== */
+let showAllZh = false;
+let hlEnabled = true;
+
+function renderSampleTable() {
+  const table = document.getElementById("sampleTable");
+  table.classList.toggle("hl-on", hlEnabled);
+  table.innerHTML = SAMPLE_PARTS.map(p => `
+    <div class="sample-row" data-part="${p.id}">
+      <div class="sample-label-col">
+        <div>
+          <span class="part-badge ${p.badgeCls}">${esc(p.label)}</span>
+          <div style="font-size:12px;color:var(--text-secondary);margin-top:3px;font-weight:600;">${esc(p.zhLabel)}</div>
+        </div>
+        <button type="button" class="btn btn-sm" data-part-speak="${esc(p.en.replace(/\s*\/\s*/g, ' '))}">🔊 朗讀本段</button>
+      </div>
+      <div>
+        <p class="sample-en">${esc(p.en)}</p>
+        <div class="sample-tip">${esc(p.tip)}</div>
+        <p class="sample-zh ${showAllZh ? 'show' : ''}">${esc(p.zh)}</p>
+      </div>
+    </div>
+  `).join("");
+  table.querySelectorAll("[data-part-speak]").forEach(btn => {
+    btn.addEventListener("click", () => speakText(btn.dataset.partSpeak));
+  });
+}
+
+document.getElementById("toggleAllZhBtn").addEventListener("click", function () {
+  showAllZh = !showAllZh;
+  this.textContent = showAllZh ? "隱藏中文翻譯" : "顯示中文翻譯";
+  document.querySelectorAll("#sampleTable .sample-zh").forEach(el => el.classList.toggle("show", showAllZh));
+});
+
+document.getElementById("toggleHighlightBtn").addEventListener("click", function () {
+  hlEnabled = !hlEnabled;
+  this.classList.toggle("on", hlEnabled);
+  this.innerHTML = '<span class="chip-dot" style="background:#2563EB;"></span>色彩區塊標示：' + (hlEnabled ? "開" : "關");
+  document.getElementById("sampleTable").classList.toggle("hl-on", hlEnabled);
+});
+
+document.getElementById("playFullSampleBtn").addEventListener("click", () => {
+  const full = SAMPLE_PARTS.map(p => p.en
+    .replace("Good morning. / Hello.", "Good morning.")
+    .replace("am / graduated", "am")
+    .replace("is / was", "is")
+    .replace("work / worked", "work")
+    .replace("have / had", "have")
+    .replace("play / played", "play")
+  ).join(" ");
+  speakText(full);
+});
+document.getElementById("stopSampleBtn").addEventListener("click", () => {
+  if (window.speechSynthesis) window.speechSynthesis.cancel();
+});
+
+/* ===== MODULE 3: GENERATOR ===== */
+let curTense = "current";
+const TRAIT_LIST = ["adaptable", "adventurous", "active", "independent", "responsible", "easygoing", "practical", "realistic"];
+let selectedTraits = [];
+
+function renderTraitChips() {
+  const el = document.getElementById("traitChips");
+  el.innerHTML = TRAIT_LIST.map(t => `<button type="button" class="trait-chip${selectedTraits.includes(t) ? ' sel' : ''}" data-trait="${t}">${t}</button>`).join("");
+  el.querySelectorAll(".trait-chip").forEach(btn => {
+    btn.addEventListener("click", () => {
+      const t = btn.dataset.trait;
+      if (selectedTraits.includes(t)) {
+        selectedTraits = selectedTraits.filter(x => x !== t);
+      } else {
+        if (selectedTraits.length >= 2) selectedTraits.shift();
+        selectedTraits.push(t);
+      }
+      document.getElementById("fTraits").value = selectedTraits.join(" and ");
+      renderTraitChips();
+      updateScript();
+    });
+  });
+}
+
+document.querySelectorAll(".tense-btn").forEach(btn => {
+  btn.addEventListener("click", () => {
+    curTense = btn.dataset.tense;
+    document.querySelectorAll(".tense-btn").forEach(b => b.classList.toggle("active", b === btn));
+    updateScript();
+  });
+});
+
+document.getElementById("fMajorSelect").addEventListener("change", function () {
+  if (this.value) {
+    document.getElementById("fMajor").value = this.value;
+    updateScript();
+  }
+});
+
+const FIELD_IDS = ["fGreeting", "fName", "fSchool", "fTraits", "fEnjoy", "fGoodAt", "fMajor", "fCert", "fBesides", "fImproved", "fButAlso", "fRole", "fHelped", "fAlso", "fEnhanced", "fTaught", "fTargetDept"];
+FIELD_IDS.forEach(id => {
+  const el = document.getElementById(id);
+  el.addEventListener("input", updateScript);
+  el.addEventListener("change", updateScript);
+});
+
+function v(id, fallback) {
+  const raw = document.getElementById(id).value.trim();
+  return raw || fallback;
+}
+function ensurePeriod(s) {
+  if (!s) return "";
+  return /[.!?]$/.test(s) ? s : s + ".";
+}
+
+function buildSections() {
+  const isGrad = curTense === "grad";
+  const greet = v("fGreeting", "Good morning.");
+  const name = v("fName", "________");
+  const school = v("fSchool", "________");
+  const traits = v("fTraits", "________");
+  const enjoy = v("fEnjoy", "________");
+  const goodAt = v("fGoodAt", "________");
+  const major = v("fMajor", "________");
+  const cert = v("fCert", "________");
+  const besides = v("fBesides", "________");
+  const improved = v("fImproved", "________");
+  const butAlso = v("fButAlso", "________");
+  const role = v("fRole", "________");
+  const helped = v("fHelped", "________");
+  const also = v("fAlso", "________");
+  const enhanced = v("fEnhanced", "________");
+  const taught = v("fTaught", "________");
+  const target = document.getElementById("fTargetDept").value.trim();
+
+  const opening = `${greet} My name is ${name}. I ${isGrad ? "graduated from" : "am from"} ${ensurePeriod(school)}`;
+  const personality = `I would describe myself as ${ensurePeriod(traits)} I enjoy ${ensurePeriod(enjoy)} I’m also good at ${ensurePeriod(goodAt)}`;
+  const majorTxt = `My major ${isGrad ? "was" : "is"} ${major}, and I ${isGrad ? "worked" : "work"} really hard on my studies.`;
+  const achievement = `I have passed ${ensurePeriod(cert)} Besides, ${ensurePeriod(besides)} These experiences not only improved my ${improved} but also ${ensurePeriod(butAlso)}`;
+  const experience = `${isGrad ? "I had been" : "I have been"} ${ensurePeriod(role)} I helped ${ensurePeriod(helped)} Also, I ${ensurePeriod(also)} These roles enhanced my ${enhanced} and taught me ${ensurePeriod(taught)}`;
+  const ending = `I am confident that my background and skills can meet your requirements. I look forward to joining ${target || "you here"}. Thank you for considering my application.`;
+
+  return [
+    { label: "Opening", text: opening },
+    { label: "Personality", text: personality },
+    { label: "Major", text: majorTxt },
+    { label: "Achievement / Certification", text: achievement },
+    { label: "Other Experience", text: experience },
+    { label: "Ending", text: ending }
+  ];
+}
+
+function updateScript() {
+  const secs = buildSections();
+  const outEl = document.getElementById("scriptOutput");
+  outEl.innerHTML = secs.map(s => `<p>${esc(s.text).replace(/________/g, '<span class="script-blank">________</span>')}</p>`).join("");
+
+  const plainFull = secs.map(s => s.text).join("\n\n");
+  const words = plainFull.replace(/________/g, "").trim().split(/\s+/).filter(Boolean).length;
+  const estSec = Math.round((words / 125) * 60);
+  document.getElementById("wordCountPill").textContent = words + " words";
+  document.getElementById("timeEstPill").textContent = "≈ " + estSec + " sec";
+
+  // Sync print worksheet
+  const pwBody = document.querySelector("#pwTable tbody");
+  pwBody.innerHTML = secs.map(s => `<tr><th>${esc(s.label)}</th><td>${esc(s.text)}</td></tr>`).join("");
+  document.getElementById("pwScript").textContent = plainFull;
+  document.getElementById("pwWords").textContent = String(words);
+  document.getElementById("pwTime").textContent = String(estSec);
+}
+
+document.getElementById("loadSampleBtn").addEventListener("click", () => {
+  document.getElementById("fGreeting").value = "Good morning.";
+  document.getElementById("fName").value = "Rick Chen";
+  document.getElementById("fSchool").value = "Han-Lin Vocational High School";
+  selectedTraits = ["adaptable", "adventurous"];
+  renderTraitChips();
+  document.getElementById("fTraits").value = "adaptable and adventurous";
+  document.getElementById("fEnjoy").value = "challenges and learning new things";
+  document.getElementById("fGoodAt").value = "working with others to come up with ideas";
+  document.getElementById("fMajorSelect").value = "information management";
+  document.getElementById("fMajor").value = "information management";
+  document.getElementById("fCert").value = "the APCS test";
+  document.getElementById("fBesides").value = "I led my team to win a national programming contest";
+  document.getElementById("fImproved").value = "coding skills";
+  document.getElementById("fButAlso").value = "broadened my horizons";
+  document.getElementById("fRole").value = "class secretary for two years";
+  document.getElementById("fHelped").value = "arrange a gift exchange party last Christmas and worked closely with my classmates on a classroom decoration project";
+  document.getElementById("fAlso").value = "play on the school basketball team";
+  document.getElementById("fEnhanced").value = "organizational skills";
+  document.getElementById("fTaught").value = "the importance of teamwork";
+  document.getElementById("fTargetDept").value = "the Department of Information Management";
+  curTense = "current";
+  document.querySelectorAll(".tense-btn").forEach(b => b.classList.toggle("active", b.dataset.tense === "current"));
+  updateScript();
+  showToast("已載入 Rick Chen 範文");
+});
+
+document.getElementById("resetGenBtn").addEventListener("click", () => {
+  FIELD_IDS.forEach(id => {
+    const el = document.getElementById(id);
+    if (el.tagName === "SELECT") el.selectedIndex = 0;
+    else el.value = "";
+  });
+  document.getElementById("fMajorSelect").selectedIndex = 0;
+  selectedTraits = [];
+  renderTraitChips();
+  updateScript();
+  showToast("已清空欄位");
+});
+
+document.getElementById("copyScriptBtn").addEventListener("click", async () => {
+  const text = buildSections().map(s => s.text).join("\n\n");
+  try {
+    await navigator.clipboard.writeText(text);
+    showToast("已複製完整英文自介稿");
+  } catch (e) {
+    const ta = document.createElement("textarea");
+    ta.value = text;
+    document.body.appendChild(ta);
+    ta.select();
+    document.execCommand("copy");
+    ta.remove();
+    showToast("已複製完整英文自介稿");
+  }
+});
+
+document.getElementById("speakScriptBtn").addEventListener("click", () => {
+  const text = buildSections().map(s => s.text.replace(/________/g, "blank")).join(" ");
+  speakText(text);
+});
+
+document.getElementById("printWorksheetBtn").addEventListener("click", () => {
+  updateScript();
+  window.print();
+});
+
+/* ===== MODULE 4: QUIZ ===== */
+let quizState = {};
+function renderQuiz() {
+  const el = document.getElementById("quizContainer");
+  el.innerHTML = QUIZ_QUESTIONS.map((q, qi) => {
+    const st = quizState[qi];
+    const optsHtml = q.opts.map((opt, oi) => {
+      let cls = "opt-btn";
+      if (st !== undefined) {
+        if (oi === q.ans) cls += " correct";
+        else if (oi === st && oi !== q.ans) cls += " wrong";
+      }
+      return `<button type="button" class="${cls}" data-q="${qi}" data-o="${oi}" ${st !== undefined ? "disabled" : ""}>(${String.fromCharCode(65 + oi)}) ${esc(opt)}</button>`;
+    }).join("");
+    const exShow = st !== undefined;
+    const isOk = st === q.ans;
+    return `
+      <div class="q-card">
+        <p class="q-stem"><span class="q-no">Q${q.no}.</span>${esc(q.stem)}</p>
+        <div class="opt-grid">${optsHtml}</div>
+        <div class="q-ex ${exShow ? "show " + (isOk ? "ok" : "bad") : ""}">
+          ${exShow ? (isOk ? "<strong>答對了！</strong> " : "<strong>再看一次：</strong> ") + esc(q.ex) : ""}
+        </div>
+      </div>
+    `;
+  }).join("");
+
+  el.querySelectorAll(".opt-btn").forEach(btn => {
+    btn.addEventListener("click", () => {
+      const qi = Number(btn.dataset.q);
+      const oi = Number(btn.dataset.o);
+      if (quizState[qi] !== undefined) return;
+      quizState[qi] = oi;
+      renderQuiz();
+    });
+  });
+
+  const answered = Object.keys(quizState).length;
+  const correct = Object.keys(quizState).filter(k => quizState[k] === QUIZ_QUESTIONS[k].ans).length;
+  document.getElementById("quizScore").textContent = String(correct * 20);
+  document.getElementById("quizProgress").textContent = `已答 ${answered} / ${QUIZ_QUESTIONS.length} 題`;
+}
+
+document.getElementById("resetQuizBtn").addEventListener("click", () => {
+  quizState = {};
+  renderQuiz();
+});
+
+/* ===== INIT ===== */
+renderVocabFilters();
+renderVocabGrid();
+renderStarters();
+renderSampleTable();
+renderTraitChips();
+updateScript();
+renderQuiz();
+</script>
+</body>
+</html>
