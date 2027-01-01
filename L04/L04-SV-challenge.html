@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>L04 S+V 句構挑戰｜Science in the Kitchen｜翰林技英 Choice 第四冊</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link data-b4-fonts="1" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600;700&family=Noto+Sans+TC:wght@400;500;700&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="stylesheet" href="../assets/sv-engine.css">
+</head>
+<body class="bg-slate-100 min-h-screen text-slate-800">
+<div id="sv-root"></div>
+<script>
+"use strict";
+window.SV_DATA = {
+  title: "L04 Science in the Kitchen — S+V Challenge",
+  subtitle: "逐段拆解課文全部 23 個句子（含過去分詞片語與 until / not... until...），依序點擊每組主詞 (S) 與動詞 (V)！",
+  homeUrl: "../index.html",
+  tabs: [
+    { id: "intro", label: "導論｜Dr. Cook" },
+    { id: "fries_steps", label: "薯條｜食譜步驟" },
+    { id: "fries_sci", label: "薯條｜蒸氣效應" },
+    { id: "steak_steps", label: "牛排｜食譜步驟" },
+    { id: "steak_sci", label: "牛排｜梅納反應" },
+    { id: "end", label: "結語｜廚房大師" }
+  ],
+  sentences: [
+    /* Intro */
+    {
+      section: "intro",
+      words: ["This cookbook", "was written", "by a foodie called Dr. Cook,", "who", "is", "also a scientist."],
+      pairs: [
+        { subject: "This cookbook", verb: "was written" },
+        { subject: "who", verb: "is" }
+      ],
+      translation: {
+        parts: [
+          { text: "這本食譜書", type: "s" },
+          { text: "是被撰寫", type: "v" },
+          { text: "由一位名叫 Cook 博士的美食家（過去分詞片語 called...），" },
+          { text: "他", type: "s" },
+          { text: "也是", type: "v" },
+          { text: "一位科學家。" }
+        ]
+      }
+    },
+    {
+      section: "intro",
+      words: ["His recipes", "show", "that", "cooking", "is", "all about science."],
+      pairs: [
+        { subject: "His recipes", verb: "show" },
+        { subject: "cooking", verb: "is" }
+      ],
+      translation: {
+        parts: [
+          { text: "他的食譜", type: "s" },
+          { text: "顯示", type: "v" },
+          { text: "烹飪", type: "s" },
+          { text: "全都是", type: "v" },
+          { text: "關於科學的。" }
+        ]
+      }
+    },
+    {
+      section: "intro",
+      words: ["Here", "are", "two of his recipes designed for beginners."],
+      pairs: [
+        { subject: "two of his recipes designed for beginners.", verb: "are" }
+      ],
+      translation: {
+        parts: [
+          { text: "這裡" },
+          { text: "有", type: "v" },
+          { text: "兩道專為初學者設計的食譜（過去分詞片語 designed...）。", type: "s" }
+        ]
+      }
+    },
+
+    /* Fries Steps */
+    {
+      section: "fries_steps",
+      words: ["Peel", "and", "cut", "the potatoes into strips."],
+      pairs: [
+        { subject: null, verb: "Peel", skip: true },
+        { subject: null, verb: "cut", skip: true }
+      ],
+      translation: {
+        parts: [
+          { text: "（你）", type: "s", implicit: true },
+          { text: "削皮", type: "v" },
+          { text: "並" },
+          { text: "切", type: "v" },
+          { text: "馬鈴薯成細長條。（祈使句省略主詞）" }
+        ]
+      }
+    },
+    {
+      section: "fries_steps",
+      words: ["Put", "the strips", "in cold water for 30 minutes."],
+      pairs: [
+        { subject: null, verb: "Put", skip: true }
+      ],
+      translation: {
+        parts: [
+          { text: "（你）", type: "s", implicit: true },
+          { text: "放", type: "v" },
+          { text: "這些馬鈴薯條在冷水中泡 30 分鐘。" }
+        ]
+      }
+    },
+    {
+      section: "fries_steps",
+      words: ["Dry", "the potatoes", "so", "the oil", "won’t spit", "during frying."],
+      pairs: [
+        { subject: null, verb: "Dry", skip: true },
+        { subject: "the oil", verb: "won’t spit" }
+      ],
+      translation: {
+        parts: [
+          { text: "（你）", type: "s", implicit: true },
+          { text: "擦乾", type: "v" },
+          { text: "馬鈴薯，" },
+          { text: "這樣" },
+          { text: "熱油", type: "s" },
+          { text: "才不會濺出", type: "v" },
+          { text: "在油炸期間。" }
+        ]
+      }
+    },
+    {
+      section: "fries_steps",
+      words: ["Deep-fry", "the potatoes", "until golden brown."],
+      pairs: [
+        { subject: null, verb: "Deep-fry", skip: true }
+      ],
+      translation: {
+        parts: [
+          { text: "（你）", type: "s", implicit: true },
+          { text: "油炸", type: "v" },
+          { text: "馬鈴薯" },
+          { text: "直到（until）呈金黃色為止。" }
+        ]
+      }
+    },
+
+    /* Fries Science */
+    {
+      section: "fries_sci",
+      words: ["Water", "helps remove", "extra starch", "from the potatoes."],
+      pairs: [
+        { subject: "Water", verb: "helps remove" }
+      ],
+      translation: {
+        parts: [
+          { text: "水", type: "s" },
+          { text: "有助於去除", type: "v" },
+          { text: "多餘的澱粉" },
+          { text: "從馬鈴薯裡。" }
+        ]
+      }
+    },
+    {
+      section: "fries_sci",
+      words: ["What’s more,", "when", "the potatoes", "are fried,", "the water near their surface", "turns into", "steam."],
+      pairs: [
+        { subject: "the potatoes", verb: "are fried," },
+        { subject: "the water near their surface", verb: "turns into" }
+      ],
+      translation: {
+        parts: [
+          { text: "而且，當" },
+          { text: "馬鈴薯", type: "s" },
+          { text: "被油炸時，", type: "v" },
+          { text: "靠近表面的水分", type: "s" },
+          { text: "會轉變成", type: "v" },
+          { text: "蒸氣。" }
+        ]
+      }
+    },
+    {
+      section: "fries_sci",
+      words: ["As", "the outer layer", "dries out,", "it", "becomes", "crispy,", "keeping oil on the surface and stopping too much water from escaping."],
+      pairs: [
+        { subject: "the outer layer", verb: "dries out," },
+        { subject: "it", verb: "becomes" }
+      ],
+      translation: {
+        parts: [
+          { text: "隨著" },
+          { text: "外層", type: "s" },
+          { text: "變乾，", type: "v" },
+          { text: "它", type: "s" },
+          { text: "變得", type: "v" },
+          { text: "酥脆，" },
+          { text: "把油留在表面並阻止過多水分逸散（現在分詞構句）。" }
+        ]
+      }
+    },
+    {
+      section: "fries_sci",
+      words: ["Thanks to this steaming effect,", "in the end,", "the potatoes", "become", "soft inside and crispy outside."],
+      pairs: [
+        { subject: "the potatoes", verb: "become" }
+      ],
+      translation: {
+        parts: [
+          { text: "由於這種蒸氣效應，最後，" },
+          { text: "馬鈴薯", type: "s" },
+          { text: "變得", type: "v" },
+          { text: "內軟外脆。" }
+        ]
+      }
+    },
+
+    /* Steak Steps */
+    {
+      section: "steak_steps",
+      words: ["Mix", "the cola, salt, pepper, and soy sauce", "in a bowl."],
+      pairs: [
+        { subject: null, verb: "Mix", skip: true }
+      ],
+      translation: {
+        parts: [
+          { text: "（你）", type: "s", implicit: true },
+          { text: "混合", type: "v" },
+          { text: "可樂、鹽、胡椒和醬油在碗中。" }
+        ]
+      }
+    },
+    {
+      section: "steak_steps",
+      words: ["Put", "the steaks", "in this mixture for an hour."],
+      pairs: [
+        { subject: null, verb: "Put", skip: true }
+      ],
+      translation: {
+        parts: [
+          { text: "（你）", type: "s", implicit: true },
+          { text: "放", type: "v" },
+          { text: "牛排在這個混合液裡醃一小時。" }
+        ]
+      }
+    },
+    {
+      section: "steak_steps",
+      words: ["Heat", "a pan for 30 seconds", "then", "add", "the oil."],
+      pairs: [
+        { subject: null, verb: "Heat", skip: true },
+        { subject: null, verb: "add", skip: true }
+      ],
+      translation: {
+        parts: [
+          { text: "（你）", type: "s", implicit: true },
+          { text: "加熱", type: "v" },
+          { text: "平底鍋 30 秒，然後" },
+          { text: "加入", type: "v" },
+          { text: "食用油。" }
+        ]
+      }
+    },
+    {
+      section: "steak_steps",
+      words: ["Place", "the steaks in the pan", "when", "the oil", "is smoking."],
+      pairs: [
+        { subject: null, verb: "Place", skip: true },
+        { subject: "the oil", verb: "is smoking." }
+      ],
+      translation: {
+        parts: [
+          { text: "（你）", type: "s", implicit: true },
+          { text: "放置", type: "v" },
+          { text: "牛排進鍋裡，當" },
+          { text: "油", type: "s" },
+          { text: "正在冒煙時。", type: "v" }
+        ]
+      }
+    },
+    {
+      section: "steak_steps",
+      words: ["Fry", "the steaks", "until", "they", "turn", "brown."],
+      pairs: [
+        { subject: null, verb: "Fry", skip: true },
+        { subject: "they", verb: "turn" }
+      ],
+      translation: {
+        parts: [
+          { text: "（你）", type: "s", implicit: true },
+          { text: "煎", type: "v" },
+          { text: "牛排，直到（until）" },
+          { text: "它們", type: "s" },
+          { text: "轉變為", type: "v" },
+          { text: "褐色為止。" }
+        ]
+      }
+    },
+
+    /* Steak Science */
+    {
+      section: "steak_sci",
+      words: ["The acid in the cola", "helps break down", "proteins,", "making tough meat tender."],
+      pairs: [
+        { subject: "The acid in the cola", verb: "helps break down" }
+      ],
+      translation: {
+        parts: [
+          { text: "可樂裡的酸", type: "s" },
+          { text: "有助於分解", type: "v" },
+          { text: "蛋白質，" },
+          { text: "使堅硬的肉變得軟嫩（現在分詞構句）。" }
+        ]
+      }
+    },
+    {
+      section: "steak_sci",
+      words: ["The sugar in the cola", "adds", "flavor to the steak", "and also", "speeds up", "the Maillard Reaction."],
+      pairs: [
+        { subject: "The sugar in the cola", verb: "adds" },
+        { subject: null, verb: "speeds up", skip: true }
+      ],
+      translation: {
+        parts: [
+          { text: "可樂裡的糖", type: "s" },
+          { text: "增添", type: "v" },
+          { text: "牛排的風味，並且也" },
+          { text: "加速", type: "v" },
+          { text: "梅納反應。" }
+        ]
+      }
+    },
+    {
+      section: "steak_sci",
+      words: ["This reaction between sugar and protein at high temperatures", "gives", "the steak its beautiful brown color and smell."],
+      pairs: [
+        { subject: "This reaction between sugar and protein at high temperatures", verb: "gives" }
+      ],
+      translation: {
+        parts: [
+          { text: "這種糖和蛋白質在高溫下的反應", type: "s" },
+          { text: "賦予", type: "v" },
+          { text: "牛排美麗的棕色澤和香氣。" }
+        ]
+      }
+    },
+    {
+      section: "steak_sci",
+      words: ["For this reason,", "don’t put", "the meat in", "until", "the pan", "is", "hot enough."],
+      pairs: [
+        { subject: null, verb: "don’t put", skip: true },
+        { subject: "the pan", verb: "is" }
+      ],
+      translation: {
+        parts: [
+          { text: "因此，（你）", type: "s", implicit: true },
+          { text: "別放", type: "v" },
+          { text: "肉進去，直到（not... until）" },
+          { text: "鍋子", type: "s" },
+          { text: "是", type: "v" },
+          { text: "夠熱時才放。" }
+        ]
+      }
+    },
+    {
+      section: "steak_sci",
+      words: ["Once completed,", "the dish", "will be", "perfect in both color and taste."],
+      pairs: [
+        { subject: "the dish", verb: "will be" }
+      ],
+      translation: {
+        parts: [
+          { text: "一旦完成（保留連接詞的過去分詞構句），" },
+          { text: "這道菜", type: "s" },
+          { text: "將會是", type: "v" },
+          { text: "色香味俱佳。" }
+        ]
+      }
+    },
+
+    /* Ending */
+    {
+      section: "end",
+      words: ["After reading these two recipes,", "you", "can try", "them at home."],
+      pairs: [
+        { subject: "you", verb: "can try" }
+      ],
+      translation: {
+        parts: [
+          { text: "讀完這兩道食譜後（保留連接詞的現在分詞構句），" },
+          { text: "你", type: "s" },
+          { text: "可以試做", type: "v" },
+          { text: "它們在家裡。" }
+        ]
+      }
+    },
+    {
+      section: "end",
+      words: ["As long as", "you", "understand", "a little science", "and", "keep practicing,", "you", "can become", "a master of the kitchen."],
+      pairs: [
+        { subject: "you", verb: "understand" },
+        { subject: null, verb: "keep practicing,", skip: true },
+        { subject: "you", verb: "can become" }
+      ],
+      translation: {
+        parts: [
+          { text: "只要" },
+          { text: "你", type: "s" },
+          { text: "了解", type: "v" },
+          { text: "一點科學並" },
+          { text: "持續練習，", type: "v" },
+          { text: "你", type: "s" },
+          { text: "就能成為", type: "v" },
+          { text: "廚房大師。" }
+        ]
+      }
+    }
+  ]
+};
+</script>
+<script src="../assets/sv-engine.js"></script>
+</body>
+</html>
