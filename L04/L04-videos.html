@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>L04 教學影片｜Science in the Kitchen｜翰林技英 Choice 第四冊</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link data-b4-fonts="1" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600;700&family=Noto+Sans+TC:wght@400;500;700&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+  tailwind.config = { theme: { extend: { fontFamily: { sans: ['Inter','Noto Sans TC','sans-serif'], display: ['Plus Jakarta Sans','Noto Sans TC','sans-serif'], mono: ['JetBrains Mono','monospace'] } } } };
+</script>
+</head>
+<body class="bg-slate-50 min-h-screen text-slate-900 font-sans antialiased">
+<div class="max-w-5xl mx-auto p-4 md:p-6">
+    <div class="flex flex-wrap items-center justify-between gap-3 mb-5">
+        <a href="../index.html" class="inline-flex items-center gap-1.5 text-sm font-semibold text-slate-700 hover:text-blue-700 bg-white px-3.5 py-2 rounded-xl border border-slate-300 transition">← 返回首頁總覽</a>
+        <div class="text-xs font-mono text-slate-500">L04 · 教學影片專區</div>
+    </div>
+
+    <header class="bg-white rounded-2xl border border-slate-200 p-6 mb-5 shadow-sm">
+        <div class="flex flex-wrap items-start justify-between gap-3">
+            <div>
+                <h1 class="font-display text-2xl md:text-3xl font-extrabold tracking-tight text-slate-900">Science in the Kitchen</h1>
+                <p class="text-slate-600 mt-1 text-sm md:text-base">課文導讀動畫（黃金脆薯×可樂牛排的廚房科學）與兩大核心文法微課程</p>
+            </div>
+            <span class="bg-amber-50 border border-amber-200 text-amber-800 text-xs font-bold px-3 py-1.5 rounded-full shrink-0">影片即將上線</span>
+        </div>
+    </header>
+
+    <div id="tabs" class="flex flex-wrap gap-2 mb-5"></div>
+
+    <section class="bg-white rounded-2xl border border-slate-200 overflow-hidden mb-5 shadow-sm">
+        <div class="aspect-video bg-slate-900 w-full relative">
+            <iframe id="ytFrame" class="w-full h-full hidden" src="" title="教學影片播放器" frameborder="0"
+                referrerpolicy="strict-origin-when-cross-origin"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                allowfullscreen></iframe>
+            <div id="ytPlaceholder" class="w-full h-full flex flex-col items-center justify-center text-center px-6 bg-slate-900 text-white">
+                <span id="phStatus" class="inline-block text-xs font-bold px-3 py-1 rounded-full bg-slate-800 text-amber-300 border border-slate-700 mb-3">影片後製中</span>
+                <h3 id="phTitle" class="font-display text-lg md:text-2xl font-extrabold max-w-2xl mb-2"></h3>
+                <p id="phDesc" class="text-slate-300 text-sm md:text-base max-w-xl leading-relaxed"></p>
+                <p class="mt-4 text-xs text-slate-400">可先點擊下方章節卡片瀏覽各段重點，或前往字卡與 S+V 句構挑戰預習。</p>
+            </div>
+        </div>
+        <div class="p-5 md:p-6">
+            <div class="flex flex-wrap items-start justify-between gap-3 mb-2">
+                <h2 id="vidTitle" class="font-display text-lg md:text-xl font-bold text-slate-900"></h2>
+                <a id="ytExtLink" href="#" target="_blank" rel="noopener"
+                    class="hidden inline-flex items-center gap-1.5 text-sm font-bold text-red-700 hover:bg-red-100 bg-red-50 border border-red-200 px-3.5 py-1.5 rounded-lg transition shrink-0">前往 YouTube 觀看 ↗</a>
+            </div>
+            <p id="vidSummary" class="text-slate-600 text-sm md:text-base mb-5 leading-relaxed"></p>
+
+            <div class="border-t border-slate-100 pt-4">
+                <h3 class="text-xs font-bold text-slate-500 mb-2.5">章節段落導覽</h3>
+                <div id="chapters" class="flex flex-wrap gap-2"></div>
+                <div id="chapterPreview" class="hidden mt-3 bg-blue-50 border border-blue-200 text-blue-900 text-sm rounded-xl px-4 py-3"></div>
+            </div>
+        </div>
+    </section>
+
+    <section class="bg-white rounded-2xl border border-slate-200 p-5 md:p-6 shadow-sm">
+        <h3 class="font-display font-bold text-slate-900 text-base mb-3">影片上線前的建議預習順序</h3>
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-2.5 text-sm font-semibold">
+            <a href="L04-flashcards.html" class="px-3.5 py-2.5 rounded-xl bg-blue-600 text-white hover:bg-blue-700 transition text-center">1. 單字字卡</a>
+            <a href="L04-SV-challenge.html" class="px-3.5 py-2.5 rounded-xl bg-blue-50 text-blue-700 hover:bg-blue-100 border border-blue-200 transition text-center">2. S+V 句構挑戰</a>
+            <a href="L04-sentence-pattern.html" class="px-3.5 py-2.5 rounded-xl bg-white text-slate-800 hover:border-blue-600 hover:text-blue-700 border border-slate-300 transition text-center">3. 句型手冊練習</a>
+            <a href="L04-exercises.html" class="px-3.5 py-2.5 rounded-xl bg-white text-slate-800 hover:border-blue-600 hover:text-blue-700 border border-slate-300 transition text-center">4. 課本 Exercises</a>
+        </div>
+    </section>
+
+    <footer class="text-center text-slate-500 text-xs mt-8 pb-6">
+        翰林技英 Choice 第四冊 · L04 教學影片專區
+    </footer>
+</div>
+
+<script>
+"use strict";
+const VIDEOS = [
+  {
+    id: "",
+    tab: "課文導讀動畫：廚房裡的科學與可樂牛排",
+    duration: "預估 2:40",
+    status: "影片即將上線",
+    title: "Science in the Kitchen｜廚房裡的科學與可樂牛排",
+    summary: "跟著美食家兼科學家 Dr. Cook 動手做兩道初學者食譜，圖解「泡水去澱粉＋蒸氣效應」如何炸出內軟外脆的薯條，以及「酸質軟化＋梅納反應」如何讓可樂牛排色香味俱佳。",
+    chapters: [
+      { sec: 0, time: "Ch.1", label: "開場｜Dr. Cook 與度量單位", note: "認識食譜常用縮寫 tbsp、tsp、oz、g、ml，以及 Dr. Cook 的核心理念：cooking is all about science。" },
+      { sec: 30, time: "Ch.2", label: "黃金薯條｜食譜四步驟", note: "削皮切條 → 泡冷水 30 分鐘 → 擦乾防噴油 → 油炸至金黃（Deep-fry the potatoes until golden brown）。" },
+      { sec: 65, time: "Ch.3", label: "科學揭密｜蒸氣效應", note: "水幫助去除多餘澱粉；油炸時表層水分化為蒸氣，外層變脆鎖水阻油（soft inside and crispy outside）。" },
+      { sec: 100, time: "Ch.4", label: "可樂牛排｜食譜五步驟", note: "混合可樂與調味料醃一小時，熱鍋加油冒煙後再下肉，煎至棕色（Fry the steaks until they turn brown）。" },
+      { sec: 130, time: "Ch.5", label: "科學揭密｜梅納反應", note: "可樂中的酸分解蛋白質讓肉變軟嫩，糖分在高溫下加速梅納反應，帶出迷人色澤與香氣。" }
+    ]
+  },
+  {
+    id: "",
+    tab: "文法微課 1：until / not... until...",
+    duration: "預估 1:30",
+    status: "規劃製作中",
+    title: "until 直到……為止 ＆ not ... until ... 直到……才……",
+    summary: "用時間軸視覺化對比肯定句（動作持續到終止點）與否定句（動作直到起始點才發生），並掌握「until 子句以現在簡單式代替未來式」的統測高頻考點。",
+    chapters: [
+      { sec: 0, time: "00:00", label: "課文三句導入", note: "Deep-fry ... until golden brown / Fry ... until they turn brown / don’t put the meat in until the pan is hot enough。" },
+      { sec: 20, time: "00:20", label: "肯定句：終止時間點", note: "Grace usually studies until 11 p.m.（持續念書，到晚上 11 點停止）。" },
+      { sec: 45, time: "00:45", label: "否定句：起始時間點", note: "David didn’t eat anything until dinner.（晚餐之前沒吃，到晚餐才開始吃）。" },
+      { sec: 68, time: "01:08", label: "未來時間的時態陷阱", note: "Chloe won’t buy the smartphone until its price drops.（子句用現在簡單式 drops）。" }
+    ]
+  },
+  {
+    id: "",
+    tab: "文法微課 2：保留連接詞之分詞構句簡化",
+    duration: "預估 1:40",
+    status: "規劃製作中",
+    title: "保留連接詞之分詞構句簡化（Once Vpp / After V-ing）",
+    summary: "整合本課三大重點：N + Vpp 過去分詞片語、保留連接詞的過去分詞構句（Once completed）與現在分詞構句（After reading），一次掌握主被動與否定句 not 的位置。",
+    chapters: [
+      { sec: 0, time: "00:00", label: "N + Vpp 後位修飾", note: "a foodie (who is) called Dr. Cook / recipes (that are) designed for beginners。" },
+      { sec: 25, time: "00:25", label: "哪些連接詞要保留？", note: "因果（because/since/as）常省略；時間（when/after/before）與條件讓步（if/once/although）常保留。" },
+      { sec: 52, time: "00:52", label: "被動 Vpp vs. 主動 V-ing", note: "Once (it is) completed, the dish ... vs. After (you) reading these two recipes, you ..." },
+      { sec: 78, time: "01:18", label: "否定構句 not 放哪裡？", note: "Not understanding the question / Although not seriously damaged（not 放分詞前面）。" }
+    ]
+  }
+];
+
+let currentIdx = 0;
+
+function renderTabs() {
+  const tabsEl = document.getElementById('tabs');
+  tabsEl.innerHTML = '';
+  VIDEOS.forEach((v, i) => {
+    const btn = document.createElement('button');
+    btn.type = 'button';
+    btn.className = (i === currentIdx)
+      ? 'px-4 py-2 rounded-xl font-bold text-sm bg-slate-900 text-white transition cursor-pointer'
+      : 'px-4 py-2 rounded-xl font-semibold text-sm bg-white text-slate-700 border border-slate-300 hover:border-blue-600 transition cursor-pointer';
+    btn.textContent = v.tab + '（' + v.duration + '）';
+    btn.addEventListener('click', () => selectVideo(i, 0, false));
+    tabsEl.appendChild(btn);
+  });
+}
+
+function buildEmbedUrl(id, startSec, autoplay) {
+  const params = new URLSearchParams({ rel: '0', playsinline: '1' });
+  if (startSec > 0) params.set('start', String(startSec));
+  if (autoplay) params.set('autoplay', '1');
+  return 'https://www.youtube.com/embed/' + id + '?' + params.toString();
+}
+
+function selectVideo(idx, startSec, autoplay) {
+  currentIdx = idx;
+  const v = VIDEOS[idx];
+  renderTabs();
+  document.getElementById('vidTitle').textContent = v.title;
+  document.getElementById('vidSummary').textContent = v.summary;
+  const frame = document.getElementById('ytFrame');
+  const ph = document.getElementById('ytPlaceholder');
+  const ext = document.getElementById('ytExtLink');
+  const preview = document.getElementById('chapterPreview');
+  preview.classList.add('hidden');
+
+  if (v.id) {
+    frame.classList.remove('hidden');
+    ph.classList.add('hidden');
+    ext.classList.remove('hidden');
+    frame.src = buildEmbedUrl(v.id, startSec, autoplay);
+    ext.href = 'https://www.youtube.com/watch?v=' + v.id + (startSec > 0 ? '&t=' + startSec + 's' : '');
+  } else {
+    frame.classList.add('hidden');
+    ph.classList.remove('hidden');
+    ext.classList.add('hidden');
+    document.getElementById('phStatus').textContent = v.status;
+    document.getElementById('phTitle').textContent = v.title;
+    document.getElementById('phDesc').textContent = v.summary;
+  }
+
+  const chEl = document.getElementById('chapters');
+  chEl.innerHTML = '';
+  v.chapters.forEach((ch, ci) => {
+    const b = document.createElement('button');
+    b.type = 'button';
+    b.className = 'px-3 py-1.5 rounded-lg text-xs md:text-sm font-semibold bg-slate-100 hover:bg-blue-50 hover:text-blue-700 text-slate-700 border border-slate-200 transition cursor-pointer';
+    b.innerHTML = '<span class="font-mono text-slate-500 mr-1.5">' + ch.time + '</span>' + ch.label;
+    b.addEventListener('click', () => {
+      if (v.id) {
+        selectVideo(idx, ch.sec, true);
+      } else {
+        chEl.querySelectorAll('button').forEach((x, xi) => {
+          x.className = xi === ci
+            ? 'px-3 py-1.5 rounded-lg text-xs md:text-sm font-bold bg-blue-600 text-white border border-blue-600 transition cursor-pointer'
+            : 'px-3 py-1.5 rounded-lg text-xs md:text-sm font-semibold bg-slate-100 hover:bg-blue-50 hover:text-blue-700 text-slate-700 border border-slate-200 transition cursor-pointer';
+        });
+        preview.textContent = ch.time + ' ' + ch.label + '：' + (ch.note || '');
+        preview.classList.remove('hidden');
+      }
+    });
+    chEl.appendChild(b);
+  });
+}
+
+selectVideo(0, 0, false);
+</script>
+</body>
+</html>
