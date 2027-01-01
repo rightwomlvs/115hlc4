@@ -1,0 +1,735 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>R34 第 3～4 課複習｜學習評量卷（翰林技英 Choice 第四冊）</title>
+<link rel="stylesheet" href="../assets/exam-engine.css">
+<style>
+  .passage .ptitle:has(.rc-body) > span{width:100%}
+  .passage p:empty{display:none}
+  .rc-title{font-weight:700;color:var(--accent-dark);font-size:15px;margin-bottom:8px;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:6px}
+  .rc-body{font-weight:400;color:#1f2430;font-size:14.8px;line-height:1.8}
+  .rc-body p{margin:0 0 8px}
+  .rc-body p:last-child{margin-bottom:0}
+  .poster-card{background:#fff;border:2.5px solid #0f172a;border-radius:14px;overflow:hidden;margin:10px 0 8px;box-shadow:0 3px 10px rgba(15,23,42,.08)}
+  .poster-hero{background:linear-gradient(135deg,#0f766e 0%,#0d9488 100%);color:#fff;text-align:center;padding:16px 14px 14px}
+  .poster-hero-top{display:flex;justify-content:center;align-items:center;gap:14px;font-size:28px;line-height:1;margin-bottom:6px}
+  .poster-hero h3{margin:0 0 6px;font-size:21px;font-weight:900;letter-spacing:.02em;color:#fff}
+  .poster-hero p{margin:0;font-size:14px;line-height:1.5;color:#f0fdfa}
+  .poster-inner{padding:14px 16px}
+  .poster-lessons{display:grid;gap:8px;margin-bottom:12px}
+  .poster-lesson{display:grid;grid-template-columns:138px 1fr;gap:10px;align-items:start;background:#f8fafc;border:1.5px solid #cbd5e1;border-radius:9px;padding:9px 12px;font-size:14px;line-height:1.55}
+  .poster-lesson-title{font-weight:800;color:#0f766e;white-space:nowrap}
+  .poster-info{background:#f0fdfa;border:1.5px solid #5eead4;border-radius:10px;padding:10px 14px;margin-bottom:10px}
+  .poster-info-head{font-weight:800;color:#0f766e;font-size:14.2px;margin-bottom:6px}
+  .poster-info ul{margin:0;padding-left:18px;font-size:13.8px;line-height:1.65;color:#1e293b}
+  .poster-cta{text-align:center;border-top:1.5px dashed #94a3b8;padding-top:10px;font-size:13.8px;line-height:1.6;color:#1e293b}
+  .poster-cta .poster-url{display:inline-block;background:#0f172a;color:#fff;padding:3px 12px;border-radius:999px;font-family:ui-monospace,SFMono-Regular,Consolas,monospace;font-size:12.5px;margin:2px 2px}
+  @media (max-width:640px){.poster-lesson{grid-template-columns:1fr;gap:2px}.poster-hero h3{font-size:18px}}
+  @media print{.poster-card{border-color:#000 !important;box-shadow:none !important}.poster-hero{background:#f3f4f6 !important;color:#000 !important;border-bottom:1.5px solid #000}.poster-hero h3,.poster-hero p{color:#000 !important}.poster-info{background:#fff !important;border-color:#666 !important}.poster-cta .poster-url{background:#f3f4f6 !important;color:#000 !important;border:1px solid #000}}
+</style>
+</head>
+<body>
+<div id="exam-root"></div>
+<script>
+"use strict";
+window.EXAM_META = {
+  unit: "R34",
+  unitEn: "Review: Lessons 3–4",
+  unitZh: "第 3～4 課複習（L03 打破性別刻板＋L04 廚房裡的科學）｜G4K 學習評量卷：作答、計分、四類詳解與 A4 列印",
+  badge: "Review L3–L4｜115下 技高英文 Choice 版（四）學習評量卷（第 6 回）",
+  theme: "teal",
+  mode: "standard",
+  gateKey: "assessments",
+  homeUrl: "../index.html",
+  configUrl: "../config.json",
+  sourceNote: "題目來源：翰林出版 115 下技術型高中 G4K 學習評量卷－英文（4）C 版（第 3～4 課複習）。本頁面為互動教學練習教材，僅供課堂使用。"
+};
+
+window.DATA = {
+  num: 6,
+  en: "Review: Lessons 3–4",
+  zh: "第 3～4 課複習（L03 Your Job, Your Choice / L04 Science in the Kitchen）",
+  sections: [
+    {
+      id: "sec1",
+      shortTitle: "文意字彙",
+      title: "一、文意字彙",
+      subtitle: "每題 2 分，共 20 分（1～7 題依句意選字；8～10 題選出與畫底線字意思最接近的答案）",
+      type: "choice",
+      points: 20,
+      questions: [
+        {
+          id: "v1", no: 1,
+          stem: "Those ___ cookies looked so delicious that I couldn’t stop eating them.",
+          options: ["effective", "homemade", "separate", "complete"],
+          ans: 1, answer: "homemade", pts: 2,
+          ex: {
+            clue: "那些「自製的／手工做的」餅乾看起來太好吃了，我停不下來。",
+            words: "homemade [ˋhomˋmed] adj. 自製的，家常的；so + adj. + that 如此……以致於……",
+            grammar: "couldn’t stop + V-ing（忍不住一直……）。",
+            opts_trans: ["有效的", "自製的，家常的", "分開的", "完整的"],
+            why: "形容 cookies 最自然貼切的形容詞是 homemade。",
+            trans: "那些自製餅乾看起來太美味了，以至於我停不下來一直吃。"
+          }
+        },
+        {
+          id: "v2", no: 2,
+          stem: "Part of the old tunnel（隧道）___ during the earthquake and blocked the entrance.",
+          options: ["collapsed", "peeled", "overcame", "abandoned"],
+          ans: 0, answer: "collapsed", pts: 2,
+          ex: {
+            clue: "地震時舊隧道的一部分「倒塌／坍塌」並堵住了入口。",
+            words: "collapse [kəˋlæps] vi. 倒塌，崩潰；tunnel n. 隧道；earthquake n. 地震；block vt. 阻塞",
+            grammar: "collapsed 與 blocked 為對等過去式動詞。",
+            opts_trans: ["倒塌，坍塌", "削皮", "克服", "拋棄"],
+            why: "隧道因地震坍塌阻擋入口，只有 collapsed 符合語意。",
+            trans: "舊隧道的一部分在地震期間倒塌並堵住了入口。"
+          }
+        },
+        {
+          id: "v3", no: 3,
+          stem: "The YouTuber deleted his latest video after receiving hundreds of ___ comments.",
+          options: ["cosmetic", "qualified", "negative", "effective"],
+          ans: 2, answer: "negative", pts: 2,
+          ex: {
+            clue: "收到數百則「負面」評論後，YouTuber 刪除了他的最新影片。",
+            words: "negative [ˋnɛgətɪv] adj. 負面的（ANT positive）；delete vt. 刪除；comment n. 評論",
+            grammar: "after + V-ing（在……之後）。",
+            opts_trans: ["化妝的", "合格的", "負面的", "有效的"],
+            why: "導致刪除影片的評論應為負面評價，故選 negative。",
+            trans: "這位 YouTuber 在收到數百則負面留言後，刪除了他最新的影片。"
+          }
+        },
+        {
+          id: "v4", no: 4,
+          stem: "The soft jazz（爵士樂）music in the restaurant has a relaxing ___ on the customers.",
+          options: ["master", "effect", "strip", "recipe"],
+          ans: 1, answer: "effect", pts: 2,
+          ex: {
+            clue: "固定片語 have a(n) ... effect on ...（對……有……影響／效果）。",
+            words: "effect [ɪˋfɛkt] n. [C, U] 效果，影響；have an effect on 對……產生影響；jazz n. 爵士樂",
+            grammar: "形容詞 relaxing 修飾名詞 effect。",
+            opts_trans: ["大師；精通", "效果，影響", "細條", "食譜"],
+            why: "搭配 has a relaxing ___ on ...，必選 effect。",
+            trans: "餐廳裡輕柔的爵士樂對顧客有放鬆的效果。"
+          }
+        },
+        {
+          id: "v5", no: 5,
+          stem: "The boy ___ apologized after stepping on a woman’s foot by accident.",
+          options: ["likewise", "similarly", "digitally", "immediately"],
+          ans: 3, answer: "immediately", pts: 2,
+          ex: {
+            clue: "不小心踩到一位女士的腳後，男孩「立刻」道歉。",
+            words: "immediately [ɪˋmidɪɪtlɪ] adv. 立即，馬上；apologize vi. 道歉；by accident 意外地",
+            grammar: "副詞修飾動詞 apologized。",
+            opts_trans: ["同樣地", "相似地", "數位地", "立即地，馬上"],
+            why: "踩到他人腳後當下道歉，只有 immediately 合理。",
+            trans: "那男孩不小心踩到一位女士的腳後，立刻道歉。"
+          }
+        },
+        {
+          id: "v6", no: 6,
+          stem: "Robert tried a(n) ___ Taiwanese breakfast, including soy milk and rice balls.",
+          options: ["typical", "crispy", "tough", "equal"],
+          ans: 0, answer: "typical", pts: 2,
+          ex: {
+            clue: "豆漿與飯糰是「典型的」台灣早餐。",
+            words: "typical [ˋtɪpɪkḷ] adj. 典型的，具代表性的；soy milk 豆漿；rice ball 飯糰",
+            grammar: "a typical Taiwanese breakfast（一份典型的台式早餐）。",
+            opts_trans: ["典型的", "酥脆的", "堅韌的；困難的", "平等的"],
+            why: "豆漿與飯糰為最具代表性的台式早餐，選 typical。",
+            trans: "Robert 品嘗了一份典型的台灣早餐，包括豆漿和飯糰。"
+          }
+        },
+        {
+          id: "v7", no: 7,
+          stem: "To finish his project on time, Peter decided to ___ his phone and focus on his work.",
+          options: ["master", "leak", "ignore", "steam"],
+          ans: 2, answer: "ignore", pts: 2,
+          ex: {
+            clue: "為了準時完成專題，Peter 決定「忽略／不理會」他的手機，專心工作。",
+            words: "ignore [ɪgˋnɔr] vt. 忽視，不理會；focus on 專注於；on time 準時",
+            grammar: "To finish ... 句首不定詞片語表目的。",
+            opts_trans: ["精通", "洩漏", "忽視，不理會", "蒸煮"],
+            why: "為了專注工作而不理會手機訊息，故選 ignore。",
+            trans: "為了準時完成專題，Peter 決定忽略手機並專注在工作上。"
+          }
+        },
+        {
+          id: "v8", no: 8,
+          stem: "（同義字）Scientists found a strong <u>association</u> between late-night eating and sleep problems.",
+          options: ["admiration", "discussion", "intelligence", "relationship"],
+          ans: 3, answer: "relationship", pts: 2,
+          ex: {
+            clue: "畫底線字 association（關聯，連結）最接近 relationship（關係，關聯）。",
+            words: "association [ə͵soʃɪˋeʃən] n. [C, U] 關聯，協會；between A and B 在 A 與 B 之間",
+            grammar: "a strong association between ... and ...（……與……之間的高度關聯）。",
+            opts_trans: ["欽佩", "討論", "智力", "關係，關聯"],
+            why: "科學研究顯示吃宵夜與睡眠問題的關聯，選 relationship。",
+            trans: "科學家發現吃宵夜與睡眠問題之間有強烈的關聯。"
+          }
+        },
+        {
+          id: "v9", no: 9,
+          stem: "（同義字）Wild rabbits often <u>escape</u> from foxes by hiding in small holes in the ground.",
+          options: ["break up", "get away", "throw out", "turn out"],
+          ans: 1, answer: "get away", pts: 2,
+          ex: {
+            clue: "畫底線字 escape（逃離，逃脫）與 get away（逃脫，離開）同義。",
+            words: "escape [ɪˋskep] vi. 逃離（SYN get away）；by + V-ing 藉由……",
+            grammar: "escape/get away from sb./sth. 從……逃脫。",
+            opts_trans: ["分手", "逃脫，離開", "丟棄", "結果證明"],
+            why: "野兔躲進地洞以逃離狐狸，escape = get away。",
+            trans: "野兔常藉由躲進地上的小洞來逃離狐狸。"
+          }
+        },
+        {
+          id: "v10", no: 10,
+          stem: "（同義字）During a fire drill（消防演習）, students should listen to their teachers’ <u>instructions</u>.",
+          options: ["directions", "expressions", "reactions", "suggestions"],
+          ans: 0, answer: "directions", pts: 2,
+          ex: {
+            clue: "畫底線字 instructions（指示，指令）最接近 directions（指示，引導）。",
+            words: "instruction [ɪnˋstrʌkʃən] n. [C] 指示，說明（SYN direction）；fire drill 消防演習",
+            grammar: "listen to one’s instructions 聽從某人的指示。",
+            opts_trans: ["指示，方向", "表達，表情", "反應", "建議"],
+            why: "消防演習中應聽從老師的指揮與指示，故選 directions。",
+            trans: "在消防演習期間，學生應該聽從老師的指示。"
+          }
+        }
+      ]
+    },
+    {
+      id: "sec2",
+      shortTitle: "語法測驗",
+      title: "二、語法測驗",
+      subtitle: "每題 2 分，共 16 分（核心文法：not ... until ...、現在／過去分詞片語後位修飾、some/others/the others/still others）",
+      type: "choice",
+      points: 16,
+      questions: [
+        {
+          id: "g11", no: 11,
+          stem: "Lily ___ the places she had visited ten years ago until she saw the pictures.",
+          options: ["didn’t remember", "not remembered", "remembered", "remembers"],
+          ans: 0, answer: "didn’t remember", pts: 2,
+          ex: {
+            clue: "句型 not ... until ...（直到……才……）：直到看到照片才想起來；搭配過去式 saw 須用 didn’t remember。",
+            words: "not ... until ... 直到……才……；had visited 過去完成式（十年前造訪）",
+            grammar: "過去式否定：didn’t + 原形動詞 remember。",
+            opts_trans: ["didn’t remember（正確）", "缺助動詞 didn’t", "肯定句語意相反", "現在式時態不符"],
+            why: "搭配 until she saw ... 表達「直到看到照片才想起」，必選 didn’t remember。",
+            trans: "直到 Lily 看到照片，她才想起十年前造訪過的那些地方。"
+          }
+        },
+        {
+          id: "g12", no: 12,
+          stem: "Students ___ the Pop Dance Club（熱舞社）practice the latest moves every week.",
+          options: ["are joining", "joined", "joining", "join"],
+          ans: 2, answer: "joining", pts: 2,
+          ex: {
+            clue: "主要動詞是 practice，學生主動「參加」熱舞社，由 who join 簡化為現在分詞 joining。",
+            words: "Pop Dance Club 熱舞社；move n. 舞步",
+            grammar: "N + V-ing（主動後位修飾名詞 Students）。",
+            opts_trans: ["進行式動詞（缺關代）", "過去分詞（被動，錯）", "現在分詞（正確）", "原形動詞（重複）"],
+            why: "students 主動加入社團且句中已有主要動詞 practice，選 joining。",
+            trans: "參加熱舞社的學生每週都會練習最新的舞步。"
+          }
+        },
+        {
+          id: "g13", no: 13,
+          stem: "Howard’s coffee shop only uses coffee beans ___ by local farmers.",
+          options: ["produced", "producing", "produces", "produce"],
+          ans: 0, answer: "produced", pts: 2,
+          ex: {
+            clue: "主要動詞是 uses，咖啡豆是「被」當地農夫生產的（後方有 by local farmers），用過去分詞 produced 後位修飾。",
+            words: "coffee bean 咖啡豆；produce vt. 生產；local farmer 當地農夫",
+            grammar: "N + Vpp（被動關係之過去分詞片語後位修飾，簡化自 which are produced by ...）。",
+            opts_trans: ["過去分詞（被動修飾，正確）", "現在分詞（主動）", "三單動詞", "原形動詞"],
+            why: "有 by local farmers 明確提示被動語態，故選 produced。",
+            trans: "Howard 的咖啡店只使用當地農夫生產的咖啡豆。"
+          }
+        },
+        {
+          id: "g14", no: 14,
+          stem: "Some of Tommy’s classmates accepted the invitation to his party, but ___ turned it down.",
+          options: ["other", "another", "the others", "the other"],
+          ans: 2, answer: "the others", pts: 2,
+          ex: {
+            clue: "Tommy 的同學（Tommy’s classmates）是明確限定範圍，只分成接受與拒絕兩群，第二群用 the others。",
+            words: "accept vt. 接受；invitation n. 邀請；turn down 拒絕",
+            grammar: "限定範圍兩群：some ..., but the others ...。",
+            opts_trans: ["形容詞", "單數泛指", "其餘全部（複數限定，正確）", "單數限定"],
+            why: "總數為班上同學（限定範圍），剩下沒接受的全員用 the others。",
+            trans: "Tommy 的一些同學接受了派對邀請，但其他同學都婉拒了。"
+          }
+        },
+        {
+          id: "g15", no: 15,
+          stem: "The shop ___ handmade chocolates is popular with tourists.",
+          options: ["sell", "sold", "sells", "selling"],
+          ans: 3, answer: "selling", pts: 2,
+          ex: {
+            clue: "主要動詞是 is，商店主動「販售」手工巧克力，簡化 which sells 為現在分詞 selling。",
+            words: "handmade adj. 手工製作的；be popular with 受……歡迎",
+            grammar: "N + V-ing（主動後位修飾名詞 The shop）。",
+            opts_trans: ["原形動詞", "過去分詞（被動）", "三單動詞", "現在分詞（正確）"],
+            why: "the shop 主動賣巧克力且已有動詞 is，故選 selling。",
+            trans: "那家販售手工巧克力的商店很受遊客歡迎。"
+          }
+        },
+        {
+          id: "g16", no: 16,
+          stem: "After high school, some students go to college, ___ start working, and still others travel abroad.",
+          options: ["other", "others", "another", "the others"],
+          ans: 1, answer: "others", pts: 2,
+          ex: {
+            clue: "不限定範圍列舉高中畢業後的三種選擇：some ..., others ..., and still others ...。",
+            words: "go to college 上大學；travel abroad 出國旅遊",
+            grammar: "不限定範圍三群以上固定句型：some → others → still others。",
+            opts_trans: ["形容詞", "others（正確）", "單數泛指", "限定複數"],
+            why: "承接 some 並銜接 and still others，故選 others。",
+            trans: "高中畢業後，有些學生去讀大學，有些人開始工作，還有一些人出國旅行。"
+          }
+        },
+        {
+          id: "g17", no: 17,
+          stem: "Products ___ from plastic waste can help reduce ocean pollution.",
+          options: ["make", "making", "makes", "made"],
+          ans: 3, answer: "made", pts: 2,
+          ex: {
+            clue: "主要動詞為 can help，產品是「由塑膠廢棄物製成」的（被動），簡化 which are made from 為過去分詞 made。",
+            words: "be made from 由……製成（化學變化／看不出原料）；plastic waste 塑膠廢棄物；reduce vt. 減少；pollution n. 汙染",
+            grammar: "N + Vpp（被動後位修飾）。",
+            opts_trans: ["原形動詞", "現在分詞（主動）", "三單動詞", "過去分詞（被動，正確）"],
+            why: "products 是被製造出來的，故選過去分詞 made。",
+            trans: "由塑膠廢棄物製成的產品能幫助減少海洋汙染。"
+          }
+        },
+        {
+          id: "g18", no: 18,
+          stem: "The police ___ with the lost boy until his parents arrived.",
+          options: ["stay", "not stayed", "stayed", "they stayed"],
+          ans: 2, answer: "stayed", pts: 2,
+          ex: {
+            clue: "警察一直「陪伴」走失男童直到父母抵達，表動作持續到某過去時間點，用肯定過去式 stayed。",
+            words: "stay with 陪伴在……身旁；lost boy 走失的男孩；until conj. 直到",
+            grammar: "肯定句 + until + 過去簡單式（時態一致）。",
+            opts_trans: ["現在式（時態錯）", "否定錯誤結構", "過去式肯定（正確）", "主詞重複"],
+            why: "語意為「一直陪到父母來」，且配合 arrived 須用過去式 stayed。",
+            trans: "警方一直陪著那個走失的男孩，直到他的父母抵達。"
+          }
+        }
+      ]
+    },
+    {
+      id: "sec3",
+      shortTitle: "綜合測驗",
+      title: "三、綜合測驗",
+      subtitle: "每題 2 分，共 10 分（依短文文意選出最適合空格的答案，點擊數字可跳轉詳解）",
+      type: "cloze",
+      points: 10,
+      passages: [
+        {
+          id: "p1",
+          title: "綜合測驗（第 19～23 題）",
+          text: "Sweden (瑞典) works hard to build an equal society for everyone. First, public restrooms for all genders do not use traditional signs __19__ men or women. Second, the government offers three months of paid parental leave (有薪育嬰假) especially for fathers. This policy encourages fathers to take care of their babies __20__ mothers return to work. __21__, more fathers can spend time caring for their children. What’s more, a new word __22__ “hen” was added to the Swedish dictionary in 2015. People can use this word __23__ “he” or “she” when they don’t want to mention someone’s gender. These efforts help make gender equality a natural part of everyday life.",
+          questions: [
+            {
+              id: "k19", no: 19,
+              options: ["showed", "showing", "show", "shown"],
+              ans: 1, answer: "showing", pts: 2,
+              ex: {
+                clue: "主要動詞為 do not use，標誌主動「顯示」男性或女性符號，簡化 which show 為現在分詞 showing。",
+                words: "public restroom 公廁；traditional sign 傳統標誌",
+                grammar: "N + V-ing 後位修飾名詞 signs。",
+                opts_trans: ["過去式／過去分詞", "現在分詞（主動修飾，正確）", "原形動詞", "過去分詞（被動）"],
+                why: "signs 主動傳達男女圖示且句中已有動詞，故選 showing。",
+                trans: "首先，性別友善公廁不使用顯示男性或女性的傳統標誌。"
+              }
+            },
+            {
+              id: "k20", no: 20,
+              options: ["although", "but", "until", "while"],
+              ans: 3, answer: "while", pts: 2,
+              ex: {
+                clue: "爸爸請育嬰假照顧寶寶，「在媽媽回去工作的同時」，強調兩者同時發生、共同分擔，用 while。",
+                words: "while conj. 在……同時；encourage sb. to VR 鼓勵某人做……；parental leave 育嬰假",
+                grammar: "while 引導時間副詞子句，表兩個動作並行。",
+                opts_trans: ["雖然", "但是", "直到", "在……同時（當）"],
+                why: "爸媽分工育兒與重返職場同時發生，選 while 最恰當。",
+                trans: "這項政策鼓勵父親在母親重返職場時照顧他們的寶寶。"
+              }
+            },
+            {
+              id: "k21", no: 21,
+              options: ["At most", "By the way", "As a result", "In addition"],
+              ans: 2, answer: "As a result", pts: 2,
+              ex: {
+                clue: "政府推出鼓勵爸爸請育嬰假的政策，「因此／結果」，更多父親能花時間照顧孩子。",
+                words: "as a result 結果，因此；spend time + V-ing 花時間做……；by the way 順帶一提",
+                grammar: "As a result 置於句首並加逗號，引導因果結論。",
+                opts_trans: ["至多", "順帶一提", "結果，因此", "此外"],
+                why: "前後句呈明確因果關係，選 (C) As a result。",
+                trans: "因此，更多父親能花時間照顧他們的孩子。"
+              }
+            },
+            {
+              id: "k22", no: 22,
+              options: ["calls", "call", "called", "calling"],
+              ans: 2, answer: "called", pts: 2,
+              ex: {
+                clue: "主要動詞是 was added，新單字是「被稱為」hen，簡化 which is called 為過去分詞 called。",
+                words: "be called ... 被稱為……；dictionary n. 字典",
+                grammar: "N + Vpp（被動過去分詞片語後位修飾 a new word）。",
+                opts_trans: ["三單動詞", "原形動詞", "過去分詞（被動，正確）", "現在分詞（主動）"],
+                why: "單字是被命名／稱作 hen，故選過去分詞 called。",
+                trans: "此外，一個叫做「hen」的新詞在 2015 年被加入瑞典語字典。"
+              }
+            },
+            {
+              id: "k23", no: 23,
+              options: ["instead of", "thanks to", "according to", "as for"],
+              ans: 0, answer: "instead of", pts: 2,
+              ex: {
+                clue: "不想提到某人性別時，可以用這個中性詞「代替」he 或 she。",
+                words: "instead of 代替，而不是；thanks to 多虧；according to 根據；mention vt. 提及",
+                grammar: "instead of + 名詞／代名詞。",
+                opts_trans: ["代替，而不是", "多虧", "根據", "至於"],
+                why: "用中性代名詞取代二元性別詞彙，故選 instead of。",
+                trans: "當人們不想提及某人的性別時，可以用這個詞代替「he」或「she」。"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      id: "sec4",
+      shortTitle: "對話測驗",
+      title: "四、對話",
+      subtitle: "每題 3 分，共 15 分（根據對話選出最適當的答案）",
+      type: "choice",
+      points: 15,
+      questions: [
+        {
+          id: "d24", no: 24,
+          stem: "Beverly: Oops! I spilled some water on your desk. Sorry!<br>Christopher: ___ It’s just a few drops. No big deal!<br>Beverly: Let me get a tissue and clean it up.<br>Christopher: It’s okay. I’ll take care of it.",
+          options: ["Go ahead.", "Watch out.", "I told you.", "No worries."],
+          ans: 3, answer: "No worries.", pts: 3,
+          ex: {
+            clue: "Christopher 說「只是幾滴水，沒什麼大不了的！」，前面應是寬慰對方「別擔心／沒關係（No worries.）」。",
+            words: "No worries. 別擔心／沒關係；spill vt. 打翻，灑出；no big deal 沒什麼大不了；tissue n. 面紙",
+            grammar: "常用回應道歉用語：No worries. / That’s okay.。",
+            opts_trans: ["去吧，請便。", "小心。", "我早就告訴你了。", "沒關係，別擔心。"],
+            why: "回應對方不小心打翻幾滴水的道歉，(D) 最友善自然。",
+            trans: "Beverly：哎呀！我把一些水灑在你桌上了。抱歉！<br>Christopher：沒關係，只是幾滴而已，沒什麼大不了！<br>Beverly：我去拿面紙擦乾淨。<br>Christopher：沒事，我來處理就好。"
+          }
+        },
+        {
+          id: "d25", no: 25,
+          stem: "Mom: Sweetheart, dinner is ready. ___<br>Jill: Sure. He’s upstairs playing games.<br>Mom: Tell him to wash his hands before eating.<br>Jill: Okay, I’ll call him down right away.",
+          options: ["Are you coming home tonight?", "Can you get your brother?", "What do you want for dinner?", "How does it taste?"],
+          ans: 1, answer: "Can you get your brother?", pts: 3,
+          ex: {
+            clue: "Jill 回答「好啊，他（He）在樓上打遊戲」，可見媽媽前一句請 Jill「去叫你弟弟／哥哥」。",
+            words: "get sb. 叫某人來；upstairs adv. 在樓上；right away 馬上",
+            grammar: "tell sb. to + VR（叫某人做某事）。",
+            opts_trans: ["你今晚要回家嗎？", "你能去叫你兄弟一下嗎？", "你晚餐想吃什麼？", "吃起來怎麼樣？"],
+            why: "唯有 (B) 提到男性家人且合理銜接 Jill 的回答「He’s upstairs」。",
+            trans: "媽媽：寶貝，晚餐好了。你能去叫你兄弟一下嗎？<br>Jill：好啊，他在樓上打電動。<br>媽媽：告訴他吃飯前要洗手。<br>Jill：好，我馬上去叫他下來。"
+          }
+        },
+        {
+          id: "d26", no: 26,
+          stem: "Sheila: I have been feeling ill since last night.<br>Doctor: ___<br>Sheila: My stomach started hurting after I had seafood for dinner yesterday.<br>Doctor: I see. Let me examine your stomach.",
+          options: ["What seems to be the problem?", "I’m a bit busy right now.", "How long will it take?", "Can I take your order?"],
+          ans: 0, answer: "What seems to be the problem?", pts: 3,
+          ex: {
+            clue: "Sheila 回答「昨晚吃海鮮後肚子開始痛」，可見醫生詢問她的症狀「有什麼問題／哪裡不舒服？」。",
+            words: "What seems to be the problem? 似乎有什麼問題？；examine vt. 檢查；seafood n. 海鮮",
+            grammar: "I have been feeling ill（現在完成進行式，表示從昨晚一直持續至今的不適）。",
+            opts_trans: ["似乎有什麼問題？", "我現在有點忙。", "這會花多久時間？", "可以幫您點餐嗎？"],
+            why: "醫療看診情境中醫生問診必選 (A)。",
+            trans: "Sheila：我從昨晚就一直覺得很不舒服。<br>醫生：似乎有什麼問題？<br>Sheila：我昨天晚餐吃海鮮後肚子就開始痛。<br>醫生：了解，讓我檢查一下你的胃。"
+          }
+        },
+        {
+          id: "d27", no: 27,
+          stem: "Zona: I have an idea for this weekend.<br>Rose: ___<br>Zona: Let’s visit a mountain lake and camp in the forest.<br>Rose: That sounds fun. I’ll check the weather forecast.",
+          options: ["Stay calm.", "Never mind.", "Yes, please.", "I’m all ears."],
+          ans: 3, answer: "I’m all ears.", pts: 3,
+          ex: {
+            clue: "Zona 說「我對這週末有個點子」，Rose 很有興趣想聽，回答「我洗耳恭聽（I’m all ears.）」。",
+            words: "I’m all ears. 我洗耳恭聽（很樂意聽你說）；weather forecast 天氣預報；camp vi. 露營",
+            grammar: "口語習用語表達全神貫注傾聽。",
+            opts_trans: ["保持冷靜。", "沒關係。", "好的，麻煩你。", "我洗耳恭聽。"],
+            why: "聽到朋友有週末點子並想聽下文，選 (D) I’m all ears.。",
+            trans: "Zona：我這週末有個點子。<br>Rose：我洗耳恭聽。<br>Zona：我們去拜訪山中湖泊並在森林露營吧。<br>Rose：聽起來好好玩，我來查天氣預報。"
+          }
+        },
+        {
+          id: "d28", no: 28,
+          stem: "Kent: I’m ordering new coffee beans for the office. Does anyone need anything else?<br>Edgar: Well, ___, we’re out of tea bags too.<br>Kent: Okay, I’ll add tea bags to the list.<br>Edgar: Thanks. That will make everyone very happy.",
+          options: ["forgive me for saying this", "until you buy coffee beans", "now that you bring it up", "if you don’t like coffee"],
+          ans: 2, answer: "now that you bring it up", pts: 3,
+          ex: {
+            clue: "Kent 問大家還缺什麼，Edgar 說「嗯，既然你提到了（now that you bring it up），我們的茶包也用完了」。",
+            words: "now that 既然；bring up 提起；be out of 用完，缺貨；tea bag 茶包",
+            grammar: "now that + S + V（引導原因／既成事實子句）。",
+            opts_trans: ["原諒我這麼說", "直到你買咖啡豆", "既然你提到了", "如果你不喜歡咖啡"],
+            why: "順著對方問「還有需要別的嗎」而想到茶包也缺了，只有 (C) 語氣最貼切。",
+            trans: "Kent：我正在幫辦公室訂新的咖啡豆，還有人需要別的東西嗎？<br>Edgar：嗯，既然你提到了，我們的茶包也用完了。<br>Kent：好，我把茶包加進清單裡。<br>Edgar：謝啦，這樣大家一定會很開心。"
+          }
+        }
+      ]
+    },
+    {
+      id: "sec5a",
+      shortTitle: "閱讀 A",
+      title: "五、閱讀測驗（A 篇：第 29～31 題）",
+      subtitle: "每題 3 分，共 9 分（閱讀烹飪線上課程廣告海報後作答）",
+      type: "cloze",
+      points: 9,
+      passages: [
+        {
+          id: "ra",
+          title: "<div class='rc-title'><span>Reading A｜線上課程廣告：Explore Kitchen Science!</span></div><div class='rc-body'><p><i>Read the following advertisement for a cooking class and answer the questions.</i></p><div class='poster-card'><div class='poster-hero'><div class='poster-hero-top' aria-hidden='true'>🥩 🧅 🧁 🍫</div><h3>Explore Kitchen Science!</h3><p>Want to know the science behind your food?<br>Join our online class and discover the secrets of cooking!</p></div><div class='poster-inner'><div class='poster-lessons'><div class='poster-lesson'><div class='poster-lesson-title'>1. Tender Meat</div><div>Learn how a tough beef steak becomes tender with onions.</div></div><div class='poster-lesson'><div class='poster-lesson-title'>2. Fluffy Cakes</div><div>Discover how baking powder (泡打粉) helps cakes rise and become soft, light, and <b>fluffy</b>.</div></div><div class='poster-lesson'><div class='poster-lesson-title'>3. Smooth Sauce</div><div>Find out how to mix milk and chocolate at the right temperature to make a smooth, sweet sauce.</div></div></div><div class='poster-info'><div class='poster-info-head'>◎ Course Information</div><ul><li><b>Teacher:</b> Rosalina Lin (A science teacher who loves cooking)</li><li><b>Contents:</b> 3 online video lessons (Watch anytime!)</li><li><b>Price:</b> Only NT$1,499 for the full course.</li></ul></div><div class='poster-cta'>All you need are simple ingredients and basic kitchen tools.<br>Ready to start? Visit <span class='poster-url'>www.easykitchenscience.com</span> and sign up today!</div></div></div></div>",
+          text: "",
+          questions: [
+            {
+              id: "r29", no: 29,
+              stem: "What is this online course mainly about?",
+              options: [
+                "Picking fresh ingredients for meals.",
+                "Choosing the right tools for cooking.",
+                "Preparing healthy meals for the family.",
+                "Understanding the science behind cooking."
+              ],
+              ans: 3, answer: "Understanding the science behind cooking.", pts: 3,
+              ex: {
+                clue: "海報大標題 Explore Kitchen Science! 與副標 Want to know the science behind your food?，以及三堂課分別講洋蔥嫩化牛排、泡打粉使蛋糕蓬鬆、控制溫度做滑順巧克力醬，皆圍繞「烹飪背後的科學」。",
+                words: "discover vt. 發現；ingredient n. 食材；sauce n. 醬料；temperature n. 溫度",
+                grammar: "mainly about 主要關於……。",
+                opts_trans: ["為餐點挑選新鮮食材。", "選擇適合烹飪的工具。", "為家人準備健康餐點。", "了解烹飪背後的科學。"],
+                why: "課程主軸正是廚房科學，只有 (D) 正確。",
+                trans: "這門線上課程主要關於什麼？→ 了解烹飪背後的科學。"
+              }
+            },
+            {
+              id: "r30", no: 30,
+              stem: "Which of the following is true about taking this course?",
+              options: [
+                "You can watch the cooking videos whenever you want.",
+                "It costs about fifteen hundred dollars for each online lesson.",
+                "Students must go to Rosalina’s cooking classroom.",
+                "You need to buy special machines before class."
+              ],
+              ans: 0, answer: "You can watch the cooking videos whenever you want.", pts: 3,
+              ex: {
+                clue: "Course Information 寫著 Contents: 3 online video lessons (Watch anytime!)，即隨時都可以觀看影片。",
+                words: "whenever conj. 無論何時；for the full course 整套課程；basic kitchen tool 基本廚具",
+                grammar: "watch ... whenever you want = Watch anytime!",
+                opts_trans: ["你可以隨時想看就看這些烹飪影片（正確）。", "每堂課約 1,500 元（NT$1,499 是整套 3 堂課）。", "必須去 Rosalina 的烹飪教室（為線上課程）。", "課前需買特殊機器（只需基本廚具）。"],
+                why: "Watch anytime! 對應 (A)，其餘皆與海報資訊不符。",
+                trans: "關於上這門課，下列哪項正確？→ 你可以隨時想看就看烹飪影片。"
+              }
+            },
+            {
+              id: "r31", no: 31,
+              stem: "What does the word “fluffy” mean?",
+              options: ["Rich in sugar.", "Easy to cook.", "Full of air.", "Good for health."],
+              ans: 2, answer: "Full of air.", pts: 3,
+              ex: {
+                clue: "第 2 堂課 Fluffy Cakes：helps cakes rise and become soft, light, and fluffy（幫助蛋糕膨脹變得柔軟、輕盈又「蓬鬆」），即充滿空氣（full of air）。",
+                words: "fluffy [ˋflʌfɪ] adj. 蓬鬆的，鬆軟的；baking powder 泡打粉；rise vi. 膨脹，升起",
+                grammar: "soft, light, and fluffy 三個同性質形容詞並列修飾蛋糕口感。",
+                opts_trans: ["富含糖分的。", "容易烹煮的。", "充滿空氣的（蓬鬆的）。", "有益健康的。"],
+                why: "泡打粉產生氣體使蛋糕蓬鬆輕盈，對應 (C) Full of air。",
+                trans: "「fluffy」這個字是什麼意思？→ 充滿空氣的（蓬鬆的）。"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      id: "sec5b",
+      shortTitle: "閱讀 B",
+      title: "五、閱讀測驗（B 篇：第 32～34 題）",
+      subtitle: "每題 3 分，共 9 分（閱讀短文後作答）",
+      type: "cloze",
+      points: 9,
+      passages: [
+        {
+          id: "rb",
+          title: "Reading B｜語音助理預設女性聲音與性別刻板印象",
+          text: "Many popular <b>voice assistants</b>, such as Siri and Alexa, use female voices by default (預設). That’s because studies show that people form opinions about voices very quickly. This ability developed over time and helps us quickly judge other people. Female voices are often seen as gentle and warm, while male voices are seen as strong and powerful. For this reason, companies often choose female voices to make their assistants seem friendly.<br><br>However, some international groups worry that this choice may <b>strengthen</b> gender stereotypes. It may give people the idea that women should always be helpful and follow orders. Also, tasks like managing schedules and sending reminders are often connected to women’s traditional roles.<br><br>Today, some companies offer <b>neutral</b> (中性的) voices that do not sound clearly male or female, but these are rarely the default choice. Experts believe companies should offer more voice choices for users as these devices become more common. Such changes could help break down gender stereotypes and encourage people to treat everyone equally.",
+          questions: [
+            {
+              id: "r32", no: 32,
+              stem: "What is the main idea of this passage?",
+              options: [
+                "How Siri and Alexa became popular voice assistants.",
+                "How smart devices cope with people’s everyday tasks.",
+                "Why technology companies should change voice settings.",
+                "Why male voices sound more powerful than female voices."
+              ],
+              ans: 2, answer: "Why technology companies should change voice settings.", pts: 3,
+              ex: {
+                clue: "文章先分析語音助理預設女聲的原因，再指出這可能強化性別刻板印象，最後引述專家建議科技公司應該提供更多聲音選擇以促進平權。",
+                words: "voice assistant 語音助理；by default 預設；strengthen vt. 強化；neutral adj. 中性的",
+                grammar: "voice settings（聲音設定）涵蓋預設選項與多元選擇。",
+                opts_trans: ["Siri 和 Alexa 如何變得受歡迎。", "智慧裝置如何處理日常任務。", "為何科技公司應該改變聲音設定。", "為何男聲聽起來比女聲更有力量。"],
+                why: "全文主軸即討論語音助理的性別預設問題與改進方向，故選 (C)。",
+                trans: "這篇文章的主旨是什麼？→ 為何科技公司應該改變語音設定。"
+              }
+            },
+            {
+              id: "r33", no: 33,
+              stem: "Why did technology companies choose female voices for their voice assistants?",
+              options: [
+                "They want to break gender stereotypes.",
+                "People often find female voices pleasant.",
+                "Some international groups suggested it.",
+                "Female voices speak more clearly."
+              ],
+              ans: 1, answer: "People often find female voices pleasant.", pts: 3,
+              ex: {
+                clue: "第一段：Female voices are often seen as gentle and warm ... For this reason, companies often choose female voices to make their assistants seem friendly.（溫柔、溫暖、友善 → pleasant 令人愉悅的）。",
+                words: "pleasant adj. 令人愉悅的；gentle adj. 溫柔的；friendly adj. 友善的",
+                grammar: "find + 受詞 + 形容詞（覺得……怎麼樣）。",
+                opts_trans: ["他們想打破性別刻板印象。", "人們通常覺得女性聲音令人愉悅。", "某些國際團體建議這麼做。", "女性聲音說得比較清楚。"],
+                why: "gentle, warm, friendly 最精準對應 pleasant，故選 (B)。",
+                trans: "為什麼科技公司為語音助理選擇女性聲音？→ 人們通常覺得女性聲音令人愉悅。"
+              }
+            },
+            {
+              id: "r34", no: 34,
+              stem: "What do experts suggest technology companies do?",
+              options: [
+                "Use male voices in their devices.",
+                "Make female voices sound more natural.",
+                "Let users choose the voices they want.",
+                "Choose voices based on what most users prefer."
+              ],
+              ans: 2, answer: "Let users choose the voices they want.", pts: 3,
+              ex: {
+                clue: "最後一段：Experts believe companies should offer more voice choices for users as these devices become more common.（提供更多聲音選擇讓使用者挑選）。",
+                words: "offer more voice choices 提供更多聲音選擇；encourage sb. to VR 鼓勵某人……",
+                grammar: "suggest + S + (should) + VR。",
+                opts_trans: ["在裝置中使用男聲。", "讓女聲聽起來更自然。", "讓使用者自行選擇想要的聲音。", "根據多數使用者的偏好選擇聲音。"],
+                why: "offer more voice choices 直接對應 (C) Let users choose the voices they want。",
+                trans: "專家建議科技公司怎麼做？→ 讓使用者選擇他們想要的聲音。"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      id: "sec6",
+      shortTitle: "翻譯填充",
+      title: "六、填充",
+      subtitle: "每格 2 分，共 8 分（依中文與提示字母完成片語）",
+      type: "fill",
+      points: 8,
+      questions: [
+        {
+          id: "f35", no: 35,
+          cn: "醫生說只要你按指示服藥，你很快就會康復。",
+          en: "The doctor said you will recover quickly ((0)) ((1)) ((2)) you take the medicine as directed.",
+          blanks: [
+            {label: "(a)", ans: "as", accept: ["as"]},
+            {label: "", ans: "long", accept: ["long"]},
+            {label: "", ans: "as", accept: ["as"]}
+          ],
+          pts: 2,
+          ex: {
+            clue: "第四課重點連接詞片語「只要」是 as long as。",
+            words: "as long as 只要；recover vi. 康復；as directed 依照指示",
+            grammar: "as long as + 現在簡單式子句，主句可用未來式 will recover。",
+            trans: "醫生說只要你按照指示服藥，你很快就會康復。"
+          }
+        },
+        {
+          id: "f36", no: 36,
+          cn: "我們尊重所有顧客，無論他們穿著什麼或外表看起來如何。",
+          en: "We treat all our customers with respect, ((0)) of what they wear or how they look.",
+          blanks: [
+            {label: "(r)", ans: "regardless", accept: ["regardless"]}
+          ],
+          pts: 2,
+          ex: {
+            clue: "第三課重點片語「無論，不管」是 regardless of（原卷已印出 of，填入 regardless 即可）。",
+            words: "regardless of 無論，不管；treat sb. with respect 尊重某人",
+            grammar: "regardless of + 名詞子句（what they wear or how they look）。",
+            trans: "我們尊重所有顧客，無論他們穿著什麼或外表如何。"
+          }
+        }
+      ]
+    },
+    {
+      id: "sec7",
+      shortTitle: "句型練習",
+      title: "七、句型練習",
+      subtitle: "第 37～38 題每題 4 分，第 39 題 5 分，共 13 分（句子重組與合併）",
+      type: "sentence",
+      points: 13,
+      questions: [
+        {
+          id: "s37", no: 37,
+          task: "improve / given by Jonathan / our performance / The advice / helped（句子重組）",
+          answer: "The advice given by Jonathan helped improve our performance.",
+          accept: [
+            "The advice given by Jonathan helped improve our performance.",
+            "The advice given by Jonathan helped to improve our performance."
+          ],
+          pts: 4,
+          ex: {
+            clue: "主詞 The advice 後接過去分詞片語 given by Jonathan（被動修飾），主要動詞 helped improve our performance.。",
+            words: "advice n. [U] 建議；performance n. 表現",
+            grammar: "N + Vpp（簡化自 which was given by Jonathan）；help + (to) VR。",
+            trans: "Jonathan 給的建議幫助改善了我們的表現。"
+          }
+        },
+        {
+          id: "s38", no: 38,
+          task: "how to choose / taking the cooking class / fresh ingredients / learn / Students（句子重組）",
+          answer: "Students taking the cooking class learn how to choose fresh ingredients.",
+          accept: [
+            "Students taking the cooking class learn how to choose fresh ingredients."
+          ],
+          pts: 4,
+          ex: {
+            clue: "主詞 Students 後接現在分詞片語 taking the cooking class（主動修飾），主要動詞為 learn how to choose fresh ingredients.。",
+            words: "fresh ingredients 新鮮食材；take a class 上課",
+            grammar: "N + V-ing（簡化自 who take/are taking the cooking class）。",
+            trans: "上這門烹飪課的學生學習如何挑選新鮮食材。"
+          }
+        },
+        {
+          id: "s39", no: 39,
+          task: "I couldn’t solve this problem. / You told me how to do it.（用 until 合併句子）",
+          answer: "I couldn’t solve this problem until you told me how to do it.",
+          accept: [
+            "I couldn't solve this problem until you told me how to do it."
+          ],
+          pts: 5,
+          ex: {
+            clue: "套用第四課句型 not ... until ...（直到……才……），主句維持過去式否定 I couldn’t solve this problem，再接 until you told me how to do it.。",
+            words: "solve vt. 解決；not ... until ... 直到……才……",
+            grammar: "否定主句 + until + 肯定副詞子句（兩句皆為過去式）。",
+            trans: "直到你告訴我怎麼做，我才解決這個問題。"
+          }
+        }
+      ]
+    }
+  ]
+};
+</script>
+<script src="../assets/exam-engine.js"></script>
+</body>
+</html>
