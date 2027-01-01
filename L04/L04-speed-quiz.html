@@ -1,0 +1,515 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>L04 Science in the Kitchen｜考速快刷（翰林技英 Choice 第四冊）</title>
+<link rel="stylesheet" href="../assets/exam-engine.css">
+</head>
+<body>
+<div id="exam-root"></div>
+<script>
+"use strict";
+window.EXAM_META = {
+  unit: "L04",
+  unitEn: "Science in the Kitchen",
+  unitZh: "⚡ 考速快刷模式：自動計時、連對 Combo、課文填空與朗讀特訓",
+  badge: "Lesson 4｜115下 技高英文 Choice 版（四）考速卷（測驗 1＋2＋3）",
+  theme: "amber",
+  mode: "speed",
+  gateKey: "speed_quizzes",
+  homeUrl: "../index.html",
+  configUrl: "../config.json",
+  sourceNote: "題目來源：翰林出版 115 下技高英文 Choice 版（四）考速卷。看圖填字題已依原卷第 20 頁圖片內容轉化為情境提示卡，以便線上快刷與課堂投影。"
+};
+
+window.DATA = {
+  num: 4,
+  en: "Science in the Kitchen",
+  zh: "考速快刷（單字＋課文填空＋朗讀）",
+  sections: [
+    {
+      id: "sp1",
+      shortTitle: "中選英",
+      title: "測驗 1｜I. 中選英",
+      subtitle: "依據中文定義選擇對應的英文單字代號（每題 10 分，共 50 分）",
+      type: "match",
+      points: 50,
+      wordbank: [
+        {code: "A", word: "peel"},
+        {code: "B", word: "master"},
+        {code: "C", word: "layer"},
+        {code: "D", word: "escape"},
+        {code: "E", word: "steam"}
+      ],
+      questions: [
+        {
+          id: "m1", no: 1, prompt: "大師，專家", code: "B", answer: "master", pts: 10,
+          ex: {
+            clue: "名詞「大師，專家」對應 master。",
+            words: "master [ˋmæstɚ] n. [C] 大師，專家；vt. 精通",
+            grammar: "常見搭配：a master of the kitchen（廚房大師）。",
+            trans: "你可以成為廚房大師。→ You can become a master of the kitchen."
+          }
+        },
+        {
+          id: "m2", no: 2, prompt: "脫離，逃離", code: "D", answer: "escape", pts: 10,
+          ex: {
+            clue: "動詞「脫離，逃離」對應 escape。",
+            words: "escape [ɪˋskep] vi. vt. 脫離，逃離；逸出",
+            grammar: "常見片語：escape from + N（從……逃離）；stop water from escaping（防止水分逸出）。",
+            trans: "酥脆的外層防止水分逸出。→ The crispy outer layer stops water from escaping."
+          }
+        },
+        {
+          id: "m3", no: 3, prompt: "蒸（食物）", code: "E", answer: "steam", pts: 10,
+          ex: {
+            clue: "動詞「蒸（食物）」與名詞「蒸氣」均為 steam。",
+            words: "steam [stim] vt. vi. 蒸（食物）；n. [U] 蒸氣",
+            grammar: "turn into steam（變成蒸氣）；steamed vegetables（蒸蔬菜）。",
+            trans: "馬鈴薯表層的水分會變成蒸氣。→ The water near the surface turns into steam."
+          }
+        },
+        {
+          id: "m4", no: 4, prompt: "層", code: "C", answer: "layer", pts: 10,
+          ex: {
+            clue: "名詞「層」對應 layer。",
+            words: "layer [ˋleɚ] n. [C] 層；the outer layer 外層",
+            grammar: "a layer of + N（一層……）。",
+            trans: "當外層變乾時，它會變得酥脆。→ As the outer layer dries out, it becomes crispy."
+          }
+        },
+        {
+          id: "m5", no: 5, prompt: "（蔬果的）外皮", code: "A", answer: "peel", pts: 10,
+          ex: {
+            clue: "名詞「（蔬果的）外皮」或動詞「削皮，剝皮」為 peel。",
+            words: "peel [pil] n. [C, U] （蔬果的）外皮；vt. 剝（皮），削（皮）",
+            grammar: "Peel and cut the potatoes into strips.（將馬鈴薯削皮並切條。）",
+            trans: "把橘子皮放進垃圾桶。→ Put the orange peel into the trash can."
+          }
+        }
+      ]
+    },
+    {
+      id: "sp2",
+      shortTitle: "情境填字",
+      title: "測驗 1｜II. 情境填字（對應考速卷看圖填字）",
+      subtitle: "依提示字詞庫與情境卡填入英文單字（每題 10 分，共 50 分）",
+      type: "word",
+      points: 50,
+      wordbank: ["escape", "surface", "peel", "steam", "ingredient"],
+      questions: [
+        {
+          id: "c6", no: 6,
+          cue: {emoji: "🍊🖐️", title: "雙手剝除蔬果外皮", desc: "兩隻手正把一顆圓形柑橘／番茄的外皮一片片剝下來（v. / n.）"},
+          answer: "peel", accept: ["peel"], pts: 10,
+          placeholder: "從上方字詞庫填入單字",
+          ex: {
+            clue: "雙手剝除蔬果外皮的動作正是 peel（剝皮，削皮）。",
+            words: "peel [pil] vt. 削（皮），剝（皮）；n. [C, U] （蔬果的）外皮",
+            grammar: "Peel the potatoes before boiling them.（水煮前先將馬鈴薯削皮。）",
+            trans: "烹煮前請先把外皮剝掉。"
+          }
+        },
+        {
+          id: "c7", no: 7,
+          cue: {emoji: "🍲💨", title: "滾燙湯鍋冒出大量白煙", desc: "金屬鍋子裡的水滾沸後，陣陣白色熱蒸氣向上飄散（n. / v.）"},
+          answer: "steam", accept: ["steam"], pts: 10,
+          placeholder: "從上方字詞庫填入單字",
+          ex: {
+            clue: "熱鍋滾水上方冒出的白色水氣是 steam（蒸氣）。",
+            words: "steam [stim] n. [U] 蒸氣；vt. vi. 蒸（食物）",
+            grammar: "turn into steam（化作蒸氣）；Be careful of the hot steam.（小心熱蒸氣。）",
+            trans: "鍋子冒出的蒸氣非常燙。"
+          }
+        },
+        {
+          id: "c8", no: 8,
+          cue: {emoji: "⛸️❄️", title: "溜冰鞋滑行在平滑冰面", desc: "白色冰刀鞋的刀刃踏在結冰湖面最上層的平滑處（n.）"},
+          answer: "surface", accept: ["surface"], pts: 10,
+          placeholder: "從上方字詞庫填入單字",
+          ex: {
+            clue: "冰面或物體最外側的「表面」是 surface。",
+            words: "surface [ˋsɝfɪs] n. [C] 表面，表層",
+            grammar: "on the surface（在表面上）；smooth surface（光滑的表面）。",
+            trans: "滑冰者輕快地滑過結冰的表面。"
+          }
+        },
+        {
+          id: "c9", no: 9,
+          cue: {emoji: "🐶🚗", title: "小狗從車窗飛躍逃脫", desc: "一隻毛茸茸的小狗從汽車敞開的車窗跳出來向外逃跑（v.）"},
+          answer: "escape", accept: ["escape"], pts: 10,
+          placeholder: "從上方字詞庫填入單字",
+          ex: {
+            clue: "小狗從車窗跳出「逃離、脫逃」的動詞是 escape。",
+            words: "escape [ɪˋskep] vi. vt. 逃離，脫離",
+            grammar: "escape from the car（從車裡逃出去）。",
+            trans: "那隻小狗試圖從敞開的車窗逃脫。"
+          }
+        },
+        {
+          id: "c10", no: 10,
+          cue: {emoji: "🥚🧅🥣", title: "分碗排好備用的料理食材", desc: "桌上整齊擺放著雞蛋、青蔥、豆芽、麵條等各式烹飪材料（n.）"},
+          answer: "ingredient", accept: ["ingredient"], pts: 10,
+          placeholder: "從上方字詞庫填入單字",
+          ex: {
+            clue: "料理前備好的一碗碗烹飪材料正是 ingredient（食材，成分）。",
+            words: "ingredient [ɪnˋgridɪənt] n. [C] （食品的）材料、成分",
+            grammar: "prepare the ingredients（準備食材）。",
+            trans: "開始做菜前先準備好所有食材。"
+          }
+        }
+      ]
+    },
+    {
+      id: "sp3",
+      shortTitle: "課文填空I",
+      title: "測驗 2｜I. 課文填空（字詞代號）",
+      subtitle: "依據課文前段與 Golden Homemade French Fries 選出正確字詞（每題 5 分，共 50 分）",
+      type: "cloze",
+      points: 50,
+      wordbank: [
+        {code: "A", word: "science"},
+        {code: "B", word: "designed"},
+        {code: "C", word: "until"},
+        {code: "D", word: "Ingredients"},
+        {code: "E", word: "surface"},
+        {code: "F", word: "in the end"},
+        {code: "G", word: "layer"},
+        {code: "H", word: "Peel"},
+        {code: "I", word: "escaping"},
+        {code: "J", word: "called"}
+      ],
+      passages: [
+        {
+          id: "sp_p1",
+          title: "Golden Homemade French Fries & The Science Behind the Method",
+          text: "This cookbook was written by a foodie __1__ Dr. Cook, who is also a scientist. His recipes show that cooking is all about __2__. Here are two of his recipes __3__ for beginners.<br><br><strong>Golden Homemade French Fries</strong><br>__4__: • 3 large potatoes (or around 700g) • cold water (1.5L or enough to cover the potatoes) • oil for frying (1.5L or enough to cover the fries)<br>Instructions: ❶ __5__ and cut the potatoes into strips. ❷ Put the strips in cold water for 30 minutes. ❸ Dry the potatoes so the oil won’t spit during frying. ❹ Deep-fry the potatoes __6__ golden brown.<br><br><strong>The Science Behind the Method</strong><br>Water helps remove extra starch from the potatoes. What’s more, when the potatoes are fried, the water near their __7__ turns into steam. As the outer __8__ dries out, it becomes crispy, keeping oil on the surface and stopping too much water from __9__. Thanks to this steaming effect, __10__, the potatoes become soft inside and crispy outside.",
+          questions: [
+            {
+              id: "sk1", no: 1, compact: true,
+              options: ["science", "designed", "until", "Ingredients", "surface", "in the end", "layer", "Peel", "escaping", "called"],
+              ans: 9, answer: "called", pts: 5,
+              ex: {
+                clue: "一位「被稱作」Cook 博士的美食家，後位修飾 a foodie，使用過去分詞 called。",
+                words: "foodie n. [C] 美食家，吃貨；called 被稱作",
+                grammar: "a foodie (who is) called Dr. Cook。",
+                opts_trans: ["科學", "設計的", "直到", "食材", "表面", "最後", "層", "削皮", "逸出", "被稱為"],
+                why: "修飾名詞 a foodie 表示「名叫……」，選 J. called。",
+                trans: "這本食譜是由一位名叫 Cook 博士的美食家撰寫的。"
+              }
+            },
+            {
+              id: "sk2", no: 2, compact: true,
+              options: ["science", "designed", "until", "Ingredients", "surface", "in the end", "layer", "Peel", "escaping", "called"],
+              ans: 0, answer: "science", pts: 5,
+              ex: {
+                clue: "Cook 博士也是位科學家，他的食譜展現烹飪一切都與「科學」有關。",
+                words: "all about 都是關於……；science n. [U] 科學",
+                grammar: "介系詞 about 後接不可數名詞 science。",
+                opts_trans: ["科學", "設計的", "直到", "食材", "表面", "最後", "層", "削皮", "逸出", "被稱為"],
+                why: "呼應本課標題 Science in the Kitchen，選 A. science。",
+                trans: "他的食譜顯示烹飪全都是關於科學的。"
+              }
+            },
+            {
+              id: "sk3", no: 3, compact: true,
+              options: ["science", "designed", "until", "Ingredients", "surface", "in the end", "layer", "Peel", "escaping", "called"],
+              ans: 1, answer: "designed", pts: 5,
+              ex: {
+                clue: "兩份「為初學者設計的」食譜，用過去分詞 designed 後位修飾 two of his recipes。",
+                words: "design vt. 設計；be designed for 為……而設計",
+                grammar: "two of his recipes (which are) designed for beginners。",
+                opts_trans: ["科學", "設計的", "直到", "食材", "表面", "最後", "層", "削皮", "逸出", "被稱為"],
+                why: "食譜是「被設計」給初學者的，選 B. designed。",
+                trans: "這裡有兩道他為初學者設計的食譜。"
+              }
+            },
+            {
+              id: "sk4", no: 4, compact: true,
+              options: ["science", "designed", "until", "Ingredients", "surface", "in the end", "layer", "Peel", "escaping", "called"],
+              ans: 3, answer: "Ingredients", pts: 5,
+              ex: {
+                clue: "食譜中列舉馬鈴薯、冷水與炸油的欄目標題是「食材（Ingredients）」。",
+                words: "ingredient n. [C] 食材，材料；oil for frying 油炸用油",
+                grammar: "句首複數名詞大寫作食譜項目標題 Ingredients:。",
+                opts_trans: ["科學", "設計的", "直到", "食材", "表面", "最後", "層", "削皮", "逸出", "被稱為"],
+                why: "冒號後列出製作薯條所需的材料清單，選 D. Ingredients。",
+                trans: "食材：3 顆大馬鈴薯、冷水、油炸用油。"
+              }
+            },
+            {
+              id: "sk5", no: 5, compact: true,
+              options: ["science", "designed", "until", "Ingredients", "surface", "in the end", "layer", "Peel", "escaping", "called"],
+              ans: 7, answer: "Peel", pts: 5,
+              ex: {
+                clue: "食譜第一步祈使句：「削皮」並將馬鈴薯切成條狀，句首大寫選 Peel。",
+                words: "peel vt. 削皮；cut ... into strips 將……切成條",
+                grammar: "對等連接詞 and 連接兩個原形動詞 Peel and cut。",
+                opts_trans: ["科學", "設計的", "直到", "食材", "表面", "最後", "層", "削皮", "逸出", "被稱為"],
+                why: "炸薯條第一步為削皮切條，句首須大寫，選 H. Peel。",
+                trans: "將馬鈴薯削皮並切成條狀。"
+              }
+            },
+            {
+              id: "sk6", no: 6, compact: true,
+              options: ["science", "designed", "until", "Ingredients", "surface", "in the end", "layer", "Peel", "escaping", "called"],
+              ans: 2, answer: "until", pts: 5,
+              ex: {
+                clue: "油炸薯條「直到」呈現金黃色，使用 until。",
+                words: "deep-fry vt. 油炸；golden brown 金黃色",
+                grammar: "until (they are) golden brown 的省略用法。",
+                opts_trans: ["科學", "設計的", "直到", "食材", "表面", "最後", "層", "削皮", "逸出", "被稱為"],
+                why: "表動作持續至出現某狀態為止，選 C. until。",
+                trans: "將馬鈴薯油炸直到呈現金黃色。"
+              }
+            },
+            {
+              id: "sk7", no: 7, compact: true,
+              options: ["science", "designed", "until", "Ingredients", "surface", "in the end", "layer", "Peel", "escaping", "called"],
+              ans: 4, answer: "surface", pts: 5,
+              ex: {
+                clue: "接近薯條「表面」的水分會先受熱轉化為蒸氣。",
+                words: "near their surface 靠近牠們表面處；turn into 變成",
+                grammar: "所有格 their 後接名詞 surface。",
+                opts_trans: ["科學", "設計的", "直到", "食材", "表面", "最後", "層", "削皮", "逸出", "被稱為"],
+                why: "油炸時靠近表面的水分最先蒸發成蒸氣，選 E. surface。",
+                trans: "當馬鈴薯被油炸時，靠近表面的水分會變成蒸氣。"
+              }
+            },
+            {
+              id: "sk8", no: 8, compact: true,
+              options: ["science", "designed", "until", "Ingredients", "surface", "in the end", "layer", "Peel", "escaping", "called"],
+              ans: 6, answer: "layer", pts: 5,
+              ex: {
+                clue: "隨著「外層（the outer layer）」變乾，它會變得酥脆。",
+                words: "outer layer 外層；dry out 變乾；crispy adj. 酥脆的",
+                grammar: "形容詞 outer 後接單數名詞 layer。",
+                opts_trans: ["科學", "設計的", "直到", "食材", "表面", "最後", "層", "削皮", "逸出", "被稱為"],
+                why: "課文固定搭配 the outer layer（外層），選 G. layer。",
+                trans: "隨著外層變乾，它會變得酥脆。"
+              }
+            },
+            {
+              id: "sk9", no: 9, compact: true,
+              options: ["science", "designed", "until", "Ingredients", "surface", "in the end", "layer", "Peel", "escaping", "called"],
+              ans: 8, answer: "escaping", pts: 5,
+              ex: {
+                clue: "介系詞 from 後須接動名詞 V-ing，prevent/stop water from escaping（防止水分逸出）。",
+                words: "stop ... from V-ing 阻止……做某事；escape vi. 逸出，逃走",
+                grammar: "stopping too much water from + V-ing → escaping。",
+                opts_trans: ["科學", "設計的", "直到", "食材", "表面", "最後", "層", "削皮", "逸出", "被稱為"],
+                why: "介系詞 from 後面需要動名詞形態，選 I. escaping。",
+                trans: "把油留在表面，並防止過多水分逸出。"
+              }
+            },
+            {
+              id: "sk10", no: 10, compact: true,
+              options: ["science", "designed", "until", "Ingredients", "surface", "in the end", "layer", "Peel", "escaping", "called"],
+              ans: 5, answer: "in the end", pts: 5,
+              ex: {
+                clue: "多虧了這個蒸氣效應，「最後」馬鈴薯變得內軟外酥。",
+                words: "thanks to 多虧；steaming effect 蒸氣效應；in the end 最後",
+                grammar: "插入語片語 , in the end, 修飾整句最終結果。",
+                opts_trans: ["科學", "設計的", "直到", "食材", "表面", "最後", "層", "削皮", "逸出", "被稱為"],
+                why: "前後逗號隔開且表最終結果，選 F. in the end。",
+                trans: "多虧這個蒸氣效應，最後馬鈴薯變得內軟外酥。"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      id: "sp4",
+      shortTitle: "課文填空II",
+      title: "測驗 2｜II. 課文填空（選擇題）",
+      subtitle: "依據課文後段 Cola Steak 與結語選出正確答案（每題 5 分，共 50 分）",
+      type: "cloze",
+      points: 50,
+      passages: [
+        {
+          id: "sp_p2",
+          title: "Cola Steak & The Science Behind the Method",
+          text: "<strong>Cola Steak</strong><br>Ingredients: • 2 beef steaks (or around 600g) • 1 can of cola (330ml) • 1 tbsp oil • 1 tsp salt + 1 tsp pepper • 1 tbsp soy sauce<br>Instructions: ❶ Mix the cola, salt, pepper, and soy sauce in a bowl. ❷ Put the steaks in this mixture __11__ an hour. ❸ Heat a pan for 30 seconds __12__ add the oil. ❹ Place the steaks in the pan __13__ the oil is smoking.<br><br><strong>The Science Behind the Method</strong><br>The acid in the cola helps break down proteins, __14__ tough meat tender. The sugar in the cola adds flavor to the steak and also speeds up the Maillard Reaction. This reaction __15__ sugar and protein at high temperatures gives the steak its beautiful brown color and smell. For this reason, don’t put the meat in __16__ the pan is hot enough. Once completed, the dish will be perfect in __17__ color and taste.<br>After __18__ these two recipes, you can try them at home. __19__ you understand a little science and keep practicing, you can become a __20__ of the kitchen.",
+          questions: [
+            {
+              id: "sk11", no: 11,
+              options: ["at", "for", "on", "of"],
+              ans: 1, answer: "for", pts: 5,
+              ex: {
+                clue: "an hour（一小時）是一段時間，表示持續「長達」一段時間用介系詞 for。",
+                words: "mixture n. 混合物；soy sauce 醬油",
+                grammar: "for + 一段時間（for an hour）。",
+                opts_trans: ["在（時刻）", "持續（一段時間）", "在（某天）", "……的"],
+                why: "搭配一段時間 an hour，選 for。",
+                trans: "將牛排放入這個混合醬料中醃漬一小時。"
+              }
+            },
+            {
+              id: "sk12", no: 12,
+              options: ["then", "but", "because", "although"],
+              ans: 0, answer: "then", pts: 5,
+              ex: {
+                clue: "先熱鍋 30 秒，「然後」再加入食用油，表示步驟順序用 then。",
+                words: "heat vt. 加熱；pan n. 平底鍋；tbsp 湯匙；tsp 茶匙",
+                grammar: "副詞 then 承接前後步驟的先後順序。",
+                opts_trans: ["然後", "但是", "因為", "雖然"],
+                why: "食譜動作有明確先後，先熱鍋再加油，選 then。",
+                trans: "將平底鍋加熱三十秒，然後加入油。"
+              }
+            },
+            {
+              id: "sk13", no: 13,
+              options: ["that", "so", "until", "when"],
+              ans: 3, answer: "when", pts: 5,
+              ex: {
+                clue: "「當」油開始冒煙的時候，將牛排放入鍋中。",
+                words: "place vt. 放置；smoke vi. 冒煙",
+                grammar: "when + S + V 引導時間副詞子句，指明動作發生的時機。",
+                opts_trans: ["那／引導名詞子句", "所以", "直到", "當……時"],
+                why: "表示「當油冒煙的那一刻」下鍋，選 when。",
+                trans: "當油開始冒煙時，將牛排放入鍋中。"
+              }
+            },
+            {
+              id: "sk14", no: 14,
+              options: ["to make", "makes", "made", "making"],
+              ans: 3, answer: "making", pts: 5,
+              ex: {
+                clue: "逗號後方為主動結果的分詞構句：可樂酸分解蛋白質，「進而使」硬肉變軟嫩。",
+                words: "break down 分解；tough adj. 堅硬的；tender adj. 軟嫩的",
+                grammar: "主句 + , V-ing（分詞構句表附帶結果，省略 and it makes）。",
+                opts_trans: ["為了使（不定詞）", "動詞（缺連接詞）", "被製作（過去分詞）", "使得（現在分詞構句）"],
+                why: "前句與 make 為主動因果且無連接詞，選 making。",
+                trans: "可樂中的酸有助於分解蛋白質，使堅硬的肉變得軟嫩。"
+              }
+            },
+            {
+              id: "sk15", no: 15,
+              options: ["between", "before", "for", "without"],
+              ans: 0, answer: "between", pts: 5,
+              ex: {
+                clue: "梅納反應是發生在糖與蛋白質「兩者之間」的化學反應，用 between A and B。",
+                words: "Maillard Reaction 梅納反應；flavor n. 風味；speed up 加速",
+                grammar: "between A and B（在 A 與 B 之間）。",
+                opts_trans: ["在……之間", "在……之前", "為了", "沒有"],
+                why: "後方有 sugar and protein 兩個受詞，選 between。",
+                trans: "這種在高溫下糖與蛋白質之間的反應，賦予牛排美麗的棕色色澤與香氣。"
+              }
+            },
+            {
+              id: "sk16", no: 16,
+              options: ["so", "until", "even", "then"],
+              ans: 1, answer: "until", pts: 5,
+              ex: {
+                clue: "句型 don’t ... until ...：「直到」鍋子夠熱以前，不要把肉放下去。",
+                words: "for this reason 因為這個原因；hot enough 足夠熱",
+                grammar: "not ... until ...（直到……才……）。",
+                opts_trans: ["所以", "直到", "甚至", "然後"],
+                why: "與前方的 don’t 呼應構成 not...until 句型，選 until。",
+                trans: "因此，直到平底鍋夠熱之前，不要把肉放進去。"
+              }
+            },
+            {
+              id: "sk17", no: 17,
+              options: ["both", "either", "neither", "not"],
+              ans: 0, answer: "both", pts: 5,
+              ex: {
+                clue: "這道菜在色澤與味道「兩者上」都堪稱完美，使用對等連接詞組 both A and B。",
+                words: "once completed 一旦完成；perfect adj. 完美的",
+                grammar: "both ... and ...（兩者都……）。",
+                opts_trans: ["兩者都（配 and）", "兩者之一（配 or）", "兩者都不（配 nor）", "不是"],
+                why: "後方連接詞為 and，且語意為色味俱佳，選 both。",
+                trans: "一旦完成，這道菜在色澤和口感上都會十分完美。"
+              }
+            },
+            {
+              id: "sk18", no: 18,
+              options: ["read", "reads", "reading", "to read"],
+              ans: 2, answer: "reading", pts: 5,
+              ex: {
+                clue: "介系詞 After 後面必須接動名詞 V-ing，故選 reading。",
+                words: "recipe n. 食譜；try them at home 在家試做",
+                grammar: "After + V-ing（在……之後，省略主詞的分詞結構）。",
+                opts_trans: ["原形動詞", "第三人稱單數", "動名詞", "不定詞"],
+                why: "介系詞 after 不可直接接原形或不定詞，選 reading。",
+                trans: "讀完這兩道食譜後，你可以在家試著做做看。"
+              }
+            },
+            {
+              id: "sk19", no: 19,
+              options: ["As long as", "In particular", "In the end", "Thanks to"],
+              ans: 0, answer: "As long as", pts: 5,
+              ex: {
+                clue: "「只要」你了解一點科學並持續練習，你就能成為廚房大師。",
+                words: "as long as 只要；in particular 尤其；in the end 最後；thanks to 多虧",
+                grammar: "As long as + S + V（現在式）, S + can + VR。",
+                opts_trans: ["只要", "特別是", "最後", "多虧"],
+                why: "後方接完整子句表示條件「只要……」，選 As long as。",
+                trans: "只要你懂一點科學並且持續練習，你就能成為廚房大師。"
+              }
+            },
+            {
+              id: "sk20", no: 20,
+              options: ["root", "nanny", "spot", "master"],
+              ans: 3, answer: "master", pts: 5,
+              ex: {
+                clue: "持續練習就能成為廚房的「大師、高手（master）」。",
+                words: "master n. 大師，專家；root n. 根；nanny n. 保姆；spot n. 地點",
+                grammar: "become a master of + 領域。",
+                opts_trans: ["根部", "保姆", "地點／斑點", "大師"],
+                why: "只有 master 符合「廚房大師」語意，選 master。",
+                trans: "你就能成為廚房的大師。"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      id: "sp5",
+      shortTitle: "朗讀加分區",
+      title: "測驗 3｜課文大聲唸（朗讀練習・不計分）",
+      subtitle: "點擊各段「🔊 朗讀本段」跟讀，練習語調與關鍵字發音",
+      type: "readaloud",
+      points: 0,
+      items: [
+        {
+          title: "① 導言",
+          en: "This cookbook was written by a foodie called Dr. Cook, who is also a scientist. His recipes show that cooking is all about science. Here are two of his recipes designed for beginners.",
+          zh: "這本食譜是由一位名叫 Cook 博士的美食家所撰寫的，他同時也是一位科學家。他的食譜展現出烹飪一切都與科學有關。以下是他為初學者設計的兩道食譜。"
+        },
+        {
+          title: "② Golden Homemade French Fries（食材與步驟）",
+          en: "Golden Homemade French Fries. Ingredients: 3 large potatoes (or around 700g), cold water (1.5L or enough to cover the potatoes), oil for frying (1.5L or enough to cover the fries). Instructions: 1. Peel and cut the potatoes into strips. 2. Put the strips in cold water for 30 minutes. 3. Dry the potatoes so the oil won’t spit during frying. 4. Deep-fry the potatoes until golden brown.",
+          zh: "金黃自製薯條。食材：3 顆大馬鈴薯（約 700 公克）、冷水（1.5 公升或足以蓋過馬鈴薯）、油炸用油（1.5 公升或足以蓋過薯條）。步驟：1. 將馬鈴薯削皮並切成條狀。2. 放入冷水中浸泡 30 分鐘。3. 擦乾馬鈴薯，以免油炸時熱油濺出。4. 油炸直到呈現金黃色。"
+        },
+        {
+          title: "③ The Science Behind the Method（炸薯條原理）",
+          en: "The Science Behind the Method. Water helps remove extra starch from the potatoes. What’s more, when the potatoes are fried, the water near their surface turns into steam. As the outer layer dries out, it becomes crispy, keeping oil on the surface and stopping too much water from escaping. Thanks to this steaming effect, in the end, the potatoes become soft inside and crispy outside.",
+          zh: "方法背後的科學。水有助於去除馬鈴薯中多餘的澱粉。此外，當馬鈴薯下鍋油炸時，靠近表面的水分會變成蒸氣。隨著外層變乾，它變得酥脆，將油留在表面並防止太多水分逸出。多虧了這個蒸氣效應，最後馬鈴薯變得內軟外酥。"
+        },
+        {
+          title: "④ Cola Steak（食材與步驟）",
+          en: "Cola Steak. Ingredients: 2 beef steaks (or around 600g), 1 can of cola (330ml), 1 tablespoon oil, 1 teaspoon salt plus 1 teaspoon pepper, 1 tablespoon soy sauce. Instructions: 1. Mix the cola, salt, pepper, and soy sauce in a bowl. 2. Put the steaks in this mixture for an hour. 3. Heat a pan for 30 seconds then add the oil. 4. Place the steaks in the pan when the oil is smoking. 5. Fry the steaks until they turn brown.",
+          zh: "可樂牛排。食材：2 塊牛排（約 600 公克）、1 罐可樂（330 毫升）、1 大匙油、1 小匙鹽加 1 小匙胡椒、1 大匙醬油。步驟：1. 在碗中將可樂、鹽、胡椒與醬油拌勻。2. 將牛排放入醃料中浸泡一小時。3. 熱鍋 30 秒後再加油。4. 油開始冒煙時放入牛排。5. 將牛排煎至呈現金褐色。"
+        },
+        {
+          title: "⑤ The Science Behind the Method（可樂牛排原理）",
+          en: "The Science Behind the Method. The acid in the cola helps break down proteins, making tough meat tender. The sugar in the cola adds flavor to the steak and also speeds up the Maillard Reaction. This reaction between sugar and protein at high temperatures gives the steak its beautiful brown color and smell. For this reason, don’t put the meat in until the pan is hot enough. Once completed, the dish will be perfect in both color and taste.",
+          zh: "方法背後的科學。可樂中的酸有助於分解蛋白質，使堅硬的肉變得軟嫩。可樂中的糖能為牛排增添風味，也能加速梅納反應。這種糖與蛋白質在高溫下的反應賦予牛排美麗的褐色光澤與香氣。因此，在鍋子夠熱以前不要放肉。一旦完成，這道菜將色味俱全。"
+        },
+        {
+          title: "⑥ 結語",
+          en: "After reading these two recipes, you can try them at home. As long as you understand a little science and keep practicing, you can become a master of the kitchen.",
+          zh: "讀完這兩道食譜後，你可以在家試著做做看。只要你了解一點科學並持續練習，你就能成為廚房大師。"
+        }
+      ]
+    }
+  ]
+};
+</script>
+<script src="../assets/exam-engine.js"></script>
+</body>
+</html>
