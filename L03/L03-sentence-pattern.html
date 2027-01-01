@@ -1,0 +1,577 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>L03 Your Job, Your Choice: No Gender Limits｜句型手冊互動練習（翰林技英 Choice 第四冊）</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link data-b4-fonts="1" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600;700&family=Noto+Sans+TC:wght@400;500;700&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/exam-engine.css">
+</head>
+<body>
+<div id="exam-root"></div>
+<script>
+"use strict";
+window.EXAM_META = {
+  unit: "L03",
+  unitEn: "Your Job, Your Choice: No Gender Limits",
+  unitZh: "句型手冊（p.22–29）｜四大句型小試身手（65 分）＋實力測驗（100 分）",
+  badge: "Lesson 3｜115下 技高英文 Choice 版（四）句型手冊",
+  theme: "teal",
+  mode: "standard",
+  gateKey: null,
+  homeUrl: "../index.html",
+  configUrl: "../config.json",
+  sourceNote: "題目來源：翰林出版 115 下技高英文 Choice 版（四）句型手冊 Lesson 3（p.22–29）。本頁面為互動教學練習教材，僅供課堂使用。"
+};
+
+window.DATA = {
+  num: 3,
+  en: "Your Job, Your Choice: No Gender Limits",
+  zh: "句型手冊（小試身手＋實力測驗）",
+  sections: [
+    {
+      id: "sp1c",
+      shortTitle: "句型1選擇",
+      title: "句型 1 小試身手｜現在分詞片語後位修飾（選擇題）",
+      subtitle: "N + who/which/that + V → N + V-ing（每題 5 分，共 10 分）",
+      type: "choice",
+      points: 10,
+      questions: [
+        {
+          id: "sp1_1", no: 1,
+          stem: "A video ___ amazing images has attracted millions of online views.",
+          options: ["shows", "showed", "showing", "show"],
+          ans: 2, answer: "showing", pts: 5,
+          ex: {
+            clue: "主要動詞已為 has attracted，中間修飾 A video 的關係子句（which shows）須簡化為現在分詞 showing。",
+            words: "amazing adj. 驚人的；image n. 影像；attract v. 吸引；view n. 觀看次數",
+            grammar: "A video (which shows amazing images) → A video showing amazing images。",
+            opts_trans: ["單數現在式（缺關代）", "過去式（誤為被動語意）", "現在分詞主動修飾（正確）", "原形動詞（錯誤）"],
+            why: "影片主動「呈現」畫面，且句中已有主要動詞 has attracted，必須選 (C) showing。",
+            trans: "一支呈現驚人畫面的影片已經吸引了數百萬次網路觀看。"
+          }
+        },
+        {
+          id: "sp1_2", no: 2,
+          stem: "An expert ___ professional advice on saving energy has become famous.",
+          options: ["provide", "provided", "provides", "providing"],
+          ans: 3, answer: "providing", pts: 5,
+          ex: {
+            clue: "主要動詞為 has become famous，修飾 An expert 的片語（who provides）須簡化為現在分詞 providing。",
+            words: "expert n. 專家；professional advice 專業建議；save energy 節省能源",
+            grammar: "An expert (who provides ...) → An expert providing ...。",
+            opts_trans: ["原形動詞", "過去分詞（被動誤用）", "單數現在式（缺關代）", "現在分詞主動修飾（正確）"],
+            why: "專家是主動「提供」建議，省略關代 who 後直接將 provides 改為 providing。",
+            trans: "一位提供節能專業建議的專家已經成名了。"
+          }
+        }
+      ]
+    },
+    {
+      id: "sp1s",
+      shortTitle: "句型1改寫",
+      title: "句型 1 小試身手｜現在分詞片語後位修飾（改寫題）",
+      subtitle: "將關係子句改寫為現在分詞片語（5 分）",
+      type: "sentence",
+      points: 5,
+      questions: [
+        {
+          id: "sp1_3", no: 3,
+          task: "【句子改寫】將畫底線／括號的關係子句改寫為現在分詞片語：Many passengers (who are waiting for the train on the platform) are complaining about the delay.",
+          answer: "Many passengers waiting for the train on the platform are complaining about the delay.",
+          accept: [
+            "Many passengers waiting for the train on the platform are complaining about the delay."
+          ],
+          pts: 5,
+          ex: {
+            clue: "原關係子句為進行式 who are waiting，簡化時同時省略關代 who 與 be 動詞 are，保留 waiting 即可。",
+            words: "passenger n. 乘客；platform n. 月台；complain about 抱怨；delay n. 誤點，延誤",
+            grammar: "N + who/which/that + be + V-ing → N + V-ing。",
+            trans: "許多正在月台上等火車的乘客正在抱怨誤點。"
+          }
+        }
+      ]
+    },
+    {
+      id: "sp2c",
+      shortTitle: "句型2選擇",
+      title: "句型 2 小試身手｜some ... the others / others（選擇題）",
+      subtitle: "限定範圍與不限定範圍複數代名詞對比（每題 5 分，共 10 分）",
+      type: "choice",
+      points: 10,
+      questions: [
+        {
+          id: "sp2_1", no: 1,
+          stem: "There are two types of customers. Some customers prefer friendly service, and ___ prefer to shop on their own.",
+          options: ["other", "another", "the other", "the others"],
+          ans: 3, answer: "the others", pts: 5,
+          ex: {
+            clue: "前句已明確限定 two types（共兩類），後接複數動詞 prefer，剩下的另一類複數顧客須用 the others。",
+            words: "customer n. 顧客；friendly service 親切服務；on one's own 靠自己，獨自",
+            grammar: "限定範圍兩類複數：some ... and the others ...。",
+            opts_trans: ["形容詞，後須接名詞", "單數另一個", "單數（配 prefers）", "限定剩下的全部複數（正確）"],
+            why: "既有明確範圍 two types，又接複數動詞 prefer，唯有 (D) the others 正確。",
+            trans: "有兩種類型的顧客。有些顧客偏好親切服務，而剩下的則偏好自己逛。"
+          }
+        },
+        {
+          id: "sp2_2", no: 2,
+          stem: "People have different preferences when it comes to coffee; some like it black, ___ like it with milk.",
+          options: ["other", "others", "the other", "still others"],
+          ans: 1, answer: "others", pts: 5,
+          ex: {
+            clue: "喝咖啡的偏好不只兩種（不限定範圍），此處列舉其中兩種，第二種用不加 the 的 others。",
+            words: "preference n. 偏好；when it comes to 說到，提到；black coffee 黑咖啡",
+            grammar: "不限定範圍舉兩類：some ..., others ...。",
+            opts_trans: ["形容詞", "另一些（正確）", "單數限定", "通常為第三類"],
+            why: "句中只列出兩種偏好且無明確總類上限，故選 (B) others。",
+            trans: "說到咖啡，人們有不同的偏好；有些人喜歡黑咖啡，另一些喜歡加牛奶。"
+          }
+        }
+      ]
+    },
+    {
+      id: "sp2f",
+      shortTitle: "句型2填充",
+      title: "句型 2 小試身手｜some ... others ... still others ...（填充題）",
+      subtitle: "依中文完成三段式列舉（每格 2.5 分，共 10 分）",
+      type: "fill",
+      points: 10,
+      questions: [
+        {
+          id: "sp2_3", no: 3,
+          cn: "遊客對這處新景點的反應各不相同。有些人感到無趣，有些人拍許多照，還有些人則只是欣賞美景。",
+          en: "Visitors react differently to the new tourist attraction. ((0)) find it boring, ((1)) take many photos, and ((2)) ((3)) just enjoy the view.",
+          blanks: [
+            { label: "(S)", ans: "Some", accept: ["Some", "some"] },
+            { label: "", ans: "others", accept: ["others"] },
+            { label: "", ans: "still", accept: ["still"] },
+            { label: "", ans: "others", accept: ["others"] }
+          ],
+          pts: 2.5,
+          ex: {
+            clue: "不限定總類數的三類列舉固定搭配：Some ..., others ..., and still others ...（句首大寫 Some）。",
+            words: "react vi. 反應；tourist attraction 觀光景點；enjoy the view 欣賞風景",
+            grammar: "Some ..., others ..., and still others ...（三組皆代指複數 visitors）。",
+            trans: "遊客對這處新景點的反應各不相同。有些人覺得無聊，有些人拍很多照，還有些人只是欣賞風景。"
+          }
+        }
+      ]
+    },
+    {
+      id: "sp3c",
+      shortTitle: "句型3選擇",
+      title: "句型 3 小試身手｜used to + V（選擇題）",
+      subtitle: "區分 used to + V、be/get used to + V-ing 與 be used to + V（每題 5 分，共 10 分）",
+      type: "choice",
+      points: 10,
+      questions: [
+        {
+          id: "sp3_1", no: 1,
+          stem: "When Sue was in high school, she ___ be very active and take part in many school events.",
+          options: ["used to", "was used to", "gets used to", "uses to"],
+          ans: 0, answer: "used to", pts: 5,
+          ex: {
+            clue: "When Sue was in high school 指「過去」，後方接原形動詞 be，表「過去曾經」，只能用 used to。",
+            words: "active adj. 活躍的，主動的；take part in 參加",
+            grammar: "過去習慣或狀態：used to + VR（不可用現在式 uses to）。",
+            opts_trans: ["過去曾經（正確）", "習慣於（後須接 being）", "現在式且語意不合", "無此用法"],
+            why: "後方接原形動詞 be 且時間為過去，唯有 (A) used to 正確。",
+            trans: "Sue 念高中時，曾經非常活躍且參加許多學校活動。"
+          }
+        },
+        {
+          id: "sp3_2", no: 2,
+          stem: "This special digital camera ___ record wild animals in the forest.",
+          options: ["is used to", "was used for", "uses to", "gets used to"],
+          ans: 0, answer: "is used to", pts: 5,
+          ex: {
+            clue: "主詞為物（camera），後方接原形動詞 record，表達「被用來……」，應用 be used to + VR。",
+            words: "digital camera 數位相機；record v. 記錄，錄影；wild animal 野生動物",
+            grammar: "事物被動用途：S（物）+ be used to + VR（若用 for 則須接 recording）。",
+            opts_trans: ["被用來……（正確）", "for 後須接名詞或 V-ing", "無此用法", "主詞為物，不會習慣"],
+            why: "record 為原形動詞，故須搭配被動用途句型 (A) is used to。",
+            trans: "這台特別的數位相機被用來記錄森林裡的野生動物。"
+          }
+        }
+      ]
+    },
+    {
+      id: "sp3f",
+      shortTitle: "句型3填充",
+      title: "句型 3 小試身手｜used to + V（填充題）",
+      subtitle: "依中文填入過去曾經用法（每格 2 分，共 6 分）",
+      type: "fill",
+      points: 6,
+      questions: [
+        {
+          id: "sp3_3", no: 3,
+          cn: "我舅舅以前曾在一所小學教書。",
+          en: "My uncle ((0)) ((1)) ((2)) in an elementary school.",
+          blanks: [
+            { label: "", ans: "used", accept: ["used"] },
+            { label: "", ans: "to", accept: ["to"] },
+            { label: "", ans: "teach", accept: ["teach"] }
+          ],
+          pts: 2,
+          ex: {
+            clue: "「以前曾在……教書」對應 used to + 原形動詞 teach。",
+            words: "elementary school 國小；used to + VR 過去曾經",
+            grammar: "S + used to + VR，表今昔對比。",
+            trans: "我舅舅以前曾在一所小學教書。"
+          }
+        }
+      ]
+    },
+    {
+      id: "sp4c",
+      shortTitle: "句型4選擇",
+      title: "句型 4 小試身手｜感官動詞 Sense Verbs（選擇題）",
+      subtitle: "see / hear / feel + O + VR / V-ing / Vpp（每題 5 分，共 10 分）",
+      type: "choice",
+      points: 10,
+      questions: [
+        {
+          id: "sp4_1", no: 1,
+          stem: "In the past, it was rare to see men ___ housework.",
+          options: ["to do", "doing", "did", "does"],
+          ans: 1, answer: "doing", pts: 5,
+          ex: {
+            clue: "感官動詞 see 的受詞為 men（主動做家事），受詞補語可填原形 do 或現在分詞 doing，選項中只有 doing。",
+            words: "rare adj. 罕見的；housework n. [U] 家事",
+            grammar: "see + O + VR / V-ing（主動）；禁用 to + VR。",
+            opts_trans: ["感官動詞主動禁用不定詞 to V", "現在分詞主動進行（正確）", "過去式動詞錯誤", "單數現在式錯誤"],
+            why: "感官動詞後絕不可接不定詞 to do，故選 (B) doing。",
+            trans: "過去，很少看到男性在做家事。"
+          }
+        },
+        {
+          id: "sp4_2", no: 2,
+          stem: "Lily heard her favorite song ___ on the piano at the café.",
+          options: ["is playing", "plays", "be played", "played"],
+          ans: 3, answer: "played", pts: 5,
+          ex: {
+            clue: "受詞 her favorite song（歌曲）是被鋼琴「彈奏」，主動／被動判斷為被動，故選過去分詞 played。",
+            words: "hear v. 聽見；play ... on the piano 用鋼琴彈奏",
+            grammar: "hear + O（物）+ Vpp（強調被動）。",
+            opts_trans: ["進行式子句結構錯誤", "單數動詞錯誤", "須省去 be", "過去分詞表被動（正確）"],
+            why: "歌曲是被彈奏而非自己彈奏，補語須用 Vpp 形態 (D) played。",
+            trans: "Lily 在咖啡廳聽到有人用鋼琴彈奏她最喜歡的歌。"
+          }
+        }
+      ]
+    },
+    {
+      id: "sp4f",
+      shortTitle: "句型4填充",
+      title: "句型 4 小試身手｜感官動詞（填充題）",
+      subtitle: "依中文與提示動詞填空（4 分）",
+      type: "fill",
+      points: 4,
+      questions: [
+        {
+          id: "sp4_3", no: 3,
+          cn: "老師在自習課時聽見了兩個學生正在聊天 (chat)。",
+          en: "The teacher heard two students ((0)) during the self-study session.",
+          blanks: [
+            { label: "(chat)", ans: "chatting", accept: ["chatting"] }
+          ],
+          pts: 4,
+          ex: {
+            clue: "強調「正在聊天」的當下瞬間，動詞 chat 須重複字尾 t 再加 -ing → chatting。",
+            words: "self-study session 自習課；chat vi. 聊天（chatting）",
+            grammar: "heard + O + V-ing（強調動作正在進行）。",
+            trans: "老師在自習課時聽見兩個學生正在聊天。"
+          }
+        }
+      ]
+    },
+    {
+      id: "test1",
+      shortTitle: "實力測驗1",
+      title: "實力測驗｜一、語法測驗",
+      subtitle: "綜合檢核四大核心句型與歷屆統測試題（每題 3 分，共 30 分）",
+      type: "choice",
+      points: 30,
+      questions: [
+        {
+          id: "st1", no: 1,
+          stem: "I used to ___ bubble tea every day, but I have quit it for health reasons.",
+          options: ["drank", "drunk", "drink", "drinking"],
+          ans: 2, answer: "drink", pts: 3,
+          ex: {
+            clue: "句型 used to + 原形動詞，表示「過去曾經每天喝珍奶，現在戒掉了」。",
+            words: "bubble tea 珍珠奶茶；quit v. 戒掉；health reason 健康因素",
+            grammar: "S + used to + VR（非 be used to + V-ing）。",
+            opts_trans: ["過去式", "過去分詞", "原形動詞（正確）", "動名詞"],
+            why: "主詞後無 be 動詞，屬「過去習慣」用法，故接原形 (C) drink。",
+            trans: "我以前每天都喝珍珠奶茶，但為了健康原因我已經戒掉了。"
+          }
+        },
+        {
+          id: "st2", no: 2,
+          stem: "The school has bought fifteen new computers. Some have been placed in the library, and ___ are for the science lab.",
+          options: ["others", "the others", "other", "still others"],
+          ans: 1, answer: "the others", pts: 3,
+          ex: {
+            clue: "總數已限定為 fifteen new computers（15 台），一部分在圖書館，剩下的全部給科學實驗室。",
+            words: "place vt. 放置；science lab 科學實驗室",
+            grammar: "限定總數兩分法：some ... and the others ...。",
+            opts_trans: ["無定冠詞（用於不限定）", "剩下的全部（正確）", "形容詞", "第三類列舉"],
+            why: "有明確上限 15 台且分為兩組，故必須加定冠詞 the，選 (B) the others。",
+            trans: "學校買了十五台新電腦。有些放在圖書館，剩下的則是給科學實驗室用。"
+          }
+        },
+        {
+          id: "st3", no: 3,
+          stem: "Amy felt someone ___ her on the shoulder, so she turned around.",
+          options: ["to tap", "taps", "is tapping", "tap"],
+          ans: 3, answer: "tap", pts: 3,
+          ex: {
+            clue: "感官動詞 felt + 受詞 someone + 補語（原形 VR 或 V-ing），強調拍肩的事實用原形 tap。",
+            words: "tap vt. 輕拍；shoulder n. 肩膀；turn around 轉身",
+            grammar: "feel + O + VR / V-ing。",
+            opts_trans: ["禁用不定詞", "單數動詞誤用", "時態不符且結構錯誤", "原形動詞（正確）"],
+            why: "felt 後的主動受詞補語僅能用原形或 V-ing，故選 (D) tap。",
+            trans: "Amy 感覺到有人輕拍她的肩膀，所以她轉過身去。"
+          }
+        },
+        {
+          id: "st4", no: 4,
+          stem: "Anyone ___ to join the beach clean-up should sign up before Friday.",
+          options: ["wanting", "wanted", "want", "wants"],
+          ans: 0, answer: "wanting", pts: 3,
+          ex: {
+            clue: "主要動詞為 should sign up，修飾 Anyone 的片語（who wants）簡化為現在分詞 wanting。",
+            words: "beach clean-up 淨灘活動；sign up 報名",
+            grammar: "Anyone (who wants to join...) → Anyone wanting to join...。",
+            opts_trans: ["現在分詞主動修飾（正確）", "過去分詞被動（誤）", "原形動詞", "缺關代"],
+            why: "Anyone 與 want 為「主動」關係，簡化為 (A) wanting。",
+            trans: "任何想要參加淨灘活動的人都應該在星期五之前報名。"
+          }
+        },
+        {
+          id: "st5", no: 5,
+          stem: "The security guard noticed a strange man ___ into the office building.",
+          options: ["walking", "to walk", "he walked", "walks"],
+          ans: 0, answer: "walking", pts: 3,
+          ex: {
+            clue: "感官動詞 noticed 後接受詞 a strange man，主動動作「走進大樓」使用 V-ing 或 VR。",
+            words: "security guard 保全人員；notice v. 注意到；strange adj. 奇怪的",
+            grammar: "notice + O + V-ing / VR。",
+            opts_trans: ["現在分詞主動（正確）", "禁用不定詞", "缺連接詞 that", "單數動詞誤用"],
+            why: "感官動詞 noticed 主動補語選 (A) walking。",
+            trans: "保全注意到一名奇怪的男子正在走進辦公大樓。"
+          }
+        },
+        {
+          id: "st6", no: 6,
+          stem: "In ancient times, people used to ___ on hunting and fishing to survive.",
+          options: ["relying", "rely", "relied", "relies"],
+          ans: 1, answer: "rely", pts: 3,
+          ex: {
+            clue: "In ancient times 為過去時間，used to 後方須接原形動詞 rely。",
+            words: "ancient adj. 古老的；rely on 依賴；hunting n. 打獵；survive v. 生存",
+            grammar: "used to + VR（過去常常）。",
+            opts_trans: ["動名詞誤用", "原形動詞（正確）", "過去式誤用", "單數動詞誤用"],
+            why: "此處非 be used to（習慣於），故接原形 (B) rely。",
+            trans: "在古代，人們過去常依賴打獵和捕魚來維生。"
+          }
+        },
+        {
+          id: "st7", no: 7,
+          stem: "During the break, some students eat snacks, others talk, and ___ sleep at their desks.",
+          options: ["another", "the other", "other", "still others"],
+          ans: 3, answer: "still others", pts: 3,
+          ex: {
+            clue: "下課活動不限定總類數，三段平行結構：some ..., others ..., and still others ...。",
+            words: "break n. 下課休息時間；snack n. 點心",
+            grammar: "不限定範圍列舉三類：some ..., others ..., and still others ...。",
+            opts_trans: ["單數", "單數限定", "形容詞", "還有一些（正確）"],
+            why: "第三組列舉搭配複數動詞 sleep，故選 (D) still others。",
+            trans: "下課時，有些學生吃點心，另一些聊天，還有一些趴在桌上睡覺。"
+          }
+        },
+        {
+          id: "st8", no: 8,
+          stem: "Some people take overseas trips with friends and family while ___ join package tours to foreign countries. 【統 108 年】",
+          options: ["others", "still others", "another", "the other"],
+          ans: 0, answer: "others", pts: 3,
+          ex: {
+            clue: "人們出國旅遊方式不限定總類，列舉兩種對比用 Some ... while others ...。",
+            words: "overseas trip 海外旅行；package tour 套裝旅遊，跟團；foreign adj. 外國的",
+            grammar: "不限定範圍兩類對比：some ... while others ...。",
+            opts_trans: ["另一些人（正確）", "用於第三類列舉", "單數另一個", "單數限定"],
+            why: "句中僅出現兩類對比且無總數限定，動詞 join 為複數，正解為 (A) others。",
+            trans: "有些人會與親友進行海外旅行，而另一些人則參加國外跟團旅遊。"
+          }
+        },
+        {
+          id: "st9", no: 9,
+          stem: "A chef ___ three popular local restaurants is opening a new one next month.",
+          options: ["owns", "owned", "owning", "own"],
+          ans: 2, answer: "owning", pts: 3,
+          ex: {
+            clue: "主要動詞為 is opening，修飾 A chef 的關係子句（who owns）簡化為現在分詞 owning。",
+            words: "chef n. 主廚；own vt. 擁有；local adj. 當地的",
+            grammar: "A chef (who owns three...) → A chef owning three...。",
+            opts_trans: ["單數現在式（缺關代）", "過去分詞被動（誤）", "現在分詞主動修飾（正確）", "原形動詞"],
+            why: "主廚主動「擁有」三間餐廳，省略 who 後將 owns 改為 (C) owning。",
+            trans: "一位擁有三間熱門當地餐廳的主廚下個月將再開一間新店。"
+          }
+        },
+        {
+          id: "st10", no: 10,
+          stem: "Charlotte heard her name ___ across the crowded room.",
+          options: ["calling", "calls", "called", "to call"],
+          ans: 2, answer: "called", pts: 3,
+          ex: {
+            clue: "受詞 her name（她的名字）是被人家「叫喚」，為被動關係，故補語選過去分詞 called。",
+            words: "crowded adj. 擁擠的；call one's name 叫某人的名字",
+            grammar: "hear + O（物／名字）+ Vpp（被動）。",
+            opts_trans: ["主動（名字無法自己喊）", "單數動詞誤用", "過去分詞表被動（正確）", "禁用不定詞"],
+            why: "名字是被叫的，必須使用過去分詞 (C) called。",
+            trans: "Charlotte 聽到有人在擁擠的房間另一頭叫她的名字。"
+          }
+        }
+      ]
+    },
+    {
+      id: "test2",
+      shortTitle: "實力測驗2",
+      title: "實力測驗｜二、填充",
+      subtitle: "依中文完成句子（每格 5 分，共 30 分）",
+      type: "fill",
+      points: 30,
+      questions: [
+        {
+          id: "stf1", no: 1,
+          cn: "演講期間，有些學生認真聆聽，另外一些做筆記，還有一些提出問題討論。",
+          en: "During the speech, ((0)) students listened carefully, ((1)) took notes, and ((2)) others asked questions.",
+          blanks: [
+            { label: "", ans: "some", accept: ["some"] },
+            { label: "", ans: "others", accept: ["others"] },
+            { label: "", ans: "still", accept: ["still"] }
+          ],
+          pts: 5,
+          ex: {
+            clue: "三段式不限定範圍列舉：some ..., others ..., and still others ...。",
+            words: "speech n. 演講；listen carefully 認真聽；take notes 做筆記",
+            grammar: "some（限定詞修飾 students）, others（代名詞）, and still others（代名詞）。",
+            trans: "演講期間，有些學生認真聆聽，另外一些做筆記，還有一些提出問題。"
+          }
+        },
+        {
+          id: "stf2", no: 2,
+          cn: "我原本擔心你會無法適應庫斯科的氣候和辛苦的工作。【統 111 年】",
+          en: "I was worried that you wouldn’t ((0)) ((1)) ((2)) the weather and the hard work in Cuzco.",
+          blanks: [
+            { label: "", ans: "get", accept: ["get"] },
+            { label: "", ans: "used", accept: ["used"] },
+            { label: "", ans: "to", accept: ["to"] }
+          ],
+          pts: 5,
+          ex: {
+            clue: "強調「逐漸適應／習慣」某事物，且位於助動詞 wouldn't 後方接原形，故填 get used to。",
+            words: "get used to + N / V-ing 逐漸習慣於；weather n. 天氣；Cuzco 庫斯科（秘魯古城）",
+            grammar: "助動詞 wouldn’t + 原形 get + used to + 名詞。",
+            trans: "我原本擔心你會無法適應庫斯科的氣候和辛苦的工作。"
+          }
+        }
+      ]
+    },
+    {
+      id: "test3",
+      shortTitle: "實力測驗3",
+      title: "實力測驗｜三、句型練習",
+      subtitle: "句子重組、改寫與合併（每題 8 分，共 40 分）",
+      type: "sentence",
+      points: 40,
+      questions: [
+        {
+          id: "sts1", no: 1,
+          task: "【句子重組】makeup / seen as unusual / wearing / Men / are no longer",
+          answer: "Men wearing makeup are no longer seen as unusual.",
+          accept: [
+            "Men wearing makeup are no longer seen as unusual."
+          ],
+          pts: 8,
+          ex: {
+            clue: "主詞 Men 後接現在分詞片語 wearing makeup，再接被動動詞 are no longer seen as unusual。",
+            words: "makeup n. 化妝品；unusual adj. 不尋常的；no longer 不再；be seen as 被視為",
+            grammar: "Men (who wear makeup) → Men wearing makeup（搭配複數動詞 are）。",
+            trans: "化妝的男性不再被視為不尋常。"
+          }
+        },
+        {
+          id: "sts2", no: 2,
+          task: "【句子重組】while / Some of the guests / the others / enjoyed the spicy dish / didn’t",
+          answer: "Some of the guests enjoyed the spicy dish while the others didn’t.",
+          accept: [
+            "Some of the guests enjoyed the spicy dish while the others didn’t.",
+            "Some of the guests enjoyed the spicy dish while the others didn't."
+          ],
+          pts: 8,
+          ex: {
+            clue: "限定賓客群體（the guests），分成「喜歡辣菜」與「不喜歡（didn't）」兩組，用 Some of ... while the others ... 連接。",
+            words: "guest n. 賓客，客人；spicy adj. 辣的；dish n. 菜餚",
+            grammar: "限定範圍兩分法：Some of the N + V while the others + 助動詞。",
+            trans: "部分賓客喜歡這道辣菜，而其餘的則不喜歡。"
+          }
+        },
+        {
+          id: "sts3", no: 3,
+          task: "【句子重組】used to / became popular / watch TV / We / before streaming services",
+          answer: "We used to watch TV before streaming services became popular.",
+          accept: [
+            "We used to watch TV before streaming services became popular.",
+            "Before streaming services became popular, we used to watch TV."
+          ],
+          pts: 8,
+          ex: {
+            clue: "主句 We used to watch TV 表過去習慣，時間副詞子句 before streaming services became popular 放後（或放前加逗號）。",
+            words: "streaming service 串流服務；popular adj. 流行的，受歡迎的",
+            grammar: "S + used to + VR + before + S + 過去式。",
+            trans: "在串流服務流行起來之前，我們以前常常看電視。"
+          }
+        },
+        {
+          id: "sts4", no: 4,
+          task: "【句子改寫】把關係子句改寫成現在分詞片語（N + V-ing）：The waiters who work at that restaurant are well-trained.",
+          answer: "The waiters working at that restaurant are well-trained.",
+          accept: [
+            "The waiters working at that restaurant are well-trained."
+          ],
+          pts: 8,
+          ex: {
+            clue: "刪除關代 who，將主動動詞 work 改寫為現在分詞 working 即可。",
+            words: "waiter n. 服務生；well-trained adj. 訓練有素的",
+            grammar: "N + who + V → N + V-ing。",
+            trans: "在那家餐廳工作的服務生都訓練有素。"
+          }
+        },
+        {
+          id: "sts5", no: 5,
+          task: "【句子合併】用 feel + O + V-ing 合併：Olivia felt it soon after the alarm went off. / The ground was shaking.",
+          answer: "Olivia felt the ground shaking soon after the alarm went off.",
+          accept: [
+            "Olivia felt the ground shaking soon after the alarm went off."
+          ],
+          pts: 8,
+          ex: {
+            clue: "將第一句的 it 換成第二句主詞 the ground，後接正在進行的現在分詞 shaking。",
+            words: "ground n. 地面；shake vi. 搖晃；alarm n. 警報器；go off 響起",
+            grammar: "感官動詞合併：S + felt + O + V-ing + 時間子句。",
+            trans: "警報響起後不久，Olivia 感覺到地面正在搖晃。"
+          }
+        }
+      ]
+    }
+  ]
+};
+</script>
+<script src="../assets/exam-engine.js"></script>
+</body>
+</html>
