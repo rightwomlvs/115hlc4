@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>L03 Your Job, Your Choice: No Gender Limits｜S+V 句構挑戰（翰林技英 Choice 第四冊）</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link data-b4-fonts="1" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600;700&family=Noto+Sans+TC:wght@400;500;700&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="stylesheet" href="../assets/sv-engine.css">
+</head>
+<body class="bg-slate-100 min-h-screen text-slate-800">
+<div id="sv-root"></div>
+<script>
+"use strict";
+window.SV_DATA = {
+  title: "L03 S+V Challenge｜Your Job, Your Choice: No Gender Limits",
+  subtitle: "課文全句拆解（引言＋楊韻璇＋張建文＋結論）— 依序找出每組主詞 (S) 與動詞 (V)，特別注意現在分詞片語後位修飾與 Some... others / the others",
+  homeUrl: "../index.html",
+  tabs: [
+    { id: "p1", label: "第 1 段：打破職業聯想" },
+    { id: "p2", label: "第 2 段：楊韻璇（飛官）" },
+    { id: "p3", label: "第 3 段：張建文（護理師）" },
+    { id: "p4", label: "第 4 段：高牆正在瓦解" }
+  ],
+  sentences: [
+    /* ===== PARAGRAPH 1 ===== */
+    {
+      section: "p1",
+      words: ["Picture", "the following people", "in your mind:", "a truck driver,", "a nurse,", "a plumber,", "a pilot,", "a nanny,", "and a cosmetics salesperson."],
+      pairs: [
+        { skip: true, verb: "Picture" }
+      ],
+      translation: {
+        parts: [
+          { text: "（祈使句，省略主詞 You）", type: "s", implicit: true },
+          { text: "想像", type: "v" },
+          { text: "腦海中的下列人物：卡車司機、護理師、水管工、飛行員、保姆，以及化妝品銷售員。", type: "other" }
+        ]
+      }
+    },
+    {
+      section: "p1",
+      words: ["Did", "you", "immediately", "associate", "some of these jobs with men", "and the others with women?"],
+      pairs: [
+        { subject: "you", verb: "associate" }
+      ],
+      translation: {
+        parts: [
+          { text: "你", type: "s" },
+          { text: "是否立即", type: "other" },
+          { text: "聯想", type: "v" },
+          { text: "把其中一些職業（some）跟男性、剩下的那些（the others）跟女性連在一起？", type: "other" }
+        ]
+      }
+    },
+    {
+      section: "p1",
+      words: ["If so,", "it", "is", "important", "that", "you", "read", "about people like Yang Yun-hsuan and Chang Chien-wen."],
+      pairs: [
+        { subject: "it", verb: "is" },
+        { subject: "you", verb: "read" }
+      ],
+      translation: {
+        parts: [
+          { text: "如果真是如此，", type: "other" },
+          { text: "這（虛主詞 it）", type: "s" },
+          { text: "是重要的", type: "v" },
+          { text: "：", type: "other" },
+          { text: "你", type: "s" },
+          { text: "閱讀", type: "v" },
+          { text: "關於楊韻璇和張建文這類人的故事。", type: "other" }
+        ]
+      }
+    },
+    {
+      section: "p1",
+      words: ["They", "have broken down", "gender barriers", "and", "stepped into", "roles", "that", "are typically seen", "as only for men or women."],
+      pairs: [
+        { subject: "They", verb: "have broken down" },
+        { subject: "that", verb: "are typically seen" }
+      ],
+      translation: {
+        parts: [
+          { text: "他們", type: "s" },
+          { text: "已突破", type: "v" },
+          { text: "性別障礙並踏入那些", type: "other" },
+          { text: "（關代 that 代指 roles）", type: "s" },
+          { text: "通常被視為", type: "v" },
+          { text: "只屬於男性或女性的角色。", type: "other" }
+        ]
+      }
+    },
+
+    /* ===== PARAGRAPH 2: Yang Yun-hsuan ===== */
+    {
+      section: "p2",
+      words: ["Although", "Yang Yun-hsuan", "once", "won", "a beauty contest,", "she", "never", "saw", "herself as just a pretty face."],
+      pairs: [
+        { subject: "Yang Yun-hsuan", verb: "won" },
+        { subject: "she", verb: "saw" }
+      ],
+      translation: {
+        parts: [
+          { text: "雖然", type: "other" },
+          { text: "楊韻璇", type: "s" },
+          { text: "曾經", type: "other" },
+          { text: "贏得", type: "v" },
+          { text: "選美比賽，", type: "other" },
+          { text: "她", type: "s" },
+          { text: "從未", type: "other" },
+          { text: "看待", type: "v" },
+          { text: "自己只是一張漂亮的臉蛋。", type: "other" }
+        ]
+      }
+    },
+    {
+      section: "p2",
+      words: ["Inspired by her pilot father,", "she", "felt", "the sky", "was", "where she belonged."],
+      pairs: [
+        { subject: "she", verb: "felt" },
+        { subject: "the sky", verb: "was" }
+      ],
+      translation: {
+        parts: [
+          { text: "受到飛行員父親的啟發（過去分詞構句），", type: "other" },
+          { text: "她", type: "s" },
+          { text: "覺得", type: "v" },
+          { text: "天空", type: "s" },
+          { text: "就是", type: "v" },
+          { text: "她所屬的地方。", type: "other" }
+        ]
+      }
+    },
+    {
+      section: "p2",
+      words: ["After five years of training,", "she", "became", "Asia’s first female Apache helicopter pilot."],
+      pairs: [
+        { subject: "she", verb: "became" }
+      ],
+      translation: {
+        parts: [
+          { text: "經過五年的訓練後，", type: "other" },
+          { text: "她", type: "s" },
+          { text: "成為", type: "v" },
+          { text: "亞洲首位阿帕契直升機女性飛行員。", type: "other" }
+        ]
+      }
+    },
+    {
+      section: "p2",
+      words: ["Yang", "overcame", "not only the physical challenges", "but also the gender barrier", "to proudly serve her country."],
+      pairs: [
+        { subject: "Yang", verb: "overcame" }
+      ],
+      translation: {
+        parts: [
+          { text: "楊韻璇", type: "s" },
+          { text: "克服了", type: "v" },
+          { text: "不僅是體能上的挑戰，也包括性別障礙，自豪地報效國家。", type: "other" }
+        ]
+      }
+    },
+
+    /* ===== PARAGRAPH 3: Chang Chien-wen ===== */
+    {
+      section: "p3",
+      words: ["Another person", "ignoring gender roles", "is", "Chang Chien-wen."],
+      pairs: [
+        { subject: "Another person", verb: "is" }
+      ],
+      translation: {
+        parts: [
+          { text: "另一位", type: "s" },
+          { text: "（現在分詞片語 ignoring gender roles 後位修飾 person）無視性別角色的", type: "other" },
+          { text: "人", type: "s" },
+          { text: "是", type: "v" },
+          { text: "張建文。", type: "other" }
+        ]
+      }
+    },
+    {
+      section: "p3",
+      words: ["In Taiwan,", "only about 4% of all nurses", "are", "men,", "and", "Chang", "is", "one of them."],
+      pairs: [
+        { subject: "only about 4% of all nurses", verb: "are" },
+        { subject: "Chang", verb: "is" }
+      ],
+      translation: {
+        parts: [
+          { text: "在臺灣，", type: "other" },
+          { text: "所有護理師中僅約 4%", type: "s" },
+          { text: "是", type: "v" },
+          { text: "男性，而", type: "other" },
+          { text: "張建文", type: "s" },
+          { text: "就是", type: "v" },
+          { text: "其中之一。", type: "other" }
+        ]
+      }
+    },
+    {
+      section: "p3",
+      words: ["He", "says", "that", "people", "often have", "negative ideas about male nurses,", "but in fact,", "gender", "shouldn’t be", "a problem in nursing."],
+      pairs: [
+        { subject: "He", verb: "says" },
+        { subject: "people", verb: "often have" },
+        { subject: "gender", verb: "shouldn’t be" }
+      ],
+      translation: {
+        parts: [
+          { text: "他", type: "s" },
+          { text: "說", type: "v" },
+          { text: "人們", type: "s" },
+          { text: "常有", type: "v" },
+          { text: "對男護理師的負面想法，但事實上，", type: "other" },
+          { text: "性別", type: "s" },
+          { text: "不應該是", type: "v" },
+          { text: "護理領域中的問題。", type: "other" }
+        ]
+      }
+    },
+    {
+      section: "p3",
+      words: ["Anyone", "who", "is qualified and willing to do the job", "can be", "a nurse."],
+      pairs: [
+        { subject: "who", verb: "is qualified and willing to do the job" },
+        { subject: "Anyone", verb: "can be" }
+      ],
+      translation: {
+        parts: [
+          { text: "任何", type: "s" },
+          { text: "（關代 who）", type: "s" },
+          { text: "合格且願意從事這份工作的", type: "v" },
+          { text: "人", type: "s" },
+          { text: "都能成為", type: "v" },
+          { text: "護理師。", type: "other" }
+        ]
+      }
+    },
+    {
+      section: "p3",
+      words: ["In addition to caring for patients,", "Chang", "is also playing", "a key role in raising the quality of patient care."],
+      pairs: [
+        { subject: "Chang", verb: "is also playing" }
+      ],
+      translation: {
+        parts: [
+          { text: "除了照顧病患之外，", type: "other" },
+          { text: "張建文", type: "s" },
+          { text: "也正扮演", type: "v" },
+          { text: "提升病患照護品質的關鍵角色。", type: "other" }
+        ]
+      }
+    },
+    {
+      section: "p3",
+      words: ["His efforts", "have helped", "improve healthcare and gender equality in the field of medicine."],
+      pairs: [
+        { subject: "His efforts", verb: "have helped" }
+      ],
+      translation: {
+        parts: [
+          { text: "他的努力", type: "s" },
+          { text: "已幫助", type: "v" },
+          { text: "改善醫療照護以及醫學領域的性別平等。", type: "other" }
+        ]
+      }
+    },
+
+    /* ===== PARAGRAPH 4: Conclusion ===== */
+    {
+      section: "p4",
+      words: ["Yang and Chang", "aren’t", "alone."],
+      pairs: [
+        { subject: "Yang and Chang", verb: "aren’t" }
+      ],
+      translation: {
+        parts: [
+          { text: "楊韻璇和張建文", type: "s" },
+          { text: "並不", type: "v" },
+          { text: "孤單。", type: "other" }
+        ]
+      }
+    },
+    {
+      section: "p4",
+      words: ["In fact,", "gender stereotypes in many workplaces", "are being abandoned."],
+      pairs: [
+        { subject: "gender stereotypes in many workplaces", verb: "are being abandoned." }
+      ],
+      translation: {
+        parts: [
+          { text: "事實上，", type: "other" },
+          { text: "許多職場中的性別刻板印象", type: "s" },
+          { text: "正在被拋棄（現在進行被動式）。", type: "v" }
+        ]
+      }
+    },
+    {
+      section: "p4",
+      words: ["Some women", "now", "are", "firefighters running into burning buildings,", "others", "are", "boxers fighting in the ring,", "and", "still others", "are", "plumbers fixing leaks."],
+      pairs: [
+        { subject: "Some women", verb: "are" },
+        { subject: "others", verb: "are" },
+        { subject: "still others", verb: "are" }
+      ],
+      translation: {
+        parts: [
+          { text: "一些女性（Some）", type: "s" },
+          { text: "是", type: "v" },
+          { text: "衝進火場（running）的消防員，", type: "other" },
+          { text: "另一些（others）", type: "s" },
+          { text: "是", type: "v" },
+          { text: "在擂臺上奮戰（fighting）的拳擊手，而", type: "other" },
+          { text: "還有一些（still others）", type: "s" },
+          { text: "是", type: "v" },
+          { text: "修理漏水（fixing）的水管工。（三組 N + V-ing 分詞片語！）", type: "other" }
+        ]
+      }
+    },
+    {
+      section: "p4",
+      words: ["Likewise,", "men", "are embracing", "roles from stay-at-home dads to nannies and cosmetics salespeople."],
+      pairs: [
+        { subject: "men", verb: "are embracing" }
+      ],
+      translation: {
+        parts: [
+          { text: "同樣地，", type: "other" },
+          { text: "男性", type: "s" },
+          { text: "也正在擁抱", type: "v" },
+          { text: "從全職爸爸到保姆以及化妝品銷售員等各種角色。", type: "other" }
+        ]
+      }
+    },
+    {
+      section: "p4",
+      words: ["The walls", "that", "used to separate", "“men’s work” from “women’s work”", "are collapsing."],
+      pairs: [
+        { subject: "that", verb: "used to separate" },
+        { subject: "The walls", verb: "are collapsing." }
+      ],
+      translation: {
+        parts: [
+          { text: "那些", type: "s" },
+          { text: "（關代 that）", type: "s" },
+          { text: "過去用來劃分", type: "v" },
+          { text: "「男人的工作」與「女人的工作」的", type: "other" },
+          { text: "高牆", type: "s" },
+          { text: "正在瓦解。", type: "v" }
+        ]
+      }
+    },
+    {
+      section: "p4",
+      words: ["It", "is", "no longer a surprise to see a woman flying a helicopter or a man working in nursing."],
+      pairs: [
+        { subject: "It", verb: "is" }
+      ],
+      translation: {
+        parts: [
+          { text: "（虛主詞 It）", type: "s" },
+          { text: "已經不再", type: "v" },
+          { text: "令人驚訝：看到女性開直升機（感官動詞 see + O + V-ing）或男性從事護理工作。", type: "other" }
+        ]
+      }
+    },
+    {
+      section: "p4",
+      words: ["The point", "is", "that", "people", "should be able to do", "what they love and can do it well regardless of gender."],
+      pairs: [
+        { subject: "The point", verb: "is" },
+        { subject: "people", verb: "should be able to do" }
+      ],
+      translation: {
+        parts: [
+          { text: "重點", type: "s" },
+          { text: "是", type: "v" },
+          { text: "：", type: "other" },
+          { text: "人們", type: "s" },
+          { text: "應該能夠做", type: "v" },
+          { text: "自己熱愛且能做好的事，無論性別為何。", type: "other" }
+        ]
+      }
+    }
+  ]
+};
+</script>
+<script src="../assets/sv-engine.js"></script>
+</body>
+</html>
