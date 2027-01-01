@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>L03 Your Job, Your Choice: No Gender Limits｜課本 Exercises 互動練習（翰林技英 Choice 第四冊）</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link data-b4-fonts="1" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600;700&family=Noto+Sans+TC:wght@400;500;700&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/exam-engine.css">
+<style>
+  .sec-head .sub.rc-wrap { flex-basis: 100%; order: 3; margin-top: 8px; }
+  .rc-card { display: block; background: #fff; border: 1.5px solid var(--accent-border); border-radius: 12px; padding: 14px 16px; color: #1e293b; font-size: 14.5px; line-height: 1.75; }
+  .rc-p { display: block; margin-bottom: 8px; }
+  .comic-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; margin: 8px 0 4px; }
+  .comic-panel { background: #f8fafc; border: 1.5px solid #cbd5e1; border-radius: 10px; padding: 12px; position: relative; }
+  .comic-no { position: absolute; top: 6px; right: 8px; background: #f59e0b; color: #fff; font-size: 11px; font-weight: 800; width: 20px; height: 20px; border-radius: 9999px; display: inline-flex; align-items: center; justify-content: center; }
+  .comic-scene { font-size: 12px; color: #64748b; font-weight: 600; margin-bottom: 6px; padding-right: 24px; }
+  .comic-bubble { background: #fff; border: 1px solid #94a3b8; border-radius: 10px; padding: 7px 10px; font-size: 13.5px; color: #0f172a; line-height: 1.45; }
+  .comic-speaker { font-weight: 800; color: #1d4ed8; font-size: 12px; margin-right: 4px; }
+  @media (max-width: 560px) {
+    .comic-grid { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+<body>
+<div id="exam-root"></div>
+<script>
+"use strict";
+window.EXAM_META = {
+  unit: "L03",
+  unitEn: "Your Job, Your Choice: No Gender Limits",
+  unitZh: "課本 Exercises（p.79–81）｜字彙、文法、克漏字、句型翻譯與四格漫畫閱讀挑戰（100 分）",
+  badge: "Lesson 3｜115下 技高英文 Choice 版（四）課本 Exercises",
+  theme: "fuchsia",
+  mode: "standard",
+  gateKey: null,
+  homeUrl: "../index.html",
+  configUrl: "../config.json",
+  sourceNote: "題目來源：翰林出版 115 下技高英文 Choice 版（四）課本 Lesson 3 Exercises（p.79–81）。本頁面為互動教學練習教材，僅供課堂使用。"
+};
+
+window.DATA = {
+  num: 3,
+  en: "Your Job, Your Choice: No Gender Limits",
+  zh: "課本 Exercises（p.79–81）",
+  sections: [
+    {
+      id: "sec1a",
+      shortTitle: "字彙填寫",
+      title: "一、Vocabulary（第 1–5 題）文意字彙",
+      subtitle: "依文意與首尾字母提示填入最適當的單字（每題 5 分，共 25 分）",
+      type: "word",
+      points: 25,
+      questions: [
+        {
+          id: "ev1", no: 1,
+          sent: "I saw an old lady hit by a car, so I called 119 <span class='hint'>i ly</span>.",
+          answer: "immediately", accept: ["immediately"], pts: 5,
+          ex: {
+            clue: "看到老太太被車撞，所以「立刻、馬上」撥打 119，首字母 i、字尾 ly。",
+            words: "immediately [ɪˋmidiətlɪ] adv. 立即，馬上（SYN right away, at once）",
+            grammar: "副詞 immediately 修飾動詞片語 called 119。",
+            trans: "我看到一位老太太被車撞了，所以我立刻撥打 119。"
+          }
+        },
+        {
+          id: "ev2", no: 2,
+          sent: "True <span class='hint'>e y</span> means treating everyone with fairness and respect.",
+          answer: "equality", accept: ["equality"], pts: 5,
+          ex: {
+            clue: "真正的「平等」意味著公平且尊重地對待每個人，首字母 e、字尾 y。",
+            words: "equality [iˋkwɑlətɪ] n. [U, C] 平等（ANT inequality）；fairness n. 公平；respect n. 尊重",
+            grammar: "形容詞 True 修飾不可數名詞 equality，搭配單數動詞 means。",
+            trans: "真正的平等意味著以公平與尊重對待每一個人。"
+          }
+        },
+        {
+          id: "ev3", no: 3,
+          sent: "Drivers who <span class='hint'>i e</span> traffic laws may receive heavy fines and may even cause accidents.",
+          answer: "ignore", accept: ["ignore"], pts: 5,
+          ex: {
+            clue: "「忽視」交通法規的駕駛可能會收到高額罰單，首尾字母 i、e。",
+            words: "ignore [ɪgˋnor] vt. 忽視，忽略（SYN turn a blind eye to）；traffic law 交通法規；fine n. 罰單",
+            grammar: "先行詞 Drivers 為複數，關係子句中的動詞用原形 ignore。",
+            trans: "無視交通法規的駕駛可能會收到高額罰單，甚至可能造成事故。"
+          }
+        },
+        {
+          id: "ev4", no: 4,
+          sent: "If Joe passes this exam, he will become a <span class='hint'>q d</span> firefighter.",
+          answer: "qualified", accept: ["qualified"], pts: 5,
+          ex: {
+            clue: "如果喬通過考試，他將成為一名「合格的」消防員，首尾字母 q、d。",
+            words: "qualified [ˋkwɑlə͵faɪd] adj. 合格的；firefighter n. 消防員",
+            grammar: "冠詞 a + 形容詞 qualified + 名詞 firefighter。",
+            trans: "如果 Joe 通過這場考試，他就會成為一名合格的消防員。"
+          }
+        },
+        {
+          id: "ev5", no: 5,
+          sent: "Our ceiling is damaged due to a water <span class='hint'>l k</span> from the apartment above.",
+          answer: "leak", accept: ["leak"], pts: 5,
+          ex: {
+            clue: "天花板因為樓上公寓「漏水」而受損，片語 a water leak，首尾字母 l、k。",
+            words: "leak [lik] n. [C] 漏洞，裂縫；ceiling n. 天花板；damage v. 損壞；due to 由於",
+            grammar: "複合名詞 a water leak（漏水處）。",
+            trans: "我們家的天花板因為樓上公寓漏水而受損了。"
+          }
+        }
+      ]
+    },
+    {
+      id: "sec1b",
+      shortTitle: "同義字彙",
+      title: "一、Vocabulary（第 6 題）同義字選擇",
+      subtitle: "選出最接近畫底線字詞意思的選項（5 分）",
+      type: "choice",
+      points: 5,
+      questions: [
+        {
+          id: "ev6", no: 6,
+          stem: "The building <u>collapsed</u> after the huge earthquake.",
+          options: ["crashed", "existed", "increased", "invaded"],
+          ans: 0, answer: "crashed", pts: 5,
+          ex: {
+            clue: "大地震後建築物「倒塌」，對應同義字 crashed。",
+            words: "collapse [kəˋlæps] vi. 倒塌，坍塌（SYN crash）；earthquake n. 地震",
+            grammar: "不及物動詞 collapsed，無被動語態。",
+            opts_trans: ["崩塌；撞毀（正確）", "存在", "增加", "入侵"],
+            why: "existed（存在）、increased（增加）、invaded（入侵）皆與地震後建築倒塌語意無關。",
+            trans: "這棟建築在大地震後倒塌了。"
+          }
+        }
+      ]
+    },
+    {
+      id: "sec2",
+      shortTitle: "文法選擇",
+      title: "二、Grammar 文法測驗",
+      subtitle: "選擇最適合填入空格的答案（每題 4 分，共 20 分）",
+      type: "choice",
+      points: 20,
+      questions: [
+        {
+          id: "eg1", no: 1,
+          stem: "The students ___ on this project hope to win first prize in a contest.",
+          options: ["worked", "are working", "working", "who works"],
+          ans: 2, answer: "working", pts: 4,
+          ex: {
+            clue: "主要動詞已為 hope，空格須用修飾 The students 的後位修飾分詞片語（原為 who are working → 省略 who are）。",
+            words: "project n. 專案；first prize 第一名；contest n. 比賽",
+            grammar: "N + who/which/that + V → N + V-ing（主動進行／動作）。",
+            opts_trans: ["過去式動詞（若為分詞則是被動，誤）", "缺關代，形成雙動詞錯誤", "現在分詞片語後位修飾（正確）", "主詞 students 為複數，應用 who work"],
+            why: "(A) 學生是主動進行專案非被動；(B) 無關代不能接 are；(D) 主詞複數與單數 works 不一致，故選 (C)。",
+            trans: "正在進行這個專案的學生們希望在比賽中贏得第一名。"
+          }
+        },
+        {
+          id: "eg2", no: 2,
+          stem: "Some of my friends love Kpop while ___ prefer Jpop.",
+          options: ["other", "others", "another", "one"],
+          ans: 1, answer: "others", pts: 4,
+          ex: {
+            clue: "「我的一些朋友」未限定總人數與種類，舉兩類偏好用 some ... others ...。",
+            words: "while conj. 然而（對比）；prefer v. 較喜歡",
+            grammar: "不限定範圍列舉兩類：some ... others ...（others 作複數代名詞，配複數動詞 prefer）。",
+            opts_trans: ["形容詞，後須接名詞", "複數代名詞「另一些」（正確）", "單數「另一個」", "單數「一個」"],
+            why: "後接複數動詞 prefer 且未限定總範圍，故選 (B) others。",
+            trans: "我的一些朋友熱愛韓國流行音樂，而另一些則偏好日本流行音樂。"
+          }
+        },
+        {
+          id: "eg3", no: 3,
+          stem: "Some apples in this basket have gone bad but ___ are still good.",
+          options: ["the others", "the other", "another", "other"],
+          ans: 0, answer: "the others", pts: 4,
+          ex: {
+            clue: "「這個籃子裡」範圍明確限定，蘋果只分為「壞掉的」與「剩下的好的」兩類，須加定冠詞 the。",
+            words: "basket n. 籃子；go bad 壞掉，變質",
+            grammar: "限定範圍兩分法：some ... the others ...（配合複數動詞 are）。",
+            opts_trans: ["剩下的全部（複數，正確）", "單數（應用 is）", "單數另一個", "形容詞，後須接名詞"],
+            why: "籃子裡的蘋果為限定範圍，且動詞為複數 are，唯有 (A) the others 正確。",
+            trans: "這個籃子裡的一些蘋果已經壞掉了，但剩下的那些還是好的。"
+          }
+        },
+        {
+          id: "eg4", no: 4,
+          stem: "This course is for people ___ to learn a second foreign language.",
+          options: ["hoping", "hoped", "hope", "to hope"],
+          ans: 0, answer: "hoping", pts: 4,
+          ex: {
+            clue: "名詞 people 後方須接「希望學習第二外語的」修飾片語，people 主動 hope，簡化為現在分詞 hoping。",
+            words: "course n. 課程；foreign language 外國語言",
+            grammar: "people (who hope) to learn... → people hoping to learn...。",
+            opts_trans: ["現在分詞主動修飾（正確）", "過去分詞被動（誤）", "原形動詞（缺關代）", "不定詞不作此後位結構"],
+            why: "原句為 for people who hope to learn，省略關代 who 後將主動動詞 hope 改為 hoping。",
+            trans: "這門課程是為希望學習第二外語的人所開設的。"
+          }
+        },
+        {
+          id: "eg5", no: 5,
+          stem: "Some animals live in the forest, others live in the ocean, and ___ make their homes in the desert.",
+          options: ["others", "another", "the others", "still others"],
+          ans: 3, answer: "still others", pts: 4,
+          ex: {
+            clue: "動物棲息地不限定總數，列舉三類依序使用 some ... others ... and still others ...。",
+            words: "forest n. 森林；ocean n. 海洋；desert n. 沙漠",
+            grammar: "不限定範圍列舉三類：some ..., others ..., and still others ...。",
+            opts_trans: ["已用過一次 others，第三類應用 still others", "單數", "僅限全部列完最後一類，動物棲息地不只三種", "還有一些（正確）"],
+            why: "標準三段平行結構為 some ..., others ..., and still others ...，故選 (D)。",
+            trans: "有些動物住在森林裡，另一些住在海洋裡，還有一些在沙漠中築巢。"
+          }
+        }
+      ]
+    },
+    {
+      id: "sec3",
+      shortTitle: "克漏字",
+      title: "三、Cloze 綜合測驗",
+      subtitle: "<span class='rc-wrap'><span class='rc-card'><span class='rc-p'>People often have fixed ideas about gender roles. For example, they associate certain jobs <b><u>&nbsp;1.&nbsp;</u></b> certain genders. However, gender <b><u>&nbsp;2.&nbsp;</u></b> in the workplace are being abandoned. Here are two good examples. Chang Chien-wen has broken gender “rules.” He didn’t care about <b><u>&nbsp;3.&nbsp;</u></b> comments and became a male nurse. <b><u>&nbsp;4.&nbsp;</u></b>, Yang Yun-hsuan got through a training program and became the first female Apache helicopter pilot in Asia. It is believed that walls <b><u>&nbsp;5.&nbsp;</u></b> men’s work from women’s work are collapsing. Whatever their gender is, people are just doing what they love and trying to do it well.</span></span></span>每題 4 分，共 20 分",
+      type: "choice",
+      points: 20,
+      questions: [
+        {
+          id: "ec1", no: 1,
+          stem: "For example, they associate certain jobs (1) certain genders.",
+          options: ["to", "and", "with", "by"],
+          ans: 2, answer: "with", pts: 4,
+          ex: {
+            clue: "固定動詞片語 associate A with B（將 A 與 B 聯想在一起）。",
+            words: "associate vt. 與……聯想，聯結；certain adj. 某些",
+            grammar: "固定介系詞搭配：associate ... with ...。",
+            opts_trans: ["給；到", "和（連接詞）", "與……在一起（正確）", "藉由"],
+            why: "associate 必須搭配介系詞 with，不可與 to / and / by 混用。",
+            trans: "例如，他們會把某些工作與特定性別聯想在一起。"
+          }
+        },
+        {
+          id: "ec2", no: 2,
+          stem: "However, gender (2) in the workplace are being abandoned.",
+          options: ["stereotypes", "plumbers", "cosmetics", "nannies"],
+          ans: 0, answer: "stereotypes", pts: 4,
+          ex: {
+            clue: "前句提到「對性別角色的既定想法（fixed ideas）」，此處轉折說明職場上的性別「刻板印象」正被拋棄。",
+            words: "stereotype n. 刻板印象；plumber n. 水管工；cosmetics n. 化妝品；nanny n. 保姆",
+            grammar: "複數名詞 stereotypes 搭配複數動詞 are being abandoned。",
+            opts_trans: ["刻板印象（正確）", "水管工人", "化妝品", "保姆"],
+            why: "唯有 gender stereotypes 與前後文「拋棄性別成見」語意相符。",
+            trans: "然而，職場上的性別刻板印象正在被拋棄。"
+          }
+        },
+        {
+          id: "ec3", no: 3,
+          stem: "He didn’t care about (3) comments and became a male nurse.",
+          options: ["negative", "positive", "realistic", "jealous"],
+          ans: 0, answer: "negative", pts: 4,
+          ex: {
+            clue: "張建文打破性別規定成為男護理師，表示他不在意別人的「負面」評論。",
+            words: "negative adj. 負面的；comment n. 評論；realistic adj. 務實的；jealous adj. 嫉妒的",
+            grammar: "形容詞 negative 修飾複數名詞 comments。",
+            opts_trans: ["負面的（正確）", "正面的", "務實的", "嫉妒的"],
+            why: "依課文，社會對男護理師常有負面標籤（negative ideas/comments），故選 (A)。",
+            trans: "他不在意負面評論，成為了一名男護理師。"
+          }
+        },
+        {
+          id: "ec4", no: 4,
+          stem: "(4), Yang Yun-hsuan got through a training program and became the first female Apache helicopter pilot in Asia.",
+          options: ["Therefore", "Likewise", "However", "Nowadays"],
+          ans: 1, answer: "Likewise", pts: 4,
+          ex: {
+            clue: "前句舉張建文（男護理師）為例，此句舉楊韻璇（女飛官）為相似例子，轉承詞用「同樣地」。",
+            words: "likewise adv. 同樣地（SYN similarly）；therefore 因此；however 然而；nowadays 如今",
+            grammar: "句首副詞轉承語：Likewise, + 完整子句。",
+            opts_trans: ["因此（因果）", "同樣地（類比，正確）", "然而（轉折）", "如今（時間）"],
+            why: "兩人皆為打破職業性別框架的同類例子，故選 (B) Likewise。",
+            trans: "同樣地，楊韻璇通過了訓練計畫，成為亞洲首位阿帕契直升機女飛官。"
+          }
+        },
+        {
+          id: "ec5", no: 5,
+          stem: "It is believed that walls (5) men’s work from women’s work are collapsing.",
+          options: ["are separating", "are separated", "separate", "separating"],
+          ans: 3, answer: "separating", pts: 4,
+          ex: {
+            clue: "that 子句的主要動詞已為 are collapsing，中間修飾 walls 的關係子句 that separate 須簡化為現在分詞 separating。",
+            words: "separate A from B 將 A 與 B 分開；collapse vi. 倒塌，瓦解",
+            grammar: "walls (that separate ...) → walls separating ...（分詞片語後位修飾）。",
+            opts_trans: ["缺關代，雙動詞錯誤", "被動誤用（高牆主動分隔）", "原形動詞，缺關代", "現在分詞主動修飾（正確）"],
+            why: "walls 與 separate 為主動關係，簡化後直接用 V-ing 形態 separating。",
+            trans: "人們相信，劃分「男人的工作」與「女人的工作」的高牆正在瓦解。"
+          }
+        }
+      ]
+    },
+    {
+      id: "sec4a",
+      shortTitle: "引導翻譯",
+      title: "四、Sentences｜Guided Translation 填充",
+      subtitle: "依中文與字首提示完成片語（每格 3 分，共 12 分）",
+      type: "fill",
+      points: 12,
+      questions: [
+        {
+          id: "ef1", no: 1,
+          cn: "若會議尚未結束你願意加班嗎？",
+          en: "Are you ((0)) ((1)) work late if the meeting hasn’t finished?",
+          blanks: [
+            { label: "(w)", ans: "willing", accept: ["willing"] },
+            { label: "", ans: "to", accept: ["to"] }
+          ],
+          pts: 3,
+          ex: {
+            clue: "「願意（做某事）」對應本課片語 be willing to + VR。",
+            words: "be willing to + VR 願意做某事；work late 加班",
+            grammar: "疑問句將 be 動詞移至句首：Are you willing to work late...?",
+            trans: "若會議尚未結束，你願意加班嗎？"
+          }
+        },
+        {
+          id: "ef2", no: 2,
+          cn: "醫院招聘了更多護理人員來照顧日益增加的病患。",
+          en: "The hospital hired more nurses to ((0)) ((1)) the growing number of patients.",
+          blanks: [
+            { label: "(c)", ans: "care", accept: ["care"] },
+            { label: "", ans: "for", accept: ["for"] }
+          ],
+          pts: 3,
+          ex: {
+            clue: "「照顧」病患對應本課片語 care for（SYN take care of, look after）。",
+            words: "care for 照顧，看護；hire v. 雇用；patient n. 病患",
+            grammar: "表目的之不定詞片語 to + care for + 受詞。",
+            trans: "醫院招聘了更多護理人員來照顧日益增加的病患。"
+          }
+        }
+      ]
+    },
+    {
+      id: "sec4b",
+      shortTitle: "重組翻譯",
+      title: "四、Sentences｜Reordering & Translation",
+      subtitle: "句子重組與中譯英（每題 5 分，共 10 分）",
+      type: "sentence",
+      points: 10,
+      questions: [
+        {
+          id: "es1", no: 1,
+          task: "【句子重組】belongs to / barking loudly / The dog / our neighbor / in the yard（提示：注意分詞修飾的對象）",
+          answer: "The dog barking loudly in the yard belongs to our neighbor.",
+          accept: [
+            "The dog barking loudly in the yard belongs to our neighbor."
+          ],
+          pts: 5,
+          ex: {
+            clue: "主詞 The dog 後接現在分詞片語 barking loudly in the yard，主要動詞為 belongs to our neighbor。",
+            words: "bark vi. 吠叫；loudly adv. 大聲地；yard n. 院子；belong to 屬於",
+            grammar: "The dog (which is) barking loudly in the yard + 單數動詞 belongs to。",
+            trans: "那隻在院子裡大聲吠叫的狗是我鄰居的。"
+          }
+        },
+        {
+          id: "es2", no: 2,
+          task: "【中譯英】一些觀光客在拍照，而另一些在購物。（Some ...｜提示：在不限定範圍的眾多情況中舉兩種）",
+          answer: "Some tourists are taking pictures, while others are shopping.",
+          accept: [
+            "Some tourists are taking pictures, while others are shopping.",
+            "Some tourists are taking photos, while others are shopping.",
+            "Some tourists are taking pictures while others are shopping.",
+            "Some tourists are taking photos while others are shopping.",
+            "Some tourists are taking pictures, and others are shopping.",
+            "Some tourists are taking photos, and others are shopping."
+          ],
+          pts: 5,
+          ex: {
+            clue: "未限定觀光客總數與活動總類，用 Some ... while/and others ... 結構，並用現在進行式呈現「在拍照／在購物」。",
+            words: "tourist n. 觀光客；take pictures/photos 拍照；shop vi. 購物",
+            grammar: "不限定範圍兩類對比：Some tourists are V-ing, while others are V-ing。",
+            trans: "一些觀光客在拍照，而另一些在購物。"
+          }
+        }
+      ]
+    },
+    {
+      id: "sec5",
+      shortTitle: "漫畫閱讀",
+      title: "五、Reading Challenge 四格漫畫閱讀挑戰",
+      subtitle: "<span class='rc-wrap'><span class='rc-card'><span class='comic-grid'><span class='comic-panel'><span class='comic-no'>1</span><span class='comic-scene'>場景：TOY CASTLE 玩具店</span><span class='comic-bubble'><span class='comic-speaker'>Dad:</span>All right, buddy, what toy do you want today?</span></span><span class='comic-panel'><span class='comic-no'>2</span><span class='comic-scene'>場景：男孩興奮指向粉紅色玩具廚房組</span><span class='comic-bubble'><span class='comic-speaker'>Boy:</span>I want that!</span></span><span class='comic-panel'><span class='comic-no'>3</span><span class='comic-scene'>場景：爸爸露出驚訝疑惑的表情</span><span class='comic-bubble'><span class='comic-speaker'>Dad:</span>Are you sure you want a toy kitchen?</span></span><span class='comic-panel'><span class='comic-no'>4</span><span class='comic-scene'>場景：男孩戴著廚師帽想像自己做料理</span><span class='comic-bubble'><span class='comic-speaker'>Boy:</span>Yes, I like cooking! Plus, I need to practice for my future cooking channel.</span></span></span></span></span>每題 4 分，共 8 分",
+      type: "choice",
+      points: 8,
+      questions: [
+        {
+          id: "er1", no: 1,
+          stem: "How does the dad react to his son’s choice at first?",
+          options: [
+            "He couldn’t agree more.",
+            "He hits the roof.",
+            "He feels guilty.",
+            "He is surprised."
+          ],
+          ans: 3, answer: "He is surprised.", pts: 4,
+          ex: {
+            clue: "第 3 格爸爸張大眼問「Are you sure you want a toy kitchen?（你確定你要玩具廚房嗎？）」，表現出驚訝。",
+            words: "react vi. 反應；couldn't agree more 完全同意；hit the roof 暴跳如雷；guilty adj. 內疚的；surprised adj. 驚訝的",
+            grammar: "疑問句 How does ... react to ...? 詢問態度反應。",
+            opts_trans: ["他完全同意", "他勃然大怒", "他感到內疚", "他感到驚訝（正確）"],
+            why: "爸爸沒有生氣也沒有立刻稱讚，只是感到意外並再三確認。",
+            trans: "爸爸一開始對兒子的選擇有何反應？→ (D) 他感到驚訝。"
+          }
+        },
+        {
+          id: "er2", no: 2,
+          stem: "What is NOT true about the boy?",
+          options: [
+            "Cooking is his hobby.",
+            "He doesn’t like the toy kitchen.",
+            "He breaks a gender stereotype.",
+            "He wants to be a YouTube chef in the future."
+          ],
+          ans: 1, answer: "He doesn’t like the toy kitchen.", pts: 4,
+          ex: {
+            clue: "男孩在第 2 格立刻指著玩具廚房說「I want that!」，第 4 格還強調「Yes, I like cooking!」，所以 (B) 明顯錯誤。",
+            words: "hobby n. 嗜好；stereotype n. 刻板印象；cooking channel 料理頻道",
+            grammar: "否定細節題 What is NOT true...?",
+            opts_trans: ["烹飪是他的興趣（對）", "他不喜歡玩具廚房（錯，正確答案）", "他打破了性別刻板印象（對）", "他未來想當 YouTube 主廚（對）"],
+            why: "男孩非常想要這組玩具廚房來練習拍未來的料理頻道。",
+            trans: "關於這個男孩，下列何者「不正確」？→ (B) 他不喜歡玩具廚房。"
+          }
+        }
+      ]
+    }
+  ]
+};
+</script>
+<script src="../assets/exam-engine.js"></script>
+</body>
+</html>
