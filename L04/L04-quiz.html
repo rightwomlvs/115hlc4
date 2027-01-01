@@ -1,0 +1,608 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>L04 Science in the Kitchen｜隨堂測驗互動評量（翰林技英 Choice 第四冊）</title>
+<link rel="stylesheet" href="../assets/exam-engine.css">
+</head>
+<body>
+<div id="exam-root"></div>
+<script>
+"use strict";
+window.EXAM_META = {
+  unit: "L04",
+  unitEn: "Science in the Kitchen",
+  unitZh: "科普飲食與廚房科學（炸薯條與可樂牛排背後的原理）｜互動隨堂測驗：作答、計分、四類詳解與 A4 列印",
+  badge: "Lesson 4｜115下 技高英文 Choice 版（四）隨堂測驗（測驗 1＋2）",
+  theme: "violet",
+  mode: "standard",
+  gateKey: "quizzes",
+  homeUrl: "../index.html",
+  configUrl: "../config.json",
+  sourceNote: "題目來源：翰林出版 115 下技高英文 Choice 版（四）隨堂測驗卷（測驗 1 與測驗 2）。本頁面為互動教學練習教材，僅供課堂使用。"
+};
+
+window.DATA = {
+  num: 4,
+  en: "Science in the Kitchen",
+  zh: "科普飲食與廚房科學（炸薯條與可樂牛排背後的原理）",
+  sections: [
+    {
+      id: "sec1",
+      shortTitle: "中翻英",
+      title: "測驗 1｜一、單字中翻英",
+      subtitle: "每題 2 分，共 10 分",
+      type: "vocab",
+      points: 10,
+      questions: [
+        {
+          id: "v1", no: 1, word: "steam", answer: "蒸氣 (n.)", pts: 2,
+          ex: {
+            clue: "名詞表示水沸騰時產生的「蒸氣」，亦可作動詞表示「蒸（食物）」。",
+            words: "steam [stim] n. [U] 蒸氣；vt. vi. 蒸，冒蒸氣；steamed adj. 清蒸的",
+            grammar: "不可數名詞，常見搭配：turn into steam（變成蒸氣）、steaming effect（蒸氣效應）。",
+            trans: "鍋子裡的水正在變成蒸氣。→ The water in the pot is turning into steam."
+          }
+        },
+        {
+          id: "v2", no: 2, word: "master", answer: "大師，專家 (n.)", pts: 2,
+          ex: {
+            clue: "名詞「大師，專家；高手」，如 a master of the kitchen（廚房大師）。",
+            words: "master [ˋmæstɚ] n. [C] 大師，專家；vt. 精通，掌握",
+            grammar: "常用搭配：a master of + 領域（某領域的大師）；master a skill（精通一項技能）。",
+            trans: "只要多練習，你也能成為廚房大師。→ With practice, you can become a master of the kitchen."
+          }
+        },
+        {
+          id: "v3", no: 3, word: "tough", answer: "（食物）堅硬的；困難的，棘手的 (adj.)", pts: 2,
+          ex: {
+            clue: "形容肉類口感「咬不動的、堅硬的」，也可形容問題或局勢「困難的、棘手的」。",
+            words: "tough [tʌf] adj. （食物）堅硬的；困難的，棘手的（ANT tender 軟嫩的）",
+            grammar: "常見搭配：tough meat（硬邦邦的肉）、a tough decision / game（艱難的決定／比賽）。",
+            trans: "可樂中的酸能讓堅硬的肉變得軟嫩。→ The acid in cola can make tough meat tender."
+          }
+        },
+        {
+          id: "v4", no: 4, word: "spit", answer: "濺出 (v.)", pts: 2,
+          ex: {
+            clue: "動詞「（熱油等）濺出，噴出」，亦可指「吐（口水）」。三態為 spit-spat-spat（或 spit-spit-spit）。",
+            words: "spit [spɪt] vi. vt. 濺出；吐出",
+            grammar: "課文語境：so the oil won’t spit during frying（避免油炸時熱油四濺）。",
+            trans: "下鍋前先把薯條擦乾，以免熱油濺出。→ Dry the fries before frying so the oil won’t spit."
+          }
+        },
+        {
+          id: "v5", no: 5, word: "ingredient", answer: "（食品的）材料、成份 (n.)", pts: 2,
+          ex: {
+            clue: "料理或食譜中使用的各種「材料、成分、食材」，常以複數 ingredients 出現。",
+            words: "ingredient [ɪnˋgridɪənt] n. [C] （食品的）材料、成分；要素",
+            grammar: "可數名詞，搭配介系詞 for：ingredients for the cake（做蛋糕的食材）。",
+            trans: "新鮮食材能讓這道菜更美味。→ Fresh ingredients make this dish taste better."
+          }
+        }
+      ]
+    },
+    {
+      id: "sec2",
+      shortTitle: "文意字彙",
+      title: "測驗 1｜二、文意字彙",
+      subtitle: "每題 5 分，共 50 分（依首尾字母提示填入單字）",
+      type: "word",
+      points: 50,
+      questions: [
+        {
+          id: "w1", no: 1,
+          sent: "This traditional festival has a positive <span class='hint'>e t</span> on tourism here.",
+          answer: "effect", accept: ["effect"], pts: 5,
+          ex: {
+            clue: "這個傳統節慶對當地觀光有正面的「影響」，首尾字母 e、t。",
+            words: "effect [ɪˋfɛkt] n. [C, U] 影響，效果（SYN influence）；affect vt. 影響；tourism n. 觀光業",
+            grammar: "固定片語：have a positive/negative effect on + N（對……有正面／負面影響）。",
+            trans: "這個傳統節慶對這裡的觀光有正面的影響。"
+          }
+        },
+        {
+          id: "w2", no: 2,
+          sent: "The rabbit was lucky to <span class='hint'>e e</span> from the snake.",
+          answer: "escape", accept: ["escape"], pts: 5,
+          ex: {
+            clue: "兔子很幸運地從蛇的口中「逃脫」，be lucky to 後接原形動詞 escape。",
+            words: "escape [ɪˋskep] vi. vt. 逃離，脫離；n. [C, U] 逃脫",
+            grammar: "escape from + 地點／危險（從……逃離）；stop sth. from escaping（防止……逸出）。",
+            trans: "這隻兔子很幸運地從蛇那裡逃脫了。"
+          }
+        },
+        {
+          id: "w3", no: 3,
+          sent: "There is a <span class='hint'>l r</span> of fallen leaves on the grass.",
+          answer: "layer", accept: ["layer"], pts: 5,
+          ex: {
+            clue: "草地上有一「層」落葉，不定冠詞 a 後接單數可數名詞 layer。",
+            words: "layer [ˋleɚ] n. [C] 層；fallen leaves 落葉",
+            grammar: "a layer of + N（一層……），如 the outer layer（外層）、a layer of ice（一層冰）。",
+            trans: "草地上覆蓋著一層落葉。"
+          }
+        },
+        {
+          id: "w4", no: 4,
+          sent: "This is a handy tool that you can use to <span class='hint'>p l</span> garlic in seconds.",
+          answer: "peel", accept: ["peel"], pts: 5,
+          ex: {
+            clue: "這是一個可以在幾秒內用來幫大蒜「去皮、剝皮」的方便工具，to 後接原形動詞。",
+            words: "peel [pil] vt. 削（皮），剝（皮）；n. [C, U] （蔬果的）外皮；garlic n. 大蒜；handy adj. 方便的",
+            grammar: "use + 工具 + to + VR（用某工具來做某事）。",
+            trans: "這是一個你幾秒鐘內就能用來剝大蒜皮的實用工具。"
+          }
+        },
+        {
+          id: "w5", no: 5,
+          sent: "Kyle gave me the <span class='hint'>r e</span> for his tasty stir-fried tofu.",
+          answer: "recipe", accept: ["recipe"], pts: 5,
+          ex: {
+            clue: "Kyle 給了我他那道美味炒豆腐的「食譜」，首尾字母 r、e。",
+            words: "recipe [ˋrɛsəpɪ] n. [C] 食譜，配方；stir-fried adj. 清炒的，快炒的；tasty adj. 美味的",
+            grammar: "the recipe for + 料理名稱（……的食譜）。",
+            trans: "Kyle 給了我他美味炒豆腐的食譜。"
+          }
+        },
+        {
+          id: "w6", no: 6,
+          sent: "The Snow Mountain Tunnel took about 15 years to <span class='hint'>c e</span>.",
+          answer: "complete", accept: ["complete"], pts: 5,
+          ex: {
+            clue: "雪山隧道花了大約 15 年才「完成」，不定詞 to 後接原形動詞 complete。",
+            words: "complete [kəmˋplit] vt. 完成（SYN finish）；adj. 完整的；tunnel n. 隧道",
+            grammar: "sth. takes + 時間 + to + VR（某事花費……時間來完成）。",
+            trans: "雪山隧道花了大約十五年才完工。"
+          }
+        },
+        {
+          id: "w7", no: 7,
+          sent: "These French fries are <span class='hint'>c y</span> even after they cool down.",
+          answer: "crispy", accept: ["crispy"], pts: 5,
+          ex: {
+            clue: "這些薯條即使放涼了依然「酥脆」，be 動詞 are 後接形容詞 crispy。",
+            words: "crispy [ˋkrɪspɪ] adj. 酥脆的，脆的（SYN crunchy）；cool down 變涼",
+            grammar: "even after + 子句（即使在……之後）。",
+            trans: "這些薯條即使涼了之後還是很酥脆。"
+          }
+        },
+        {
+          id: "w8", no: 8,
+          sent: "To withdraw money from the ATM, follow the <span class='hint'>i ns</span> on screen.",
+          answer: "instructions", accept: ["instructions"], pts: 5,
+          ex: {
+            clue: "從提款機領錢時，請依照螢幕上的「指示、說明」操作，提示字尾為 ns（複數）。",
+            words: "instruction [ɪnˋstrʌkʃən] n. [C] 指示，操作說明（常用複數 instructions）；withdraw vt. 提款",
+            grammar: "follow the instructions（遵照指示／步驟說明）。",
+            trans: "若要從提款機領錢，請依照螢幕上的指示操作。"
+          }
+        },
+        {
+          id: "w9", no: 9,
+          sent: "Around 70 percent of the Earth’s <span class='hint'>s e</span> is covered by ocean.",
+          answer: "surface", accept: ["surface"], pts: 5,
+          ex: {
+            clue: "地球約有 70% 的「表面」被海洋覆蓋，首尾字母 s、e。",
+            words: "surface [ˋsɝfɪs] n. [C] 表面，表層；be covered by 被……覆蓋",
+            grammar: "on the surface（在表面上）；the Earth’s surface（地球表面）。",
+            trans: "地球約有百分之七十的表面被海洋覆蓋。"
+          }
+        },
+        {
+          id: "w10", no: 10,
+          sent: "Maggie served her guests some <span class='hint'>h e</span> juice from the peaches on her farm.",
+          answer: "homemade", accept: ["homemade"], pts: 5,
+          ex: {
+            clue: "Maggie 用農場種的水蜜桃招待客人一些「自製的」果汁，首尾字母 h、e。",
+            words: "homemade [ˋhomˋmed] adj. 自製的，家製的；serve vt. 招待，端上；peach n. 水蜜桃",
+            grammar: "由 home（家）+ made（製作）組成的複合形容詞，修飾不可數名詞 juice。",
+            trans: "Maggie 用她農場水蜜桃做的自製果汁招待她的客人。"
+          }
+        }
+      ]
+    },
+    {
+      id: "sec3",
+      shortTitle: "翻譯填充",
+      title: "測驗 1｜三、翻譯填充",
+      subtitle: "每格 4 分，共 40 分（依中文與提示字母完成片語）",
+      type: "fill",
+      points: 40,
+      questions: [
+        {
+          id: "f1", no: 1,
+          cn: "多虧電的發現，現代生活變得更便利了。",
+          en: "((0)) ((1)) the discovery of electricity, modern life has become more convenient.",
+          blanks: [
+            {label: "(T)", ans: "Thanks", accept: ["thanks"]},
+            {label: "", ans: "to", accept: ["to"]}
+          ],
+          pts: 4,
+          ex: {
+            clue: "表示「多虧、由於」的介系詞片語為 thanks to，置於句首時首字母 T 須大寫。",
+            words: "thanks to 多虧，由於；discovery n. 發現；electricity n. [U] 電；convenient adj. 便利的",
+            grammar: "Thanks to + N/V-ing, S + V（多虧了……，因此……）。",
+            trans: "多虧了電的發現，現代生活變得更加便利。"
+          }
+        },
+        {
+          id: "f2", no: 2,
+          cn: "廚餘能在土壤中分解而幫助植物生長。",
+          en: "Food waste can ((0)) ((1)) in the soil and help plants grow.",
+          blanks: [
+            {label: "(b)", ans: "break", accept: ["break"]},
+            {label: "", ans: "down", accept: ["down"]}
+          ],
+          pts: 4,
+          ex: {
+            clue: "表示「分解；崩解；故障」的動詞片語是 break down，情態助動詞 can 後接原形。",
+            words: "break down 分解，破壞；food waste 廚餘；soil n. 土壤",
+            grammar: "可作不及物動詞片語（廚餘自行分解）或及物動詞片語（break down proteins 分解蛋白質）。",
+            trans: "廚餘可以在土壤中分解，並幫助植物生長。"
+          }
+        },
+        {
+          id: "f3", no: 3,
+          cn: "只要你是會員，你就能賺取點數以兌換免費商品。",
+          en: "((0)) ((1)) ((2)) you are a member, you can earn points to exchange for free items.",
+          blanks: [
+            {label: "", ans: "As", accept: ["as"]},
+            {label: "(l)", ans: "long", accept: ["long"]},
+            {label: "", ans: "as", accept: ["as"]}
+          ],
+          pts: 4,
+          ex: {
+            clue: "引導條件副詞子句的片語「只要」是 as long as，句首 A 須大寫。",
+            words: "as long as 只要；member n. 會員；exchange A for B 以 A 換取 B",
+            grammar: "As long as + S + V（現在式）, S + can/will + VR。",
+            trans: "只要你是會員，你就能賺取點數來兌換免費商品。"
+          }
+        },
+        {
+          id: "f4", no: 4,
+          cn: "Karen 的父母起初不喜歡她的男友，但最後他們接納他了。",
+          en: "Karen’s parents did not like her boyfriend at first, but they accepted him ((0)) ((1)) ((2)).",
+          blanks: [
+            {label: "", ans: "in", accept: ["in"]},
+            {label: "", ans: "the", accept: ["the"]},
+            {label: "(e)", ans: "end", accept: ["end"]}
+          ],
+          pts: 4,
+          ex: {
+            clue: "與 at first（起初）相對的片語「最後、終於」為 in the end。",
+            words: "in the end 最後，終於（SYN finally）；at first 起初；accept vt. 接受，接納",
+            grammar: "副詞片語 in the end 可放在句首或句尾，修飾整句子句。",
+            trans: "Karen 的父母起初不喜歡她的男友，但最後他們接納了他。"
+          }
+        }
+      ]
+    },
+    {
+      id: "sec4",
+      shortTitle: "語法測驗",
+      title: "測驗 2｜一、語法測驗",
+      subtitle: "每題 4 分，共 20 分（過去分詞片語後位修飾與 until 用法）",
+      type: "choice",
+      points: 20,
+      questions: [
+        {
+          id: "g1", no: 1,
+          stem: "A butter knife is a knife ______ to spread butter or jam on toast.",
+          options: ["use", "uses", "used", "using"],
+          ans: 2, answer: "used", pts: 4,
+          ex: {
+            clue: "主要子句已有動詞 is，空格後位修飾名詞 a knife；刀子是「被用來」塗抹奶油，用過去分詞 used。",
+            words: "butter knife 奶油刀；spread vt. 塗抹；jam n. 果醬；toast n. 吐司",
+            grammar: "關係子句簡化為過去分詞片語：a knife (which is) used to spread...。",
+            opts_trans: ["原形動詞", "第三人稱單數", "過去分詞（被用來）", "現在分詞（主動）"],
+            why: "刀子與「使用」為被動關係，故選過去分詞 used。",
+            trans: "奶油刀是一種用來在吐司上塗抹奶油或果醬的刀子。"
+          }
+        },
+        {
+          id: "g2", no: 2,
+          stem: "Tickets are available at the zoo ______ 4 p.m.",
+          options: ["until", "when", "for", "but"],
+          ans: 0, answer: "until", pts: 4,
+          ex: {
+            clue: "動物園門票供應「直到」下午四點，後接明確時間點 4 p.m.，使用介系詞 until。",
+            words: "available adj. 可獲得的，可購得的；zoo n. 動物園",
+            grammar: "肯定句 + until + 時間點，表示某動作或狀態持續到該時間為止。",
+            opts_trans: ["直到", "當……時候", "持續（一段時間）", "但是"],
+            why: "4 p.m. 為時間點而非一段時間，排除 for，故選 until。",
+            trans: "動物園的門票販售至下午四點為止。"
+          }
+        },
+        {
+          id: "g3", no: 3,
+          stem: "Tom Cruise is a movie star ______ for his action films.",
+          options: ["knowing", "known", "knows", "knew"],
+          ans: 1, answer: "known", pts: 4,
+          ex: {
+            clue: "Tom Cruise 是以動作片「聞名的」電影明星，原句為 who is known for...，省略關係代名詞與 be 動詞後留 known。",
+            words: "be known for... 因……而聞名（= be famous for）；action film 動作片",
+            grammar: "a movie star (who is) known for his action films。",
+            opts_trans: ["現在分詞", "過去分詞（被熟知）", "第三人稱單數", "過去式"],
+            why: "be known for 為固定被動用法，簡化後選 known。",
+            trans: "湯姆克魯斯是一位以動作片聞名的電影明星。"
+          }
+        },
+        {
+          id: "g4", no: 4,
+          stem: "The IT technicians are fixing the problem ______ by a system failure.",
+          options: ["caused", "to cause", "causing", "cause"],
+          ans: 0, answer: "caused", pts: 4,
+          ex: {
+            clue: "主句動詞為 are fixing，空格修飾 the problem；問題是「由系統故障所造成的（被動）」，故選過去分詞 caused。",
+            words: "technician n. 技術人員；system failure 系統故障；cause vt. 造成，引起",
+            grammar: "the problem (which was) caused by a system failure。",
+            opts_trans: ["過去分詞（被造成）", "不定詞", "現在分詞", "原形動詞"],
+            why: "後方有介系詞 by 引出施事者，搭配過去分詞表被動，選 caused。",
+            trans: "資訊技術人員正在修復由系統故障所引起的問題。"
+          }
+        },
+        {
+          id: "g5", no: 5,
+          stem: "The wedding ______ until the bride and groom are ready to enter the hall.",
+          options: ["will start", "starts", "didn’t start", "won’t start"],
+          ans: 3, answer: "won’t start", pts: 4,
+          ex: {
+            clue: "由時間副詞子句 are ready（現在式代替未來）與語意「直到新郎新娘準備好進場，婚禮才開始」可知使用未來式否定 won’t start。",
+            words: "wedding n. 婚禮；bride n. 新娘；groom n. 新郎；enter vt. 進入",
+            grammar: "not ... until ... 句型（直到……才……），主要子句未來式否定搭配副詞子句現在式。",
+            opts_trans: ["會開始（語意不合）", "開始（時態與語意不合）", "過去沒開始（時態不合）", "直到……才會開始（正確）"],
+            why: "副詞子句用現在式表未來，主句用否定未來式 won’t start。",
+            trans: "婚禮要直到新娘與新郎準備好進入會場才會開始。"
+          }
+        }
+      ]
+    },
+    {
+      id: "sec5",
+      shortTitle: "綜合測驗",
+      title: "測驗 2｜二、綜合測驗",
+      subtitle: "每題 4 分，共 40 分（兩篇廚房科學短文克漏字）",
+      type: "cloze",
+      points: 40,
+      passages: [
+        {
+          id: "q_p1",
+          title: "I. 炸薯條中的廚房科學",
+          text: "Cooking can be a fun way to learn about science. A cookbook __1__ by Mr. Cook teaches readers how to prepare dishes and explains how science works in the kitchen. For instance, in his __2__ for French fries, Mr. Cook mentions that water plays a key role in the process. First, it is __3__ removing starch from the potatoes. The outer layer dries out and becomes crispy, keeping oil on the surface and stopping water __4__ escaping. __5__, the potatoes become soft inside and crispy outside. In his book, Mr. Cook shows readers that everyday cooking can be both fun and educational.",
+          questions: [
+            {
+              id: "k1", no: 1,
+              options: ["written", "writing", "wrote", "write"],
+              ans: 0, answer: "written", pts: 4,
+              ex: {
+                clue: "本句主要動詞為 teaches，空格後位修飾 A cookbook；食譜是「被撰寫」的，故選過去分詞 written。",
+                words: "cookbook n. 食譜書；prepare vt. 準備；dish n. 菜餚",
+                grammar: "A cookbook (which was) written by Mr. Cook。",
+                opts_trans: ["過去分詞（被寫）", "現在分詞", "過去式", "原形動詞"],
+                why: "後面有 by Mr. Cook 表被動關係，用 written。",
+                trans: "一本由 Cook 先生撰寫的食譜書教導讀者如何準備菜餚，並解釋科學如何在廚房中運作。"
+              }
+            },
+            {
+              id: "k2", no: 2,
+              options: ["recipe", "mixture", "strip", "master"],
+              ans: 0, answer: "recipe", pts: 4,
+              ex: {
+                clue: "在他的炸薯條「食譜」中，提到水扮演關鍵角色，搭配介系詞 for 選 recipe。",
+                words: "recipe n. [C] 食譜；mixture n. 混合物；strip n. 長條狀物；master n. 大師",
+                grammar: "one’s recipe for + 菜名（某人的……食譜）。",
+                opts_trans: ["食譜", "混合物", "條狀物", "大師"],
+                why: "符合語意「炸薯條的食譜」與後文烹飪步驟，選 recipe。",
+                trans: "例如，在他炸薯條的食譜中，Cook 先生提到水在這個過程中扮演關鍵角色。"
+              }
+            },
+            {
+              id: "k3", no: 3,
+              options: ["equal to", "jealous of", "effective in", "addicted to"],
+              ans: 2, answer: "effective in", pts: 4,
+              ex: {
+                clue: "水能「有效去除」馬鈴薯裡的澱粉，後方接動名詞 removing，選 effective in。",
+                words: "effective adj. 有效的；starch n. [U] 澱粉；remove vt. 去除",
+                grammar: "be effective in + V-ing（在做……方面很有效）。",
+                opts_trans: ["等於", "嫉妒", "在……方面有效", "對……上癮"],
+                why: "依課文原理，泡水能有效去除多餘澱粉，選 effective in。",
+                trans: "首先，它在去除馬鈴薯的澱粉方面非常有效。"
+              }
+            },
+            {
+              id: "k4", no: 4,
+              options: ["with", "from", "for", "by"],
+              ans: 1, answer: "from", pts: 4,
+              ex: {
+                clue: "固定片語 stop + O + from + V-ing 表示「阻止／防止……做某事」。",
+                words: "outer layer 外層；dry out 變乾；escape vi. 逸出，逃離",
+                grammar: "stop water from escaping（防止水分逸出），同義詞組 prevent / keep ... from V-ing。",
+                opts_trans: ["用／和", "防止／從", "為了", "被／藉由"],
+                why: "動詞 stop 必須搭配介系詞 from 引導動名詞，選 from。",
+                trans: "外層會變乾並變得酥脆，把油留在表面並防止水分逸出。"
+              }
+            },
+            {
+              id: "k5", no: 5,
+              options: ["What’s worse", "At most", "On purpose", "In the end"],
+              ans: 3, answer: "In the end", pts: 4,
+              ex: {
+                clue: "描述烹飪步驟結束後的成果：「最後」，馬鈴薯會外酥內軟。",
+                words: "What’s worse 更糟的是；at most 至多；on purpose 故意地；in the end 最後",
+                grammar: "In the end, 置於句首總結最終結果。",
+                opts_trans: ["更糟的是", "最多，至多", "故意地", "最後，結果"],
+                why: "前後描述由步驟導出的正面結果，只有 In the end 語意正確。",
+                trans: "最後，馬鈴薯變得內軟外酥。"
+              }
+            }
+          ]
+        },
+        {
+          id: "q_p2",
+          title: "II. 可樂醃肉的料理妙招",
+          text: "Do you like drinking cola? In fact, cola is not only a drink but also a useful __6__ in cooking meat. For example, put a steak in cola for an hour before you cook it. The acid in the cola makes the steak more tender by __7__ the proteins（蛋白質）in it. Then heat the pan. Don’t put the steak in __8__ the pan is well heated. __9__ the temperature rises, the sugar in the cola reacts with the protein, giving the meat a wonderful color and smell. When the dish is __10__, it will both look and taste good. See? An ordinary drink can be useful in unexpected ways.",
+          questions: [
+            {
+              id: "k6", no: 6,
+              options: ["surface", "ingredient", "spot", "instruction"],
+              ans: 1, answer: "ingredient", pts: 4,
+              ex: {
+                clue: "可樂不僅是飲料，在烹煮肉類時也是很有用的「材料、食材」。",
+                words: "ingredient n. [C] 食材，成分；not only A but also B 不僅 A 而且 B",
+                grammar: "a useful ingredient in + V-ing（在……方面很有用的食材）。",
+                opts_trans: ["表面", "食材，材料", "地點，斑點", "指示，說明"],
+                why: "將可樂用於料理時的角色正是「食材」，選 ingredient。",
+                trans: "事實上，可樂不僅是一種飲料，在烹調肉類時也是一項有用的食材。"
+              }
+            },
+            {
+              id: "k7", no: 7,
+              options: ["watching out for", "figuring out", "breaking up with", "breaking down"],
+              ans: 3, answer: "breaking down", pts: 4,
+              ex: {
+                clue: "可樂中的酸透過「分解」肉裡的蛋白質，讓牛排變得更加軟嫩。",
+                words: "acid n. [C, U] 酸；tender adj. 軟嫩的；protein n. [C, U] 蛋白質；break down 分解",
+                grammar: "by + V-ing（藉由……方式），搭配 breaking down proteins。",
+                opts_trans: ["小心注意", "想出，弄清楚", "與……分手", "分解"],
+                why: "化學作用中讓蛋白質結構鬆散軟化即「分解」，選 breaking down。",
+                trans: "可樂中的酸藉由分解裡面的蛋白質，讓牛排更軟嫩。"
+              }
+            },
+            {
+              id: "k8", no: 8,
+              options: ["since", "until", "after", "because"],
+              ans: 1, answer: "until", pts: 4,
+              ex: {
+                clue: "句型 Don’t ... until ... 表示「直到……之前不要做……（等到鍋子夠熱再下鍋）」。",
+                words: "heat vt. 加熱；pan n. 平底鍋；well heated 充分加熱的",
+                grammar: "祈使句否定 Don’t + VR + until + S + V（現在式）。",
+                opts_trans: ["自從／因為", "直到", "在……之後", "因為"],
+                why: "搭配前面的 Don’t 形成「直到鍋子熱好才放牛排」，選 until。",
+                trans: "直到平底鍋充分加熱前，不要把牛排放進去。"
+              }
+            },
+            {
+              id: "k9", no: 9,
+              options: ["But", "Whether", "As", "Before"],
+              ans: 2, answer: "As", pts: 4,
+              ex: {
+                clue: "「隨著」溫度升高，可樂裡的糖與蛋白質發生反應，As 表示「隨著」。",
+                words: "temperature n. 溫度；rise vi. 上升；react with 與……產生反應",
+                grammar: "As + S + V, ... 引導時間副詞子句，強調兩件事同步變化。",
+                opts_trans: ["但是", "是否", "隨著，當", "在……之前"],
+                why: "表達「隨著溫度上升」的同步過程，選 As。",
+                trans: "隨著溫度升高，可樂中的糖會與蛋白質反應，賦予肉類迷人的色澤與香氣。"
+              }
+            },
+            {
+              id: "k10", no: 10,
+              options: ["completed", "complete", "completing", "completely"],
+              ans: 0, answer: "completed", pts: 4,
+              ex: {
+                clue: "這道菜是「被完成的（料理完成）」，符合被動語態 is + Vpp，對應課文 Once completed。",
+                words: "complete vt. 完成；ordinary adj. 普通的；unexpected adj. 出乎意料的",
+                grammar: "When the dish is completed（被動語態：當這道菜完成時）。",
+                opts_trans: ["被完成的（過去分詞）", "完整的／完成（原形）", "正在完成（現在分詞）", "完全地（副詞）"],
+                why: "主詞 the dish 為事物，承受動作「完成」，用過去分詞 completed。",
+                trans: "當這道菜完成時，它將色香味俱全。"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      id: "sec6",
+      shortTitle: "句型練習",
+      title: "測驗 2｜三、句型練習",
+      subtitle: "每題 8 分，共 40 分（As long as 合併、過去分詞片語改寫與重組）",
+      type: "sentence",
+      points: 40,
+      questions: [
+        {
+          id: "s1", no: 1,
+          task: "We keep the area clean. / We can barbecue here.（用 As long as 合併）",
+          answer: "As long as we keep the area clean, we can barbecue here.",
+          accept: [
+            "As long as we keep the area clean, we can barbecue here.",
+            "We can barbecue here as long as we keep the area clean."
+          ],
+          pts: 8,
+          ex: {
+            clue: "條件是「保持區域乾淨」，結果是「可以在這裡烤肉」，以 As long as 引導條件子句。",
+            words: "as long as 只要；area n. 區域；barbecue vi. 烤肉",
+            grammar: "As long as + S + V（現在式）, S + can + VR（放句首時兩子句間加逗號）。",
+            trans: "只要我們保持這個區域乾淨，我們就可以在這裡烤肉。"
+          }
+        },
+        {
+          id: "s2", no: 2,
+          task: "The student <u>who was chosen</u> to take part in the speech contest was Dora.（畫底線部分用過去分詞片語 N + Vpp 改寫）",
+          answer: "The student chosen to take part in the speech contest was Dora.",
+          accept: [
+            "The student chosen to take part in the speech contest was Dora."
+          ],
+          pts: 8,
+          ex: {
+            clue: "省略關係代名詞 who 與 be 動詞 was，直接保留過去分詞 chosen 後位修飾 The student。",
+            words: "choose-chose-chosen 選擇；take part in 參加；speech contest 演講比賽",
+            grammar: "被動關係子句簡化：N + who/which + be + Vpp → N + Vpp。",
+            trans: "被選中參加演講比賽的那位學生是 Dora。"
+          }
+        },
+        {
+          id: "s3", no: 3,
+          task: "she was 18 / lived in / until / Leah / her hometown（句子重組）",
+          answer: "Leah lived in her hometown until she was 18.",
+          accept: [
+            "Leah lived in her hometown until she was 18."
+          ],
+          pts: 8,
+          ex: {
+            clue: "主句為過去簡單式 Leah lived in her hometown，再以 until 引導時間子句 she was 18.。",
+            words: "hometown n. 家鄉；until conj. 直到",
+            grammar: "S + V（持續動作）+ until + S + V（結束時間點）。",
+            trans: "Leah 一直住在家鄉，直到她十八歲。"
+          }
+        },
+        {
+          id: "s4", no: 4,
+          task: "the ice cream cone / A little boy kept / held / staring at / by Alec（句子重組）",
+          answer: "A little boy kept staring at the ice cream cone held by Alec.",
+          accept: [
+            "A little boy kept staring at the ice cream cone held by Alec."
+          ],
+          pts: 8,
+          ex: {
+            clue: "主句為 A little boy kept staring at the ice cream cone，後接過去分詞片語 held by Alec 修飾甜筒。",
+            words: "keep + V-ing 一直做某事；stare at 盯著……看；cone n. 甜筒",
+            grammar: "the ice cream cone (which was) held by Alec（被 Alec 拿著的冰淇淋甜筒）。",
+            trans: "一個小男孩一直盯著 Alec 手上拿著的冰淇淋甜筒看。"
+          }
+        },
+        {
+          id: "s5", no: 5,
+          task: "you pay / until / You can’t / the bill / cancel the cellphone service（句子重組）",
+          answer: "You can’t cancel the cellphone service until you pay the bill.",
+          accept: [
+            "You can't cancel the cellphone service until you pay the bill.",
+            "You cannot cancel the cellphone service until you pay the bill."
+          ],
+          pts: 8,
+          ex: {
+            clue: "套用 not ... until ... 句型：「直到你付清帳單前，你不能取消手機服務」。",
+            words: "cancel vt. 取消；cellphone service 手機服務；pay the bill 付帳單",
+            grammar: "You can’t + VR + until + S + V（現在式表未來或一般條件）。",
+            trans: "直到你付了帳單，你才能取消手機服務。"
+          }
+        }
+      ]
+    }
+  ]
+};
+</script>
+<script src="../assets/exam-engine.js"></script>
+</body>
+</html>
