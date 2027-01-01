@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>L03 Your Job, Your Choice: No Gender Limits｜考速快刷（翰林技英 Choice 第四冊）</title>
+<link rel="stylesheet" href="../assets/exam-engine.css">
+</head>
+<body>
+<div id="exam-root"></div>
+<script>
+"use strict";
+window.EXAM_META = {
+  unit: "L03",
+  unitEn: "Your Job, Your Choice: No Gender Limits",
+  unitZh: "⚡ 考速快刷模式：自動計時、連對 Combo、課文填空與朗讀特訓",
+  badge: "Lesson 3｜115下 技高英文 Choice 版（四）考速卷（測驗 1＋2＋3）",
+  theme: "amber",
+  mode: "speed",
+  gateKey: "speed_quizzes",
+  homeUrl: "../index.html",
+  configUrl: "../config.json",
+  sourceNote: "題目來源：翰林出版 115 下技高英文 Choice 版（四）考速卷。看圖填字題已依教用原卷圖意轉化為情境提示卡，以便線上快刷與課堂投影。"
+};
+
+window.DATA = {
+  num: 3,
+  en: "Your Job, Your Choice: No Gender Limits",
+  zh: "考速快刷（單字＋課文填空＋朗讀）",
+  sections: [
+    {
+      id: "sp1",
+      shortTitle: "中選英",
+      title: "測驗 1｜I. 中選英",
+      subtitle: "依據中文定義選擇對應的英文單字代號（每題 10 分，共 50 分）",
+      type: "match",
+      points: 50,
+      wordbank: [
+        {code: "A", word: "separate"},
+        {code: "B", word: "associate"},
+        {code: "C", word: "cosmetics"},
+        {code: "D", word: "overcome"},
+        {code: "E", word: "leak"}
+      ],
+      questions: [
+        {
+          id: "m1", no: 1, prompt: "劃分，分開", code: "A", answer: "separate", pts: 10,
+          ex: {
+            clue: "動詞「劃分、分開」，常搭配介系詞 from。",
+            words: "separate [ˋsɛpə͵ret] vt. 劃分，分開（ANT combine）；separate A from B 將 A 與 B 分開",
+            grammar: "注意拼字：s-e-p-a-r-a-t-e（中間母音是 a）。",
+            trans: "那些用來劃分「男人的工作」與「女人的工作」的高牆正在倒塌。→ The walls that used to separate “men’s work” from “women’s work” are collapsing."
+          }
+        },
+        {
+          id: "m2", no: 2, prompt: "（液體或氣體）外洩；洩漏（消息）", code: "E", answer: "leak", pts: 10,
+          ex: {
+            clue: "名詞指漏洞，動詞指水、氣體或消息「外洩、洩漏」。",
+            words: "leak [lik] v. 外洩，洩漏；n. [C] 漏洞，裂縫",
+            grammar: "a gas/water leak（瓦斯外洩／漏水）；fix leaks（修補漏水）。",
+            trans: "一些女性現在是修補漏水的水管工。→ Some women are plumbers fixing leaks."
+          }
+        },
+        {
+          id: "m3", no: 3, prompt: "化妝品", code: "C", answer: "cosmetics", pts: 10,
+          ex: {
+            clue: "常用複數形式，指臉部保養或彩妝的「化妝品」。",
+            words: "cosmetics [kɑzˋmɛtɪks] n. [pl.] 化妝品；cosmetic adj. 化妝的",
+            grammar: "cosmetics salesperson 化妝品銷售員。",
+            trans: "也有男性擔任保姆與化妝品銷售員。→ Men are embracing roles from nannies to cosmetics salespeople."
+          }
+        },
+        {
+          id: "m4", no: 4, prompt: "與……聯想，聯結", code: "B", answer: "associate", pts: 10,
+          ex: {
+            clue: "動詞「與……聯想、聯結」，固定搭配介系詞 with。",
+            words: "associate [əˋsoʃɪ͵et] vt. 與……聯想，聯結；association n. 關聯，協會",
+            grammar: "associate A with B（把 A 與 B 聯想在一起）。",
+            trans: "你是否立刻把其中一些工作聯想到男性？→ Did you immediately associate some of these jobs with men?"
+          }
+        },
+        {
+          id: "m5", no: 5, prompt: "克服，戰勝", code: "D", answer: "overcome", pts: 10,
+          ex: {
+            clue: "動詞「克服困難、戰勝恐懼」，由 over + come 組成。",
+            words: "overcome [͵ovɚˋkʌm] vt. 克服，戰勝（三態 overcome–overcame–overcome）",
+            grammar: "overcome challenges / barriers / fear（克服挑戰／障礙／恐懼）。",
+            trans: "楊韻璇不只克服了身體挑戰，也突破了性別障礙。→ Yang overcame not only the physical challenges but also the gender barrier."
+          }
+        }
+      ]
+    },
+    {
+      id: "sp2",
+      shortTitle: "情境填字",
+      title: "測驗 1｜II. 情境填字（對應考速卷看圖填字）",
+      subtitle: "依提示字詞庫與情境卡填入英文單字（每題 10 分，共 50 分）",
+      type: "word",
+      points: 50,
+      wordbank: ["overcome", "leak", "associate", "ignore", "nanny"],
+      questions: [
+        {
+          id: "c6", no: 6,
+          cue: {emoji: "🚰💦", title: "白色 U 型水管不斷噴水", desc: "水槽下方的白色彎管接縫處破損，大量水花往外漏出（n./v.）"},
+          answer: "leak", accept: ["leak"], pts: 10,
+          placeholder: "從上方字詞庫填入單字",
+          ex: {
+            clue: "水管接縫破損導致大量水花「漏水／外洩」，對應單字 leak。",
+            words: "leak [lik] n. [C] 漏洞，裂縫；v. 外洩，洩漏",
+            grammar: "fix a leak（修補漏水）；plumbers fixing leaks。",
+            trans: "水管有漏水，水正從接縫處噴出來。"
+          }
+        },
+        {
+          id: "c7", no: 7,
+          cue: {emoji: "✈️⚫", title: "紙飛機飛越「FEAR」黑圈", desc: "一架紙飛機劃出虛線弧度，成功跨過寫著 FEAR（恐懼）的黑色障礙物（v.）"},
+          answer: "overcome", accept: ["overcome"], pts: 10,
+          placeholder: "從上方字詞庫填入單字",
+          ex: {
+            clue: "跨越並戰勝恐懼（FEAR）的動詞是 overcome。",
+            words: "overcome [͵ovɚˋkʌm] vt. 克服，戰勝（SYN conquer）",
+            grammar: "overcome fear（克服恐懼）；過去式為 overcame。",
+            trans: "他鼓起勇氣克服了內心的恐懼。"
+          }
+        },
+        {
+          id: "c8", no: 8,
+          cue: {emoji: "🙉🚫", title: "雙手塞住耳朵拒聽", desc: "女子閉上眼睛、用雙手食指堵住耳朵，刻意不去聽、不理會周圍聲音（v.）"},
+          answer: "ignore", accept: ["ignore"], pts: 10,
+          placeholder: "從上方字詞庫填入單字",
+          ex: {
+            clue: "刻意堵住耳朵「忽視、不理會」的動詞是 ignore。",
+            words: "ignore [ɪgˋnɔr] vt. 忽視，忽略（SYN neglect, disregard）",
+            grammar: "ignore + 受詞，直接接名詞或人稱代名詞。",
+            trans: "他選擇忽視那些不友善的評論。"
+          }
+        },
+        {
+          id: "c9", no: 9,
+          cue: {emoji: "👩📖👶", title: "陪伴幼兒共讀繪本", desc: "一位女性照顧者坐在沙發上，溫柔地陪著年幼的孩子一起看圖畫書（n.）"},
+          answer: "nanny", accept: ["nanny"], pts: 10,
+          placeholder: "從上方字詞庫填入單字",
+          ex: {
+            clue: "專門在家庭照顧小孩與伴讀的職業名詞是「保姆」nanny。",
+            words: "nanny [ˋnænɪ] n. [C] 保姆（複數 nannies）",
+            grammar: "字尾為子音 + y，複數改 y 為 ies → nannies。",
+            trans: "這位保姆每天都會陪孩子一起閱讀故事書。"
+          }
+        },
+        {
+          id: "c10", no: 10,
+          cue: {emoji: "🧧🍊🏮", title: "紅包、橘子與中國結", desc: "寫著「福」字的紅包袋、橘子、中國結與摺扇，讓人立刻「聯想」到農曆新年（v.）"},
+          answer: "associate", accept: ["associate"], pts: 10,
+          placeholder: "從上方字詞庫填入單字",
+          ex: {
+            clue: "看到紅包、橘子、中國結就會「與……聯想」到過年，對應動詞 associate。",
+            words: "associate [əˋsoʃɪ͵et] vt. 與……聯想，聯結；be associated with 與……相關",
+            grammar: "associate A with B（將 A 與 B 聯想在一起）。",
+            trans: "人們常把紅包和橘子與農曆新年聯想在一起。"
+          }
+        }
+      ]
+    },
+    {
+      id: "sp3",
+      shortTitle: "課文填空I",
+      title: "測驗 2｜I. 課文填空（字詞代號）",
+      subtitle: "依據課文第 1～2 段選出正確字詞（每題 5 分，共 50 分）",
+      type: "cloze",
+      points: 50,
+      wordbank: [
+        {code: "A", word: "roles"},
+        {code: "B", word: "like"},
+        {code: "C", word: "Although"},
+        {code: "D", word: "in"},
+        {code: "E", word: "After"},
+        {code: "F", word: "by"},
+        {code: "G", word: "associate"},
+        {code: "H", word: "have"},
+        {code: "I", word: "not only"},
+        {code: "J", word: "the others"}
+      ],
+      passages: [
+        {
+          id: "sp_p1",
+          title: "Your Job, Your Choice: No Gender Limits（第 1～2 段）",
+          text: "Picture the following people __1__ your mind: a truck driver, a nurse, a plumber, a pilot, a nanny, and a cosmetics salesperson. Did you immediately __2__ some of these jobs with men and __3__ with women? If so, it’s important that you read about people __4__ Yang Yun-hsuan and Chang Chien-wen. They __5__ broken down gender barriers and stepped into __6__ that are typically seen as only for men or women. __7__ Yang Yun-hsuan once won a beauty contest, she never saw herself as just a pretty face. Inspired __8__ her pilot father, she felt the sky was where she belonged. __9__ five years of training, she became Asia’s first female Apache helicopter pilot. Yang overcame __10__ the physical challenges but also the gender barrier to proudly serve her country.",
+          questions: [
+            {
+              id: "sk1", no: 1, compact: true,
+              options: ["roles", "like", "Although", "in", "After", "by", "associate", "have", "not only", "the others"],
+              ans: 3, answer: "in", pts: 5,
+              ex: {
+                clue: "固定片語 in your mind（在你的腦海中）。",
+                words: "picture v. 想像；in one’s mind 在某人腦海中",
+                grammar: "介系詞 in 表達「在……之中／腦海裡」。",
+                trans: "在你的腦海中想像以下這些人。"
+              }
+            },
+            {
+              id: "sk2", no: 2, compact: true,
+              options: ["roles", "like", "Although", "in", "After", "by", "associate", "have", "not only", "the others"],
+              ans: 6, answer: "associate", pts: 5,
+              ex: {
+                clue: "Did you immediately ___ some of these jobs with men，搭配介系詞 with，選動詞 associate。",
+                words: "associate A with B 將 A 與 B 聯想在一起；immediately adv. 立刻",
+                grammar: "助動詞 Did 後接原形動詞 associate。",
+                trans: "你是否立刻將其中一些工作與男性聯想在一起？"
+              }
+            },
+            {
+              id: "sk3", no: 3, compact: true,
+              options: ["roles", "like", "Although", "in", "After", "by", "associate", "have", "not only", "the others"],
+              ans: 9, answer: "the others", pts: 5,
+              ex: {
+                clue: "前文列舉了六種職業（限定範圍），前面說 some of these jobs，剩下全部用 the others。",
+                words: "some ..., and the others ...（限定範圍）一些……，其餘的……",
+                grammar: "限定範圍分成兩組時，第二組必須加定冠詞 the。",
+                trans: "……將其中一些聯想到男性，其餘的則聯想到女性？"
+              }
+            },
+            {
+              id: "sk4", no: 4, compact: true,
+              options: ["roles", "like", "Although", "in", "After", "by", "associate", "have", "not only", "the others"],
+              ans: 1, answer: "like", pts: 5,
+              ex: {
+                clue: "people ___ Yang Yun-hsuan and Chang Chien-wen，介系詞 like 表「像是……（舉例）」。",
+                words: "like prep. 像是，例如",
+                grammar: "介系詞片語 like + 人名，用來修飾 people。",
+                trans: "那麼閱讀像是楊韻璇和張建文這樣的人的故事就很重要。"
+              }
+            },
+            {
+              id: "sk5", no: 5, compact: true,
+              options: ["roles", "like", "Although", "in", "After", "by", "associate", "have", "not only", "the others"],
+              ans: 7, answer: "have", pts: 5,
+              ex: {
+                clue: "主詞 They 後接 broken down（Vpp），構成現在完成式 have broken down。",
+                words: "break down barriers 突破障礙／限制",
+                grammar: "現在完成式：They + have + Vpp。",
+                trans: "他們已經打破了性別障礙。"
+              }
+            },
+            {
+              id: "sk6", no: 6, compact: true,
+              options: ["roles", "like", "Although", "in", "After", "by", "associate", "have", "not only", "the others"],
+              ans: 0, answer: "roles", pts: 5,
+              ex: {
+                clue: "stepped into ___ that are typically seen as ...，複數先行詞搭配複數動詞 are，選 roles（角色）。",
+                words: "role n. [C] 角色；step into 踏入，擔任",
+                grammar: "先行詞 roles 為複數，故關係子句動詞用 are seen。",
+                trans: "並踏入一般被視為只屬於男性或女性的角色。"
+              }
+            },
+            {
+              id: "sk7", no: 7, compact: true,
+              options: ["roles", "like", "Although", "in", "After", "by", "associate", "have", "not only", "the others"],
+              ans: 2, answer: "Although", pts: 5,
+              ex: {
+                clue: "「曾贏得選美比賽」與「從不把自己當作花瓶」語意轉折，位於句首大寫選 Although。",
+                words: "although conj. 雖然；beauty contest 選美比賽；a pretty face 花瓶",
+                grammar: "Although + S + V, S + V（不可與 but 同時使用）。",
+                trans: "雖然楊韻璇曾贏得選美比賽，但她從不認為自己只是個漂亮臉蛋。"
+              }
+            },
+            {
+              id: "sk8", no: 8, compact: true,
+              options: ["roles", "like", "Although", "in", "After", "by", "associate", "have", "not only", "the others"],
+              ans: 5, answer: "by", pts: 5,
+              ex: {
+                clue: "Inspired ___ her pilot father（受到飛行員父親的啟發），被動分詞後接動作執行者用 by。",
+                words: "inspire vt. 啟發，鼓舞；be inspired by 受到……啟發",
+                grammar: "分詞構句（省略 She was）：Inspired by her pilot father, she felt ...。",
+                trans: "受到飛行員父親的啟發，她覺得天空才是她的歸屬。"
+              }
+            },
+            {
+              id: "sk9", no: 9, compact: true,
+              options: ["roles", "like", "Although", "in", "After", "by", "associate", "have", "not only", "the others"],
+              ans: 4, answer: "After", pts: 5,
+              ex: {
+                clue: "句首大寫且接時間名詞 five years of training，表「經過五年訓練之後」，選 After。",
+                words: "training n. [U] 訓練；serve one’s country 保衛／服務國家",
+                grammar: "介系詞 After + 名詞片語。",
+                trans: "在五年的訓練之後，她成為亞洲首位女性阿帕契直升機飛行員。"
+              }
+            },
+            {
+              id: "sk10", no: 10, compact: true,
+              options: ["roles", "like", "Although", "in", "After", "by", "associate", "have", "not only", "the others"],
+              ans: 8, answer: "not only", pts: 5,
+              ex: {
+                clue: "後面有 but also the gender barrier，標準對等連接詞組為 not only A but also B。",
+                words: "not only ... but also ... 不但……而且……；overcome vt. 克服",
+                grammar: "not only 與 but also 連接兩個對等名詞片語。",
+                trans: "楊韻璇不但克服了身體上的挑戰，也克服了性別障礙，自豪地報效國家。"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      id: "sp4",
+      shortTitle: "課文填空II",
+      title: "測驗 2｜II. 課文填空（選擇題）",
+      subtitle: "依據課文第 3～4 段選出正確答案（每題 5 分，共 50 分）",
+      type: "cloze",
+      points: 50,
+      passages: [
+        {
+          id: "sp_p2",
+          title: "Your Job, Your Choice: No Gender Limits（第 3～4 段）",
+          text: "Another person __11__ gender roles is Chang Chien-wen. In Taiwan, only about 4% of all nurses are men, and Chang is one of them. He says __12__ people often have negative ideas about male nurses, but in fact, gender shouldn’t be a problem in nursing. Anyone __13__ is qualified and willing to do the job can be a nurse. In addition to __14__ patients, Chang is also playing a key role in raising the quality of patient care. His efforts __15__ improve healthcare and gender equality in the field of medicine. Yang and Chang aren’t alone. In fact, gender stereotypes in many workplaces are being abandoned. Some women now are firefighters running into burning buildings, __16__ are boxers fighting in the ring, and still others are plumbers fixing __17__. Likewise, men are embracing roles from stay-at-home dads __18__ nannies and cosmetics salespeople. The walls that used to __19__ “men’s work” from “women’s work” are collapsing. It’s no longer a surprise to see a woman flying a helicopter or a man working in nursing. The point is that people should be able to do __20__ they love and can do it well regardless of gender.",
+          questions: [
+            {
+              id: "sk11", no: 11,
+              options: ["ignoring", "ignored", "ignores", "ignore"],
+              ans: 0, answer: "ignoring", pts: 5,
+              ex: {
+                clue: "句中已有動詞 is，主詞 Another person 主動「忽視」性別角色，用現在分詞 ignoring 後位修飾。",
+                words: "ignore vt. 忽視；gender role 性別角色",
+                grammar: "現在分詞片語（簡化自 who ignores gender roles）。",
+                opts_trans: ["現在分詞（主動修飾）", "過去分詞（被動）", "三單動詞（重複）", "原形動詞"],
+                why: "person 主動 ignore，且句子已有主要動詞 is，故選 ignoring。",
+                trans: "另一位忽視性別角色限制的人是張建文。"
+              }
+            },
+            {
+              id: "sk12", no: 12,
+              options: ["who", "that", "which", "what"],
+              ans: 1, answer: "that", pts: 5,
+              ex: {
+                clue: "He says 後面是一個完整的陳述句 people often have negative ideas ...，用連接詞 that 引導名詞子句。",
+                words: "negative adj. 負面的；male nurse 男護理師",
+                grammar: "say that + 完整子句（名詞子句當 say 的受詞）。",
+                opts_trans: ["誰", "that（引導名詞子句）", "哪一個", "什麼（含先行詞）"],
+                why: "後方結構完整不缺主受詞，因此只可用連接詞 that。",
+                trans: "他說人們通常對男護理師抱有負面想法。"
+              }
+            },
+            {
+              id: "sk13", no: 13,
+              options: ["when", "if", "who", "whether"],
+              ans: 2, answer: "who", pts: 5,
+              ex: {
+                clue: "先行詞 Anyone 指人，後面 is qualified 缺主詞，用關係代名詞 who。",
+                words: "qualified adj. 合格的；be willing to 願意……",
+                grammar: "Anyone + who + 單數動詞（is qualified ...）。",
+                opts_trans: ["當……時", "如果／是否", "who（指人，主格）", "是否"],
+                why: "修飾先行詞 Anyone 且子句缺主詞，故選 who。",
+                trans: "任何合格且願意從事這份工作的人都可以成為護理師。"
+              }
+            },
+            {
+              id: "sk14", no: 14,
+              options: ["passing down", "turning to", "caring for", "figuring out"],
+              ans: 2, answer: "caring for", pts: 5,
+              ex: {
+                clue: "護理師除了「照顧」病患（caring for patients）之外，也致力提升照護品質。",
+                words: "care for 照顧；in addition to + V-ing 除……之外；patient n. 病患",
+                grammar: "in addition to 中的 to 為介系詞，後接動名詞 caring。",
+                opts_trans: ["傳承", "求助於", "照顧", "搞懂"],
+                why: "照顧病患對應固定片語 caring for patients。",
+                trans: "除了照顧病患之外，張建文也在提升病患照護品質方面扮演關鍵角色。"
+              }
+            },
+            {
+              id: "sk15", no: 15,
+              options: ["have helped", "has helped", "helps", "to help"],
+              ans: 0, answer: "have helped", pts: 5,
+              ex: {
+                clue: "主詞 His efforts（他的努力）為複數名詞，搭配現在完成式複數動詞 have helped。",
+                words: "effort n. 努力；healthcare n. 醫療保健；equality n. 平等",
+                grammar: "複數主詞 His efforts + have helped (+ VR)。",
+                opts_trans: ["現在完成式（複數，正確）", "現在完成式（單數）", "現在簡單式（單數）", "不定詞（缺動詞）"],
+                why: "efforts 為複數且句中缺主要動詞，只有 have helped 正確。",
+                trans: "他的努力已幫助改善了醫療保健及醫學領域中的性別平等。"
+              }
+            },
+            {
+              id: "sk16", no: 16,
+              options: ["another", "others", "the other", "other"],
+              ans: 1, answer: "others", pts: 5,
+              ex: {
+                clue: "不限定範圍列舉三類女性職業：Some women ..., ___ are boxers ..., and still others are plumbers ...，故填 others。",
+                words: "some ..., others ..., and still others ... 一些……，另一些……，還有一些……",
+                grammar: "不限定範圍三者以上之固定搭配。",
+                opts_trans: ["另一個（單數）", "others（正確）", "剩下的另一個（單數限定）", "其他的（形容詞）"],
+                why: "承接 Some 並銜接 and still others，且後接複數動詞 are。",
+                trans: "有些女性現在是衝進火場的消防員，另一些是在擂台上搏擊的拳擊手……"
+              }
+            },
+            {
+              id: "sk17", no: 17,
+              options: ["leaks", "bombs", "images", "nannies"],
+              ans: 0, answer: "leaks", pts: 5,
+              ex: {
+                clue: "水管工（plumbers）的工作是修理「漏水處（leaks）」。",
+                words: "plumber n. 水管工；leak n. 漏洞，漏水處",
+                grammar: "fixing leaks 為現在分詞片語後位修飾 plumbers。",
+                opts_trans: ["漏洞，漏水處", "炸彈", "影像", "保姆"],
+                why: "唯有 leaks 與水管工的職業內容相符。",
+                trans: "……還有一些是修補漏水的水管工。"
+              }
+            },
+            {
+              id: "sk18", no: 18,
+              options: ["on", "to", "at", "by"],
+              ans: 1, answer: "to", pts: 5,
+              ex: {
+                clue: "固定片語 from A to B（從 A 到 B）：from stay-at-home dads to nannies and cosmetics salespeople。",
+                words: "embrace vt. 擁抱，欣然接受；stay-at-home dad 全職奶爸",
+                grammar: "from ... to ... 表達涵蓋範圍。",
+                opts_trans: ["on", "to（搭配 from）", "at", "by"],
+                why: "前文已有 from，對應固定介系詞 to。",
+                trans: "同樣地，男性也接受從全職奶爸到保姆和化妝品銷售員的角色。"
+              }
+            },
+            {
+              id: "sk19", no: 19,
+              options: ["separate", "overcome", "associate", "leak"],
+              ans: 0, answer: "separate", pts: 5,
+              ex: {
+                clue: "後文有 from，搭配本課核心片語 separate A from B（把 A 與 B 劃分開來）。",
+                words: "separate A from B 分隔／區分 A 與 B；collapse vi. 倒塌",
+                grammar: "used to + 原形動詞 separate。",
+                opts_trans: ["劃分，分開", "克服", "聯想", "洩漏"],
+                why: "過去用來把男女性工作隔開的高牆，且後方有 from，必選 separate。",
+                trans: "過去用來將「男人的工作」與「女人的工作」分隔開的高牆正在倒塌。"
+              }
+            },
+            {
+              id: "sk20", no: 20,
+              options: ["that", "which", "whom", "what"],
+              ans: 3, answer: "what", pts: 5,
+              ex: {
+                clue: "動詞 do 後方沒有先行詞，需要複合關係代名詞 what（＝the thing(s) that）當作「他們所熱愛的事情」。",
+                words: "what they love 他們熱愛的事物；regardless of 無論",
+                grammar: "do + what + S + V（名詞子句作受詞，what 包含先行詞）。",
+                opts_trans: ["that（缺先行詞）", "which（缺先行詞）", "whom（指人）", "what（＝the things that）"],
+                why: "前面沒有先行詞且子句 love 缺受詞，只有 what 能同時充當先行詞與受格。",
+                trans: "重點是，無論性別，人們都應該能夠做他們熱愛的事並且把它做好。"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      id: "sp5",
+      shortTitle: "朗讀加分區",
+      title: "測驗 3｜課文大聲唸（朗讀練習・不計分）",
+      subtitle: "點擊各段「🔊 朗讀本段」跟讀，練習語調與關鍵字發音",
+      type: "readaloud",
+      points: 0,
+      items: [
+        {
+          title: "① 第一段｜打破職場刻板印象",
+          en: "Picture the following people in your mind: a truck driver, a nurse, a plumber, a pilot, a nanny, and a cosmetics salesperson. Did you immediately associate some of these jobs with men and the others with women? If so, it’s important that you read about people like Yang Yun-hsuan and Chang Chien-wen. They have broken down gender barriers and stepped into roles that are typically seen as only for men or women.",
+          zh: "在腦海中想像以下這些人：卡車司機、護理師、水管工、飛行員、保姆，還有化妝品銷售員。你是否立刻把其中一些工作聯想到男性，其餘的聯想到女性？如果是這樣，讀讀像楊韻璇和張建文這樣的人的故事非常重要。他們已經打破性別藩籬，踏入一般被視為專屬於男性或女性的角色。"
+        },
+        {
+          title: "② 第二段｜亞洲首位女性阿帕契飛官楊韻璇",
+          en: "Although Yang Yun-hsuan once won a beauty contest, she never saw herself as just a pretty face. Inspired by her pilot father, she felt the sky was where she belonged. After five years of training, she became Asia’s first female Apache helicopter pilot. Yang overcame not only the physical challenges but also the gender barrier to proudly serve her country.",
+          zh: "雖然楊韻璇曾贏得選美比賽，但她從不認為自己只是個漂亮臉蛋。受到飛行員父親的啟發，她覺得天空才是屬於她的地方。經過五年的訓練，她成為亞洲首位女性阿帕契直升機飛行員。楊韻璇不僅克服了體能挑戰，也突破了性別障礙，自豪地報效國家。"
+        },
+        {
+          title: "③ 第三段｜護理界關鍵力量張建文",
+          en: "Another person ignoring gender roles is Chang Chien-wen. In Taiwan, only about 4% of all nurses are men, and Chang is one of them. He says that people often have negative ideas about male nurses, but in fact, gender shouldn’t be a problem in nursing. Anyone who is qualified and willing to do the job can be a nurse. In addition to caring for patients, Chang is also playing a key role in raising the quality of patient care. His efforts have helped improve healthcare and gender equality in the field of medicine.",
+          zh: "另一位忽視性別角色限制的人是張建文。在台灣，全部護理師中只有約 4% 是男性，張建文就是其中之一。他說人們常對男護理師抱有負面看法，但事實上性別不應成為護理工作的問題。任何合格且願意從事這份工作的人都可以當護理師。除了照顧病患，他也在提升病患照護品質方面扮演關鍵角色，他的努力協助改善了醫療保健與醫學領域的性別平等。"
+        },
+        {
+          title: "④ 第四段｜職場高牆正在倒塌",
+          en: "Yang and Chang aren’t alone. In fact, gender stereotypes in many workplaces are being abandoned. Some women now are firefighters running into burning buildings, others are boxers fighting in the ring, and still others are plumbers fixing leaks. Likewise, men are embracing roles from stay-at-home dads to nannies and cosmetics salespeople. The walls that used to separate “men’s work” from “women’s work” are collapsing. It’s no longer a surprise to see a woman flying a helicopter or a man working in nursing. The point is that people should be able to do what they love and can do it well regardless of gender.",
+          zh: "楊韻璇和張建文並不孤單。事實上，許多職場中的性別刻板印象正在被拋棄。有些女性現在是衝進燃燒大樓的消防員，另一些是在擂台上搏擊的拳擊手，還有一些是修補漏水的水管工。同樣地，男性也擁抱從全職奶爸到保姆與化妝品銷售員的角色。過去用來分隔「男人工作」與「女人工作」的高牆正在倒塌。重點是，無論性別，人們都應該能夠做自己熱愛的事並且把它做好。"
+        }
+      ]
+    }
+  ]
+};
+</script>
+<script src="../assets/exam-engine.js"></script>
+</body>
+</html>
