@@ -223,9 +223,35 @@
     var t = String(text || "");
     var chunks = [];
     var start = 0;
+    var inTag = false;
+    var inlineSpanDepth = 0;
     for(var i = 0; i < t.length; i++){
       var c = t.charAt(i);
+      if(c === "<"){
+        inTag = true;
+        var tagTail = t.slice(i, i + 80);
+        if(/^<span\b[^>]*>/i.test(tagTail) && !/^<span\b[^>]*\/>/i.test(tagTail)){
+          inlineSpanDepth++;
+        } else if(/^<\/span\b\s*>/i.test(tagTail) && inlineSpanDepth > 0){
+          inlineSpanDepth--;
+        }
+        continue;
+      }
+      if(inTag){
+        if(c === ">") inTag = false;
+        continue;
+      }
+      if(inlineSpanDepth > 0) continue;
       if(c === "." || c === "!" || c === "?"){
+        if(c === "."){
+          var chPrev = i > 0 ? t.charAt(i - 1) : "";
+          var chNext = i + 1 < t.length ? t.charAt(i + 1) : "";
+          if(/[A-Za-z0-9]/.test(chPrev) && /[A-Za-z0-9]/.test(chNext)) continue;
+          var back6 = t.slice(Math.max(0, i - 6), i);
+          if(/\b(?:Mr|Mrs|Ms|Dr|Prof|St|No|vs|etc|adj|adv|vt|vi|phr|prep|conj|e\.g|i\.e)$/i.test(back6)) continue;
+          var back2 = t.slice(Math.max(0, i - 2), i);
+          if(/\b[A-Z]$/.test(back2)) continue;
+        }
         var prev = t.slice(Math.max(0, i - 12), i);
         if(/[0-9]+__$/.test(prev)){
           var nx = t.slice(i + 1).replace(/^\s+/, "");
@@ -823,12 +849,19 @@
           var pass = el("div", "passage");
           var pt = el("div", "ptitle", "<span>" + (pg.title || "閱讀文章") + "</span>" + (pg.date ? "<span class='pdate'>" + pg.date + "</span>" : ""));
           pass.appendChild(pt);
-          var text = splitSents(pg.text).map(function(ch){
-            var no = (ch.match(/__(\d+)__/) || [])[1];
-            var html = ch.replace(/__(\d+)__/g, function(m, n){ return "<span class='bk'>（" + n + "）</span>"; });
-            return "<span class='sent'" + (no ? " data-no='" + no + "'" : "") + ">" + badgeClean(html) + "</span>";
-          }).join(" ");
-          var pEl = el("p", null, text);
+          var isRichBlock = /<(?:div|table|ul|ol|p|blockquote|figure|svg)\b/i.test(String(pg.text || ""));
+          var pEl;
+          if(isRichBlock){
+            var richHtml = String(pg.text || "").replace(/__(\d+)__/g, function(m, n){ return "<span class='bk'>（" + n + "）</span>"; });
+            pEl = el("div", "passage-rich", badgeClean(richHtml));
+          } else {
+            var text = splitSents(pg.text).map(function(ch){
+              var no = (ch.match(/__(\d+)__/) || [])[1];
+              var html = ch.replace(/__(\d+)__/g, function(m, n){ return "<span class='bk'>（" + n + "）</span>"; });
+              return "<span class='sent'" + (no ? " data-no='" + no + "'" : "") + ">" + badgeClean(html) + "</span>";
+            }).join(" ");
+            pEl = el("p", null, text);
+          }
           pass.appendChild(pEl);
           [].forEach.call(pEl.querySelectorAll(".bk"), function(bk){
             var n = parseInt(String(bk.textContent || "").replace(/[^0-9]+/g, ""), 10);
