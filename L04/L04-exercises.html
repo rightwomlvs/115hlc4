@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>L04 課本習題｜Science in the Kitchen｜翰林技英 Choice 第四冊</title>
+<link rel="stylesheet" href="../assets/exam-engine.css">
+<style>
+  .sec-head .sub.rc-wrap { flex-basis: 100%; order: 3; margin-top: 8px; }
+  .rc-card { display: block; background: #fff; border: 1.5px solid var(--accent-border); border-radius: 12px; padding: 16px; color: #1e293b; font-size: 14px; line-height: 1.65; }
+  .rc-intro { display: block; font-size: 14.5px; margin-bottom: 12px; color: #0f172a; }
+  .poster-box { display: grid; gap: 10px; background: #e0f2fe; border: 1.5px solid #bae6fd; border-radius: 12px; padding: 14px; }
+  .poster-row { display: grid; grid-template-columns: 150px 1fr; gap: 12px; align-items: center; background: #fff; border-radius: 10px; padding: 10px 14px; border: 1px solid #e0f2fe; }
+  .poster-key { font-weight: 800; color: #0369a1; font-size: 13.5px; text-align: center; }
+  .poster-val { color: #1e293b; font-size: 14px; line-height: 1.55; }
+  .rc-note { display: block; font-size: 12.5px; color: #64748b; text-align: right; margin-top: 8px; }
+  .charts-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin-top: 12px; }
+  .mini-chart { display: flex; flex-direction: column; background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 10px; padding: 10px 12px; }
+  .mini-chart-head { font-weight: 800; font-size: 13px; color: #0f172a; margin-bottom: 6px; }
+  .mini-plot { display: flex; align-items: flex-end; gap: 8px; height: 92px; padding: 8px 10px 0; background: #e0f2fe; border-left: 2px solid #0284c7; border-bottom: 2px solid #0284c7; border-radius: 2px 6px 0 0; }
+  .mini-bar-wrap { flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: flex-end; height: 100%; }
+  .mini-bar { width: 58%; max-width: 24px; background: #0284c7; border-radius: 3px 3px 0 0; }
+  .mini-ticks { display: flex; gap: 8px; padding: 4px 10px 0; font-size: 11px; font-weight: 700; color: #334155; text-align: center; font-family: "JetBrains Mono", monospace; }
+  .mini-ticks span { flex: 1; }
+  .mini-axis-label { text-align: center; font-size: 11.5px; color: #475569; margin-top: 2px; font-weight: 600; }
+  .mini-y-note { font-size: 10.5px; color: #64748b; margin-bottom: 3px; }
+  @media (max-width: 560px) {
+    .poster-row { grid-template-columns: 1fr; gap: 4px; text-align: left; }
+    .poster-key { text-align: left; }
+    .charts-grid { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+<body>
+<div id="exam-root"></div>
+<script>
+"use strict";
+window.EXAM_META = {
+  unit: "L04",
+  unitEn: "Science in the Kitchen",
+  unitZh: "廚房裡的科學｜課本 Exercises 互動練習（含實驗海報圖表與四類詳解）",
+  badge: "Lesson 4｜115下 技高英文 Choice 版（四）課本習題 p.103–105",
+  theme: "fuchsia",
+  mode: "standard",
+  gateKey: null,
+  homeUrl: "../index.html",
+  configUrl: "../config.json",
+  sourceNote: "題目來源：翰林出版 115 下技高英文 Choice 版（四）課本 Exercises p.103–105。本頁面為互動教學練習教材，僅供課堂使用。"
+};
+
+window.DATA = {
+  num: 4,
+  en: "Science in the Kitchen",
+  zh: "課本習題 Exercises",
+  sections: [
+    {
+      id: "sec1a",
+      shortTitle: "字彙 1–5",
+      title: "1. Vocabulary（第 1–5 題）",
+      subtitle: "依文意與首尾字母提示填入最適當的單字（每題 5 分，共 25 分；與第 6 題合佔 30%）",
+      type: "word",
+      points: 25,
+      questions: [
+        {
+          id: "v1", no: 1,
+          sent: "The chips are so <span class='hint'>c y</span> and tasty that Sandra can’t stop eating them.",
+          answer: "crispy", accept: ["crispy"], pts: 5,
+          ex: {
+            clue: "洋芋片又「酥脆」又好吃，讓 Sandra 停不下來，首尾字母 c、y。",
+            words: "crispy [ˋkrɪspɪ] adj. 酥脆的（SYN crisp, crunchy）；chips n. 洋芋片；tasty adj. 美味的",
+            grammar: "so + adj. + that + 子句（如此……以至於……）。",
+            trans: "這些洋芋片又酥脆又好吃，Sandra 停不下來一直吃。"
+          }
+        },
+        {
+          id: "v2", no: 2,
+          sent: "It took the team two years to <span class='hint'>c e</span> the project.",
+          answer: "complete", accept: ["complete"], pts: 5,
+          ex: {
+            clue: "團隊花了兩年時間「完成」這項計畫，不定詞 to 後接原形動詞。",
+            words: "complete [kəmˋplit] vt. 完成（SYN finish, accomplish）；project n. 專案，計畫",
+            grammar: "It took + 人 + 時間 + to + VR（某人花了多少時間做某事）。",
+            trans: "這個團隊花了兩年時間才完成這項計畫。"
+          }
+        },
+        {
+          id: "v3", no: 3,
+          sent: "When getting dressed in winter, it’s best to put on a thin <span class='hint'>l r</span> first, then a warmer one on top.",
+          answer: "layer", accept: ["layer"], pts: 5,
+          ex: {
+            clue: "冬天穿衣服時，最好先穿薄薄的一「層」，再在外面加保暖的衣物，前有 a thin，填入單數名詞。",
+            words: "layer [ˋleɚ] n. [C] 層；get dressed 穿衣服；put on 穿上",
+            grammar: "When getting dressed（保留連接詞的現在分詞構句）；it’s best to VR（最好……）。",
+            trans: "冬天穿衣服時，最好先穿一件薄的內層，外面再搭一件比較保暖的。"
+          }
+        },
+        {
+          id: "v4", no: 4,
+          sent: "Flour, salt and water are the basic <span class='hint'>i ts</span> for making bread.",
+          answer: "ingredients", accept: ["ingredients"], pts: 5,
+          ex: {
+            clue: "麵粉、鹽和水是做麵包的基本「材料」，be 動詞為複數 are 且字尾提示 ts，填入複數形。",
+            words: "ingredient [ɪnˋgridɪənt] n. [C] （食品的）材料、成份；flour n. 麵粉；basic adj. 基本的",
+            grammar: "the basic ingredients for + V-ing（做……的基本材料）。",
+            trans: "麵粉、鹽和水是製作麵包的基本材料。"
+          }
+        },
+        {
+          id: "v5", no: 5,
+          sent: "The bird <span class='hint'>e ed</span> from its cage and flew out the open window.",
+          answer: "escaped", accept: ["escaped"], pts: 5,
+          ex: {
+            clue: "小鳥從籠子裡「逃脫」並飛出開著的窗戶，搭配後方過去式 flew，填入過去式 escaped。",
+            words: "escape [əˋskep] vi. 脫離，逃離（SYN get away）；cage n. 鳥籠",
+            grammar: "escape from + 地點；and 連接對等過去式動詞 escaped 與 flew。",
+            trans: "那隻鳥從籠子裡逃了出來，飛出開著的窗戶。"
+          }
+        }
+      ]
+    },
+    {
+      id: "sec1b",
+      shortTitle: "字彙 6",
+      title: "1. Vocabulary（第 6 題）",
+      subtitle: "選出最接近底線字義的選項（5 分）",
+      type: "choice",
+      points: 5,
+      questions: [
+        {
+          id: "v6", no: 6,
+          stem: "It is said that wearing earbuds too long can have a bad <u>effect</u> on your hearing.",
+          options: ["addition", "stereotype", "regret", "influence"],
+          ans: 3, answer: "influence", pts: 5,
+          ex: {
+            clue: "戴耳機太久會對聽力造成不好的「影響／效果」，effect 的同義字是 influence。",
+            words: "effect [ɪˋfɛkt] n. [C] 效果，影響（SYN result, influence, impact）；earbuds n. 耳塞式耳機；hearing n. 聽力",
+            grammar: "It is said that ...（據說……）；have a bad effect/influence on ...（對……有不良影響）。",
+            opts_trans: ["附加，加法", "刻板印象", "懊悔，遺憾", "影響"],
+            why: "唯有 (D) influence 與 effect 同義，符合 have a bad ___ on your hearing。",
+            trans: "據說戴耳機太久可能會對你的聽力產生不良影響。"
+          }
+        }
+      ]
+    },
+    {
+      id: "sec2",
+      shortTitle: "語法測驗",
+      title: "2. Grammar 語法測驗",
+      subtitle: "選擇最適合填入空格的答案（每題 4 分，共 20 分）",
+      type: "choice",
+      points: 20,
+      questions: [
+        {
+          id: "g1", no: 1,
+          stem: "The cake ___ by my grandmother was delicious.",
+          options: ["bakes", "baked", "baking", "bake"],
+          ans: 1, answer: "baked", pts: 4,
+          ex: {
+            clue: "句中已有主要動詞 was，且蛋糕是「被奶奶烤的」（後有 by），須用過去分詞片語 baked 後位修飾 The cake。",
+            words: "bake v. 烘烤；delicious adj. 美味的",
+            grammar: "N + (which was) + Vpp → N + Vpp（關係子句簡化成過去分詞片語）。",
+            opts_trans: ["第三人稱單數動詞（雙動詞錯誤）", "過去分詞（表被動修飾）", "現在分詞（蛋糕不能主動烤）", "原形動詞"],
+            why: "蛋糕是被烤的，簡化關係子句後保留過去分詞 baked。",
+            trans: "我奶奶烤的那個蛋糕非常美味。"
+          }
+        },
+        {
+          id: "g2", no: 2,
+          stem: "The project ___ in the meeting will start next month.",
+          options: ["was discussed", "discusses", "discussing", "discussed"],
+          ans: 3, answer: "discussed", pts: 4,
+          ex: {
+            clue: "主要動詞為 will start；計畫在會議中是「被討論」，省略 which was 後保留過去分詞 discussed。",
+            words: "discuss vt. 討論；project n. 計畫；meeting n. 會議",
+            grammar: "The project (which was) discussed in the meeting will start next month.",
+            opts_trans: ["缺關係代名詞（雙動詞）", "主動單數動詞", "現在分詞（計畫不會自己討論）", "過去分詞（被動修飾）"],
+            why: "不可省略 which 卻保留 was，正確簡化形式為 discussed。",
+            trans: "會議中討論的那項計畫將於下個月開始。"
+          }
+        },
+        {
+          id: "g3", no: 3,
+          stem: "I was busy in the morning and ___ notice how fast time went ___ lunchtime.",
+          options: ["didn’t ... until", "didn’t ... as", "will ... until", "not ... until"],
+          ans: 0, answer: "didn’t ... until", pts: 4,
+          ex: {
+            clue: "前句為過去式 I was busy，表達「直到午餐時間才注意到時間過得這麼快」，須用過去否定 didn’t ... until。",
+            words: "notice v. 注意到；lunchtime n. 午餐時間",
+            grammar: "not ... until ...（直到……才……）；and 連接對等過去式動詞 was 與 didn’t notice。",
+            opts_trans: ["過去式否定＋until", "as 不搭配 not 表示「直到……才」", "時態錯誤（前句為過去式）", "缺少過去式助動詞 did"],
+            why: "需要與 was 一致的過去式否定助動詞 didn’t，搭配 until 表起始點。",
+            trans: "我早上很忙，直到午餐時間才注意到時間過得這麼快。"
+          }
+        },
+        {
+          id: "g4", no: 4,
+          stem: "He saved every extra dollar he earned ___ he had enough to buy a new car.",
+          options: ["when", "but", "until", "since"],
+          ans: 2, answer: "until", pts: 4,
+          ex: {
+            clue: "他持續存下每一塊多賺的錢，「直到」存夠錢買新車為止。",
+            words: "save v. 存錢；extra adj. 額外的；earn v. 賺取",
+            grammar: "持續動作 + until + 終止時間點／子句（直到……為止）。",
+            opts_trans: ["當……時", "但是", "直到……為止", "自從／因為"],
+            why: "saved every extra dollar 為持續動作，以「存夠買車」為終止點，選 until。",
+            trans: "他把多賺的每一塊錢都存起來，直到夠買一輛新車為止。"
+          }
+        },
+        {
+          id: "g5", no: 5,
+          stem: "The house ___ in the earthquake is now under repair.",
+          options: ["damaging", "that damage", "damaged", "damages"],
+          ans: 2, answer: "damaged", pts: 4,
+          ex: {
+            clue: "主要動詞為 is，房子在地震中是「被損壞」，省略 that was 後保留過去分詞 damaged。",
+            words: "damage vt. 損壞；earthquake n. 地震；under repair 正在維修中",
+            grammar: "The house (that was) damaged in the earthquake is now under repair.",
+            opts_trans: ["現在分詞（主動錯誤）", "缺 be 動詞且主詞單數誤用", "過去分詞（被動修飾）", "主動單數動詞（雙動詞錯誤）"],
+            why: "房子是被損壞的，簡化為過去分詞片語 damaged in the earthquake。",
+            trans: "在地震中受損的那棟房子目前正在維修中。"
+          }
+        }
+      ]
+    },
+    {
+      id: "sec3",
+      shortTitle: "綜合測驗",
+      title: "3. Cloze 綜合測驗",
+      subtitle: "依照短文文意選出最適當的答案（每題 4 分，共 20 分）",
+      type: "cloze",
+      points: 20,
+      passages: [
+        {
+          id: "p1",
+          title: "Science Makes Cooking Easier",
+          text: "A kitchen is more than a place for cooking. It’s also a space where science plays a key role. Some cooking methods based on science can make __1__ meat soft and tasty. __2__, cola can help make a steak delicious. It’s easy to do. First, prepare a mixture of cola and soy sauce. Steak __3__ in such a mixture will have a wonderful taste when it is cooked. __4__ the acid in the cola, the meat will become tender. Besides, the sugar in cola will help the Maillard Reaction, which __5__ the steak a tasty flavor. With a little scientific knowledge, cooking can be easy and interesting.",
+          questions: [
+            {
+              id: "c1", no: 1,
+              options: ["effective", "tough", "cruel", "digital"],
+              ans: 1, answer: "tough", pts: 4,
+              ex: {
+                clue: "後文說 soft and tasty（軟嫩又美味），對比原本「堅硬難咬的」肉。",
+                words: "tough [tʌf] adj. （食物）堅硬的；effective adj. 有效的；cruel adj. 殘忍的；digital adj. 數位的",
+                grammar: "make + 受詞 + 形容詞（受詞補語）。",
+                opts_trans: ["有效的", "堅硬的（食物）", "殘忍的", "數位的"],
+                why: "科學烹調方法能把堅硬的肉變軟嫩，對應本課核心單字 tough。",
+                trans: "有些以科學為基礎的烹調方法能讓堅硬的肉變得軟嫩美味。"
+              }
+            },
+            {
+              id: "c2", no: 2,
+              options: ["However", "On the other hand", "For example", "As a result"],
+              ans: 2, answer: "For example", pts: 4,
+              ex: {
+                clue: "前句泛稱「科學烹調法」，此句舉出「可樂牛排」作為具體例子。",
+                words: "for example 例如；however 然而；on the other hand 另一方面；as a result 結果",
+                grammar: "For example 放在句首加逗號，引出支持前句論點的實例。",
+                opts_trans: ["然而（轉折）", "另一方面（對比）", "例如（舉例）", "結果（因果）"],
+                why: "cola steak 是「科學烹調法」的具體例證，選 (C) For example。",
+                trans: "例如，可樂可以幫助做出美味的牛排。"
+              }
+            },
+            {
+              id: "c3", no: 3,
+              options: ["put", "puts", "putting", "for putting"],
+              ans: 0, answer: "put", pts: 4,
+              ex: {
+                clue: "主要動詞為 will have，牛排是「被放入」混合液裡；動詞 put 的過去分詞仍為 put（put–put–put）。",
+                words: "mixture n. 混合液；soy sauce 醬油",
+                grammar: "Steak (that is) put in such a mixture will have ...（N + Vpp 後位修飾）。",
+                opts_trans: ["過去分詞 put（表被動）", "第三人稱單數（雙動詞）", "現在分詞（主動錯誤）", "介系詞片語不合語意"],
+                why: "put 三態同形，此處為被動簡化的過去分詞 put。",
+                trans: "放在這種混合液裡醃漬的牛排，煮好後會有絕佳的風味。"
+              }
+            },
+            {
+              id: "c4", no: 4,
+              options: ["As for", "In addition to", "Due to", "Instead of"],
+              ans: 2, answer: "Due to", pts: 4,
+              ex: {
+                clue: "表達因果關係：「由於」可樂中的酸，肉會變得軟嫩。",
+                words: "due to 由於（SYN because of, thanks to）；as for 至於；in addition to 除了……之外；instead of 而不是",
+                grammar: "Due to + 名詞片語（the acid in the cola），表原因。",
+                opts_trans: ["至於", "除了……之外", "由於", "而不是"],
+                why: "呼應課文「酸使肉變嫩」的因果關係，選 (C) Due to。",
+                trans: "由於可樂中的酸，肉質會變得軟嫩。"
+              }
+            },
+            {
+              id: "c5", no: 5,
+              options: ["give", "giving", "to give", "gives"],
+              ans: 3, answer: "gives", pts: 4,
+              ex: {
+                clue: "非限定關係代名詞 which 指代單數名詞 the Maillard Reaction，後方須接第三人稱單數現在式動詞 gives。",
+                words: "flavor n. 風味；the Maillard Reaction 梅納反應",
+                grammar: "非限定關係子句：, which + 單數動詞 gives + 雙受詞（the steak a tasty flavor）。",
+                opts_trans: ["原形動詞（不搭單數先行詞）", "分詞（子句缺主要動詞）", "不定詞（同上）", "單數現在式動詞"],
+                why: "先行詞 the Maillard Reaction 為單數，選 gives。",
+                trans: "此外，可樂中的糖有助於梅納反應，賦予牛排美味的風味。"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      id: "sec4a",
+      shortTitle: "句型填充",
+      title: "4. Sentences — Guided Translation（填充）",
+      subtitle: "依中文與首字母提示完成片語（每格 3 分，共 6 分）",
+      type: "fill",
+      points: 6,
+      questions: [
+        {
+          id: "f1", no: 1,
+          cn: "由於有折扣，我省下不少錢。",
+          en: "((0)) ((1)) the discount, I saved a lot of money.",
+          blanks: [
+            {label: "(T)", ans: "Thanks", accept: ["thanks", "Thanks"]},
+            {label: "", ans: "to", accept: ["to"]}
+          ],
+          pts: 3,
+          ex: {
+            clue: "句首提示大寫 T，表示「由於，幸虧」的本課片語是 Thanks to。",
+            words: "thanks to 由於，幸虧（SYN because of, due to）；discount n. 折扣",
+            grammar: "Thanks to + 名詞片語（the discount），放句首並於後接主要子句。",
+            trans: "由於有折扣，我省下了不少錢。"
+          }
+        }
+      ]
+    },
+    {
+      id: "sec4b",
+      shortTitle: "重組翻譯",
+      title: "4. Sentences — Reordering & Translation",
+      subtitle: "句子重組（6 分）與中譯英（每題 5 分，共 10 分）；本大題合計 16 分",
+      type: "sentence",
+      points: 16,
+      questions: [
+        {
+          id: "s1", no: 1,
+          task: "【句子重組】watching / directed by / Sam enjoys / Ang Lee / movies（Hint：注意分詞修飾的對象）",
+          answer: "Sam enjoys watching movies directed by Ang Lee.",
+          accept: ["Sam enjoys watching movies directed by Ang Lee."],
+          pts: 6,
+          ex: {
+            clue: "enjoy 後接動名詞 watching；過去分詞片語 directed by Ang Lee 緊跟在修飾對象 movies 之後。",
+            words: "enjoy + V-ing 喜歡做……；direct vt. 執導（電影）",
+            grammar: "movies (which are) directed by Ang Lee → N + Vpp 後位修飾。",
+            trans: "Sam 喜歡看李安執導的電影。"
+          }
+        },
+        {
+          id: "s2", no: 2,
+          task: "【中譯英】一張今天發佈在 Instagram 上的照片已經瘋傳開 (go viral) 來了。（N + Vpp ...）",
+          answer: "A photo posted on Instagram today has gone viral.",
+          accept: [
+            "A photo posted on Instagram today has gone viral.",
+            "A picture posted on Instagram today has gone viral."
+          ],
+          pts: 5,
+          ex: {
+            clue: "「發佈在 Instagram 上的照片」簡化為 A photo posted on Instagram today，「已經瘋傳」用現在完成式 has gone viral。",
+            words: "post vt. 發佈；go viral 瘋傳（go–went–gone）",
+            grammar: "主詞 A photo + 過去分詞片語 posted on Instagram today + 現在完成式動詞 has gone viral。",
+            trans: "一張今天發佈在 Instagram 上的照片已經瘋傳開來了。"
+          }
+        },
+        {
+          id: "s3", no: 3,
+          task: "【中譯英】直到麵包已經冷卻 (cool down) 了才可以切。（not ... until）（Hint：沒有主詞的句子為祈使句）",
+          answer: "Don’t cut the bread until it has cooled down.",
+          accept: [
+            "Don’t cut the bread until it has cooled down.",
+            "Don't cut the bread until it has cooled down.",
+            "Do not cut the bread until it has cooled down.",
+            "Don’t cut the bread until it cools down.",
+            "Don't cut the bread until it cools down.",
+            "Do not cut the bread until it cools down."
+          ],
+          pts: 5,
+          ex: {
+            clue: "祈使句否定用 Don’t cut the bread，後接 until it has cooled down（或現在式 cools down）。",
+            words: "cool down 冷卻，降溫；bread n. [U] 麵包",
+            grammar: "否定祈使句 Don’t + VR ... + until + S + V（直到……才……）。",
+            trans: "直到麵包已經冷卻了才可以切。"
+          }
+        }
+      ]
+    },
+    {
+      id: "sec5",
+      shortTitle: "閱讀挑戰",
+      title: "5. Reading Challenge 閱讀挑戰",
+      subtitle: "<span class='rc-wrap'><span class='rc-card'><span class='rc-intro'>Alan and his team members have finished their experiment. Here’s the poster they made to help them present their results.</span><span class='poster-box'><span class='poster-row'><span class='poster-key'>Aim</span><span class='poster-val'>To figure out how salt affects the boiling of water.</span></span><span class='poster-row'><span class='poster-key'>Equipment</span><span class='poster-val'>Timer, salt, measuring equipment, water, container, heat source.</span></span><span class='poster-row'><span class='poster-key'>Independent variable<sup>※</sup></span><span class='poster-val'>The amount of salt put in the water.</span></span><span class='poster-row'><span class='poster-key'>Conclusion</span><span class='poster-val'>The results show that adding salt to water increases the boiling temperature of water. The more salt is added, the higher the boiling temperature becomes.</span></span></span><span class='rc-note'>※ variable n. 變數</span><span class='charts-grid'><span class='mini-chart'><span class='mini-chart-head'>(A) Boiling Temperature vs. Salt</span><span class='mini-y-note'>↑ Boiling Temperature</span><span class='mini-plot'><span class='mini-bar-wrap'><span class='mini-bar' style='height:25%'></span></span><span class='mini-bar-wrap'><span class='mini-bar' style='height:45%'></span></span><span class='mini-bar-wrap'><span class='mini-bar' style='height:70%'></span></span><span class='mini-bar-wrap'><span class='mini-bar' style='height:92%'></span></span></span><span class='mini-ticks'><span>0</span><span>0.5</span><span>1</span><span>1.5</span></span><span class='mini-axis-label'>Salt (tablespoon)</span></span><span class='mini-chart'><span class='mini-chart-head'>(B) Boiling Temperature vs. Salt</span><span class='mini-y-note'>↑ Boiling Temperature</span><span class='mini-plot'><span class='mini-bar-wrap'><span class='mini-bar' style='height:92%'></span></span><span class='mini-bar-wrap'><span class='mini-bar' style='height:70%'></span></span><span class='mini-bar-wrap'><span class='mini-bar' style='height:45%'></span></span><span class='mini-bar-wrap'><span class='mini-bar' style='height:25%'></span></span></span><span class='mini-ticks'><span>0</span><span>0.5</span><span>1</span><span>1.5</span></span><span class='mini-axis-label'>Salt (tablespoon)</span></span><span class='mini-chart'><span class='mini-chart-head'>(C) Boiling Temperature vs. Salt</span><span class='mini-y-note'>↑ Boiling Temperature</span><span class='mini-plot'><span class='mini-bar-wrap'><span class='mini-bar' style='height:90%'></span></span><span class='mini-bar-wrap'><span class='mini-bar' style='height:40%'></span></span><span class='mini-bar-wrap'><span class='mini-bar' style='height:70%'></span></span><span class='mini-bar-wrap'><span class='mini-bar' style='height:20%'></span></span></span><span class='mini-ticks'><span>0</span><span>0.5</span><span>1</span><span>1.5</span></span><span class='mini-axis-label'>Salt (tablespoon)</span></span><span class='mini-chart'><span class='mini-chart-head'>(D) Boiling Temperature vs. Salt</span><span class='mini-y-note'>↑ Boiling Temperature</span><span class='mini-plot'><span class='mini-bar-wrap'><span class='mini-bar' style='height:68%'></span></span><span class='mini-bar-wrap'><span class='mini-bar' style='height:68%'></span></span><span class='mini-bar-wrap'><span class='mini-bar' style='height:68%'></span></span><span class='mini-bar-wrap'><span class='mini-bar' style='height:90%'></span></span></span><span class='mini-ticks'><span>0</span><span>0.5</span><span>1</span><span>1.5</span></span><span class='mini-axis-label'>Salt (tablespoon)</span></span></span></span></span>根據海報與四張長條圖回答問題（每題 4 分，共 8 分）",
+      type: "choice",
+      points: 8,
+      questions: [
+        {
+          id: "r1", no: 1,
+          stem: "Which class might this poster be for?",
+          options: [
+            "An English class.",
+            "A history class.",
+            "A science class.",
+            "A math class."
+          ],
+          ans: 2, answer: "A science class.", pts: 4,
+          ex: {
+            clue: "海報內容包含 Aim（目的）、Equipment（器材）、Independent variable（操縱變因）、Conclusion（結論），探討加鹽對水沸點的影響，屬於自然科學課程。",
+            words: "aim n. 目的；equipment n. [U] 器材；independent variable 操縱變因；conclusion n. 結論；boiling temperature 沸點",
+            grammar: "figure out how salt affects the boiling of water（間接問句）。",
+            opts_trans: ["英文課", "歷史課", "自然科學課", "數學課"],
+            why: "實驗海報探討物質沸點變化，顯然是科學課作業。",
+            trans: "這張海報可能是為哪一堂課製作的？→ (C) 自然科學課。"
+          }
+        },
+        {
+          id: "r2", no: 2,
+          stem: "What is the correct chart to show the results of the research?",
+          options: [
+            "Chart (A) — bars rise steadily as salt increases",
+            "Chart (B) — bars drop steadily as salt increases",
+            "Chart (C) — bars go down, up, then down again",
+            "Chart (D) — bars stay flat at 0–1, then rise at 1.5"
+          ],
+          ans: 0, answer: "Chart (A) — bars rise steadily as salt increases", pts: 4,
+          ex: {
+            clue: "結論寫明：The more salt is added, the higher the boiling temperature becomes.（鹽加得越多，沸點就越高），呈現正相關穩定遞增。",
+            words: "increase vt. 增加；boiling temperature 沸點",
+            grammar: "The + 比較級 ..., the + 比較級 ...（越……，就越……）。",
+            opts_trans: ["圖 (A)：隨鹽量增加穩定上升", "圖 (B)：隨鹽量增加穩定下降", "圖 (C)：高低起伏不定", "圖 (D)：前三格持平，最後才上升"],
+            why: "只有圖 (A) 符合「加越多鹽、沸點越高」的遞增關係。",
+            trans: "哪一張圖表能正確呈現這項研究結果？→ (A) 隨鹽量增加穩定上升的長條圖。"
+          }
+        }
+      ]
+    }
+  ]
+};
+</script>
+<script src="../assets/exam-engine.js"></script>
+</body>
+</html>
