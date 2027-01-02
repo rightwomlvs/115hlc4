@@ -1,0 +1,621 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>L06 My Comic-Con Adventures｜隨堂測驗互動評量（翰林技英 Choice 第四冊）</title>
+<link rel="stylesheet" href="../assets/exam-engine.css">
+</head>
+<body>
+<div id="exam-root"></div>
+<script>
+"use strict";
+window.EXAM_META = {
+  unit: "L06",
+  unitEn: "My Comic-Con Adventures",
+  unitZh: "動漫展冒險之旅（聖地牙哥動漫展與臺北漫畫博覽會）｜互動隨堂測驗：作答、計分、四類詳解與 A4 列印",
+  badge: "Lesson 6｜115下 技高英文 Choice 版（四）隨堂測驗（測驗 1＋2）",
+  theme: "violet",
+  mode: "standard",
+  gateKey: "quizzes",
+  homeUrl: "../index.html",
+  configUrl: "../config.json",
+  sourceNote: "題目來源：翰林出版 115 下技高英文 Choice 版（四）隨堂測驗卷（測驗 1 與測驗 2）。本頁面為互動教學練習教材，僅供課堂使用。"
+};
+
+window.DATA = {
+  num: 6,
+  en: "My Comic-Con Adventures",
+  zh: "動漫展冒險之旅（聖地牙哥動漫展與臺北漫畫博覽會）",
+  sections: [
+    {
+      id: "sec1",
+      shortTitle: "中翻英",
+      title: "測驗 1｜一、單字中翻英",
+      subtitle: "每題 2 分，共 10 分",
+      type: "vocab",
+      points: 10,
+      questions: [
+        {
+          id: "v1", no: 1, word: "globe", answer: "地球，世界 (n.)", pts: 2,
+          ex: {
+            clue: "單數名詞表示「地球，世界」，常見片語 around the globe（世界各地）。",
+            words: "globe [glob] n. [sing.] 地球，世界（SYN world）；global adj. 全球的",
+            grammar: "通常與定冠詞 the 連用：around / across the globe（遍及全球）。",
+            trans: "來自世界各地的粉絲都會參加這場盛會。→ Fans from around the globe attend this big event."
+          }
+        },
+        {
+          id: "v2", no: 2, word: "paradise", answer: "天堂，樂園 (n.)", pts: 2,
+          ex: {
+            clue: "可數名詞「天堂，樂園」，用來形容令人極度快樂或某族群夢寐以求的地方。",
+            words: "paradise [ˋpærə͵daɪs] n. [C] 天堂，樂園（SYN heaven）",
+            grammar: "常見搭配：a paradise for + 對象（對……而言的天堂）。",
+            trans: "臺北漫博是動漫迷的天堂。→ The Taipei Comic Exhibition is a paradise for manga and anime fans."
+          }
+        },
+        {
+          id: "v3", no: 3, word: "animation", answer: "動畫（片） (n.)", pts: 2,
+          ex: {
+            clue: "名詞「動畫（片）」，由動詞 animate（使有生氣／製成動畫）加上名詞字尾 -tion 構成。",
+            words: "animation [͵ænəˋmeʃən] n. [C, U] 動畫（片）；animated adj. 動畫的",
+            grammar: "作可數名詞指「一部動畫片」，作不可數名詞指「動畫技術／動畫產業」。",
+            trans: "皮克斯製作了許多吸引大人小孩的精彩動畫片。→ Pixar has made many fantastic animations for kids and adults."
+          }
+        },
+        {
+          id: "v4", no: 4, word: "contrast", answer: "對比，差異 (n.)", pts: 2,
+          ex: {
+            clue: "名詞「對比，差異」，課文常用片語為 in contrast to（與……形成對比）或 by contrast（相較之下）。",
+            words: "contrast [ˋkɑn͵træst] n. [U, C] 對比，差異；[kənˋtræst] v. 對比，對照",
+            grammar: "常見搭配：in contrast to + N（與……相比）；a sharp contrast between A and B。",
+            trans: "與聖地牙哥動漫展不同，臺北漫博主要以日本動漫為特色。→ In contrast to SDCC, the Taipei Comic Exhibition mainly features manga and anime."
+          }
+        },
+        {
+          id: "v5", no: 5, word: "celebration", answer: "慶祝（活動） (n.)", pts: 2,
+          ex: {
+            clue: "由動詞 celebrate（慶祝）變化而來的名詞「慶祝（活動）、慶典」。",
+            words: "celebration [͵sɛləˋbreʃən] n. [C, U] 慶祝（活動）；celebrate vt. 慶祝",
+            grammar: "常見搭配：a celebration of pop culture（流行文化的慶典）、in celebration of（為了慶祝……）。",
+            trans: "這場流行文化慶典每年吸引數十萬名粉絲。→ This celebration of pop culture attracts hundreds of thousands of fans every year."
+          }
+        }
+      ]
+    },
+    {
+      id: "sec2",
+      shortTitle: "文意字彙",
+      title: "測驗 1｜二、文意字彙",
+      subtitle: "每題 5 分，共 50 分（依首尾字母提示填入單字）",
+      type: "word",
+      points: 50,
+      questions: [
+        {
+          id: "w1", no: 1,
+          sent: "The superstar is a guest on the latest <span class='hint'>e e</span> of this talk show.",
+          answer: "episode", accept: ["episode"], pts: 5,
+          ex: {
+            clue: "這位巨星是這個脫口秀最新「一集」的來賓，首尾字母 e、e。",
+            words: "episode [ˋɛpə͵sod] n. [C] （節目、故事等的）一集；superstar n. 超級巨星；talk show 脫口秀",
+            grammar: "the latest episode of + 節目名稱（……的最新一集）。",
+            trans: "這位超級巨星是這個脫口秀最新一集的來賓。"
+          }
+        },
+        {
+          id: "w2", no: 2,
+          sent: "Pamela has such a <span class='hint'>u e</span> voice that I can easily tell it’s her.",
+          answer: "unique", accept: ["unique"], pts: 5,
+          ex: {
+            clue: "Pamela 有著如此「獨特的」聲音，讓我一眼就能聽出是她。",
+            words: "unique [juˋnik] adj. 獨特的（SYN special, one of a kind）；tell vt. 辨別，分辨",
+            grammar: "such + a/an + adj. + 單數名詞 + that 子句（如此……以至於……）。注意 unique 字首發 [j] 子音，不定冠詞用 a。",
+            trans: "Pamela 有著如此獨特的嗓音，所以我能輕易辨認出是她。"
+          }
+        },
+        {
+          id: "w3", no: 3,
+          sent: "This market <span class='hint'>f es</span> a wide variety of fresh seafood.",
+          answer: "features", accept: ["features"], pts: 5,
+          ex: {
+            clue: "這個市場「以……為特色」販售各式各樣的新鮮海產，主詞 This market 為第三人稱單數現在式，動詞加 s。",
+            words: "feature [ˋfitʃɚ] vt. 以……為特色；n. [C] 特色；a wide variety of 各式各樣的",
+            grammar: "主詞 This market 為單數，現在式動詞須作第三人稱單數變化 features。",
+            trans: "這個市場以各式各樣的新鮮海產為特色。"
+          }
+        },
+        {
+          id: "w4", no: 4,
+          sent: "We rented some <span class='hint'>c es</span> for the school play next week.",
+          answer: "costumes", accept: ["costumes"], pts: 5,
+          ex: {
+            clue: "我們為了下週的學校戲劇租了一些「戲服／服裝」，some 後接可數複數名詞 costumes。",
+            words: "costume [ˋkɑstjum] n. [C] （特殊場合或活動穿的）服裝，戲服；rent vt. 租借",
+            grammar: "some + 複數可數名詞 costumes。",
+            trans: "我們為下週的學校戲劇租了一些戲服。"
+          }
+        },
+        {
+          id: "w5", no: 5,
+          sent: "Jeremy looked <span class='hint'>d d</span> because he couldn’t go camping with his friends.",
+          answer: "disappointed", accept: ["disappointed"], pts: 5,
+          ex: {
+            clue: "Jeremy 因為無法和朋友去露營而看起來「感到失望的」，修飾人的感受用 -ed 結尾形容詞 disappointed。",
+            words: "disappointed [͵dɪsəˋpɔɪntɪd] adj. 感到失望的；disappointing adj. 令人失望的；camp vi. 露營",
+            grammar: "連綴動詞 look + 形容詞（看起來……），形容人心情用 disappointed。",
+            trans: "Jeremy 看起來很失望，因為他不能和朋友一起去露營。"
+          }
+        },
+        {
+          id: "w6", no: 6,
+          sent: "The Star Wars <span class='hint'>s s</span> has been popular since its first movie came out.",
+          answer: "series", accept: ["series"], pts: 5,
+          ex: {
+            clue: "《星際大戰》「系列」自首部電影上映以來一直很受歡迎，單複數同形皆為 series。",
+            words: "series [ˋsiriz] n. [C] （書、節目等）系列（單複數同形）；come out 上映，出版",
+            grammar: "The Star Wars series 指這整套系列作品，視為單數搭配動詞 has been。",
+            trans: "《星際大戰》系列自第一部電影上映以來就一直很受歡迎。"
+          }
+        },
+        {
+          id: "w7", no: 7,
+          sent: "This news channel covers <span class='hint'>i l</span> events such as wars and the global economy.",
+          answer: "international", accept: ["international"], pts: 5,
+          ex: {
+            clue: "這個新聞頻道報導如戰爭與全球經濟等「國際的」事件，首尾字母 i、l。",
+            words: "international [͵ɪntɚˋnæʃənḷ] adj. 國際的（SYN global）；cover vt. 報導，涵蓋",
+            grammar: "形容詞 international 修飾複數名詞 events。",
+            trans: "這個新聞頻道報導如戰爭和全球經濟等國際事件。"
+          }
+        },
+        {
+          id: "w8", no: 8,
+          sent: "Everyone at the party chatted happily, and the <span class='hint'>a e</span> was lively.",
+          answer: "atmosphere", accept: ["atmosphere"], pts: 5,
+          ex: {
+            clue: "派對上的每個人都開心地聊天，「氣氛」非常熱鬧，首尾字母 a、e。",
+            words: "atmosphere [ˋætməs͵fɪr] n. [U, sing.] 氛圍，氣氛；lively adj. 熱鬧的，充滿活力的",
+            grammar: "the atmosphere was + adj.（現場氣氛很……）。",
+            trans: "派對上的每個人都聊得很開心，氣氛十分熱鬧。"
+          }
+        },
+        {
+          id: "w9", no: 9,
+          sent: "Lauren was impressed by a painting at an art <span class='hint'>e n</span>.",
+          answer: "exhibition", accept: ["exhibition"], pts: 5,
+          ex: {
+            clue: "Lauren 在一場藝術「展覽」上對一幅畫印象深刻，首尾字母 e、n。",
+            words: "exhibition [͵ɛksəˋbɪʃən] n. [C, U] 展覽（SYN show, display）；impressed adj. 印象深刻的",
+            grammar: "at an art exhibition（在一場藝術展覽中）。",
+            trans: "Lauren 在一場藝術展覽中對一幅畫作印象深刻。"
+          }
+        },
+        {
+          id: "w10", no: 10,
+          sent: "Randy’s first date was <span class='hint'>u e</span>, and he often thinks about it.",
+          answer: "unforgettable", accept: ["unforgettable"], pts: 5,
+          ex: {
+            clue: "Randy 的第一次約會非常「難忘」，他經常想起這件事。",
+            words: "unforgettable [͵ʌnfɚˋgɛtəbḷ] adj. 難忘的（SYN memorable）；date n. 約會",
+            grammar: "be 動詞 was 後接形容詞 unforgettable 作主詞補語。",
+            trans: "Randy 的第一次約會令人難忘，他常回想起這件事。"
+          }
+        }
+      ]
+    },
+    {
+      id: "sec3",
+      shortTitle: "翻譯填充",
+      title: "測驗 1｜三、翻譯填充",
+      subtitle: "每格 4 分，共 40 分（依中文與提示字母完成片語）",
+      type: "fill",
+      points: 40,
+      questions: [
+        {
+          id: "f1", no: 1,
+          cn: "Alice 和 Lucy 沒有共同點，但她們仍相處融洽。",
+          en: "Alice and Lucy have nothing ((0)) ((1)), but they get along well.",
+          blanks: [
+            {label: "", ans: "in", accept: ["in"]},
+            {label: "(c)", ans: "common", accept: ["common"]}
+          ],
+          pts: 4,
+          ex: {
+            clue: "表示「有……共同點」為 have ... in common；「沒有任何共同點」即 have nothing in common。",
+            words: "have ... in common 有……共同點；get along well 相處融洽",
+            grammar: "have nothing / a lot / much in common。",
+            trans: "Alice 和 Lucy 沒有任何共同點，但她們相處得很好。"
+          }
+        },
+        {
+          id: "f2", no: 2,
+          cn: "桌上有幾個盤子。",
+          en: "There are a ((0)) ((1)) plates on the table.",
+          blanks: [
+            {label: "(c)", ans: "couple", accept: ["couple"]},
+            {label: "", ans: "of", accept: ["of"]}
+          ],
+          pts: 4,
+          ex: {
+            clue: "表示「幾個、兩三個」的片語為 a couple of，後接複數可數名詞。",
+            words: "a couple of 幾個，兩三個；plate n. [C] 盤子",
+            grammar: "There are a couple of + 複數可數名詞。",
+            trans: "桌上有幾個盤子。"
+          }
+        },
+        {
+          id: "f3", no: 3,
+          cn: "注意你右邊黃色的理髮店招牌。我們就是要在那邊轉彎。",
+          en: "((0)) out ((1)) a yellow barbershop sign on your right. That’s where we need to turn.",
+          blanks: [
+            {label: "(L)", ans: "Look", accept: ["look"]},
+            {label: "", ans: "for", accept: ["for"]}
+          ],
+          pts: 4,
+          ex: {
+            clue: "表示「密切注意、留意」的片語為 look out for，置於祈使句句首時 L 須大寫（題中已給 out）。",
+            words: "look out for 密切注意；barbershop n. 理髮店；sign n. 招牌",
+            grammar: "Look out for + N（留意／注意某事物）。",
+            trans: "留意你右邊黃色的理髮店招牌。我們就是要在那裡轉彎。"
+          }
+        },
+        {
+          id: "f4", no: 4,
+          cn: "Benny 想去看看公園旁那間新的商場。",
+          en: "Benny wants to ((0)) ((1)) that new mall next to the park.",
+          blanks: [
+            {label: "(c)", ans: "check", accept: ["check"]},
+            {label: "", ans: "out", accept: ["out"]}
+          ],
+          pts: 4,
+          ex: {
+            clue: "表示「察看、去看看」的片語為 check out，不定詞 to 後接原形動詞 check。",
+            words: "check out 察看，去看看；mall n. 購物中心，商場；next to 在……旁邊",
+            grammar: "want to check out + 受詞（想去看看……）。",
+            trans: "Benny 想去看看公園旁邊那間新開的商場。"
+          }
+        },
+        {
+          id: "f5", no: 5,
+          cn: "你得盡可能趕快把這份表單傳給 Hart 先生。他正在等。",
+          en: "You need to send this form to Mr. Hart as ((0)) as you ((1)). He is waiting for it.",
+          blanks: [
+            {label: "(s)", ans: "soon", accept: ["soon"]},
+            {label: "", ans: "can", accept: ["can"]}
+          ],
+          pts: 4,
+          ex: {
+            clue: "表示「盡可能快」為 as soon as one can（句中已有 as 及 as you，故填 soon 與 can）。",
+            words: "as soon as one can 盡可能快（SYN as soon as possible）；form n. 表格，表單",
+            grammar: "as soon as + 主詞 + can（依主句時態用 can 或 could）。",
+            trans: "你必須盡快把這份表單寄給 Hart 先生。他正在等著。"
+          }
+        }
+      ]
+    },
+    {
+      id: "sec4",
+      shortTitle: "語法測驗",
+      title: "測驗 2｜一、語法測驗",
+      subtitle: "每題 4 分，共 20 分（虛受詞 it 與 What / How 感嘆句）",
+      type: "choice",
+      points: 20,
+      questions: [
+        {
+          id: "g1", no: 1,
+          stem: "Ian found ______ wonderful to look over the city from the top of the tower.",
+          options: ["it", "this", "which", "what"],
+          ans: 0, answer: "it", pts: 4,
+          ex: {
+            clue: "本句考查「S + find + it（虛受詞）+ adj. + to V（真受詞）」句型，it 代替後方不定詞片語 to look over the city...。",
+            words: "look over 俯瞰，眺望；tower n. 高塔",
+            grammar: "只有 it 能作為虛受詞（dummy object），this、which、what 皆不行。",
+            opts_trans: ["虛受詞（正確）", "這個", "哪一個／關代", "什麼"],
+            why: "遇 find / consider / make + 受詞 + adj. + to V 時，固定以 it 佔受詞位置。",
+            trans: "Ian 覺得從塔頂俯瞰這座城市非常棒。"
+          }
+        },
+        {
+          id: "g2", no: 2,
+          stem: "There is some gum stuck to the bench. ______ awful!",
+          options: ["What", "How", "Why", "Such"],
+          ans: 1, answer: "How", pts: 4,
+          ex: {
+            clue: "感嘆句中單獨修飾形容詞 awful（後面沒有名詞），省略了主詞與 be 動詞 (it is)，故用 How。",
+            words: "gum n. 口香糖；be stuck to 黏在……上；bench n. 長椅；awful adj. 糟糕的，噁心的",
+            grammar: "How + adj./adv. (+ S + V)!；How awful! 為常見口語感嘆句。",
+            opts_trans: ["修飾名詞片語", "修飾形容詞或副詞（正確）", "為什麼", "如此（不可單獨作感嘆詞）"],
+            why: "awful 為形容詞而非名詞片語，故不可用 What，須選 How。",
+            trans: "長椅上黏了一些口香糖。真糟糕！"
+          }
+        },
+        {
+          id: "g3", no: 3,
+          stem: "Today’s competitive society makes it important ______ learning new skills.",
+          options: ["keeping", "keep", "keeps", "to keep"],
+          ans: 3, answer: "to keep", pts: 4,
+          ex: {
+            clue: "句型「S + make + it（虛受詞）+ adj. + to V（真受詞）」，真受詞必須是不定詞 to + VR。",
+            words: "competitive adj. 競爭激烈的；society n. 社會；keep + V-ing 持續做……",
+            grammar: "makes it important + to keep learning new skills。",
+            opts_trans: ["動名詞", "原形動詞", "第三人稱單數", "不定詞（正確）"],
+            why: "虛受詞 it 後方的真受詞須用不定詞 to keep，不可用原形或動名詞。",
+            trans: "現今競爭激烈的社會讓持續學習新技能變得非常重要。"
+          }
+        },
+        {
+          id: "g4", no: 4,
+          stem: "I caught the bus just in time and got the last empty seat. ______ a lucky break!",
+          options: ["So", "That", "How", "What"],
+          ans: 3, answer: "What", pts: 4,
+          ex: {
+            clue: "空格後方是單數可數名詞片語 a lucky break（多幸運的轉機），符合「What + a/an + adj. + N!」感嘆句。",
+            words: "just in time 及時；empty seat 空位；lucky break 幸運的機會／好運",
+            grammar: "What + a/an + adj. + 單數名詞 (+ S + V)!。",
+            opts_trans: ["如此（不接名詞片語）", "那個", "修飾形容詞／副詞", "修飾名詞片語（正確）"],
+            why: "後方結構為 a + adj. + N，必須使用 What。",
+            trans: "我剛好趕上公車並坐到最後一個空位。真是太幸運了！"
+          }
+        },
+        {
+          id: "g5", no: 5,
+          stem: "______ this café is decorated! Let’s have afternoon tea here.",
+          options: ["How nice", "How nicely", "What nice", "What nicely"],
+          ans: 1, answer: "How nicely", pts: 4,
+          ex: {
+            clue: "還原直述句為 This café is decorated nicely.（這家咖啡廳佈置得很精緻），修飾過去分詞動詞 is decorated 須用副詞 nicely。",
+            words: "decorate vt. 裝飾，佈置；afternoon tea 下午茶",
+            grammar: "How + adv. + S + V!（副詞 nicely 修飾動作 is decorated）。",
+            opts_trans: ["形容詞（無法修飾動詞 decorated）", "副詞（正確）", "What 須接名詞", "What 須接名詞且副詞錯誤"],
+            why: "修飾動詞 decorated 須選副詞 nicely，且無名詞時感嘆詞用 How。",
+            trans: "這間咖啡廳佈置得多漂亮啊！我們就在這裡喝下午茶吧。"
+          }
+        }
+      ]
+    },
+    {
+      id: "sec5",
+      shortTitle: "綜合測驗",
+      title: "測驗 2｜二、綜合測驗",
+      subtitle: "每題 4 分，共 40 分（兩篇動漫展主題克漏字）",
+      type: "cloze",
+      points: 40,
+      passages: [
+        {
+          id: "q_p1",
+          title: "I. 聖地牙哥動漫展體驗（SDCC）",
+          text: "If you are a big fan of comics, movies, or video games, don’t miss San Diego Comic-Con (SDCC). Every year, SDCC attracts hundreds of thousands of local and __1__ fans. Last July, Dan attended the convention and spotted __2__ Hollywood stars there. “__3__ a moment!” he thought. Also, Dan met many cosplayers wearing the __4__ of their favorite characters. He suggests people who want to attend SDCC book a ticket __5__ soon __5__ they can. Dan guarantees that there will be lots of fun at the event.",
+          questions: [
+            {
+              id: "k1", no: 1,
+              options: ["homemade", "physical", "unforgettable", "international"],
+              ans: 3, answer: "international", pts: 4,
+              ex: {
+                clue: "與 local（本地的）對等並列的形容詞是 international（國際的）。",
+                words: "local and international fans 本地與國際粉絲；attend vt. 參加",
+                grammar: "對等連接詞 and 連接兩個對比的地域形容詞 local and international。",
+                opts_trans: ["自製的", "身體的／實體的", "難忘的", "國際的"],
+                why: "SDCC 吸引來自美國當地以及世界各地的粉絲，選 international。",
+                trans: "每年 SDCC 都吸引數十萬名本地與國際粉絲。"
+              }
+            },
+            {
+              id: "k2", no: 2,
+              options: ["a couple of", "an amount of", "a lot", "a little"],
+              ans: 0, answer: "a couple of", pts: 4,
+              ex: {
+                clue: "後方是複數可數名詞 Hollywood stars，表示「幾個、兩三個」選 a couple of。",
+                words: "spot vt. 注意到，看見；a couple of 幾個，兩三個",
+                grammar: "an amount of 與 a little 皆接不可數名詞；a lot 須加 of 才能接名詞。",
+                opts_trans: ["幾個（接複數可數名詞）", "大量的（接不可數名詞）", "缺少 of", "一點點（接不可數名詞）"],
+                why: "唯有 a couple of 可直接修飾複數名詞 stars。",
+                trans: "去年七月，Dan 參加了大會並在現場看到幾位好萊塢明星。"
+              }
+            },
+            {
+              id: "k3", no: 3,
+              options: ["That", "Such", "What", "How"],
+              ans: 2, answer: "What", pts: 4,
+              ex: {
+                clue: "句尾有驚嘆號且後方為單數可數名詞片語 a moment，形成感嘆句「What a moment!（多難忘的一刻啊！）」。",
+                words: "moment n. [C] 時刻，片刻",
+                grammar: "What + a/an (+ adj.) + 單數可數名詞!",
+                opts_trans: ["那個（非感嘆句用法）", "如此（後接 a moment 無驚嘆語氣或須配 that）", "多麼（What 感嘆句）", "How 後不能直接接 a + N"],
+                why: "課文原句感嘆結構 “What a moment that was!” 的省略形式，選 What。",
+                trans: "「真是難忘的一刻！」他心想。"
+              }
+            },
+            {
+              id: "k4", no: 4,
+              options: ["costumes", "globes", "celebrations", "episodes"],
+              ans: 0, answer: "costumes", pts: 4,
+              ex: {
+                clue: "角色扮演者（cosplayers）穿著他們最喜歡角色的「服裝（costumes）」。",
+                words: "cosplayer n. 角色扮演者；costume n. [C] 服裝，戲服；character n. 角色",
+                grammar: "wear the costumes of + 角色（穿著……的服裝）。",
+                opts_trans: ["服裝，戲服", "地球", "慶祝活動", "一集（節目）"],
+                why: "搭配動詞 wearing（穿著）與 characters（角色），只有 costumes 合理。",
+                trans: "此外，Dan 也遇見許多穿著自己喜愛角色服裝的 cosplayer。"
+              }
+            },
+            {
+              id: "k5", no: 5,
+              options: ["such … as", "as … as", "so … that", "more … than"],
+              ans: 1, answer: "as … as", pts: 4,
+              ex: {
+                clue: "片語 as soon as one can 表示「盡可能快」，建議想參加的人「盡快」訂票。",
+                words: "book a ticket 訂票；guarantee vt. 保證",
+                grammar: "as + soon + as + 主詞 + can（盡可能快地）。",
+                opts_trans: ["像……這樣的", "和……一樣（as soon as they can）", "如此……以至於", "比……更"],
+                why: "構成課本核心片語 as soon as they can，選 as … as。",
+                trans: "他建議想參加 SDCC 的人盡快訂票。"
+              }
+            }
+          ]
+        },
+        {
+          id: "q_p2",
+          title: "II. SDCC 與臺北漫畫博覽會比較",
+          text: "SDCC and the Taipei Comic Exhibition are two major events for comic fans. SDCC __6__ superhero comics, video games, and movies. __7__, the Taipei Comic Exhibition focuses on manga and anime. However, both events offer activities such as cosplay, which make it fun for fans __8__ in. There are also many products from famous anime series at the exhibitions, and fans may have difficulty __9__ what to buy. If you are a comic fan, __10__ information about these conventions. They will be a paradise for you.",
+          questions: [
+            {
+              id: "k6", no: 6,
+              options: ["disappoints", "proves", "features", "maintains"],
+              ans: 2, answer: "features", pts: 4,
+              ex: {
+                clue: "SDCC「以……為特色」展出超級英雄漫畫、電玩與電影，主詞單數故選 features。",
+                words: "feature vt. 以……為特色；superhero n. 超級英雄；focus on 專注於",
+                grammar: "單數主詞 SDCC + 第三人稱單數動詞 features + 受詞。",
+                opts_trans: ["使……失望", "證明", "以……為特色", "維持"],
+                why: "與後句 focuses on（聚焦於）對稱，描述展覽特色選 features。",
+                trans: "SDCC 以超級英雄漫畫、電玩遊戲與電影為特色。"
+              }
+            },
+            {
+              id: "k7", no: 7,
+              options: ["For instance", "As a result", "In other words", "By contrast"],
+              ans: 3, answer: "By contrast", pts: 4,
+              ex: {
+                clue: "前句談美漫與電玩，本句談臺北漫博專注於日本漫畫與動畫，前後為「對比」關係，選 By contrast（相較之下）。",
+                words: "by contrast 相較之下；manga n. 日本漫畫；anime n. 日本動畫",
+                grammar: "By contrast, 置於句首引出與前句對比的內容。",
+                opts_trans: ["例如", "結果", "換句話說", "相較之下"],
+                why: "兩場展覽主題不同，屬於對照比較，選 By contrast。",
+                trans: "相較之下，臺北漫畫博覽會則專注於日本漫畫與動畫。"
+              }
+            },
+            {
+              id: "k8", no: 8,
+              options: ["join", "to join", "joining", "joins"],
+              ans: 1, answer: "to join", pts: 4,
+              ex: {
+                clue: "句型「make + it（虛受詞）+ adj. + for sb. + to V（真受詞）」，真受詞須用不定詞 to join。",
+                words: "cosplay n. 角色扮演；join in 加入，參與",
+                grammar: "make it fun for fans + to join in。",
+                opts_trans: ["原形動詞", "不定詞（正確）", "動名詞", "第三人稱單數"],
+                why: "虛受詞 it 搭配不定詞作真受詞，選 to join。",
+                trans: "不過，兩場活動都提供像是角色扮演等活動，讓粉絲能開心地參與其中。"
+              }
+            },
+            {
+              id: "k9", no: 9,
+              options: ["decided", "decide", "to decide", "deciding"],
+              ans: 3, answer: "deciding", pts: 4,
+              ex: {
+                clue: "課本核心片語 have difficulty (+ in) + V-ing 表示「做……有困難」，故選動名詞 deciding。",
+                words: "have difficulty + V-ing 做……有困難；series n. 系列",
+                grammar: "may have difficulty deciding what to buy（難以決定要買什麼）。",
+                opts_trans: ["過去分詞", "原形動詞", "不定詞", "動名詞（正確）"],
+                why: "have difficulty 後方動詞一律接 V-ing，選 deciding。",
+                trans: "展覽中也有許多知名動畫系列的商品，粉絲可能會很難決定要買什麼。"
+              }
+            },
+            {
+              id: "k10", no: 10,
+              options: ["stand out from", "look out for", "stop by", "care for"],
+              ans: 1, answer: "look out for", pts: 4,
+              ex: {
+                clue: "如果你是動漫迷，請「密切注意、留意」這些大會的相關資訊。",
+                words: "look out for 密切注意；stand out from 從……中脫穎而出；stop by 順道拜訪；care for 照顧／喜歡",
+                grammar: "If 子句後接祈使句，以原形動詞片語 look out for 開頭。",
+                opts_trans: ["從……中脫穎而出", "密切注意（正確）", "順道拜訪", "照顧；喜歡"],
+                why: "搭配受詞 information（資訊），符合課本片語與語意的是 look out for。",
+                trans: "如果你是個動漫迷，請密切注意這些動漫展的資訊。"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      id: "sec6",
+      shortTitle: "句型練習",
+      title: "測驗 2｜三、句型練習",
+      subtitle: "每題 8 分，共 40 分（How / What 感嘆句與虛受詞 it 句型）",
+      type: "sentence",
+      points: 40,
+      questions: [
+        {
+          id: "s1", no: 1,
+          task: "Carly’s silver ring looks elegant.（用 How 開頭的感嘆句改寫）",
+          answer: "How elegant Carly’s silver ring looks!",
+          accept: [
+            "How elegant Carly's silver ring looks!",
+            "How elegant Carly’s silver ring looks!"
+          ],
+          pts: 8,
+          ex: {
+            clue: "將形容詞 elegant 移至 How 之後，主詞 Carly’s silver ring 與連綴動詞 looks 保持原序，句尾加驚嘆號。",
+            words: "silver ring 銀戒；elegant adj. 優雅的",
+            grammar: "How + adj./adv. + S + V!",
+            trans: "Carly 的銀戒指看起來多麼優雅啊！"
+          }
+        },
+        {
+          id: "s2", no: 2,
+          task: "This system <u>makes tracking the status of online orders easier</u>.（畫底線部分用 make + it + adj. + to V 改寫）",
+          answer: "This system makes it easier to track the status of online orders.",
+          accept: [
+            "This system makes it easier to track the status of online orders."
+          ],
+          pts: 8,
+          ex: {
+            clue: "以虛受詞 it 取代原本的動名詞受詞片語，將形容詞比較級 easier 放在 it 後方，真受詞改為不定詞 to track... 移到句尾。",
+            words: "system n. 系統；track vt. 追蹤；status n. 狀態；online order 線上訂單",
+            grammar: "S + make + it + adj. + to V（使做某事變得……）。",
+            trans: "這個系統讓追蹤線上訂單的狀態變得更容易。"
+          }
+        },
+        {
+          id: "s3", no: 3,
+          task: "Ryder / it / finds / to wear socks with sandals / weird（句子重組）",
+          answer: "Ryder finds it weird to wear socks with sandals.",
+          accept: [
+            "Ryder finds it weird to wear socks with sandals."
+          ],
+          pts: 8,
+          ex: {
+            clue: "主詞 Ryder 與動詞 finds 後接虛受詞 it、受詞補語 weird，最後接真受詞不定詞片語 to wear socks with sandals.。",
+            words: "weird adj. 怪異的；sandal n. 涼鞋",
+            grammar: "S + find + it + adj. + to V（覺得做某事很……）。",
+            trans: "Ryder 覺得穿涼鞋配襪子很奇怪。"
+          }
+        },
+        {
+          id: "s4", no: 4,
+          task: "pleasant / What / we had / walk beside the lake / a（句子重組）",
+          answer: "What a pleasant walk beside the lake we had!",
+          accept: [
+            "What a pleasant walk beside the lake we had!"
+          ],
+          pts: 8,
+          ex: {
+            clue: "套用 What 感嘆句「What + a + adj. + N + S + V!」，將名詞片語 a pleasant walk beside the lake 置於 What 之後，再接主詞動詞 we had!。",
+            words: "pleasant adj. 愉快的，愜意的；beside prep. 在……旁邊",
+            grammar: "What + a/an + adj. + 單數可數名詞（含後位修飾片語）+ S + V!",
+            trans: "我們在湖邊進行了一場多麼愜意的散步啊！"
+          }
+        },
+        {
+          id: "s5", no: 5,
+          task: "it / to finish the essay in ten minutes / impossible / Sandy considered / for her（句子重組）",
+          answer: "Sandy considered it impossible for her to finish the essay in ten minutes.",
+          accept: [
+            "Sandy considered it impossible for her to finish the essay in ten minutes."
+          ],
+          pts: 8,
+          ex: {
+            clue: "主詞與動詞為 Sandy considered，後接虛受詞 it、形容詞 impossible、不定詞意義上的主詞 for her，最後是真受詞 to finish the essay in ten minutes.。",
+            words: "consider vt. 認為；impossible adj. 不可能的；essay n. 短文，散文",
+            grammar: "S + consider + it + adj. + for sb. + to V（某人認為自己做某事很……）。",
+            trans: "Sandy 認為自己不可能在十分鐘內完成這篇作文。"
+          }
+        }
+      ]
+    }
+  ]
+};
+</script>
+<script src="../assets/exam-engine.js"></script>
+</body>
+</html>
