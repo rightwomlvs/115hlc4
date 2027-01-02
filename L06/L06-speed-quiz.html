@@ -1,0 +1,505 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>L06 My Comic-Con Adventures｜考速快刷（翰林技英 Choice 第四冊）</title>
+<link rel="stylesheet" href="../assets/exam-engine.css">
+</head>
+<body>
+<div id="exam-root"></div>
+<script>
+"use strict";
+window.EXAM_META = {
+  unit: "L06",
+  unitEn: "My Comic-Con Adventures",
+  unitZh: "⚡ 考速快刷模式：自動計時、連對 Combo、課文填空與朗讀特訓",
+  badge: "Lesson 6｜115下 技高英文 Choice 版（四）考速卷（測驗 1＋2＋3）",
+  theme: "amber",
+  mode: "speed",
+  gateKey: "speed_quizzes",
+  homeUrl: "../index.html",
+  configUrl: "../config.json",
+  sourceNote: "題目來源：翰林出版 115 下技高英文 Choice 版（四）考速卷。看圖填字題已依原卷第 32 頁圖片內容轉化為情境提示卡，以便線上快刷與課堂投影。"
+};
+
+window.DATA = {
+  num: 6,
+  en: "My Comic-Con Adventures",
+  zh: "考速快刷（單字＋課文填空＋朗讀）",
+  sections: [
+    {
+      id: "sp1",
+      shortTitle: "中選英",
+      title: "測驗 1｜I. 中選英",
+      subtitle: "依據中文定義選擇對應的英文單字代號（每題 10 分，共 50 分）",
+      type: "match",
+      points: 50,
+      wordbank: [
+        {code: "A", word: "disappoint"},
+        {code: "B", word: "contrast"},
+        {code: "C", word: "unforgettable"},
+        {code: "D", word: "exhibit"},
+        {code: "E", word: "animated"}
+      ],
+      questions: [
+        {
+          id: "m1", no: 1, prompt: "對比，差異", code: "B", answer: "contrast", pts: 10,
+          ex: {
+            clue: "名詞「對比，差異」對應 contrast。",
+            words: "contrast [ˋkɑn͵træst] n. [U, C] 對比，差異；in contrast to 與……形成對比",
+            grammar: "常見搭配：In contrast to SDCC（與 SDCC 相比）。",
+            trans: "與聖地牙哥動漫展相比，臺北漫博以日本動漫為主。→ In contrast to SDCC, the Taipei Comic Exhibition features manga and anime."
+          }
+        },
+        {
+          id: "m2", no: 2, prompt: "動畫的", code: "E", answer: "animated", pts: 10,
+          ex: {
+            clue: "形容詞「動畫的」對應 animated。",
+            words: "animated [ˋænə͵metɪd] adj. 動畫的；animation n. 動畫（片）",
+            grammar: "常見搭配：animated films / movies（動畫電影）。",
+            trans: "這裡的 cosplayer 多半受到日本漫畫和動畫電影啟發。→ Most cosplayers here are inspired by Japanese comics and animated films."
+          }
+        },
+        {
+          id: "m3", no: 3, prompt: "展覽，展出", code: "D", answer: "exhibit", pts: 10,
+          ex: {
+            clue: "動詞「展覽，展出」對應 exhibit（其名詞為 exhibition）。",
+            words: "exhibit [ɪgˋzɪbɪt] vt. 展覽，展出（SYN show, display）；exhibition n. 展覽",
+            grammar: "常見搭配：exhibit paintings in a gallery（在藝廊展出畫作）。",
+            trans: "一位知名藝術家下個月將在這間藝廊展出她的畫作。→ A famous artist will exhibit her paintings in this gallery next month."
+          }
+        },
+        {
+          id: "m4", no: 4, prompt: "難忘的", code: "C", answer: "unforgettable", pts: 10,
+          ex: {
+            clue: "形容詞「難忘的」對應 unforgettable（字根 un- 否定 + forget 忘記 + -able 可……的）。",
+            words: "unforgettable [͵ʌnfɚˋgɛtəbḷ] adj. 難忘的（SYN memorable）",
+            grammar: "常見搭配：unforgettable experiences（難忘的經驗）。",
+            trans: "這兩場動漫展都提供難忘的體驗。→ Both conventions offer unforgettable experiences."
+          }
+        },
+        {
+          id: "m5", no: 5, prompt: "使……失望", code: "A", answer: "disappoint", pts: 10,
+          ex: {
+            clue: "及物動詞「使……失望」對應 disappoint。",
+            words: "disappoint [͵dɪsəˋpɔɪnt] vt. 使……失望；disappointed adj. 感到失望的",
+            grammar: "disappoint + 人（使某人失望），課文：merchandise that won’t disappoint you。",
+            trans: "這場展覽有許多不會讓你失望的獨特周邊商品。→ This convention has plenty of unique merchandise that won’t disappoint you."
+          }
+        }
+      ]
+    },
+    {
+      id: "sp2",
+      shortTitle: "情境填字",
+      title: "測驗 1｜II. 情境填字（對應考速卷看圖填字）",
+      subtitle: "依提示字詞庫與情境卡填入英文單字（每題 10 分，共 50 分）",
+      type: "word",
+      points: 50,
+      wordbank: ["adventure", "costume", "animation", "exhibition", "disappointed"],
+      questions: [
+        {
+          id: "c6", no: 6,
+          cue: {emoji: "🧛‍♀️🎭", title: "畫上吸血鬼妝容與黑色披風裝扮", desc: "一名女孩畫上蒼白吸血鬼妝、露出尖牙並披上黑色立領斗篷，穿著特殊活動裝扮（n.）"},
+          answer: "costume", accept: ["costume"], pts: 10,
+          placeholder: "從上方字詞庫填入單字",
+          ex: {
+            clue: "特殊場合或角色扮演所穿的「服裝，戲服」正是 costume。",
+            words: "costume [ˋkɑstjum] n. [C] （特殊場合或活動所穿的）服裝，戲服",
+            grammar: "wear a costume / superhero costumes（穿著角色服裝）。",
+            trans: "她為派對準備了一套吸血鬼裝扮。"
+          }
+        },
+        {
+          id: "c7", no: 7,
+          cue: {emoji: "🎒🌲", title: "三人背著大背包深入森林探險", desc: "三位年輕人背著露營大背包、手持木杖沿著森林小徑行走，展開一場戶外歷險（n.）"},
+          answer: "adventure", accept: ["adventure"], pts: 10,
+          placeholder: "從上方字詞庫填入單字",
+          ex: {
+            clue: "背著裝備走進未知森林探索正是「冒險，歷險（adventure）」。",
+            words: "adventure [ədˋvɛntʃɚ] n. [C] 冒險，歷險",
+            grammar: "have an adventure in the forest（在森林裡進行一場冒險）。",
+            trans: "他們背著背包在森林裡展開了一場冒險。"
+          }
+        },
+        {
+          id: "c8", no: 8,
+          cue: {emoji: "📺😞", title: "一群親友看比賽轉播面露失望", desc: "五位親友擠在沙發前看螢幕轉播，結果不如預期而紛紛露出懊惱、沮喪與失望的表情（adj.）"},
+          answer: "disappointed", accept: ["disappointed"], pts: 10,
+          placeholder: "從上方字詞庫填入單字",
+          ex: {
+            clue: "形容人因結果不如預期而「感到失望的」，使用過去分詞形容詞 disappointed。",
+            words: "disappointed [͵dɪsəˋpɔɪntɪd] adj. 感到失望的（SYN depressed）",
+            grammar: "feel / look disappointed（感到／看起來很失望）。",
+            trans: "看見比賽結果後，大家都顯得很失望。"
+          }
+        },
+        {
+          id: "c9", no: 9,
+          cue: {emoji: "🖼️📱", title: "觀眾舉起手機拍攝展場畫作", desc: "數位參觀者在展覽空間的牆面前欣賞陳列的作品，並舉起手機拍照紀錄（n.）"},
+          answer: "exhibition", accept: ["exhibition"], pts: 10,
+          placeholder: "從上方字詞庫填入單字",
+          ex: {
+            clue: "向公眾公開陳列畫作或物品的「展覽」即 exhibition。",
+            words: "exhibition [͵ɛksəˋbɪʃən] n. [C, U] 展覽（SYN show, display）",
+            grammar: "at the exhibition（在展覽會場）。",
+            trans: "參觀者在藝術展覽中拍了許多作品照片。"
+          }
+        },
+        {
+          id: "c10", no: 10,
+          cue: {emoji: "🎬🍿", title: "戲院銀幕正放映色彩繽紛的動畫電影", desc: "黑暗的電影院前方擺著一桶爆米花，大銀幕正播放著由生動卡通人物主演的動畫電影（n.）"},
+          answer: "animation", accept: ["animation"], pts: 10,
+          placeholder: "從上方字詞庫填入單字",
+          ex: {
+            clue: "由繪製角色動態呈現的「動畫（片）」正是 animation。",
+            words: "animation [͵ænəˋmeʃən] n. [C, U] 動畫（片）",
+            grammar: "watch an animation in the theater（在戲院看一部動畫片）。",
+            trans: "許多大小朋友都喜歡在電影院邊吃爆米花邊看動畫片。"
+          }
+        }
+      ]
+    },
+    {
+      id: "sp3",
+      shortTitle: "課文填空I",
+      title: "測驗 2｜I. 課文填空（字詞代號）",
+      subtitle: "依據課文前段 Podcast 開場與 SDCC 介紹選出正確字詞（每題 5 分，共 50 分）",
+      type: "cloze",
+      points: 50,
+      wordbank: [
+        {code: "A", word: "What"},
+        {code: "B", word: "it"},
+        {code: "C", word: "costumes"},
+        {code: "D", word: "How"},
+        {code: "E", word: "sell out"},
+        {code: "F", word: "disappoint"},
+        {code: "G", word: "comic"},
+        {code: "H", word: "here"},
+        {code: "I", word: "So"},
+        {code: "J", word: "a couple of"}
+      ],
+      passages: [
+        {
+          id: "sp_p1",
+          title: "Animation Station — Intro & San Diego Comic-Con",
+          text: "<strong>Dan Chen is hosting a podcast.</strong><br>Hello and welcome back to Animation Station. I’m Dan Chen. Summer vacation is right around the corner. __1__ exciting! A lot of listeners have been asking me about __2__ conventions lately. __3__ today let’s chat about two big ones—San Diego Comic-Con and the Taipei Comic Exhibition. If you’re thinking about checking them out yourself, __4__ are some tips based on my own experiences.<br><br>I went to San Diego Comic-Con last year. It’s held every July in California and attracts local and international fans. One of my favorite moments was getting an early look at some new superhero films. I also spotted __5__ Hollywood stars. __6__ a moment that was! The cosplayers at SDCC are fantastic, too. Some wear superhero __7__ while others dress up as video game characters. This convention has plenty of unique merchandise that won’t __8__ you. You’ll find __9__ easy to spend a whole day there. The tickets __10__ fast, so grab one as soon as you can!",
+          questions: [
+            {
+              id: "sk1", no: 1, compact: true,
+              options: ["What", "it", "costumes", "How", "sell out", "disappoint", "comic", "here", "So", "a couple of"],
+              ans: 3, answer: "How", pts: 5,
+              ex: {
+                clue: "感嘆句單獨修飾形容詞 exciting（後面沒有名詞），使用 How。",
+                words: "around the corner 即將來臨；exciting adj. 令人興奮的",
+                grammar: "How + adj. (+ it is)! 的感嘆句省略形式。",
+                opts_trans: ["What（接名詞片語）", "it（虛受詞）", "服裝", "How（接形容詞）", "賣完", "使失望", "漫畫的", "這裡", "所以", "幾個"],
+                why: "後方僅有形容詞 exciting，選 D. How。",
+                trans: "多麼令人興奮啊！"
+              }
+            },
+            {
+              id: "sk2", no: 2, compact: true,
+              options: ["What", "it", "costumes", "How", "sell out", "disappoint", "comic", "here", "So", "a couple of"],
+              ans: 6, answer: "comic", pts: 5,
+              ex: {
+                clue: "聽眾最近一直問起關於「動漫（comic）」展會（conventions）的事。",
+                words: "comic convention 動漫展；lately adv. 最近",
+                grammar: "名詞 comic 修飾 conventions 作複合名詞。",
+                opts_trans: ["What", "it", "服裝", "How", "賣完", "使失望", "漫畫的", "這裡", "所以", "幾個"],
+                why: "與後文 SDCC 和 Taipei Comic Exhibition 呼應，選 G. comic。",
+                trans: "最近很多聽眾一直問我關於動漫展的事。"
+              }
+            },
+            {
+              id: "sk3", no: 3, compact: true,
+              options: ["What", "it", "costumes", "How", "sell out", "disappoint", "comic", "here", "So", "a couple of"],
+              ans: 8, answer: "So", pts: 5,
+              ex: {
+                clue: "前句說大家都在問，「因此（So）」今天我們就來聊聊兩個大型展會。",
+                words: "so conj. 因此，所以；chat about 聊聊",
+                grammar: "So 置於句首承接前文因果關係。",
+                opts_trans: ["What", "it", "服裝", "How", "賣完", "使失望", "漫畫的", "這裡", "所以", "幾個"],
+                why: "表示「所以今天我們就來聊……」，句首大寫選 I. So。",
+                trans: "所以今天我們就來聊聊兩個大型展會——聖地牙哥動漫展與臺北漫畫博覽會。"
+              }
+            },
+            {
+              id: "sk4", no: 4, compact: true,
+              options: ["What", "it", "costumes", "How", "sell out", "disappoint", "comic", "here", "So", "a couple of"],
+              ans: 7, answer: "here", pts: 5,
+              ex: {
+                clue: "倒裝句型「Here are + 複數名詞」，表示「這裡有一些給你的小建議」。",
+                words: "check out 察看，去看看；based on 根據",
+                grammar: "Here are some tips...（複數主詞 tips 搭配複數動詞 are）。",
+                opts_trans: ["What", "it", "服裝", "How", "賣完", "使失望", "漫畫的", "這裡", "所以", "幾個"],
+                why: "搭配後方 are some tips 的地方副詞倒裝句，選 H. here。",
+                trans: "如果你打算親自去看看，這裡有一些根據我自身經驗整理的小祕訣。"
+              }
+            },
+            {
+              id: "sk5", no: 5, compact: true,
+              options: ["What", "it", "costumes", "How", "sell out", "disappoint", "comic", "here", "So", "a couple of"],
+              ans: 9, answer: "a couple of", pts: 5,
+              ex: {
+                clue: "我還看到了「幾位」好萊塢明星，接複數名詞 Hollywood stars 選 a couple of。",
+                words: "spot vt. 看見，認出；a couple of 幾個，兩三個",
+                grammar: "a couple of + 複數可數名詞。",
+                opts_trans: ["What", "it", "服裝", "How", "賣完", "使失望", "漫畫的", "這裡", "所以", "幾個"],
+                why: "課文原句片語搭配 stars，選 J. a couple of。",
+                trans: "我也看到了幾位好萊塢明星。"
+              }
+            },
+            {
+              id: "sk6", no: 6, compact: true,
+              options: ["What", "it", "costumes", "How", "sell out", "disappoint", "comic", "here", "So", "a couple of"],
+              ans: 0, answer: "What", pts: 5,
+              ex: {
+                clue: "後方有單數可數名詞片語 a moment + 主詞動詞 that was!，套用 What 感嘆句。",
+                words: "moment n. 時刻",
+                grammar: "What + a/an (+ adj.) + N + S + V!",
+                opts_trans: ["What", "it", "服裝", "How", "賣完", "使失望", "漫畫的", "這裡", "所以", "幾個"],
+                why: "修飾名詞片語 a moment，選 A. What。",
+                trans: "那真是多麼棒的一刻啊！"
+              }
+            },
+            {
+              id: "sk7", no: 7, compact: true,
+              options: ["What", "it", "costumes", "How", "sell out", "disappoint", "comic", "here", "So", "a couple of"],
+              ans: 2, answer: "costumes", pts: 5,
+              ex: {
+                clue: "有些 cosplayer 穿著超級英雄的「服裝（costumes）」，而其他人打扮成電玩角色。",
+                words: "costume n. 服裝，戲服；dress up as 打扮成……",
+                grammar: "some ... while others ...（有些……而有些……）。",
+                opts_trans: ["What", "it", "服裝", "How", "賣完", "使失望", "漫畫的", "這裡", "所以", "幾個"],
+                why: "搭配動詞 wear（穿著），選 C. costumes。",
+                trans: "有些人穿著超級英雄服裝，而其他人打扮成電玩角色。"
+              }
+            },
+            {
+              id: "sk8", no: 8, compact: true,
+              options: ["What", "it", "costumes", "How", "sell out", "disappoint", "comic", "here", "So", "a couple of"],
+              ans: 5, answer: "disappoint", pts: 5,
+              ex: {
+                clue: "這場展會有許多獨特的周邊商品，絕對不會讓你「失望（disappoint）」。",
+                words: "plenty of 許多的；merchandise n. [U] 周邊商品；disappoint vt. 使失望",
+                grammar: "助動詞 won’t 後接原形動詞 disappoint。",
+                opts_trans: ["What", "it", "服裝", "How", "賣完", "使失望", "漫畫的", "這裡", "所以", "幾個"],
+                why: "關係子句修飾 merchandise 且 won’t 後須接原形及物動詞，選 F. disappoint。",
+                trans: "這個動漫展有許多不會讓你失望的獨特周邊商品。"
+              }
+            },
+            {
+              id: "sk9", no: 9, compact: true,
+              options: ["What", "it", "costumes", "How", "sell out", "disappoint", "comic", "here", "So", "a couple of"],
+              ans: 1, answer: "it", pts: 5,
+              ex: {
+                clue: "句型「find + it（虛受詞）+ adj. + to V（真受詞）」，此處須填入虛受詞 it。",
+                words: "spend a whole day 待上一整天",
+                grammar: "find it easy to spend a whole day there。",
+                opts_trans: ["What", "it", "服裝", "How", "賣完", "使失望", "漫畫的", "這裡", "所以", "幾個"],
+                why: "取代後方不定詞片語 to spend a whole day there，選 B. it。",
+                trans: "你會發現待在那裡一整天非常輕鬆容易。"
+              }
+            },
+            {
+              id: "sk10", no: 10, compact: true,
+              options: ["What", "it", "costumes", "How", "sell out", "disappoint", "comic", "here", "So", "a couple of"],
+              ans: 4, answer: "sell out", pts: 5,
+              ex: {
+                clue: "門票很快就會「賣完（sell out）」，所以盡快搶一張！",
+                words: "sell out 賣光，售罄；grab vt. 搶購，抓取",
+                grammar: "複數主詞 The tickets + 原形動詞片語 sell out（表一般事實）。",
+                opts_trans: ["What", "it", "服裝", "How", "賣完", "使失望", "漫畫的", "這裡", "所以", "幾個"],
+                why: "與後句 grab one as soon as you can 呼應，選 E. sell out。",
+                trans: "門票賣得很快，所以盡快搶一張吧！"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      id: "sp4",
+      shortTitle: "課文填空II",
+      title: "測驗 2｜II. 課文填空（選擇題）",
+      subtitle: "依據課文後段臺北漫博與結語選出正確答案（每題 5 分，共 50 分）",
+      type: "cloze",
+      points: 50,
+      passages: [
+        {
+          id: "sp_p2",
+          title: "Taipei Comic Exhibition & Conclusion",
+          text: "Now, let’s fly over to __11__ side of the globe. __12__ SDCC, the Taipei Comic Exhibition mainly features manga and anime. Most of the cosplayers you see here are __13__ by Japanese comics and animated films, __14__ One Piece or Demon Slayer. This celebration of pop culture in Taipei attracts hundreds of thousands of fans every July or August. Various products from famous anime series __15__ for fans to decide what to buy. The atmosphere at this __16__ is chill and friendly though you may sometimes have difficulty moving through the crowd.<br><br>SDCC is all about big stars and movies __17__ the Taipei Comic Exhibition is a paradise for manga and anime fans. Still, these two conventions have a lot in common. From huge crowds and creative cosplayers to exciting products, both offer __18__ experiences. These events prove __19__ imagination speaks a language that everyone understands. All right! That’s it for today. Thanks for joining me and __20__ my next episode soon.",
+          questions: [
+            {
+              id: "sk11", no: 11,
+              options: ["the other", "other", "some", "others"],
+              ans: 0, answer: "the other", pts: 5,
+              ex: {
+                clue: "地球分為相對的兩側（美洲與亞洲），指「兩者中的另一側」用 the other side of the globe。",
+                words: "the other side 另一側；globe n. 地球，世界",
+                grammar: "兩者之間，一個為 one，另一個特定用 the other。",
+                opts_trans: ["（兩者中的）另一個", "其他的（接複數名詞）", "一些", "其他人／物（代名詞）"],
+                why: "限定地球的另一半邊且後接單數名詞 side，選 the other。",
+                trans: "現在，讓我們飛到地球的另一端。"
+              }
+            },
+            {
+              id: "sk12", no: 12,
+              options: ["In order to", "According to", "In contrast to", "Due to"],
+              ans: 2, answer: "In contrast to", pts: 5,
+              ex: {
+                clue: "「與 SDCC 相比（In contrast to SDCC）」，臺北漫博主要以日本漫畫與動畫為特色。",
+                words: "in contrast to 與……形成對比；feature vt. 以……為特色",
+                grammar: "In contrast to + 名詞片語, S + V。",
+                opts_trans: ["為了", "根據", "與……形成對比（正確）", "由於"],
+                why: "前後對比美國 SDCC 與臺灣漫博的差異，選 In contrast to。",
+                trans: "與聖地牙哥動漫展不同，臺北漫畫博覽會主要以漫畫和日本動畫為特色。"
+              }
+            },
+            {
+              id: "sk13", no: 13,
+              options: ["inspired", "inspiring", "inspire", "to inspire"],
+              ans: 0, answer: "inspired", pts: 5,
+              ex: {
+                clue: "cosplayer 是「受到」日本漫畫和動畫電影「啟發的」，被動語態 are + Vpp 選 inspired。",
+                words: "be inspired by... 受到……的啟發",
+                grammar: "are + 過去分詞 inspired + by（被動語態）。",
+                opts_trans: ["被啟發的（過去分詞）", "鼓舞人心的", "啟發（原形）", "去啟發（不定詞）"],
+                why: "後方有介系詞 by 引出靈感來源，用被動語態 inspired。",
+                trans: "你在這裡看到的大多數 cosplayer 都是受到日本漫畫與動畫電影啟發的。"
+              }
+            },
+            {
+              id: "sk14", no: 14,
+              options: ["such", "like", "as", "likely"],
+              ans: 1, answer: "like", pts: 5,
+              ex: {
+                clue: "舉例說明日本動漫作品，「像是」《航海王》或《鬼滅之刃》，使用介系詞 like。",
+                words: "like prep. 例如，像是；One Piece 《航海王》；Demon Slayer 《鬼滅之刃》",
+                grammar: "such 必須搭配 as（such as）才能表「例如」，單獨舉例用 like。",
+                opts_trans: ["須配 as 才表例如", "像是，例如（正確）", "作為", "可能的"],
+                why: "空格後直接接專有名詞例子，單用 like 最正確。",
+                trans: "像是《航海王》或《鬼滅之刃》。"
+              }
+            },
+            {
+              id: "sk15", no: 15,
+              options: ["makes difficult", "it makes difficult", "make it difficult", "made difficult"],
+              ans: 2, answer: "make it difficult", pts: 5,
+              ex: {
+                clue: "主詞為複數名詞片語 Various products（各種商品），套用「make + it（虛受詞）+ adj. + for sb. + to V」，複數現在式動詞用 make。",
+                words: "various adj. 各式各樣的；series n. 系列",
+                grammar: "複數主詞 products + make + it + difficult + for fans + to decide...。",
+                opts_trans: ["單數動詞且缺 it", "語序錯誤", "動詞原形＋虛受詞 it＋形容詞（正確）", "缺 it"],
+                why: "主詞為複數 products，且虛受詞 it 不可省略，選 make it difficult。",
+                trans: "來自知名動畫系列的各式商品讓粉絲很難決定要買什麼。"
+              }
+            },
+            {
+              id: "sk16", no: 16,
+              options: ["contrast", "adventure", "costume", "exhibition"],
+              ans: 3, answer: "exhibition", pts: 5,
+              ex: {
+                clue: "這場「展覽（exhibition）」的氛圍既悠閒又友善。",
+                words: "atmosphere n. 氛圍；chill adj. 悠閒自在的；exhibition n. 展覽",
+                grammar: "指示代名詞 this 後接單數名詞 exhibition。",
+                opts_trans: ["對比", "冒險", "服裝", "展覽"],
+                why: "指代前文提到的 Taipei Comic Exhibition，選 exhibition。",
+                trans: "雖然有時你可能會很難在人群中移動，但這場展覽的氛圍既悠閒又友善。"
+              }
+            },
+            {
+              id: "sk17", no: 17,
+              options: ["so", "while", "since", "after"],
+              ans: 1, answer: "while", pts: 5,
+              ex: {
+                clue: "SDCC 全是關於大明星與電影，「而（while）」臺北漫博則是動漫迷的天堂。",
+                words: "while conj. 而（表對比）；paradise n. 天堂，樂園",
+                grammar: "連接詞 while 置於兩子句之間表示鮮明對比。",
+                opts_trans: ["所以", "然而，而（對比）", "自從／因為", "在……之後"],
+                why: "前後對照兩個展覽的核心特色，選對比連接詞 while。",
+                trans: "SDCC 全是關於大明星與電影，而臺北漫畫博覽會則是漫畫與動畫迷的天堂。"
+              }
+            },
+            {
+              id: "sk18", no: 18,
+              options: ["disappointed", "unforgettable", "animated", "terrible"],
+              ans: 1, answer: "unforgettable", pts: 5,
+              ex: {
+                clue: "兩者都提供「難忘的（unforgettable）」體驗。",
+                words: "unforgettable adj. 難忘的；experience n. [C] 體驗，經驗",
+                grammar: "形容詞 unforgettable 修飾複數名詞 experiences。",
+                opts_trans: ["失望的", "難忘的", "動畫的", "糟糕的"],
+                why: "總結正面愉快的參展經驗，選 unforgettable。",
+                trans: "從龐大的人潮、富有創意的 cosplayer 到令人興奮的商品，兩者都提供難忘的體驗。"
+              }
+            },
+            {
+              id: "sk19", no: 19,
+              options: ["that", "where", "whom", "it"],
+              ans: 0, answer: "that", pts: 5,
+              ex: {
+                clue: "動詞 prove 後接完整陳述句 imagination speaks a language...，由從屬連接詞 that 引導名詞子句作受詞。",
+                words: "prove vt. 證明；imagination n. 想像力",
+                grammar: "S + prove + that + 完整子句（證明……）。",
+                opts_trans: ["引導名詞子句（正確）", "關係副詞（表地點）", "關係代名詞（受格人）", "虛受詞"],
+                why: "子句成分完整且為陳述事實，選名詞子句連接詞 that。",
+                trans: "這些活動證明想像力說著一種每個人都能理解的語言。"
+              }
+            },
+            {
+              id: "sk20", no: 20,
+              options: ["pick up", "care for", "look out for", "stand out"],
+              ans: 2, answer: "look out for", pts: 5,
+              ex: {
+                clue: "謝謝收聽，也請「密切留意（look out for）」我很快推出的下一集節目。",
+                words: "look out for 密切注意；episode n. （節目）一集",
+                grammar: "祈使句省略主詞與助動詞，原形動詞片語與前面 joining me... 並列（此處為祈使邀請語氣 and look out for...）。",
+                opts_trans: ["撿起／學會", "照顧／喜歡", "密切注意（正確）", "脫穎而出"],
+                why: "呼應 Podcast 結尾請聽眾持續鎖定下一集，選 look out for。",
+                trans: "感謝你的參與，也請密切留意我即將推出的下一集節目。"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      id: "sp5",
+      shortTitle: "朗讀加分區",
+      title: "測驗 3｜課文大聲唸（朗讀練習・不計分）",
+      subtitle: "點擊各段「🔊 朗讀本段」跟讀，練習語調與關鍵字發音",
+      type: "readaloud",
+      points: 0,
+      items: [
+        {
+          title: "① Podcast 開場白",
+          en: "Dan Chen is hosting a podcast. Hello and welcome back to Animation Station. I’m Dan Chen. Summer vacation is right around the corner. How exciting! A lot of listeners have been asking me about comic conventions lately. So today let’s chat about two big ones — San Diego Comic-Con and the Taipei Comic Exhibition. If you’re thinking about checking them out yourself, here are some tips based on my own experiences.",
+          zh: "Dan Chen 正在主持一檔 Podcast 節目。大家好，歡迎回到動畫電台。我是 Dan Chen。暑假轉眼就要到了。多麼令人興奮啊！最近有很多聽眾一直在問我關於動漫展的事。所以今天我們就來聊聊兩個大型展會——聖地牙哥動漫展和臺北漫畫博覽會。如果你也正打算親自去看看，這裡有一些根據我自身經驗整理的小祕訣。"
+        },
+        {
+          title: "② San Diego Comic-Con（聖地牙哥動漫展）",
+          en: "I went to San Diego Comic-Con last year. It’s held every July in California and attracts local and international fans. One of my favorite moments was getting an early look at some new superhero films. I also spotted a couple of Hollywood stars. What a moment that was! The cosplayers at SDCC are fantastic, too. Some wear superhero costumes while others dress up as video game characters. This convention has plenty of unique merchandise that won’t disappoint you. You’ll find it easy to spend a whole day there. The tickets sell out fast, so grab one as soon as you can!",
+          zh: "我去年去了聖地牙哥動漫展。它每年七月在加州舉辦，吸引本地與國際粉絲。我最喜歡的時刻之一就是搶先一睹幾部新的超級英雄電影。我還看到了幾位好萊塢明星。那真是多麼難忘的一刻！SDCC 的 cosplayer 也非常棒。有些人穿著超級英雄服裝，而其他人則打扮成電玩角色。這個展會有大量不會讓你失望的獨特周邊商品。你會發現待在那裡一整天非常輕鬆。門票賣得很快，所以盡快搶一張吧！"
+        },
+        {
+          title: "③ Taipei Comic Exhibition（臺北漫畫博覽會）",
+          en: "Now, let’s fly over to the other side of the globe. In contrast to SDCC, the Taipei Comic Exhibition mainly features manga and anime. Most of the cosplayers you see here are inspired by Japanese comics and animated films, like One Piece or Demon Slayer. This celebration of pop culture in Taipei attracts hundreds of thousands of fans every July or August. Various products from famous anime series make it difficult for fans to decide what to buy. The atmosphere at this exhibition is chill and friendly though you may sometimes have difficulty moving through the crowds.",
+          zh: "現在，讓我們飛到地球的另一端。與聖地牙哥動漫展不同，臺北漫畫博覽會主要以日本漫畫和動畫為特色。你在這裡看到的大多數 cosplayer 都是受到日本漫畫與動畫電影啟發，像是《航海王》或《鬼滅之刃》。這場在臺北舉辦的流行文化慶典每年七、八月吸引數十萬名粉絲。來自知名動畫系列的各式商品讓粉絲很難決定要買什麼。雖然有時你可能會很難在人群中移動，但這場展覽的氛圍既悠閒又友善。"
+        },
+        {
+          title: "④ 比較與結語",
+          en: "SDCC is all about big stars and movies while the Taipei Comic Exhibition is a paradise for manga and anime fans. Still, these two conventions have a lot in common. From huge crowds and creative cosplayers to exciting products, both offer unforgettable experiences. These events prove that imagination speaks a language that everyone understands. All right! That’s it for today. Thanks for joining me and look out for my next episode soon.",
+          zh: "SDCC 全是關於大明星與電影，而臺北漫畫博覽會則是漫畫與動畫迷的天堂。不過，這兩場展會仍有許多共同點。從龐大的人潮、充滿創意的 cosplayer 到令人興奮的商品，兩者都提供難忘的體驗。這些活動證明想像力說著一種每個人都能理解的語言。好了！今天就到這裡。謝謝你的收聽，也請密切留意我即將推出的下一集節目。"
+        }
+      ]
+    }
+  ]
+};
+</script>
+<script src="../assets/exam-engine.js"></script>
+</body>
+</html>
