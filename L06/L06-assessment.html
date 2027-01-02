@@ -1,0 +1,715 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>L06 My Comic-Con Adventures｜學習評量卷（G4K）互動測驗（翰林技英 Choice 第四冊）</title>
+<link rel="stylesheet" href="../assets/exam-engine.css">
+</head>
+<body>
+<div id="exam-root"></div>
+<script>
+"use strict";
+window.EXAM_META = {
+  unit: "L06",
+  unitEn: "My Comic-Con Adventures",
+  unitZh: "G4K 學習評量卷｜完整互動練習：字彙、語法、綜合測驗、對話、臺北國際動漫節海報與句型",
+  badge: "Lesson 6｜技術型高中 G4K 學習評量卷－英文（4）C 版",
+  theme: "teal",
+  mode: "standard",
+  gateKey: "assessments",
+  homeUrl: "../index.html",
+  configUrl: "../config.json",
+  sourceNote: "題目來源：翰林出版 技術型高中 G4K 學習評量卷－英文（4）C 版 第 6 課。閱讀測驗「TAIPEI COMIC EXHIBITION」雙欄購票與入場須知海報依原卷第 16 頁忠實重製為無障礙 HTML/CSS 響應式海報。"
+};
+
+window.DATA = {
+  num: 6,
+  en: "My Comic-Con Adventures",
+  zh: "G4K 學習評量卷（完整 100 分）",
+  sections: [
+    {
+      id: "sec1a",
+      shortTitle: "文意字彙(填)",
+      title: "一、文意字彙（第 1～4 題：填入適當的字彙）",
+      subtitle: "每題 2 分，共 8 分（依首尾字母提示作答）",
+      type: "word",
+      points: 8,
+      questions: [
+        {
+          id: "a1", no: 1,
+          sent: "I am sorry to <span class='hint'>d t</span> you, but the tickets are completely sold out.",
+          answer: "disappoint", accept: ["disappoint"], pts: 2,
+          ex: {
+            clue: "很抱歉讓你「失望」，但門票已經完全售罄了；不定詞 to 後接原形動詞 disappoint。",
+            words: "disappoint [͵dɪsəˋpɔɪnt] vt. 使……失望；completely adv. 完全地；sell out 賣完",
+            grammar: "be sorry to + VR（很抱歉做某事）；disappoint + 人。",
+            trans: "很抱歉讓你失望，但門票已經全部賣完了。"
+          }
+        },
+        {
+          id: "a2", no: 2,
+          sent: "The magazine will <span class='hint'>f e</span> a special interview with a K-pop star.",
+          answer: "feature", accept: ["feature"], pts: 2,
+          ex: {
+            clue: "這本雜誌將「以……為特色／專題報導」一位韓流明星的專訪，助動詞 will 後接原形動詞 feature。",
+            words: "feature [ˋfitʃɚ] vt. 以……為特色，特別呈現；interview n. 專訪，訪談",
+            grammar: "助動詞 will + 原形動詞 feature + 受詞。",
+            trans: "這本雜誌將特別收錄一位韓國流行音樂明星的專訪。"
+          }
+        },
+        {
+          id: "a3", no: 3,
+          sent: "With its amazing lakes and the Northern Lights（北極光）, Iceland（冰島） is a <span class='hint'>p e</span> for people who love nature.",
+          answer: "paradise", accept: ["paradise"], pts: 2,
+          ex: {
+            clue: "冰島擁有迷人湖泊與北極光，對熱愛大自然的人來說是一座「天堂／樂園」。",
+            words: "paradise [ˋpærə͵daɪs] n. [C] 天堂，樂園（SYN heaven）；Northern Lights 北極光",
+            grammar: "a paradise for + 對象（對……而言的天堂）。",
+            trans: "憑藉著絕美的湖泊與北極光，冰島對熱愛大自然的人來說簡直是天堂。"
+          }
+        },
+        {
+          id: "a4", no: 4,
+          sent: "Hiking through the Amazon rainforest（亞馬遜雨林） was the greatest <span class='hint'>a e</span> of Han’s life.",
+          answer: "adventure", accept: ["adventure"], pts: 2,
+          ex: {
+            clue: "徒步穿越亞馬遜雨林是 Han 一生中最棒的「冒險」。",
+            words: "adventure [ədˋvɛntʃɚ] n. [C] 冒險，歷險；rainforest n. 雨林",
+            grammar: "the greatest + 單數名詞 adventure + of one’s life。",
+            trans: "健行穿越亞馬遜雨林是 Han 一生中最棒的冒險。"
+          }
+        }
+      ]
+    },
+    {
+      id: "sec1b",
+      shortTitle: "文意字彙(選)",
+      title: "一、文意字彙（第 5～8 題：單選；第 9～10 題：同義字）",
+      subtitle: "每題 2 分，共 12 分（第 9～10 題選與畫底線字意思最接近的答案）",
+      type: "choice",
+      points: 12,
+      questions: [
+        {
+          id: "a5", no: 5,
+          stem: "The history ___ at the museum shows treasures from ancient Egypt.",
+          options: ["globe", "exhibition", "episode", "approach"],
+          ans: 1, answer: "exhibition", pts: 2,
+          ex: {
+            clue: "博物館的歷史「展覽」展示了來自古埃及的珍寶。",
+            words: "exhibition n. [C, U] 展覽；treasure n. 珍寶；ancient Egypt 古埃及",
+            grammar: "The history exhibition（歷史展覽）作單數主詞搭配動詞 shows。",
+            opts_trans: ["地球，世界", "展覽", "一集（節目）", "方法，途徑"],
+            why: "在博物館中展示古文物的活動即為 exhibition。",
+            trans: "博物館的歷史展覽展示了來自古埃及的珍寶。"
+          }
+        },
+        {
+          id: "a6", no: 6,
+          stem: "There is a sharp ___ between the rich and poor areas of the city.",
+          options: ["contrast", "costume", "profit", "surface"],
+          ans: 0, answer: "contrast", pts: 2,
+          ex: {
+            clue: "這座城市的富裕區與貧窮區之間存在著強烈的「對比／差異」。",
+            words: "contrast n. [U, C] 對比，差異；a sharp contrast 強烈的對比",
+            grammar: "a sharp contrast between A and B（A 與 B 之間的鮮明對比）。",
+            opts_trans: ["對比，差異", "服裝，戲服", "利潤，收益", "表面"],
+            why: "富裕與貧窮地區的差距形成強烈對比，固定搭配 a sharp contrast。",
+            trans: "這座城市的富裕區與貧窮區之間有著強烈的對比。"
+          }
+        },
+        {
+          id: "a7", no: 7,
+          stem: "The Wangs hosted a huge birthday ___ with all their friends and family.",
+          options: ["promotion", "convention", "celebration", "animation"],
+          ans: 2, answer: "celebration", pts: 2,
+          ex: {
+            clue: "王家與所有親友舉辦了一場盛大的生日「慶祝活動」。",
+            words: "celebration n. [C, U] 慶祝（活動）；host vt. 主辦，主持",
+            grammar: "a birthday celebration（一場生日慶祝會）。",
+            opts_trans: ["促銷／升遷", "大會，會議", "慶祝（活動）", "動畫（片）"],
+            why: "與「生日」搭配的聚會活動只有 celebration。",
+            trans: "王家與所有親友舉辦了一場盛大的生日慶祝活動。"
+          }
+        },
+        {
+          id: "a8", no: 8,
+          stem: "With its soft lighting（照明）, the restaurant has a warm and romantic ___.",
+          options: ["assistant", "series", "collapse", "atmosphere"],
+          ans: 3, answer: "atmosphere", pts: 2,
+          ex: {
+            clue: "憑藉柔和的燈光照明，這間餐廳有著溫暖而浪漫的「氛圍」。",
+            words: "atmosphere n. [U, sing.] 氛圍，氣氛；lighting n. 照明，燈光設計；romantic adj. 浪漫的",
+            grammar: "a warm and romantic atmosphere（溫暖又浪漫的氣氛）。",
+            opts_trans: ["助理", "系列", "倒塌，崩潰", "氛圍，氣氛"],
+            why: "燈光營造出餐廳的氣氛，選 atmosphere。",
+            trans: "憑藉柔和的燈光，這間餐廳有著溫暖而浪漫的氛圍。"
+          }
+        },
+        {
+          id: "a9", no: 9,
+          stem: "The rise in oil prices has had a serious effect on the <u>worldwide</u> economy.",
+          options: ["loyal", "separate", "global", "physical"],
+          ans: 2, answer: "global", pts: 2,
+          ex: {
+            clue: "畫底線字 worldwide 意為「全世界的、全球的」，同義字為 global。",
+            words: "worldwide adj. 全球的（SYN global）；oil prices 油價；economy n. 經濟",
+            grammar: "the worldwide / global economy（全球經濟）。",
+            opts_trans: ["忠誠的", "分開的", "全球的（正確）", "身體的／物質的"],
+            why: "只有 global 與 worldwide 同為「全球性的」意思。",
+            trans: "油價上漲對全球經濟造成了嚴重影響。"
+          }
+        },
+        {
+          id: "a10", no: 10,
+          stem: "Ella has such a <u>unique</u> voice that you can always tell it’s her speaking.",
+          options: ["special", "typical", "accurate", "negative"],
+          ans: 0, answer: "special", pts: 2,
+          ex: {
+            clue: "畫底線字 unique 意為「獨特的、獨一無二的」，選項中意思最接近的是 special（特別的）。",
+            words: "unique adj. 獨特的（SYN special）；typical adj. 典型的；accurate adj. 精準的",
+            grammar: "such + a/an + adj. + N + that 子句。",
+            opts_trans: ["特別的，獨特的（正確）", "典型的", "準確的", "負面的"],
+            why: "讓人一聽就知道是她，表示聲音非常與眾不同，選 special。",
+            trans: "Ella 有著如此獨特的嗓音，你總是能聽出是她在說話。"
+          }
+        }
+      ]
+    },
+    {
+      id: "sec2",
+      shortTitle: "語法測驗",
+      title: "二、語法測驗",
+      subtitle: "每題 2 分，共 16 分（虛受詞 it、What / How 感嘆句與 have difficulty V-ing）",
+      type: "choice",
+      points: 16,
+      questions: [
+        {
+          id: "g11", no: 11,
+          stem: "Many people consider ___ rude to talk loudly on a bus.",
+          options: ["it", "that", "which", "this"],
+          ans: 0, answer: "it", pts: 2,
+          ex: {
+            clue: "受詞補語 rude 後方的不定詞 to talk loudly on a bus 為真受詞，先行放置虛受詞 it。",
+            words: "consider vt. 認為；rude adj. 無禮的；loudly adv. 大聲地",
+            grammar: "consider + it（虛受詞）+ adj. + to V（真受詞）。that、which、this 皆不能當虛受詞。",
+            opts_trans: ["虛受詞（正確）", "那個", "哪一個", "這個"],
+            why: "唯有 it 可在 consider + 受詞 + adj. + to V 中擔任虛受詞。",
+            trans: "許多人認為在公車上大聲講話很沒禮貌。"
+          }
+        },
+        {
+          id: "g12", no: 12,
+          stem: "My neighbor saw my garden and said, “How ___ the roses are!”",
+          options: ["beautify", "beauty", "beautifully", "beautiful"],
+          ans: 3, answer: "beautiful", pts: 2,
+          ex: {
+            clue: "感嘆句「How + adj./adv. + S + V!」，此處動詞為 be 動詞 are，用來描述主詞 the roses 的狀態須用形容詞 beautiful。",
+            words: "rose n. 玫瑰；beautify vt. 美化；beauty n. 美麗",
+            grammar: "How + adj. + S + be!（直述句為 The roses are beautiful.）。",
+            opts_trans: ["美化（動詞）", "美麗（名詞）", "美麗地（副詞）", "美麗的（形容詞，正確）"],
+            why: "be 動詞 are 後方須搭配形容詞補語，選 beautiful。",
+            trans: "我的鄰居看到我的花園說：「這些玫瑰真美啊！」"
+          }
+        },
+        {
+          id: "g13", no: 13,
+          stem: "The pictures on the menu ___ it easier for foreign tourists to order food.",
+          options: ["take", "have", "make", "let"],
+          ans: 2, answer: "make", pts: 2,
+          ex: {
+            clue: "句型「S + make + it（虛受詞）+ adj. + for sb. + to V」，只有 make 符合此句型結構。",
+            words: "menu n. 菜單；foreign tourist 外國觀光客；order food 點餐",
+            grammar: "take、have、let 皆不可用於「V + it + adj. + to V」句型。",
+            opts_trans: ["拿／花費", "有／使", "使（某事變得……，正確）", "讓"],
+            why: "固定搭配 make it + adj. (+ for sb.) + to V，選 make。",
+            trans: "菜單上的圖片讓外國觀光客更容易點餐。"
+          }
+        },
+        {
+          id: "g14", no: 14,
+          stem: "___ fast time flies! Our entrance exam is only a week away.",
+          options: ["What", "How", "So", "Such"],
+          ans: 1, answer: "How", pts: 2,
+          ex: {
+            clue: "空格後方是副詞 fast，修飾動詞 flies，感嘆詞使用 How（How + adv. + S + V!）。",
+            words: "time flies 時光飛逝；entrance exam 入學考試；a week away 還有一週",
+            grammar: "How + adv. (fast) + S (time) + V (flies)!",
+            opts_trans: ["What（後須接名詞片語）", "How（修飾形容詞／副詞，正確）", "So", "Such"],
+            why: "fast 在此為副詞，不能用 What，須選 How。",
+            trans: "時間過得真快啊！我們的入學考試只剩一週了。"
+          }
+        },
+        {
+          id: "g15", no: 15,
+          stem: "___ a sweet voice the singer has!",
+          options: ["Which", "Where", "What", "How"],
+          ans: 2, answer: "What", pts: 2,
+          ex: {
+            clue: "空格後方是名詞片語 a sweet voice（甜美的嗓音），符合「What + a/an + adj. + N + S + V!」。",
+            words: "sweet voice 甜美的聲音；singer n. 歌手",
+            grammar: "How 後面須接形容詞或副詞，不能直接接 a + 名詞；Which 與 Where 不用於感嘆句。",
+            opts_trans: ["哪一個", "哪裡", "多麼（接名詞片語，正確）", "多麼（接形容詞／副詞）"],
+            why: "後方結構為 a + adj. + N，必須選 What。",
+            trans: "這位歌手的聲音多甜美啊！"
+          }
+        },
+        {
+          id: "g16", no: 16,
+          stem: "Many people in Europe have difficulty ___ with hot summers.",
+          options: ["deal", "dealing", "to deal", "dealt"],
+          ans: 1, answer: "dealing", pts: 2,
+          ex: {
+            clue: "課本核心片語 have difficulty (+ in) + V-ing 表示「做……有困難」，故選動名詞 dealing。",
+            words: "have difficulty + V-ing 做……有困難；deal with 處理，應付",
+            grammar: "difficulty 後面連接動詞一律使用動名詞 V-ing。",
+            opts_trans: ["原形動詞", "動名詞（正確）", "不定詞", "過去式／過去分詞"],
+            why: "固定搭配 have difficulty dealing with...，選 dealing。",
+            trans: "歐洲許多人難以應付炎熱的夏天。"
+          }
+        },
+        {
+          id: "g17", no: 17,
+          stem: "Many students find it ___ to focus in class after lunch.",
+          options: ["difficulty", "is difficulty", "difficulties", "difficult"],
+          ans: 3, answer: "difficult", pts: 2,
+          ex: {
+            clue: "句型「find + it（虛受詞）+ adj. + to V」，空格用來描述虛受詞 it（＝ to focus in class），須用形容詞 difficult。",
+            words: "focus vi. 專心，集中注意力；difficulty n. 困難",
+            grammar: "find it + 形容詞 (difficult) + 不定詞 (to focus)。",
+            opts_trans: ["名詞（困難）", "多餘動詞 is", "名詞複數", "形容詞（困難的，正確）"],
+            why: "it 後方需要形容詞作受詞補語，選 difficult。",
+            trans: "許多學生覺得午餐過後很難在課堂上專心。"
+          }
+        },
+        {
+          id: "g18", no: 18,
+          stem: "Fiona considers it healthy ___ a cup of warm water every morning.",
+          options: ["to drink", "drinking", "drink", "drinks"],
+          ans: 0, answer: "to drink", pts: 2,
+          ex: {
+            clue: "句型「consider + it（虛受詞）+ adj. + to V」，真受詞必須是不定詞 to drink。",
+            words: "consider vt. 認為；healthy adj. 健康的；warm water 溫開水",
+            grammar: "it 代替後方真受詞，此處應填入不定詞 to drink。",
+            opts_trans: ["不定詞（正確）", "動名詞", "原形動詞", "第三人稱單數"],
+            why: "與虛受詞 it 呼應的真受詞須用不定詞 to V，選 to drink。",
+            trans: "Fiona 認為每天早上喝一杯溫開水很健康。"
+          }
+        }
+      ]
+    },
+    {
+      id: "sec3",
+      shortTitle: "綜合測驗",
+      title: "三、綜合測驗",
+      subtitle: "每題 3 分，共 15 分（動漫展的 Cosplay 樂趣）",
+      type: "cloze",
+      points: 15,
+      passages: [
+        {
+          id: "g4k_c",
+          title: "Cosplayers at Comic Conventions",
+          text: "At comic conventions, you can see cosplayers dressed as all kinds of characters from anime, games, or movies. Although their costumes may look very different, cosplayers have one thing __19__: they love bringing their favorite characters to life. Many find it __20__ to make their own costumes and show them to others. A comic convention is also a place __21__ fans can meet people who share their interests. If you go to one, be sure to __22__ the creative costumes and amazing performances. They can make your visit __23__. You might even feel like you’ve stepped into your favorite story.",
+          questions: [
+            {
+              id: "k19", no: 19,
+              options: ["in contrast", "in common", "in addition", "in person"],
+              ans: 1, answer: "in common", pts: 3,
+              ex: {
+                clue: "課本片語 have ... in common 表示「有……共同點」，冒號後方即說明這群人的共同熱愛。",
+                words: "have ... in common 有……共同點；bring ... to life 使……活靈活現",
+                grammar: "have one thing in common: ...（有一個共同點：……）。",
+                opts_trans: ["相比之下", "有……共同點（正確）", "此外", "親自"],
+                why: "後句說明大家都愛把喜愛的角色化為真實，可知有共同點，選 in common。",
+                trans: "雖然他們的服裝看起來很不一樣，但 cosplayer 們有一個共同點：他們都熱愛將自己喜愛的角色活靈活現帶入現實。"
+              }
+            },
+            {
+              id: "k20", no: 20,
+              options: ["excite", "excited", "exciting", "excitement"],
+              ans: 2, answer: "exciting", pts: 3,
+              ex: {
+                clue: "句型「find + it（虛受詞）+ adj. + to V」，形容「親手做服裝並展示」這件事令人興奮，用現在分詞形容詞 exciting。",
+                words: "excite vt. 使興奮；excited adj. 感到興奮的（修飾人）；exciting adj. 令人興奮的（修飾事物）",
+                grammar: "it 指代後方事件 to make their own costumes...，事物作描述對象用 -ing 形容詞。",
+                opts_trans: ["使興奮（動詞）", "感到興奮的（修飾人）", "令人興奮的（修飾事物，正確）", "興奮（名詞）"],
+                why: "描述製作並展示服裝這件事情讓人感到刺激有趣，選 exciting。",
+                trans: "許多人覺得親手製作服裝並向他人展示是一件令人興奮的事。"
+              }
+            },
+            {
+              id: "k21", no: 21,
+              options: ["which", "that", "where", "when"],
+              ans: 2, answer: "where", pts: 3,
+              ex: {
+                clue: "先行詞 a place 為地點，後方子句 fans can meet people... 主詞、動詞、受詞都完整，須用關係副詞 where。",
+                words: "share one’s interests 分享共同興趣",
+                grammar: "a place where + 完整子句（在那個地方粉絲可以遇見同好）。",
+                opts_trans: ["關代（須在子句當主詞或受詞）", "關代（須當主詞或受詞）", "關係副詞（表地點，正確）", "關係副詞（表時間）"],
+                why: "子句不缺主受詞，先行詞為地點 a place，選 where。",
+                trans: "動漫展也是一個讓粉絲能認識志同道合朋友的地方。"
+              }
+            },
+            {
+              id: "k22", no: 22,
+              options: ["break up", "break down", "check up", "check out"],
+              ans: 3, answer: "check out", pts: 3,
+              ex: {
+                clue: "課本片語 check out 表示「察看、去看看」，去動漫展別忘了去欣賞充滿創意的服裝與精彩表演。",
+                words: "check out 察看，去看看；performance n. 表演，演出",
+                grammar: "be sure to + VR，後接名詞片語 the creative costumes...。",
+                opts_trans: ["分手", "分解／故障", "檢查（健康／進度）", "察看，去看看（正確）"],
+                why: "符合參觀欣賞展覽內容的片語為 check out。",
+                trans: "如果你去參加動漫展，一定要去看看充滿創意的服裝和精彩的表演。"
+              }
+            },
+            {
+              id: "k23", no: 23,
+              options: ["unforgettable", "animated", "global", "competitive"],
+              ans: 0, answer: "unforgettable", pts: 3,
+              ex: {
+                clue: "精彩的服裝與演出能讓這趟參觀體驗變得「難忘（unforgettable）」。",
+                words: "unforgettable adj. 難忘的；make + O + adj. 使……變得……",
+                grammar: "make your visit + 形容詞補語 unforgettable。",
+                opts_trans: ["難忘的（正確）", "動畫的", "全球的", "競爭激烈的"],
+                why: "從動漫展獲得的珍貴體驗最貼切的形容詞是 unforgettable。",
+                trans: "它們能讓你的參觀體驗令人難忘。"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      id: "sec4",
+      shortTitle: "對話",
+      title: "四、對話",
+      subtitle: "每題 3 分，共 15 分（購票、付款與座位偏好實戰對話）",
+      type: "choice",
+      points: 15,
+      questions: [
+        {
+          id: "d24", no: 24,
+          stem: "Clerk: That comes to 560 dollars in total.<br>Mia: Okay. ___<br>Clerk: OK, just tap your phone on the machine right here.<br>Mia: Perfect. Thanks.",
+          options: [
+            "I’d like to use mobile payment.",
+            "Do you take cash?",
+            "Is that all for today?",
+            "We’re running a combo deal."
+          ],
+          ans: 0, answer: "I’d like to use mobile payment.", pts: 3,
+          ex: {
+            clue: "店員接著說「只要把手機靠在這台機器上感應就可以了」，可知 Mia 表示要用「行動支付」。",
+            words: "come to + 金額（總計……）；mobile payment 行動支付；tap vt. 輕觸，感應",
+            grammar: "I’d like to + VR（我想要……）。",
+            opts_trans: ["我想用行動支付。", "你們收現金嗎？", "今天就買這些嗎？", "我們現在有套餐優惠。"],
+            why: "下文提到用手機感應付款，唯有 (A) 呼應行動支付。",
+            trans: "我想使用行動支付。"
+          }
+        },
+        {
+          id: "d25", no: 25,
+          stem: "Clerk: What would you like?<br>Grace: Two tickets for Spider-Man at 10:00 a.m., please. ___<br>Clerk: Sure. Just show me your student ID.",
+          options: [
+            "Can I get a student discount?",
+            "How would you like to pay?",
+            "Are you here to pick up your tickets?",
+            "Can you tell me the way to the restroom?"
+          ],
+          ans: 0, answer: "Can I get a student discount?", pts: 3,
+          ex: {
+            clue: "店員回答「沒問題，只要出示你的學生證」，可知 Grace 詢問的是是否有「學生優惠」。",
+            words: "student discount 學生優惠折扣；student ID 學生證",
+            grammar: "Can I get a ... discount?（我可以享有……折扣嗎？）",
+            opts_trans: ["我有學生優惠嗎？", "您要怎麼付款？", "您是來取票的嗎？", "可以告訴我怎麼去洗手間嗎？"],
+            why: "要求出示學生證正是辦理學生折扣的條件，選 (A)。",
+            trans: "請問我可以享有學生優惠嗎？"
+          }
+        },
+        {
+          id: "d26", no: 26,
+          stem: "Clerk: Would you like a bag for your clothes?<br>Emma: No, thanks. But could I have a printed receipt?<br>Clerk: Certainly. ___<br>Emma: Thank you. Have a great day.",
+          options: [
+            "It’s no big deal.",
+            "I’ll print it out for you right away.",
+            "You have my attention.",
+            "Let me know if you have any questions."
+          ],
+          ans: 1, answer: "I’ll print it out for you right away.", pts: 3,
+          ex: {
+            clue: "客人請求印出紙本收據（a printed receipt），店員回答「當然，我馬上幫您印出來」。",
+            words: "printed receipt 紙本收據；print out 列印出來；right away 立刻，馬上",
+            grammar: "Certainly. I’ll print it out for you right away.",
+            opts_trans: ["這沒什麼大不了的。", "我馬上幫您印出來。", "我洗耳恭聽。", "有任何問題請告訴我。"],
+            why: "直接回應 Emma 索取紙本收據的請求，選 (B)。",
+            trans: "當然。我馬上幫您列印出來。"
+          }
+        },
+        {
+          id: "d27", no: 27,
+          stem: "Oliver: Hi, I’d like to buy a ticket for my grandmother.<br>Clerk: No problem. ___<br>Oliver: She’s 72 years old, so a senior ticket, please.<br>Clerk: Got it. That will be 150 dollars.",
+          options: [
+            "How many people are you?",
+            "What kind of ticket would you like?",
+            "Is this seat taken?",
+            "Do you mind exchanging seats with me?"
+          ],
+          ans: 1, answer: "What kind of ticket would you like?", pts: 3,
+          ex: {
+            clue: "Oliver 回覆「她 72 歲了，所以請給我敬老票」，可知店員是詢問要購買哪一種票種。",
+            words: "senior ticket 敬老票；exchange seats 換座位",
+            grammar: "What kind of + N + would you like?（您想要哪一種……？）",
+            opts_trans: ["你們有幾位？", "您要買哪一種票？", "這個位子有人坐嗎？", "您介意跟我換位子嗎？"],
+            why: "詢問票種（全票、學生票或敬老票）對應 (B)。",
+            trans: "請問您想要哪一種票？"
+          }
+        },
+        {
+          id: "d28", no: 28,
+          stem: "David: Good afternoon. One ticket for the 3:00 p.m. train to Kaohsiung, please.<br>Clerk: Sure thing. Do you have a seating preference?<br>David: ___<br>Clerk: No problem. Here’s your ticket.",
+          options: [
+            "I’d like to try it on first.",
+            "I’d like to return this item.",
+            "I’d like to check in, please.",
+            "I’d like a window seat, please."
+          ],
+          ans: 3, answer: "I’d like a window seat, please.", pts: 3,
+          ex: {
+            clue: "售票員詢問座位偏好（seating preference），買火車票的 David 回答想要靠窗的座位。",
+            words: "seating preference 座位偏好；window seat 靠窗座位",
+            grammar: "I’d like a window seat / an aisle seat, please.",
+            opts_trans: ["我想先試穿。", "我想退這個商品。", "我想辦理入住／報到。", "我想要靠窗的位子。"],
+            why: "回答搭火車的座位偏好，唯有 (D) 合理。",
+            trans: "請給我一個靠窗的座位。"
+          }
+        }
+      ]
+    },
+    {
+      id: "sec5",
+      shortTitle: "閱讀測驗",
+      title: "五、閱讀測驗",
+      subtitle: "每題 3 分，共 18 分（A 篇為臺北國際動漫節購票與入場海報，B 篇為日本夏季 Comiket 介紹）",
+      type: "cloze",
+      points: 18,
+      passages: [
+        {
+          id: "g4k_ra",
+          title: "A. TAIPEI COMIC EXHIBITION（臺北國際動漫節須知海報）",
+          text: "<p style='margin:0 0 12px'>The annual Taipei Comic Exhibition is on its way. Read the information and answer the following questions.</p><div style='border:2px solid #334155;border-radius:10px;overflow:hidden;background:#ffffff;color:#0f172a;font-size:13.5px;line-height:1.55'><div style='background:#0f172a;color:#ffffff;text-align:center;font-weight:800;font-size:18px;padding:11px 14px;letter-spacing:0.06em'>TAIPEI COMIC EXHIBITION</div><div style='display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));border-bottom:1.5px solid #94a3b8'><div style='border-right:1.5px solid #94a3b8;background:#ffffff'><div style='background:#cbd5e1;color:#0f172a;text-align:center;font-weight:800;padding:7px 12px;border-bottom:1.5px solid #94a3b8;font-size:14px'>&#9678; HOW TO BUY TICKETS</div><div style='padding:12px 14px;display:flex;flex-direction:column;gap:12px'><div style='display:flex;gap:12px;align-items:flex-start'><svg width='36' height='36' viewBox='0 0 36 36' fill='none' aria-hidden='true' style='flex-shrink:0'><rect x='4' y='5' width='28' height='24' rx='2' stroke='#0f172a' stroke-width='2'/><line x1='4' y1='11' x2='32' y2='11' stroke='#0f172a' stroke-width='2'/><rect x='8' y='15' width='4' height='4' stroke='#0f172a' stroke-width='1.5'/><rect x='8' y='22' width='4' height='4' stroke='#0f172a' stroke-width='1.5'/><line x1='15' y1='17' x2='24' y2='17' stroke='#0f172a' stroke-width='1.8'/><line x1='15' y1='24' x2='22' y2='24' stroke='#0f172a' stroke-width='1.8'/><polygon points='25,18 32,21 28,23 26,27' fill='#0f172a'/></svg><div><div style='font-weight:700;color:#0f172a'>1. ONLINE PURCHASE</div><div style='color:#334155'>Visit Famiticket or the official site. Select date &amp; ticket type.</div></div></div><div style='display:flex;gap:12px;align-items:flex-start'><svg width='36' height='36' viewBox='0 0 36 36' fill='none' aria-hidden='true' style='flex-shrink:0'><rect x='3' y='13' width='30' height='18' rx='2' stroke='#0f172a' stroke-width='2'/><rect x='6' y='5' width='24' height='14' rx='2' fill='#ffffff' stroke='#0f172a' stroke-width='2'/><circle cx='11' cy='12' r='2.5' stroke='#0f172a' stroke-width='1.5'/><path d='M23 9 C24.5 10.5, 24.5 13.5, 23 15' stroke='#0f172a' stroke-width='1.5' stroke-linecap='round'/><path d='M25.5 8 C27.5 10.5, 27.5 13.5, 25.5 16' stroke='#0f172a' stroke-width='1.5' stroke-linecap='round'/><line x1='6' y1='24' x2='14' y2='24' stroke='#0f172a' stroke-width='1.8' stroke-dasharray='3 2'/></svg><div><div style='font-weight:700;color:#0f172a'>2. PAYMENT</div><div style='color:#334155'>Securely pay via credit card, Line Pay, or convenience stores (FamiPort).</div></div></div><div style='display:flex;gap:12px;align-items:flex-start'><svg width='36' height='36' viewBox='0 0 36 36' fill='none' aria-hidden='true' style='flex-shrink:0'><path d='M4 10 H32 V15 A3 3 0 0 0 32 21 V26 H4 V21 A3 3 0 0 0 4 15 Z' stroke='#0f172a' stroke-width='2' fill='#ffffff'/><line x1='13' y1='10' x2='13' y2='26' stroke='#0f172a' stroke-width='1.8' stroke-dasharray='3 2'/><line x1='17' y1='15' x2='27' y2='15' stroke='#0f172a' stroke-width='1.8'/><line x1='17' y1='21' x2='27' y2='21' stroke='#0f172a' stroke-width='1.8'/></svg><div><div style='font-weight:700;color:#0f172a'>3. DIGITAL OR PHYSICAL TICKET</div><div style='color:#334155'>Receive E-ticket via email or collect physical tickets at convenience stores.</div></div></div></div></div><div style='background:#ffffff'><div style='background:#cbd5e1;color:#0f172a;text-align:center;font-weight:800;padding:7px 12px;border-bottom:1.5px solid #94a3b8;font-size:14px'>&#9678; HOW TO USE TICKETS</div><div style='padding:12px 14px;display:flex;flex-direction:column;gap:12px'><div style='display:flex;gap:12px;align-items:flex-start'><svg width='36' height='36' viewBox='0 0 36 36' fill='none' aria-hidden='true' style='flex-shrink:0'><path d='M18 4 C12.5 4 8 8.5 8 14 C8 21.5 18 32 18 32 C18 32 28 21.5 28 14 C28 8.5 23.5 4 18 4 Z' stroke='#0f172a' stroke-width='2'/><circle cx='18' cy='14' r='4' stroke='#0f172a' stroke-width='2'/></svg><div><div style='font-weight:700;color:#0f172a'>1. ARRIVE</div><div style='color:#334155'>Go to Taipei World Trade Center on your valid date（有效日期）.</div></div></div><div style='display:flex;gap:12px;align-items:flex-start'><svg width='36' height='36' viewBox='0 0 36 36' fill='none' aria-hidden='true' style='flex-shrink:0'><path d='M5 12 V6 H11 M25 6 H31 V12 M5 24 V30 H11 M25 30 H31 V24' stroke='#0f172a' stroke-width='2' stroke-linecap='round'/><rect x='11' y='11' width='5' height='5' stroke='#0f172a' stroke-width='1.8'/><rect x='20' y='11' width='5' height='5' stroke='#0f172a' stroke-width='1.8'/><rect x='11' y='20' width='5' height='5' stroke='#0f172a' stroke-width='1.8'/><rect x='20' y='20' width='2.5' height='2.5' fill='#0f172a'/><rect x='23' y='23' width='2.5' height='2.5' fill='#0f172a'/></svg><div><div style='font-weight:700;color:#0f172a'>2. QR CODE SCAN（掃描）</div><div style='color:#334155'>Show your E-ticket QR code or physical ticket at the entrance.</div></div></div><div style='display:flex;gap:12px;align-items:flex-start'><svg width='36' height='36' viewBox='0 0 36 36' fill='none' aria-hidden='true' style='flex-shrink:0'><circle cx='15' cy='21' r='9' stroke='#0f172a' stroke-width='2'/><polygon points='15,14.5 16.8,18.5 21,19 17.8,21.8 18.7,26 15,23.8 11.3,26 12.2,21.8 9,19 13.2,18.5' stroke='#0f172a' stroke-width='1.5' fill='none'/><path d='M21 15 L28 6 C29.5 4.5 32 6 30.5 8.5 L24 18' stroke='#0f172a' stroke-width='2' fill='#ffffff'/></svg><div><div style='font-weight:700;color:#0f172a'>3. ENTER &amp; ENJOY!</div><div style='color:#334155'>Get scanned, receive an entry stamp, and explore the exhibition.</div></div></div></div></div></div><div style='background:#e2e8f0;color:#0f172a;text-align:center;font-weight:800;padding:7px 12px;border-bottom:1.5px solid #94a3b8;font-size:14px'>&#9678; IMPORTANT NOTES</div><div style='background:#cbd5e1;padding:10px 14px;display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:8px;font-weight:600;border-bottom:1.5px solid #94a3b8'><div>&bull; Tickets are date-specific</div><div>&bull; No re-entry</div><div>&bull; One person per ticket</div><div>&bull; Follow event rules</div></div><div style='background:#e2e8f0;padding:9px 14px;text-align:center;font-weight:700;letter-spacing:0.03em;color:#0f172a'>&bull; OFFICIAL WEBSITE:<br>WWW.COMICEXPO.COM.TW</div></div>",
+          questions: [
+            {
+              id: "r29", no: 29,
+              stem: "Which payment option is NOT listed on the poster?",
+              speakText: "Which payment option is NOT listed on the poster?",
+              options: ["Credit card.", "Apple Pay.", "FamiPort.", "Line Pay."],
+              ans: 1, answer: "Apple Pay.", pts: 3,
+              ex: {
+                clue: "由海報左欄購票方式第 2 步「PAYMENT」可知，可使用的付款方式為 credit card、Line Pay 與 FamiPort，未列出 Apple Pay。",
+                words: "payment option 付款選項；list vt. 列出；convenience store 便利商店",
+                grammar: "be listed on the poster（列在海報上）。",
+                opts_trans: ["信用卡。", "Apple Pay。", "超商 FamiPort。", "Line Pay。"],
+                why: "海報第 2 點明確列出 Credit card、Line Pay 與 FamiPort，僅未提及 Apple Pay，選 (B)。",
+                trans: "下列哪一種付款方式沒有列在海報上？→ Apple Pay。"
+              }
+            },
+            {
+              id: "r30", no: 30,
+              stem: "What happens if visitors leave the exhibition and try to go back in?",
+              speakText: "What happens if visitors leave the exhibition and try to go back in?",
+              options: [
+                "They cannot enter again.",
+                "They will get a new stamp.",
+                "They can go back in anytime.",
+                "They must scan the code again."
+              ],
+              ans: 0, answer: "They cannot enter again.", pts: 3,
+              ex: {
+                clue: "海報下方 IMPORTANT NOTES 明確寫著「• No re-entry（離場後不得再次入場）」。",
+                words: "re-entry n. 再次入場；entry stamp 入場章；visitor n. 參觀者",
+                grammar: "No re-entry = They cannot enter again.",
+                opts_trans: ["他們不能再進去。", "他們會得到一個新印章。", "他們隨時可以再進去。", "他們必須再掃描一次條碼。"],
+                why: "No re-entry 即禁止重複入場，離開後就不能再進入，選 (A)。",
+                trans: "如果參觀者離開展場並想再進去，會發生什麼事？→ 他們不能再次進入。"
+              }
+            },
+            {
+              id: "r31", no: 31,
+              stem: "What happens if visitors use their July 26 tickets on July 27?",
+              speakText: "What happens if visitors use their July 26 tickets on July 27?",
+              options: [
+                "They can pay an extra fee and enter.",
+                "They need to buy new tickets to enter.",
+                "They can change the date at the front desk.",
+                "They must exchange the tickets at FamiPort."
+              ],
+              ans: 1, answer: "They need to buy new tickets to enter.", pts: 3,
+              ex: {
+                clue: "由海報「Tickets are date-specific（票券僅限指定日期使用）」及「Go to Taipei World Trade Center on your valid date（請於有效日期前往）」可知，過期或非當日票券無法入場，必須重新購票。",
+                words: "date-specific adj. 限指定日期的；valid date 有效日期；extra fee 額外費用",
+                grammar: "need to buy new tickets to enter（需要購買新票才能入場）。",
+                opts_trans: ["他們可以補差額入場。", "他們需要買新的票才能入場。", "他們可以在櫃檯改日期。", "他們必須在 FamiPort 換票。"],
+                why: "門票僅限指定有效日期使用，隔日使用無法入場，須另購新票，選 (B)。",
+                trans: "如果參觀者想在 7 月 27 日使用 7 月 26 日的門票會發生什麼事？→ 他們需要購買新票才能入場。"
+              }
+            }
+          ]
+        },
+        {
+          id: "g4k_rb",
+          title: "B. Summer Comiket（日本夏季同人誌即賣會）",
+          text: "Summer Comiket is the world’s biggest fan-made comic event. It takes place every August at Tokyo Big Sight in Odaiba. Hundreds of thousands of fans, writers, and cosplayers go to this huge event each year.<br><br>The main activity at Comiket is buying doujinshi, which are self-made comics, books, and art created by independent artists. Visitors can buy unique items directly from the creators, visit large company booths, and see people dressed up as their favorite anime characters. Some artists sell their works only at Comiket, so fans often wait in long lines to get them.<br><br>Before attending Comiket, visitors need to buy a ticket. At the event, they receive a wristband（手環）to show that they are allowed to enter. Since there are so many booths, it is helpful to plan a <strong>route</strong> to avoid getting lost. Summer in Tokyo can be very hot, so visitors should wear comfortable clothes and drink plenty of water. Bringing cash is important because some artists do not accept credit cards.",
+          questions: [
+            {
+              id: "r32", no: 32,
+              stem: "What is the main idea of the text?",
+              speakText: "What is the main idea of the text?",
+              options: [
+                "How to become a comic artist in Japan.",
+                "Why cosplay is dangerous in hot weather.",
+                "The history of the Tokyo Big Sight building.",
+                "What Summer Comiket is and tips for visiting."
+              ],
+              ans: 3, answer: "What Summer Comiket is and tips for visiting.", pts: 3,
+              ex: {
+                clue: "第一段介紹夏季 Comiket 的時間、地點與規模，第二段說明活動內容，第三段提供購票、路線規劃、防暑與帶現金等參觀建議。",
+                words: "take place 發生，舉辦；independent artist 獨立創作者；booth n. 攤位",
+                grammar: "名詞子句 What Summer Comiket is 與 tips for visiting 構成全文兩大主軸。",
+                opts_trans: ["如何在日本成為漫畫家。", "為何酷熱天氣玩角色扮演很危險。", "東京 Big Sight 建築的歷史。", "夏季 Comiket 是什麼以及參觀小技巧。"],
+                why: "全面涵蓋三段內容（活動介紹＋參觀建議）的是 (D)。",
+                trans: "這篇文章的主旨是什麼？→ 夏季 Comiket 是什麼以及參觀建議。"
+              }
+            },
+            {
+              id: "r33", no: 33,
+              stem: "What does “route” in the last paragraph mean?",
+              speakText: "What does route in the last paragraph mean?",
+              options: [
+                "the money you bring",
+                "the clothes you wear",
+                "the way you walk around",
+                "the time you get there"
+              ],
+              ans: 2, answer: "the way you walk around", pts: 3,
+              ex: {
+                clue: "最後一段寫道「Since there are so many booths, it is helpful to plan a route to avoid getting lost.（因為攤位很多，事先規劃路線能避免迷路）」，故 route 指「逛展行進的路線」。",
+                words: "route [rut] n. 路線；avoid + V-ing 避免……；get lost 迷路",
+                grammar: "avoid getting lost 為判斷 route 詞義的關鍵線索。",
+                opts_trans: ["你帶的錢", "你穿的衣服", "你逛展行走的路線", "你抵達的時間"],
+                why: "為了避免在眾多攤位中迷路而規劃的正是「行進路線」，選 (C)。",
+                trans: "最後一段中的「route」是什麼意思？→ 你四處行走的路線。"
+              }
+            },
+            {
+              id: "r34", no: 34,
+              stem: "What is true about Summer Comiket?",
+              speakText: "What is true about Summer Comiket?",
+              options: [
+                "It is easy to walk around without a plan.",
+                "Visitors can pay by credit card everywhere.",
+                "Visitors without a plan may have problems.",
+                "The event is held in August every two years."
+              ],
+              ans: 2, answer: "Visitors without a plan may have problems.", pts: 3,
+              ex: {
+                clue: "文末提醒事先買票、規劃路線以免迷路、準備現金與防曬補水，可知沒有規劃的參觀者容易遇到麻煩（例如迷路或無法付款）。",
+                words: "be held 被舉辦；accept credit cards 接受信用卡",
+                grammar: "takes place every August（每年八月舉辦），非每兩年一次。",
+                opts_trans: ["沒規劃也能輕鬆逛完。", "參觀者到哪裡都能刷信用卡。", "沒有規劃的參觀者可能會遇到問題。", "活動每兩年八月舉辦一次。"],
+                why: "(A) 與 avoid getting lost 相反、(B) 與 some artists do not accept credit cards 相反、(D) 與 every August 相反，故選 (C)。",
+                trans: "關於夏季 Comiket，下列何者正確？→ 沒有事先規劃的參觀者可能會遇到困難。"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      id: "sec6",
+      shortTitle: "填充",
+      title: "六、填充",
+      subtitle: "每格 2 分，共 10 分",
+      type: "fill",
+      points: 10,
+      questions: [
+        {
+          id: "f35", no: 35,
+          cn: "我打算在門票賣完前，儘快去看那個新的藝術展。",
+          en: "I plan to see that new art show ((0)) ((1)) ((2)) I can before the tickets sell out.",
+          blanks: [
+            {label: "(a)", ans: "as", accept: ["as"]},
+            {label: "", ans: "soon", accept: ["soon"]},
+            {label: "", ans: "as", accept: ["as"]}
+          ],
+          pts: 2,
+          ex: {
+            clue: "「盡可能快」使用課本片語 as soon as one can，句中主詞為 I 故寫為 as soon as I can。",
+            words: "as soon as one can 盡可能快；art show 藝術展；sell out 賣完",
+            grammar: "plan to + VR（打算做……）；as soon as + 主詞 + can。",
+            trans: "我計畫在門票售罄之前，盡快去看那場新的藝術展。"
+          }
+        },
+        {
+          id: "f36", no: 36,
+          cn: "在咖啡廳聊了幾個小時後，我們發現彼此很合得來。",
+          en: "We found that we got along really well after chatting for a ((0)) ((1)) hours in the café.",
+          blanks: [
+            {label: "(c)", ans: "couple", accept: ["couple"]},
+            {label: "", ans: "of", accept: ["of"]}
+          ],
+          pts: 2,
+          ex: {
+            clue: "「幾個、兩三個」使用固定片語 a couple of（題幹已提供前面的 a）。",
+            words: "a couple of 幾個，兩三個；get along well 相處融洽；chat vi. 聊天",
+            grammar: "for a couple of hours（持續幾個小時）。",
+            trans: "在咖啡廳聊了幾個小時後，我們發現彼此非常合得來。"
+          }
+        }
+      ]
+    },
+    {
+      id: "sec7",
+      shortTitle: "句子重組",
+      title: "七、句子重組",
+      subtitle: "每題 3 分，共 6 分",
+      type: "sentence",
+      points: 6,
+      questions: [
+        {
+          id: "s37", no: 37,
+          task: "relaxing / finds / My sister / to watch cartoons after school / it（句子重組）",
+          answer: "My sister finds it relaxing to watch cartoons after school.",
+          accept: [
+            "My sister finds it relaxing to watch cartoons after school."
+          ],
+          pts: 3,
+          ex: {
+            clue: "主詞為大寫開頭的 My sister，動詞 finds 後接虛受詞 it、受詞補語 relaxing，再將真受詞 to watch cartoons after school 放到句尾。",
+            words: "relaxing adj. 令人放鬆的；cartoon n. 卡通",
+            grammar: "S + find + it（虛受詞）+ adj. + to V（真受詞）。",
+            trans: "我妹妹覺得放學後看卡通很放鬆。"
+          }
+        },
+        {
+          id: "s38", no: 38,
+          task: "fought / that big fire last night / bravely / How / the firefighters（句子重組）",
+          answer: "How bravely the firefighters fought that big fire last night!",
+          accept: [
+            "How bravely the firefighters fought that big fire last night!"
+          ],
+          pts: 3,
+          ex: {
+            clue: "感嘆句以大寫 How 開頭，後接強調的副詞 bravely，再接主詞 the firefighters、動詞 fought 與受詞時間 that big fire last night!。",
+            words: "bravely adv. 勇敢地；firefighter n. 消防員；fight-fought-fought 對抗",
+            grammar: "How + adv. + S + V + O!",
+            trans: "消防員昨晚對抗那場大火時是多麼英勇啊！"
+          }
+        }
+      ]
+    }
+  ]
+};
+</script>
+<script src="../assets/exam-engine.js"></script>
+</body>
+</html>
