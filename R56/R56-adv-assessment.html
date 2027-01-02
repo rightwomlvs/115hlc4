@@ -1,0 +1,790 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>R56 第 5～6 課複習｜進階評量（翰林技英 Choice 第四冊）</title>
+<link rel="stylesheet" href="../assets/exam-engine.css">
+<style>
+  .passage .ptitle:has(.rc-body) > span{width:100%}
+  .passage p:empty{display:none}
+  .rc-title{font-weight:700;color:var(--accent-dark);font-size:15px;margin-bottom:8px;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:6px}
+  .rc-body{font-weight:400;color:#1f2430;font-size:14.8px;line-height:1.8}
+  .rc-body p{margin:0 0 8px}
+  .rc-body p:last-child{margin-bottom:0}
+  .guide-card{background:#fff;border:2px solid #334155;border-radius:12px;overflow:hidden;margin:10px 0 8px;box-shadow:0 3px 10px rgba(15,23,42,.07)}
+  .guide-head{background:linear-gradient(135deg,#86198f 0%,#a21caf 100%);color:#fff;text-align:center;padding:12px 14px}
+  .guide-head h3{margin:0 0 4px;font-size:17.5px;font-weight:800;color:#fff;letter-spacing:.02em}
+  .guide-meta{font-size:13.2px;color:#fdf4ff;font-weight:500}
+  .guide-body{padding:12px 14px;font-size:13.6px;line-height:1.65;color:#1e293b}
+  .guide-table-wrap{overflow-x:auto;margin-bottom:10px}
+  .guide-table{width:100%;border-collapse:collapse;font-size:13.2px;min-width:480px}
+  .guide-table th,.guide-table td{border:1px solid #cbd5e1;padding:7px 9px;text-align:left;vertical-align:middle}
+  .guide-table th{background:#f8fafc;font-weight:800;color:#0f172a;text-align:center}
+  .guide-table td:nth-child(2),.guide-table td:nth-child(3){text-align:center;font-weight:700;font-family:ui-monospace,SFMono-Regular,Consolas,monospace}
+  .guide-table td:first-child{font-weight:700;color:#0f172a}
+  .guide-sec{margin-top:8px;padding-top:8px;border-top:1px dashed #cbd5e1}
+  .guide-sec-title{font-weight:800;color:#86198f;font-size:13.8px;margin-bottom:4px}
+  .guide-list{margin:0;padding-left:18px;font-size:13.3px;line-height:1.62;color:#1e293b}
+  .guide-list li{margin-bottom:3px}
+  @media print{.guide-card{border-color:#000 !important;box-shadow:none !important}.guide-head{background:#f3f4f6 !important;color:#000 !important;border-bottom:1.5px solid #000}.guide-head h3,.guide-meta,.guide-sec-title{color:#000 !important}.guide-table th{background:#f3f4f6 !important}}
+</style>
+</head>
+<body>
+<div id="exam-root"></div>
+<script>
+"use strict";
+window.EXAM_META = {
+  unit: "R56",
+  unitEn: "Review: Lessons 5–6",
+  unitZh: "第 5～6 課複習（L05 超市行銷戰＋L06 動漫展冒險）｜進階評量卷：作答、計分、四類詳解與 A4 列印",
+  badge: "Review L5–L6｜115下 技高英文 Choice 版（四）進階評量（第 9 回）",
+  theme: "fuchsia",
+  mode: "standard",
+  gateKey: "assessments_adv",
+  homeUrl: "../index.html",
+  configUrl: "../config.json",
+  sourceNote: "題目來源：翰林出版 115 下技高英文 Choice 版（四）進階評量 L05～L06（第 5～6 課複習）。本頁面為互動教學練習教材，僅供課堂使用。"
+};
+
+window.DATA = {
+  num: 9,
+  en: "Review: Lessons 5–6",
+  zh: "第 5～6 課複習（L05 The Supermarket War / L06 My Comic-Con Adventures）",
+  sections: [
+    {
+      id: "sec1",
+      shortTitle: "文意字彙",
+      title: "一、文意字彙",
+      subtitle: "每題 2 分，共 20 分（1～7 題依句意選字；8～10 題選出與畫底線字意思最接近的答案）",
+      type: "choice",
+      points: 20,
+      questions: [
+        {
+          id: "v1", no: 1,
+          stem: "One useful ___ of the new shopping app is that users can track their orders（追蹤訂單）in real time.",
+          options: ["branch", "feature", "profit", "location"],
+          ans: 1, answer: "feature", pts: 2,
+          ex: {
+            clue: "這款新購物應用程式的一項實用「功能／特色」是使用者能即時追蹤訂單。",
+            words: "feature [ˋfitʃɚ] n. [C] 特色，功能；track one’s order 追蹤訂單；in real time 即時地",
+            grammar: "is that + 名詞子句（說明該功能的內容）。",
+            opts_trans: ["分店，樹枝", "特色，功能", "利潤", "地點"],
+            why: "形容 App 具備的功能特點，只有 feature 符合語意。",
+            trans: "這款新購物應用程式的一項實用功能是使用者可以即時追蹤訂單。"
+          }
+        },
+        {
+          id: "v2", no: 2,
+          stem: "The supermarket provides a home ___ service for customers who order groceries online.",
+          options: ["display", "policy", "celebration", "delivery"],
+          ans: 3, answer: "delivery", pts: 2,
+          ex: {
+            clue: "這家超市為網路訂購生鮮雜貨的顧客提供「宅配／到府配送」服務（home delivery service）。",
+            words: "delivery [dɪˋlɪvərɪ] n. [U, C] 遞送，宅配；groceries n. [pl.] 生鮮食品雜貨",
+            grammar: "who order groceries online 為關係子句修飾 customers。",
+            opts_trans: ["陳列，展示", "政策", "慶祝", "遞送，宅配"],
+            why: "線上買菜對應送貨到府服務，必選 delivery。",
+            trans: "這家超市為在網路上訂購日用品的顧客提供宅配到府服務。"
+          }
+        },
+        {
+          id: "v3", no: 3,
+          stem: "Drivers should ___ a safe distance from the car ahead to prevent（預防，阻止）accidents.",
+          options: ["maintain", "disappoint", "conclude", "encourage"],
+          ans: 0, answer: "maintain", pts: 2,
+          ex: {
+            clue: "駕駛人應該與前車「保持」安全距離以預防事故發生。",
+            words: "maintain [menˋten] vt. 維持，保持；safe distance 安全距離；prevent vt. 預防",
+            grammar: "to prevent accidents 表目的。",
+            opts_trans: ["維持，保持", "使失望", "下結論", "鼓勵"],
+            why: "搭配 a safe distance（安全距離），固定動詞為 maintain。",
+            trans: "駕駛人應該與前車保持安全距離，以預防車禍發生。"
+          }
+        },
+        {
+          id: "v4", no: 4,
+          stem: "Although the first book was not successful, the later books in the ___ attracted many young readers.",
+          options: ["atmosphere", "approach", "series", "loyalty"],
+          ans: 2, answer: "series", pts: 2,
+          ex: {
+            clue: "雖然第一本書不太成功，但該「系列」後來的幾本書吸引了許多年輕讀者。",
+            words: "series [ˋsɪrɪz] n. [C] 系列（單複數同形）；attract vt. 吸引",
+            grammar: "Although 引導讓步副詞子句。",
+            opts_trans: ["氣氛", "方法，靠近", "系列", "忠誠度"],
+            why: "由 the first book 與 the later books 可知指同一套書籍系列，選 series。",
+            trans: "雖然第一本書並不成功，但這套系列中後來的幾本書吸引了許多年輕讀者。"
+          }
+        },
+        {
+          id: "v5", no: 5,
+          stem: "In this ___ of her travel program, the host visits several traditional markets in Taiwan.",
+          options: ["contrast", "episode", "costume", "animation"],
+          ans: 1, answer: "episode", pts: 2,
+          ex: {
+            clue: "在她的旅遊節目這一「集」中，主持人造訪了台灣的幾座傳統市場。",
+            words: "episode [ˋɛpə͵sod] n. [C]（節目或影集的）一集；host n. 主持人；traditional market 傳統市場",
+            grammar: "In this episode of ...（在……的這一集中）。",
+            opts_trans: ["對比", "一集（節目／劇集）", "服裝，裝扮", "動畫"],
+            why: "指旅遊節目（travel program）的某一集內容，故選 episode。",
+            trans: "在她旅遊節目的這一集中，主持人造訪了台灣的幾個傳統市場。"
+          }
+        },
+        {
+          id: "v6", no: 6,
+          stem: "After reviewing the test results, the research team came to the ___ that the medicine was safe.",
+          options: ["commercial", "battle", "exhibition", "conclusion"],
+          ans: 3, answer: "conclusion", pts: 2,
+          ex: {
+            clue: "固定片語 come to the conclusion that ...（得出……的結論）。",
+            words: "conclusion [kənˋkluʒən] n. [C] 結論；come to the conclusion 得出結論；review vt. 檢視",
+            grammar: "that the medicine was safe 為同位語子句說明 conclusion 的內容。",
+            opts_trans: ["商業廣告", "戰役", "展覽", "結論"],
+            why: "檢視測試結果後推論藥物安全，固定搭配為 come to the conclusion。",
+            trans: "在檢視測試結果後，研究團隊得出這項藥物是安全的結論。"
+          }
+        },
+        {
+          id: "v7", no: 7,
+          stem: "The process of applying to this university is highly ___, and only a few students can succeed.",
+          options: ["competitive", "international", "current", "physical"],
+          ans: 0, answer: "competitive", pts: 2,
+          ex: {
+            clue: "申請這所大學的過程「競爭非常激烈」，只有少數學生能錄取成功。",
+            words: "competitive [kəmˋpɛtətɪv] adj. 競爭激烈的；apply to 申請；process n. 過程",
+            grammar: "副詞 highly 修飾形容詞 competitive（高度競爭的）。",
+            opts_trans: ["競爭激烈的", "國際的", "目前的", "實體的，身體的"],
+            why: "後方提到只有極少數人成功，可見競爭程度極高，選 competitive。",
+            trans: "申請這所大學的過程競爭非常激烈，只有少數學生能成功。"
+          }
+        },
+        {
+          id: "v8", no: 8,
+          stem: "（同義字）Hundreds of doctors attended the <u>convention</u> to discuss new ways to treat heart disease.",
+          options: ["contest", "journey", "meeting", "company"],
+          ans: 2, answer: "meeting", pts: 2,
+          ex: {
+            clue: "畫底線字 convention（大型專業會議，大會）最接近 meeting（會議）。",
+            words: "convention [kənˋvɛnʃən] n. [C] 大會，大型會議（SYN meeting）；treat vt. 治療；heart disease 心臟病",
+            grammar: "attend a convention 參加會議；to discuss ... 不定詞表目的。",
+            opts_trans: ["比賽", "旅程", "會議", "公司；陪伴"],
+            why: "數百位醫生齊聚討論醫療新方法的大會，選 meeting。",
+            trans: "數百位醫生出席了這場會議，討論治療心臟病的新方法。"
+          }
+        },
+        {
+          id: "v9", no: 9,
+          stem: "（同義字）Offering discounts to first-time customers is part of the store’s <u>strategy</u> for increasing sales.",
+          options: ["plan", "failure", "reason", "energy"],
+          ans: 0, answer: "plan", pts: 2,
+          ex: {
+            clue: "畫底線字 strategy（策略，計策）最接近 plan（計畫，方案）。",
+            words: "strategy [ˋstrætədʒɪ] n. [C] 策略（SYN plan）；discount n. 折扣；first-time customer 首購顧客",
+            grammar: "動名詞片語 Offering discounts ... 作單數主詞。",
+            opts_trans: ["計畫，方案", "失敗", "理由", "能量"],
+            why: "提升業績的行銷策略即為行銷計畫，選 plan。",
+            trans: "提供首次消費顧客折扣是這家店提升銷售額策略的一部分。"
+          }
+        },
+        {
+          id: "v10", no: 10,
+          stem: "（同義字）The city government hired a famous singer to <u>promote</u> the city as a tourist destination（觀光勝地）.",
+          options: ["grab", "advertise", "destroy", "receive"],
+          ans: 1, answer: "advertise", pts: 2,
+          ex: {
+            clue: "畫底線字 promote（推廣，宣傳）與 advertise（宣傳，打廣告）同義。",
+            words: "promote [prəˋmot] vt. 宣傳，推廣（SYN advertise）；tourist destination 觀光勝地；hire vt. 聘請",
+            grammar: "hire sb. to VR（聘請某人做……）。",
+            opts_trans: ["抓取", "宣傳，登廣告", "摧毀", "收到"],
+            why: "市府請歌手代言推廣城市觀光，promote = advertise。",
+            trans: "市政府聘請了一位知名歌手來宣傳這座城市作為觀光勝地。"
+          }
+        }
+      ]
+    },
+    {
+      id: "sec2",
+      shortTitle: "語法測驗",
+      title: "二、語法測驗",
+      subtitle: "每題 2 分，共 16 分（核心文法：How/What 感嘆句、虛受詞 it、強調句 It is/was ... that ...、suggest/require 假設語氣、have difficulty V-ing）",
+      type: "choice",
+      points: 16,
+      questions: [
+        {
+          id: "g11", no: 11,
+          stem: "The firefighters saved several people from the burning building. How ___ they acted!",
+          options: ["bravely", "brave", "a brave", "was bravely"],
+          ans: 0, answer: "bravely", pts: 2,
+          ex: {
+            clue: "感嘆句使用一般動詞 acted（表現／行動），故須選用副詞 bravely 修飾動作：How + adv. + S + V!。",
+            words: "firefighter n. 消防員；burning building 起火的建築；bravely adv. 勇敢地",
+            grammar: "How + 副詞 + 主詞 + 一般動詞！",
+            opts_trans: ["副詞（正確）", "形容詞（錯）", "冠詞加形容詞（錯）", "多餘 be 動詞（錯）"],
+            why: "acted 為一般動詞，須由副詞 bravely 修飾。",
+            trans: "消防員從起火的大樓救出了好幾個人。他們的表現真是太勇敢了！"
+          }
+        },
+        {
+          id: "g12", no: 12,
+          stem: "The new signs made it easy for tourists ___ the restrooms.",
+          options: ["find", "finding", "found", "to find"],
+          ans: 3, answer: "to find", pts: 2,
+          ex: {
+            clue: "虛受詞 it 結構：S + make + it + adj. + for sb. + to V；it 代表後方的真受詞不定詞片語 to find the restrooms。",
+            words: "sign n. 標示，路牌；restroom n. 洗手間",
+            grammar: "make + it（虛受詞）+ adj. + for 人 + to VR（真受詞）。",
+            opts_trans: ["原形動詞（錯）", "現在分詞（錯）", "過去分詞（錯）", "不定詞（正確）"],
+            why: "虛受詞後對應的真受詞必須為不定詞 to V，故選 to find。",
+            trans: "新的標示讓遊客很容易找到洗手間。"
+          }
+        },
+        {
+          id: "g13", no: 13,
+          stem: "It was one week later ___ the company finally sent me a reply.",
+          options: ["who", "which", "that", "where"],
+          ans: 2, answer: "that", pts: 2,
+          ex: {
+            clue: "分裂強調句：It is/was + [強調部分] + that/who + 其餘部分；強調時間副詞 one week later（非人），連接詞必須用 that。",
+            words: "reply n. 回覆，回信；finally adv. 終於",
+            grammar: "It was + 時間片語 + that + S + V（不可用 when 或 which 替代標準強調句結構）。",
+            opts_trans: ["僅用於強調人", "不可用於強調時間副詞", "that（正確）", "不可用於強調時間"],
+            why: "強調時間副詞片語 one week later，標準強調句固定用 that。",
+            trans: "正是在一週後，那家公司才終於寄給我回覆。"
+          }
+        },
+        {
+          id: "g14", no: 14,
+          stem: "The coach suggested that Chloe ___ a short break before continuing the training.",
+          options: ["takes", "take", "took", "to take"],
+          ans: 1, answer: "take", pts: 2,
+          ex: {
+            clue: "句型：suggest + that + S + (should) + VR；Chloe 雖為三單主詞，省略 should 後仍須填入原形動詞 take。",
+            words: "take a short break 短暫休息一下；continue vt. 繼續",
+            grammar: "建議動詞 suggest 後接 that 子句須使用原形動詞。",
+            opts_trans: ["三單動詞（錯）", "原形動詞（正確）", "過去式（錯）", "不定詞（錯）"],
+            why: "套用 suggest that + S + VR 句型，必選原形動詞 take。",
+            trans: "教練建議 Chloe 在繼續訓練前先短暫休息一下。"
+          }
+        },
+        {
+          id: "g15", no: 15,
+          stem: "We didn’t expect our hotel room to have a balcony. ___ pleasant surprise!",
+          options: ["What a", "This", "So a", "How"],
+          ans: 0, answer: "What a", pts: 2,
+          ex: {
+            clue: "感嘆句後方為單數可數名詞片語 pleasant surprise（adj. + 單數可數名詞），故以 What a 引導（省略了 it is）。",
+            words: "balcony n. 陽台；pleasant surprise 令人愉快的驚喜；expect sb./sth. to VR 預期……",
+            grammar: "What + a/an + adj. + 單數可數名詞 (+ S + V)!。",
+            opts_trans: ["What a（正確）", "指示代名詞（非感嘆句）", "錯誤語序", "How 後接形容詞／副詞"],
+            why: "surprise 在此作可數名詞（a pleasant surprise），必須選 What a。",
+            trans: "我們沒想到飯店房間會有陽台。真是個令人開心的驚喜！"
+          }
+        },
+        {
+          id: "g16", no: 16,
+          stem: "The contract（合約）requires that the rent ___ on the first day of every month.",
+          options: ["pays", "to pay", "be paid", "paid"],
+          ans: 2, answer: "be paid", pts: 2,
+          ex: {
+            clue: "要求類動詞 require + that + S + (should) + VR；房租（the rent）是「被繳納」，故用被動原形 be paid。",
+            words: "contract n. 合約；require vt. 要求，規定；rent n. 租金",
+            grammar: "require that + S + (should) + be + Vpp（被動假設原形）。",
+            opts_trans: ["三單主動（錯）", "不定詞（錯）", "被動原形（正確）", "過去分詞缺 be（錯）"],
+            why: "主詞 the rent 無法主動付款，須用被動語態並保留原形 be，選 be paid。",
+            trans: "合約規定房租必須在每個月的第一天繳納。"
+          }
+        },
+        {
+          id: "g17", no: 17,
+          stem: "I found ___ unusual for Matt to stay after school to study.",
+          options: ["him", "that", "it", "this"],
+          ans: 2, answer: "it", pts: 2,
+          ex: {
+            clue: "虛受詞結構：find + it（虛受詞）+ adj. + for 人 + to V（真受詞）。空格只能填入 it。",
+            words: "unusual adj. 不尋常的；stay after school 放學後留下來",
+            grammar: "S + find + it + adj. + for sb. + to VR。",
+            opts_trans: ["人稱代名詞（錯）", "不可作虛受詞", "虛受詞 it（正確）", "不可作虛受詞"],
+            why: "英文中虛受詞固定由 it 擔任。",
+            trans: "我覺得 Matt 放學後留下來念書很不尋常。"
+          }
+        },
+        {
+          id: "g18", no: 18,
+          stem: "Many students have difficulty ___ awake during the first class if they didn’t get enough sleep.",
+          options: ["stay", "staying", "to stay", "stayed"],
+          ans: 1, answer: "staying", pts: 2,
+          ex: {
+            clue: "固定片語 have difficulty (in) + V-ing（做……有困難），後方接動名詞 staying；stay awake 保持清醒。",
+            words: "have difficulty + V-ing 做……有困難；stay awake 保持清醒",
+            grammar: "difficulty (in) + 動名詞 V-ing。",
+            opts_trans: ["原形動詞（錯）", "動名詞（正確）", "不定詞（錯）", "過去分詞（錯）"],
+            why: "套用 have difficulty + V-ing 搭配，故選 staying。",
+            trans: "許多學生如果睡眠不足，在第一節課就很難保持清醒。"
+          }
+        }
+      ]
+    },
+    {
+      id: "sec3",
+      shortTitle: "綜合測驗",
+      title: "三、綜合測驗",
+      subtitle: "每題 2 分，共 10 分（依短文文意選出最適合空格的答案，點擊數字可跳轉詳解）",
+      type: "cloze",
+      points: 10,
+      passages: [
+        {
+          id: "p1",
+          title: "綜合測驗（第 19～23 題）",
+          text: "Attending a comic convention can be an exciting adventure, especially for anime fans. To make the most of the experience, experts suggest that visitors __19__ some plans before the event. First, fans can check online to find out which booths（攤位）sell the __20__ merchandise they want. Some popular items may sell out quickly, so it’s a good idea to arrive early. __21__, popular booths often attract huge crowds, and fans may have to wait in long lines. During the event, visitors should also __22__ signs announcing special activities or changes to the schedule. Lastly, __23__ is important because some small stalls may not accept credit cards or mobile payments. With a little preparation, fans can enjoy an unforgettable day at a convention.",
+          questions: [
+            {
+              id: "k19", no: 19,
+              options: ["make", "made", "making", "to make"],
+              ans: 0, answer: "make", pts: 2,
+              ex: {
+                clue: "suggest + that + S + (should) + VR，專家建議參觀者事先擬定計畫，省略 should 接原形動詞 make。",
+                words: "make the most of 充分利用；make plans 擬定計畫",
+                grammar: "suggest that + visitors + (should) + make。",
+                opts_trans: ["原形動詞（正確）", "過去式（錯）", "現在分詞（錯）", "不定詞（錯）"],
+                why: "符合建議類動詞後接 that 子句原形動詞規則，選 make。",
+                trans: "為了盡情享受這趟體驗，專家建議參觀者在活動前先做些計畫。"
+              }
+            },
+            {
+              id: "k20", no: 20,
+              options: ["disappointing", "unique", "loyal", "located"],
+              ans: 1, answer: "unique", pts: 2,
+              ex: {
+                clue: "粉絲上網查詢哪些攤位販售他們想要的「獨特」周邊商品（且熱門商品很快賣完）。",
+                words: "unique [juˋnik] adj. 獨特的，獨一無二的；booth n. 攤位；merchandise n. [U] 商品，周邊",
+                grammar: "形容詞 unique 修飾不可數名詞 merchandise。",
+                opts_trans: ["令人失望的", "獨特的", "忠誠的", "位於……的"],
+                why: "動漫展攤位常販售限量或獨特周邊，選 unique。",
+                trans: "首先，粉絲可以先上網查看哪些攤位販售他們想要的獨特商品。"
+              }
+            },
+            {
+              id: "k21", no: 21,
+              options: ["What’s more", "For instance", "For this reason", "In the end"],
+              ans: 0, answer: "What’s more", pts: 2,
+              ex: {
+                clue: "前句說「熱門商品可能很快賣光，早點到比較好」，接著補充說明「此外／更重要的是（What’s more），熱門攤位常吸引大批人潮，可能需要排長隊」。",
+                words: "what’s more 此外，更重要的是；attract huge crowds 吸引大批人潮；wait in line 排隊",
+                grammar: "What’s more 置於句首加逗號，引導遞進補充原因。",
+                opts_trans: ["此外，更重要的是", "例如", "基於這個理由", "最後"],
+                why: "並列補充另一個應對熱門攤位的注意事項（不只會賣完、還要排隊），選 (A) What’s more。",
+                trans: "此外，熱門攤位經常吸引大量人潮，粉絲可能得排長隊等候。"
+              }
+            },
+            {
+              id: "k22", no: 22,
+              options: ["stand out", "break down", "pick up", "look out for"],
+              ans: 3, answer: "look out for", pts: 2,
+              ex: {
+                clue: "活動期間參觀者也應該「留意」公告特別活動或行程變更的告示牌。",
+                words: "look out for 留意，注意；stand out 顯眼，脫穎而出；break down 故障，打破；pick up 撿起，接載",
+                grammar: "announcing ... 為現在分詞片語主動修飾 signs。",
+                opts_trans: ["顯眼，突出", "故障，打破", "撿起，接送", "留意，注意"],
+                why: "在會場內應隨時留意活動異動告示，故選 (D) look out for。",
+                trans: "在活動期間，參觀者也應該留意公告特別活動或時程變動的告示牌。"
+              }
+            },
+            {
+              id: "k23", no: 23,
+              options: ["booking a ticket", "asking for directions", "carrying enough cash", "shopping online"],
+              ans: 2, answer: "carrying enough cash", pts: 2,
+              ex: {
+                clue: "後方說明「因為有些小攤販不接受信用卡或行動支付」，可見「攜帶足夠的現金」很重要。",
+                words: "stall n. 攤位；mobile payment 行動支付；cash n. [U] 現金",
+                grammar: "動名詞片語 carrying enough cash 作單數主詞，搭配 is。",
+                opts_trans: ["訂票", "問路", "攜帶足夠現金（正確）", "線上購物"],
+                why: "因為小攤不能刷卡或用行動支付，最直接需要的就是現金，選 (C)。",
+                trans: "最後，攜帶足夠的現金很重要，因為有些小攤位可能不接受信用卡或行動支付。"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      id: "sec4",
+      shortTitle: "對話測驗",
+      title: "四、對話",
+      subtitle: "每題 3 分，共 15 分（根據對話選出最適當的答案）",
+      type: "choice",
+      points: 15,
+      questions: [
+        {
+          id: "d24", no: 24,
+          stem: "Traveler: Excuse me. ___<br>Customs officer: Sure. May I see your passport, boarding pass（登機證）, and the tax refund（退稅）forms?<br>Traveler: Here they are. Do you need to see the items too?<br>Customs officer: Maybe. Please keep them with you in case customs（海關）officers need to check them.",
+          options: [
+            "I’d like to get a tax refund for these items.",
+            "Can I exchange money here?",
+            "I’ll be here for five days.",
+            "Where are you flying today?"
+          ],
+          ans: 0, answer: "I’d like to get a tax refund for these items.", pts: 3,
+          ex: {
+            clue: "海關官員回覆「當然可以，請出示您的護照、登機證以及退稅單（tax refund forms）」，可知旅客一開始要求辦理退稅。",
+            words: "tax refund 退稅；customs officer 海關官員；boarding pass 登機證；in case 萬一，以防",
+            grammar: "in case + S + V（以防……）。",
+            opts_trans: ["我想為這些物品辦理退稅（正確）。", "我可以在這裡換錢嗎？", "我會在這裡待五天。", "你今天要飛去哪裡？"],
+            why: "唯有 (A) 提及退稅，能精準銜接海關索取退稅單的回答。",
+            trans: "旅客：不好意思，我想為這些物品辦理退稅。<br>海關人員：好的，請讓我看一下您的護照、登機證和退稅單好嗎？<br>旅客：在這裡。您也需要看這些物品嗎？<br>海關人員：可能需要，請隨身帶著，以防海關人員需要檢查。"
+          }
+        },
+        {
+          id: "d25", no: 25,
+          stem: "Clerk: One ticket to Taichung, leaving at 10:15. ___<br>Customer: A window seat, please.<br>Clerk: No problem. Here’s your ticket.",
+          options: [
+            "Would you like a printed receipt?",
+            "Do you need a student ticket?",
+            "Do you have a seating preference?",
+            "How would you like to pay?"
+          ],
+          ans: 2, answer: "Do you have a seating preference?", pts: 3,
+          ex: {
+            clue: "顧客回答「請給我靠窗座位（A window seat, please.）」，可見售票員問「您有座位偏好嗎？」。",
+            words: "seating preference 座位偏好；window seat 靠窗座位；printed receipt 紙本收據",
+            grammar: "leaving at 10:15 為現在分詞片語修飾 ticket（表班次時間）。",
+            opts_trans: ["您需要紙本收據嗎？", "您需要學生票嗎？", "您有座位偏好嗎（正確）？", "您想如何付款？"],
+            why: "針對靠窗／靠走道座位提問，選 (C)。",
+            trans: "售票員：一張十點十五分前往台中的車票。請問您有座位偏好嗎？<br>顧客：請給我靠窗的座位。<br>售票員：沒問題，這是您的車票。"
+          }
+        },
+        {
+          id: "d26", no: 26,
+          stem: "Clerk: Would you like a loyalty card? You can collect points every time you shop here.<br>Customer: How much do I need to spend to earn one point?<br>Clerk: ___ You can exchange your points for shopping bags or travel mugs.<br>Customer: Sounds good. I’ll take one.",
+          options: [
+            "It’s easy to sign up for a membership.",
+            "You get one point for every NT$100 you spend.",
+            "It should arrive in three days.",
+            "We offer free delivery for orders over NT$599."
+          ],
+          ans: 1, answer: "You get one point for every NT$100 you spend.", pts: 3,
+          ex: {
+            clue: "顧客問「需要消費多少才能獲得一點？」，店員自然直接說明集點標準「每消費新台幣 100 元可得一點」。",
+            words: "loyalty card 會員集點卡；travel mug 隨行杯；exchange A for B 以 A 兌換 B",
+            grammar: "for every NT$100 (that) you spend。",
+            opts_trans: ["註冊會員很簡單。", "每消費新台幣 100 元即可獲得一點（正確）。", "它應該會在三天內送達。", "訂單滿 599 元免運費。"],
+            why: "直接回答「多少錢累積一點」，唯有 (B) 切題。",
+            trans: "店員：您想要辦一張集點卡嗎？每次在這裡購物都能集點。<br>顧客：我需要消費多少才能賺到一點？<br>店員：每消費新台幣 100 元可得一點，您可以用點數兌換購物袋或隨行杯。<br>顧客：聽起來不錯，那我辦一張。"
+          }
+        },
+        {
+          id: "d27", no: 27,
+          stem: "Adam: Look! This ice cream is buy one, get one free. Want to share?<br>Rosaline: Sure. But the sign says the deal is only for members.<br>Adam: No problem! ___<br>Rosaline: Then we’re all set. Let’s get two boxes.",
+          options: [
+            "That’s good to know.",
+            "It really fits me.",
+            "I have a membership card.",
+            "I’m glad you asked."
+          ],
+          ans: 2, answer: "I have a membership card.", pts: 3,
+          ex: {
+            clue: "Rosaline 提醒「牌子上寫這項優惠僅限會員」，Adam 馬上說「沒問題！我有會員卡」，兩人才說「那就沒問題了，拿兩盒吧」。",
+            words: "buy one, get one free 買一送一；membership card 會員卡；all set 準備就緒",
+            grammar: "the deal is only for members（優惠僅限會員）。",
+            opts_trans: ["知道這件事真好。", "這真的很適合我。", "我有會員卡（正確）。", "很高興你問了。"],
+            why: "解決「僅限會員」限制的唯一合理回應是 (C) 我有會員卡。",
+            trans: "Adam：你看！這款冰淇淋買一送一，要一起分嗎？<br>Rosaline：好啊，但告示寫說這優惠只限會員。<br>Adam：沒問題！我有會員卡。<br>Rosaline：那我們就搞定了，拿兩盒吧。"
+          }
+        },
+        {
+          id: "d28", no: 28,
+          stem: "Melody: Hello. Can I get one of those badges（徽章）?<br>Desk staff: You can get one if you spend over NT$1,000 at our booth.<br>Melody: Great! ___<br>Desk staff: Perfect. You can choose your favorite character.",
+          options: [
+            "Here’s my receipt.",
+            "Let me take a picture of it.",
+            "How much do I owe you?",
+            "I haven’t downloaded the game yet."
+          ],
+          ans: 0, answer: "Here’s my receipt.", pts: 3,
+          ex: {
+            clue: "櫃台人員說「只要在本攤位消費滿千元就能獲得一個徽章」，Melody 很開心地遞出消費憑證「這是我的收據」，工作人員便請她挑選角色。",
+            words: "badge n. 徽章；receipt n. 收據；character n. 角色",
+            grammar: "spend over NT$1,000 消費超過一千元。",
+            opts_trans: ["這是我的收據（正確）。", "讓我拍張照。", "我欠你多少錢？", "我還沒下載這款遊戲。"],
+            why: "兌換滿額贈品需出示消費收據證明，選 (A)。",
+            trans: "Melody：哈囉，我可以拿一個那種徽章嗎？<br>工作人員：只要在我們攤位消費超過新台幣一千元就能獲得一個。<br>Melody：太棒了！這是我的收據。<br>工作人員：太好了，您可以挑選您最喜歡的角色。"
+          }
+        }
+      ]
+    },
+    {
+      id: "sec5a",
+      shortTitle: "閱讀 A",
+      title: "五、閱讀測驗（A 篇：第 29～31 題）",
+      subtitle: "每題 3 分，共 9 分（閱讀太平洋動漫展活動指南後作答）",
+      type: "cloze",
+      points: 9,
+      passages: [
+        {
+          id: "ra",
+          title: "<div class='rc-title'><span>Reading A｜Pacific Anime Expo (PAX) Event Guide（動漫展活動指南）</span></div><div class='rc-body'><p><i>Read the Pacific Anime Expo (PAX) event guide and answer the questions.</i></p><div class='guide-card'><div class='guide-head'><h3>A Pacific Anime Expo (PAX) Event Guide</h3><div class='guide-meta'>Dates: Oct 16–18 ｜ Location: City Convention Center (Hall A &amp; B)</div></div><div class='guide-body'><div class='guide-table-wrap'><table class='guide-table'><thead><tr><th>Ticket type</th><th>Online pre-registration</th><th>On-site price</th><th>Included benefits</th></tr></thead><tbody><tr><td>3-day pass</td><td>$70</td><td>$90</td><td>Full 3-day entry（入場）+ official tote bag</td></tr><tr><td>Friday pass</td><td>$30</td><td>$40</td><td>Friday entry only</td></tr><tr><td>Saturday pass</td><td>$45</td><td>$55</td><td>Saturday entry only</td></tr><tr><td>Sunday pass</td><td>$35</td><td>$45</td><td>Sunday entry only</td></tr></tbody></table></div><ul class='guide-list'><li><b>Online pre-registration:</b> Register online at least one day before you attend.</li></ul><div class='guide-sec'><div class='guide-sec-title'>Schedule &amp; event rules</div><ul class='guide-list'><li><b>Ticket Sales &amp; Pick-up (08:30–18:00):</b> Buy tickets, pick up tickets ordered online, and have cosplay props（道具）checked.</li><li><b>Exhibition hall (09:30–19:30):</b> Explore anime and comic exhibits, shop for official merchandise, and enjoy cosplay events.</li></ul></div><div class='guide-sec'><div class='guide-sec-title'>Safety rules</div><ul class='guide-list'><li>All cosplay weapons must be checked at the registration desk before entry.</li><li>Photography is not allowed in the Autograph Zone（簽名區）.</li><li>Visitors must keep their tickets with them at all times while inside the hall.</li></ul></div></div></div></div>",
+          text: "",
+          questions: [
+            {
+              id: "r29", no: 29,
+              stem: "Ken bought an online Saturday pass. What should he do first when he arrives?",
+              options: [
+                "Wait outside the autograph zone.",
+                "Pick up his physical pass.",
+                "Enter the exhibition hall directly.",
+                "Buy a ticket at the entrance."
+              ],
+              ans: 1, answer: "Pick up his physical pass.", pts: 3,
+              ex: {
+                clue: "Schedule & event rules 第一條：Ticket Sales & Pick-up (08:30–18:00): Buy tickets, pick up tickets ordered online ...，故線上預購者到場後須先領取實體票券（physical pass）。",
+                words: "physical pass 實體通行證；pick up 領取；online pre-registration 線上預購",
+                grammar: "tickets ordered online（被動過去分詞修飾 tickets）。",
+                opts_trans: ["在簽名區外等候。", "領取他的實體票券（正確）。", "直接進入展覽廳（未領票無法進場且需帶票在身）。", "在入口重新買票。"],
+                why: "已線上購票者需先至售票／領票處取票，故選 (B)。",
+                trans: "Ken 在網路上買了週六票券，他抵達時應該先做什麼？→ 領取他的實體票券。"
+              }
+            },
+            {
+              id: "r30", no: 30,
+              stem: "Leo is at the convention on Friday. He wants to buy tickets for both Friday and Saturday. What is the cheapest choice for him?",
+              options: [
+                "Buy a Friday ticket on-site and register a Saturday pass online.",
+                "Buy a 3-day pass on-site.",
+                "Register a 3-day pass online.",
+                "Buy a Friday ticket and a Saturday ticket on-site."
+              ],
+              ans: 0, answer: "Buy a Friday ticket on-site and register a Saturday pass online.", pts: 3,
+              ex: {
+                clue: "關鍵限制：Online pre-registration 必須在出席前至少一天完成（at least one day before you attend）。Leo 週五人已經在現場，因此週五票與三日票（皆始於週五）已無法線上預購！可行的買法比較：(A) 週五現場 $40 + 週六線上 $45 = $85；(B) 三日現場 $90；(D) 週五現場 $40 + 週六現場 $55 = $95。(C) 不符合至少提前一天規定，故最便宜可行選項為 (A)。",
+                words: "on-site adj./adv. 現場的；at least 至少；attend vt. 出席",
+                grammar: "比較各種購票組合總價與時間規則限制。",
+                opts_trans: ["現場買週五票（$40）並線上預購週六票（$45），共 $85（正確）。", "現場買三日票（$90）。", "線上預購三日票（週五當天已來不及提前一天預購）。", "現場買週五票與週六票（$40 + $55 = $95）。"],
+                why: "同時符合時間規定且總金額最低（$85 < $90 < $95）的只有 (A)。",
+                trans: "Leo 週五人已經在會展現場，想買週五和週六兩天的票，對他最便宜的選擇是什麼？→ 現場買週五票，並線上預購週六票。"
+              }
+            },
+            {
+              id: "r31", no: 31,
+              stem: "According to the rules, what are you allowed to do at PAX?",
+              options: [
+                "Pick up tickets after 6:00 p.m.",
+                "Enter the hall at 8:30 a.m.",
+                "Take photos in the Autograph Zone.",
+                "Attend the convention in cosplay."
+              ],
+              ans: 3, answer: "Attend the convention in cosplay.", pts: 3,
+              ex: {
+                clue: "逐項檢查規定：(A) 取票時間只到 18:00（6:00 p.m.），不能之後取票；(B) 展廳 09:30 才開放，08:30 不能進場；(C) 簽名區禁止拍照；(D) 活動包含 enjoy cosplay events 且可檢查 cosplay 道具，故可以 cosplay 參加。",
+                words: "be allowed to + VR 被允許做……；autograph zone 簽名區",
+                grammar: "according to 根據……。",
+                opts_trans: ["晚上六點後取票（僅到 18:00）。", "早上八點半進入展廳（09:30 才開門）。", "在簽名區拍照（禁止）。", "穿著角色扮演服裝參加會展（正確）。"],
+                why: "前三項皆違反指南明訂時間與禁令，唯有 (D) 合法合規。",
+                trans: "根據規定，你在 PAX 可以做什麼？→ 穿著角色扮演服裝參加會展。"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      id: "sec5b",
+      shortTitle: "閱讀 B",
+      title: "五、閱讀測驗（B 篇：第 32～34 題）",
+      subtitle: "每題 3 分，共 9 分（閱讀短文後作答）",
+      type: "cloze",
+      points: 9,
+      passages: [
+        {
+          id: "rb",
+          title: "Reading B｜超市行銷戰：為何原本只買牛奶卻買滿整車？",
+          text: "I went into the supermarket with one simple goal: to buy a bottle of milk. It sounded easy, but I had forgotten how good supermarkets are at making people buy more than they need.<br><br>The milk was at the back of the store, so I had to pass several aisles（通道）to reach it. Along the way, a smiling clerk offered me a free sample hot dog. It tasted great, and a “Buy One, Get One Free” sign convinced（說服）me to put two packs in my cart. Then I noticed the soft music playing in the background. I felt relaxed, slowed down, and started looking at snacks I hadn’t planned to buy. By the time I reached the checkout, my cart was filled with chips, juice, and cookies. The cashier（收銀員）invited me to join the store’s membership program to get special deals. I signed up and even grabbed some candy displayed beside the counter.<br><br>Only after I got home did I realize what had happened. I had bought almost everything except the one thing I came for: milk! It felt like I had played a game against the supermarket. The final score? Supermarket marketing: 100, Me: 0.",
+          questions: [
+            {
+              id: "r32", no: 32,
+              stem: "What is the main idea of this passage?",
+              options: [
+                "Supermarkets use marketing strategies to encourage customers to buy more.",
+                "It usually takes women more time to shop in a supermarket than men.",
+                "Free samples are the best way to introduce new products to customers.",
+                "Joining a membership program is the easiest way to save money when shopping."
+              ],
+              ans: 0, answer: "Supermarkets use marketing strategies to encourage customers to buy more.", pts: 3,
+              ex: {
+                clue: "首段破題 supermarkets are at making people buy more than they need，第二段列舉動線（牛奶放最裡面）、試吃、買一送一、輕柔音樂、結帳區糖果等行銷手法，最後總結 Supermarket marketing: 100, Me: 0。",
+                words: "marketing strategy 行銷策略；aisle n. 走道，通道；convince vt. 說服；cashier n. 收銀員",
+                grammar: "be good at + V-ing（擅長做……）。",
+                opts_trans: ["超市使用行銷策略鼓勵顧客買更多（正確）。", "女性在超市購物通常比男性花更多時間（文中未提）。", "免費試吃是介紹新品的最佳方式（僅是局部細節）。", "加入會員是購物省錢最簡單的方法（非主旨）。"],
+                why: "全文以親身經驗示範超市如何透過各種行銷設計讓顧客多買東西，選 (A)。",
+                trans: "這篇文章的主旨是什麼？→ 超市使用行銷策略來鼓勵顧客購買更多東西。"
+              }
+            },
+            {
+              id: "r33", no: 33,
+              stem: "Which of the following did NOT happen?",
+              options: [
+                "The author became a member of the store.",
+                "The author bought some candy at the counter.",
+                "The author brought a bottle of milk home.",
+                "The author tasted some hot dog samples."
+              ],
+              ans: 2, answer: "The author brought a bottle of milk home.", pts: 3,
+              ex: {
+                clue: "第三段明確寫著：I had bought almost everything except the one thing I came for: milk!（除了原本要買的牛奶之外，幾乎什麼都買了！），因此作者沒有帶牛奶回家。",
+                words: "except prep. 除了……之外；grab vt. 順手拿取；sign up 報名，加入",
+                grammar: "did NOT happen（哪件事沒有發生）。",
+                opts_trans: ["作者成為該店會員（I signed up）。", "作者在櫃台旁買了糖果（grabbed some candy）。", "作者帶了一瓶牛奶回家（並未發生，正確）。", "作者品嘗了熱狗試吃品（offered me a free sample hot dog）。"],
+                why: "作者唯一忘記買回家就是牛奶，故選 (C)。",
+                trans: "下列哪件事沒有發生？→ 作者帶了一瓶牛奶回家。"
+              }
+            },
+            {
+              id: "r34", no: 34,
+              stem: "What does the author mean by “Supermarket marketing: 100, Me: 0”?",
+              options: [
+                "The author saved a lot of money on special deals.",
+                "The author fell for the marketing tricks.",
+                "The supermarket is a paradise for shoppers.",
+                "The author won a prize from the supermarket."
+              ],
+              ans: 1, answer: "The author fell for the marketing tricks.", pts: 3,
+              ex: {
+                clue: "作者比喻逛超市像與超市玩一場比賽，自己原本只想買牛奶卻買了滿車零食還忘了牛奶，比數 100 比 0 代表「超市行銷大獲全勝，作者完全中了行銷圈套（fell for the marketing tricks）」。",
+                words: "fall for 上當，中圈套（過去式 fell for）；marketing trick 行銷伎倆；final score 最終比數",
+                grammar: "fall for + 名詞（信以為真／落入陷阱）。",
+                opts_trans: ["作者透過特價省了很多錢。", "作者落入了行銷圈套（正確）。", "超市是購物者的天堂。", "作者從超市贏得了獎品。"],
+                why: "100:0 的懸殊比數生動表達自己完全輸給超市的行銷手段，選 (B)。",
+                trans: "作者說「超市行銷：100，我：0」是什麼意思？→ 作者中了行銷圈套。"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      id: "sec6",
+      shortTitle: "翻譯填充",
+      title: "六、填充",
+      subtitle: "每格 2 分，共 8 分（依中文與提示字母完成片語）",
+      type: "fill",
+      points: 8,
+      questions: [
+        {
+          id: "f35", no: 35,
+          cn: "我以為我們會成為好朋友，但是很快就發現我們沒有共同點。",
+          en: "I thought we would be good friends, but we soon discovered that we ((0)) nothing in ((1)).",
+          blanks: [
+            {label: "", ans: "had", accept: ["had"]},
+            {label: "(c)", ans: "common", accept: ["common"]}
+          ],
+          pts: 2,
+          ex: {
+            clue: "固定片語「有／沒有共同點」為 have ... in common（搭配 nothing 表沒有共同點）；配合過去式 discovered，動詞用過去式 had。",
+            words: "have nothing in common 毫無共同之處；discover vt. 發現",
+            grammar: "主句動詞 discovered 為過去式，that 子句動詞一致用 had。",
+            trans: "我以為我們會成為好朋友，但我們很快發現彼此毫無共同點。"
+          }
+        },
+        {
+          id: "f36", no: 36,
+          cn: "參觀展覽時，可隨意拍照，但請勿使用閃光燈攝影。",
+          en: "When visiting the exhibition, ((0)) ((1)) to take pictures, but please do not use flash photography.",
+          blanks: [
+            {label: "(f)", ans: "feel", accept: ["feel"]},
+            {label: "(f)", ans: "free", accept: ["free"]}
+          ],
+          pts: 2,
+          ex: {
+            clue: "固定祈使句型「隨意做某事」為 feel free to + VR。",
+            words: "feel free to + VR 請隨意做……；exhibition n. 展覽；flash photography 閃光燈攝影",
+            grammar: "When + V-ing 分詞構句引導時間，主要子句為原形動詞開頭的祈使句 feel free。",
+            trans: "參觀展覽時，請隨意拍照，但請勿使用閃光燈攝影。"
+          }
+        }
+      ]
+    },
+    {
+      id: "sec7a",
+      shortTitle: "句型練習",
+      title: "七、句型練習（第 37～39 題）",
+      subtitle: "每題 3 分，共 9 分（句子重組、感嘆句改寫與虛受詞合併）",
+      type: "sentence",
+      points: 9,
+      questions: [
+        {
+          id: "s37", no: 37,
+          task: "insist that / until the typhoon passes / we all / My parents / stay at home（句子重組）",
+          answer: "My parents insist that we all stay at home until the typhoon passes.",
+          accept: [
+            "My parents insist that we all stay at home until the typhoon passes."
+          ],
+          pts: 3,
+          ex: {
+            clue: "主詞 My parents 後接 insist that we all (should) stay at home，最後接時間副詞子句 until the typhoon passes。",
+            words: "insist that + S + (should) + VR 堅持……；typhoon n. 颱風",
+            grammar: "insist 表要求建議時，that 子句動詞用原形 stay；until 子句以現在簡單式 passes 表未來。",
+            trans: "我父母堅持我們都要待在家裡直到颱風過去。"
+          }
+        },
+        {
+          id: "s38", no: 38,
+          task: "The hotel has a beautiful ocean view.（以 What 改寫為感嘆句）",
+          answer: "What a beautiful ocean view the hotel has!",
+          accept: [
+            "What a beautiful ocean view the hotel has!"
+          ],
+          pts: 3,
+          ex: {
+            clue: "找出名詞片語 a beautiful ocean view 移至 What 之後，其餘主詞動詞 the hotel has! 接在後面。",
+            words: "ocean view 海景",
+            grammar: "感嘆句結構：What + a/an + adj. + 單數可數名詞 + S + V!。",
+            trans: "這家飯店的海景真是太美了！"
+          }
+        },
+        {
+          id: "s39", no: 39,
+          task: "The app is convenient. / Customers can order food from home.（以 The app makes it ... 開頭合併兩句）",
+          answer: "The app makes it convenient for customers to order food from home.",
+          accept: [
+            "The app makes it convenient for customers to order food from home."
+          ],
+          pts: 3,
+          ex: {
+            clue: "套用虛受詞句型：The app makes it（虛受詞）+ convenient（受詞補語）+ for customers（意義主詞）+ to order food from home.（真受詞）。",
+            words: "convenient adj. 方便的；order food 點餐",
+            grammar: "S + make + it + adj. + for sb. + to VR。",
+            trans: "這個應用程式讓顧客從家裡點餐變得非常方便。"
+          }
+        }
+      ]
+    },
+    {
+      id: "sec7b",
+      shortTitle: "中譯英",
+      title: "七、中譯英（第 40 題）",
+      subtitle: "每題 4 分，共 4 分（使用強調句翻譯完整英文句子）",
+      type: "sentence",
+      points: 4,
+      questions: [
+        {
+          id: "s40", no: 40,
+          task: "就是因為這場大雨，這場棒球比賽才被取消了。（It is/was … that … 強調句）（中譯英）",
+          answer: "It was because of the heavy rain that the baseball game was canceled.",
+          accept: [
+            "It was because of the heavy rain that the baseball game was canceled.",
+            "It was because of the heavy rain that the baseball game was cancelled."
+          ],
+          pts: 4,
+          ex: {
+            clue: "「才被取消」為過去式，用 It was ... that ... 強調原因片語「因為這場大雨」because of the heavy rain，後方接被動語態 the baseball game was canceled。",
+            words: "because of 因為（後接名詞片語）；heavy rain 大雨；cancel vt. 取消",
+            grammar: "分裂強調句：It was + because of + 名詞片語 + that + 過去被動式。",
+            trans: "就是因為這場大雨，這場棒球比賽才被取消了。"
+          }
+        }
+      ]
+    }
+  ]
+};
+</script>
+<script src="../assets/exam-engine.js"></script>
+</body>
+</html>
