@@ -1,0 +1,623 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>L05 The Supermarket War｜隨堂測驗互動評量（翰林技英 Choice 第四冊）</title>
+<link rel="stylesheet" href="../assets/exam-engine.css">
+</head>
+<body>
+<div id="exam-root"></div>
+<script>
+"use strict";
+window.EXAM_META = {
+  unit: "L05",
+  unitEn: "The Supermarket War",
+  unitZh: "超市行銷戰略（整合零售、會員制與情感行銷）｜互動隨堂測驗：作答、計分、四類詳解與 A4 列印",
+  badge: "Lesson 5｜115下 技高英文 Choice 版（四）隨堂測驗（測驗 1＋2）",
+  theme: "violet",
+  mode: "standard",
+  gateKey: "quizzes",
+  homeUrl: "../index.html",
+  configUrl: "../config.json",
+  sourceNote: "題目來源：翰林出版 115 下技高英文 Choice 版（四）隨堂測驗卷（測驗 1 與測驗 2）。本頁面為互動教學練習教材，僅供課堂使用。"
+};
+
+window.DATA = {
+  num: 5,
+  en: "The Supermarket War",
+  zh: "超市行銷戰略（整合零售、會員制與情感行銷）",
+  sections: [
+    {
+      id: "sec1",
+      shortTitle: "中翻英",
+      title: "測驗 1｜一、單字中翻英",
+      subtitle: "每題 2 分，共 10 分",
+      type: "vocab",
+      points: 10,
+      questions: [
+        {
+          id: "v1", no: 1, word: "policy", answer: "政策 (n.)", pts: 2,
+          ex: {
+            clue: "名詞「政策、方針」，常見於公司規定、政府政策或會員制度。",
+            words: "policy [ˋpɑləsɪ] n. [C] 政策，方針（複數 policies）；privacy policy 隱私權政策",
+            grammar: "可數名詞，字尾子音 + y，複數形去 y 加 ies（policies）。",
+            trans: "這項政策不僅為公司帶來利潤，也維持顧客忠誠度。→ This policy not only brings in profits but also helps maintain customer loyalty."
+          }
+        },
+        {
+          id: "v2", no: 2, word: "physical", answer: "實體的 (adj.)", pts: 2,
+          ex: {
+            clue: "形容詞「實體的、物質的；身體的」，與線上的（online）相對。",
+            words: "physical [ˋfɪzɪk!] adj. 實體的；身體的；physical store 實體店面",
+            grammar: "常作限定形容詞置於名詞前：physical stores / physical challenges。",
+            trans: "人們可以線上訂購再到實體店面取貨。→ People can order online and pick up items at a physical store."
+          }
+        },
+        {
+          id: "v3", no: 3, word: "battle", answer: "作戰，競爭；戰役 (n.)", pts: 2,
+          ex: {
+            clue: "名詞指市場上的「競爭、作戰」或軍事上的「戰役」。",
+            words: "battle [ˋbæt!] n. [C] 作戰，競爭；戰役；v. 搏鬥，奮戰；battle plan 作戰計畫",
+            grammar: "常見搭配：a battle plan（作戰計畫）、win/lose the battle（贏得／輸掉戰役）。",
+            trans: "每家零售商都需要自己的作戰計畫來贏得消費者的心。→ Every retailer needs its own battle plan to win the hearts of shoppers."
+          }
+        },
+        {
+          id: "v4", no: 4, word: "delivery", answer: "運送，傳遞 (n.)", pts: 2,
+          ex: {
+            clue: "動詞 deliver（運送）的名詞形「運送，遞送」。",
+            words: "delivery [dɪˋlɪvərɪ] n. [U/C] 運送，傳遞；deliver vt. 運送；delivery service 外送／宅配服務",
+            grammar: "常見搭配：free delivery（免費運送）、food delivery（美食外送）。",
+            trans: "這家超市提供便利的線上訂購與宅配服務。→ This supermarket offers convenient online ordering and delivery services."
+          }
+        },
+        {
+          id: "v5", no: 5, word: "approach", answer: "方法，方式 (n.)", pts: 2,
+          ex: {
+            clue: "名詞「方法、途徑」，固定搭配介系詞 to；也可作動詞表「接近」。",
+            words: "approach [əˋprotʃ] n. [C] 方法，方式（SYN method, way）；v. 接近，靠近",
+            grammar: "an approach to + N/V-ing（做某事的方法）。",
+            trans: "一種有效的方法是整合零售。→ One effective approach is integrated retail."
+          }
+        }
+      ]
+    },
+    {
+      id: "sec2",
+      shortTitle: "文意字彙",
+      title: "測驗 1｜二、文意字彙",
+      subtitle: "每題 5 分，共 50 分（依首尾字母提示填入單字）",
+      type: "word",
+      points: 50,
+      questions: [
+        {
+          id: "w1", no: 1,
+          sent: "All <span class='hint'>b hes</span> have to report their sales results to the main office.",
+          answer: "branches", accept: ["branches"], pts: 5,
+          ex: {
+            clue: "必須向總公司（main office）回報銷售成績的是各「分店／分公司」，All 後接複數 branches。",
+            words: "branch [bræntʃ] n. [C] 分店，分支；樹枝；main office 總公司",
+            grammar: "字尾為 ch，複數加 es → branches，配合複數動詞 have to。",
+            trans: "所有分店都必須向總公司回報銷售業績。"
+          }
+        },
+        {
+          id: "w2", no: 2,
+          sent: "Mia’s business has grown a lot and continues to bring in a <span class='hint'>p t</span>.",
+          answer: "profit", accept: ["profit"], pts: 5,
+          ex: {
+            clue: "生意成長許多且持續帶來「利潤」，搭配片語 bring in a profit。",
+            words: "profit [ˋprɑfɪt] n. [C/U] 利潤，收益；make a profit 獲利",
+            grammar: "不定冠詞 a 後接單數可數名詞 profit。",
+            trans: "Mia 的事業成長了許多，並且持續帶來利潤。"
+          }
+        },
+        {
+          id: "w3", no: 3,
+          sent: "Connor is satisfied with his <span class='hint'>c t</span> life and does not want to change it.",
+          answer: "current", accept: ["current"], pts: 5,
+          ex: {
+            clue: "不想改變生活，代表對「目前的」生活很滿意。",
+            words: "current [ˋkɝənt] adj. 當前的，目前的（SYN present）；be satisfied with 對……感到滿意",
+            grammar: "形容詞 current 修飾名詞 life。",
+            trans: "Connor 對他目前的生活感到滿意，並不想要改變它。"
+          }
+        },
+        {
+          id: "w4", no: 4,
+          sent: "Google Maps can show a picture of a specific <span class='hint'>l n</span>.",
+          answer: "location", accept: ["location"], pts: 5,
+          ex: {
+            clue: "Google 地圖可以顯示特定「地點／位置」的照片。",
+            words: "location [loˋkeʃən] n. [C] 地點，位置；specific adj. 特定的",
+            grammar: "不定冠詞 a + 形容詞 specific + 單數名詞 location。",
+            trans: "Google 地圖能夠顯示某個特定地點的街景照片。"
+          }
+        },
+        {
+          id: "w5", no: 5,
+          sent: "The bakery is <span class='hint'>p ting</span> a new flavor of bread by handing out samples.",
+          answer: "promoting", accept: ["promoting"], pts: 5,
+          ex: {
+            clue: "透過發放試吃品來「促銷／推廣」新口味麵包，搭配 is 構成現在進行式 promoting。",
+            words: "promote [prəˋmot] vt. 促銷，推廣；promotion n. 促銷活動；hand out 分發；sample n. 試吃品",
+            grammar: "現在進行式 be + V-ing（is promoting）。",
+            trans: "這家麵包店正透過發放試吃品來推廣一款新口味的麵包。"
+          }
+        },
+        {
+          id: "w6", no: 6,
+          sent: "TV companies make most of their money from <span class='hint'>c ls</span>.",
+          answer: "commercials", accept: ["commercials"], pts: 5,
+          ex: {
+            clue: "電視公司的主要收入來源是電視「廣告」，介系詞 from 後接複數名詞 commercials。",
+            words: "commercial [kəˋmɝʃəl] n. [C] 廣告；adj. 商業的",
+            grammar: "泛指電視廣告常用複數形 commercials。",
+            trans: "電視公司大部分的收入來自廣告。"
+          }
+        },
+        {
+          id: "w7", no: 7,
+          sent: "The skating coach <span class='hint'>e ed</span> Bryce not to give up even though he kept losing his balance.",
+          answer: "encouraged", accept: ["encouraged"], pts: 5,
+          ex: {
+            clue: "儘管一直失去平衡，教練仍「鼓勵」他不要放棄，配合 kept 用過去式 encouraged。",
+            words: "encourage [ɪnˋkɝɪdʒ] vt. 鼓勵；encourage sb. (not) to VR 鼓勵某人（不要）做某事",
+            grammar: "主要子句與從屬子句時態一致，皆用過去式（encouraged / kept）。",
+            trans: "即使 Bryce 一直失去平衡，溜冰教練仍鼓勵他不要放棄。"
+          }
+        },
+        {
+          id: "w8", no: 8,
+          sent: "From the findings, the researchers drew the <span class='hint'>c n</span> that morning sunlight improves sleep quality.",
+          answer: "conclusion", accept: ["conclusion"], pts: 5,
+          ex: {
+            clue: "從研究發現中「得出結論（draw the conclusion）」，後面接 that 同位語子句。",
+            words: "conclusion [kənˋkluʒən] n. [C] 結論；draw/reach a conclusion 得出結論；finding n. 研究結果",
+            grammar: "the conclusion that + 完整子句（that 為同位語連接詞）。",
+            trans: "從研究結果中，研究人員得出早晨陽光有助改善睡眠品質的結論。"
+          }
+        },
+        {
+          id: "w9", no: 9,
+          sent: "It is a very <span class='hint'>c e</span> game, and it is hard to tell who will win.",
+          answer: "competitive", accept: ["competitive"], pts: 5,
+          ex: {
+            clue: "很難說誰會贏，可見這是一場「競爭激烈的」比賽。",
+            words: "competitive [kəmˋpɛtətɪv] adj. 競爭的，競爭激烈的；compete vi. 競爭；competition n. 競爭，比賽",
+            grammar: "a very + 形容詞 competitive + 單數名詞 game。",
+            trans: "這是一場非常激烈的比賽，很難判斷誰會獲勝。"
+          }
+        },
+        {
+          id: "w10", no: 10,
+          sent: "I try to <span class='hint'>m n</span> good living habits during the holidays.",
+          answer: "maintain", accept: ["maintain"], pts: 5,
+          ex: {
+            clue: "在假期期間仍努力「維持」良好的生活習慣。",
+            words: "maintain [menˋten] vt. 維持，保持（SYN keep）；living habit 生活習慣",
+            grammar: "try to + 原形動詞 maintain。",
+            trans: "我試著在假期期間維持良好的生活習慣。"
+          }
+        }
+      ]
+    },
+    {
+      id: "sec3",
+      shortTitle: "翻譯填充",
+      title: "測驗 1｜三、翻譯填充",
+      subtitle: "每格 4 分，共 40 分（依中文與提示字母完成片語）",
+      type: "fill",
+      points: 40,
+      questions: [
+        {
+          id: "f1", no: 1,
+          cn: "Joan 一直對我很好，所以我很想為她做些什麼來回報她。",
+          en: "Joan has been nice to me, so I’d love to do something for her ((0)) ((1)).",
+          blanks: [
+            {label: "", ans: "in", accept: ["in"]},
+            {label: "(r)", ans: "return", accept: ["return"]}
+          ],
+          pts: 4,
+          ex: {
+            clue: "本課核心片語「作為回報」為 in return。",
+            words: "in return 作為回報；in return for ... 作為對……的回報",
+            grammar: "介系詞片語置於句尾修飾動作 do something for her。",
+            trans: "Joan 一直對我很好，所以我很想為她做些什麼作為回報。"
+          }
+        },
+        {
+          id: "f2", no: 2,
+          cn: "假日在這家飯店的雙人房住一晚花費可能多達臺幣一萬兩千元。",
+          en: "A double room at this hotel can cost ((0)) ((1)) NT$12,000 a night on a holiday.",
+          blanks: [
+            {label: "(u)", ans: "up", accept: ["up"]},
+            {label: "", ans: "to", accept: ["to"]}
+          ],
+          pts: 4,
+          ex: {
+            clue: "「多達，高達（數量或金額）」對應片語 up to。",
+            words: "up to 多達，高達；double room 雙人房",
+            grammar: "cost up to + 金額（花費高達……）。",
+            trans: "假日在這家飯店住一晚雙人房可能花費多達新台幣一萬兩千元。"
+          }
+        },
+        {
+          id: "f3", no: 3,
+          cn: "請隨意借閱架上的任何雜誌，但別忘了看完後放回去。",
+          en: "((0)) ((1)) to borrow any magazine on the shelf, but don’t forget to put it back after you read it.",
+          blanks: [
+            {label: "(F)", ans: "Feel", accept: ["Feel", "feel"]},
+            {label: "", ans: "free", accept: ["free"]}
+          ],
+          pts: 4,
+          ex: {
+            clue: "「隨意做某事；請便」為固定片語 feel free to + VR，位於句首首字母須大寫。",
+            words: "feel free to + VR 隨意做……；put ... back 把……放回原處",
+            grammar: "祈使句：原形動詞 Feel 放句首大寫。",
+            trans: "請隨意借閱架上的任何雜誌，但看完別忘了放回去。"
+          }
+        },
+        {
+          id: "f4", no: 4,
+          cn: "在今年推出的所有智慧型手機中，這款以優秀的相機功能脫穎而出。",
+          en: "Of all the smartphones launched this year, this model ((0)) ((1)) for its excellent camera.",
+          blanks: [
+            {label: "(s)", ans: "stands", accept: ["stands"]},
+            {label: "", ans: "out", accept: ["out"]}
+          ],
+          pts: 4,
+          ex: {
+            clue: "「脫穎而出，顯眼」為片語 stand out；主詞 this model 為第三人稱單數，現在式動詞加 -s。",
+            words: "stand out (from ...) （從……中）脫穎而出；launch vt. 推出，上市",
+            grammar: "單數主詞 this model 搭配現在簡單式動詞 stands。",
+            trans: "在今年推出的所有智慧型手機中，這款機型以優秀的相機功能脫穎而出。"
+          }
+        },
+        {
+          id: "f5", no: 5,
+          cn: "Ted 在回家途中從乾洗店拿取他的外套。",
+          en: "Ted ((0)) ((1)) his coat from the dry cleaner on his way home.",
+          blanks: [
+            {label: "(p)", ans: "picked", accept: ["picked"]},
+            {label: "", ans: "up", accept: ["up"]}
+          ],
+          pts: 4,
+          ex: {
+            clue: "「拿取，領取（物品）」對應片語 pick up，敘述已發生的動作採過去式 picked。",
+            words: "pick up 拿取，領取；搭載；dry cleaner 乾洗店；on one’s way home 在某人回家路上",
+            grammar: "單數主詞 Ted 未見習慣頻率副詞，故以過去式 picked 表達。",
+            trans: "Ted 在回家路上從乾洗店領取了他的外套。"
+          }
+        }
+      ]
+    },
+    {
+      id: "sec4",
+      shortTitle: "語法測驗",
+      title: "測驗 2｜一、語法測驗",
+      subtitle: "每題 4 分，共 20 分（核心文法：意志／建議／要求動詞 + that + S + (should) VR、強調句 It is/was ... that/who ...）",
+      type: "choice",
+      points: 20,
+      questions: [
+        {
+          id: "g1", no: 1,
+          stem: "The general（將軍）ordered that all soldiers ___ to the base.",
+          options: ["returned", "return", "returning", "returns"],
+          ans: 1, answer: "return", pts: 4,
+          ex: {
+            clue: "表示命令、要求、建議的動詞 order 後接 that 子句時，助動詞 should 常省略，動詞須用原形（return）。",
+            words: "order vt. 命令；soldier n. 士兵；base n. 基地",
+            grammar: "order that + S + (should) + VR（虛擬語氣用法，不受主要動詞過去式 ordered 影響）。",
+            opts_trans: ["過去式動詞（受 ordered 誤導）", "原形動詞（省略 should，正確）", "現在分詞", "三單動詞"],
+            why: "order that 子句內不論主詞或主要動詞時態，均使用原形動詞。",
+            trans: "將軍下令所有士兵返回基地。"
+          }
+        },
+        {
+          id: "g2", no: 2,
+          stem: "It was a table for six ___ Dad booked at the restaurant.",
+          options: ["what", "this", "who", "that"],
+          ans: 3, answer: "that", pts: 4,
+          ex: {
+            clue: "本句為強調句 It is/was + 被強調部分 + that/who ...，強調的受詞是物（a table for six），須用 that。",
+            words: "a table for six 六人桌；book vt. 預訂",
+            grammar: "強調句修飾事物時僅能用 that（不可用 which 或 what）。",
+            opts_trans: ["what（不可用於強調句）", "this", "who（僅用於強調人）", "that（正確）"],
+            why: "還原原句為 Dad booked a table for six at the restaurant.，強調物必須用 that。",
+            trans: "爸爸在餐廳預訂的是一張六人桌。"
+          }
+        },
+        {
+          id: "g3", no: 3,
+          stem: "The teacher requires that assignments ___ in on time.",
+          options: ["be handed", "is handed", "hand", "handing"],
+          ans: 0, answer: "be handed", pts: 4,
+          ex: {
+            clue: "動詞 require（要求）接 that 子句要用原形動詞，且「作業（assignments）」是「被繳交」，故用原形被動式 be handed。",
+            words: "require vt. 要求；assignment n. 作業；hand in 繳交；on time 準時",
+            grammar: "require that + S + (should) + be Vpp（被動原形）。",
+            opts_trans: ["原形被動式（正確）", "單數現在式被動（與復數主詞及假設語氣不符）", "主動原形（作業無法自己交）", "動名詞"],
+            why: "須同時符合「原形動詞」與「被動語態」，唯有 be handed 正確。",
+            trans: "老師要求作業必須準時繳交。"
+          }
+        },
+        {
+          id: "g4", no: 4,
+          stem: "It is Peggy ___ is going swimming with Zora later.",
+          options: ["when", "what", "which", "who"],
+          ans: 3, answer: "who", pts: 4,
+          ex: {
+            clue: "強調句 It is + Peggy + ___ is going ...，被強調的對象是人（Peggy），可用 who 或 that。",
+            words: "go swimming 去游泳；later adv. 稍後",
+            grammar: "It is/was + 人 + who/that + 句子的其餘部分。",
+            opts_trans: ["when（不可取代人物主詞）", "what（不可用於強調句）", "which（不可用於人及強調句）", "who（強調人，正確）"],
+            why: "被強調對象為人名 Peggy，選項中唯有 who 適用。",
+            trans: "等一下要跟 Zora 去游泳的人正是 Peggy。"
+          }
+        },
+        {
+          id: "g5", no: 5,
+          stem: "___ in Taipei that I ran into Brett yesterday.",
+          options: ["They were", "Those were", "It was", "Which was"],
+          ans: 2, answer: "It was", pts: 4,
+          ex: {
+            clue: "強調句固定以虛主詞 It 開頭（It is/was ... that ...），配合昨天 ran into 用過去式 It was。",
+            words: "run into 巧遇，偶然遇到",
+            grammar: "強調地方副詞片語 in Taipei：It was in Taipei that I ran into Brett yesterday.。",
+            opts_trans: ["They were（強調句固定用單數 It）", "Those were", "It was（正確）", "Which was"],
+            why: "強調句無論強調單複數或地點時間，句首永遠固定用 It is/was。",
+            trans: "我昨天正是在台北巧遇 Brett 的。"
+          }
+        }
+      ]
+    },
+    {
+      id: "sec5",
+      shortTitle: "綜合測驗",
+      title: "測驗 2｜二、綜合測驗",
+      subtitle: "每題 4 分，共 40 分（點擊文章中的數字標籤可跳轉詳解）",
+      type: "cloze",
+      points: 40,
+      passages: [
+        {
+          id: "p1",
+          title: "綜合測驗 I",
+          text: "Supermarkets make a lot of money in Taiwan because of the huge demand for groceries. However, to survive in a __1__ marketplace needs clever marketing plans. __2__, many retailers do more than offer discounts. They use integrated retail to connect online and in-store shopping. It is this connection __3__ gives customers a more flexible shopping experience. Customers can shop in a physical store or order online and have their items __4__ to their homes. What’s more, people can __5__ their online orders at any branch. Integrated retail combines online and offline services for different needs.",
+          questions: [
+            {
+              id: "k1", no: 1,
+              options: ["competition", "competitive", "compete", "competitively"],
+              ans: 1, answer: "competitive", pts: 4,
+              ex: {
+                clue: "冠詞 a 與名詞 marketplace（市場）之間需要形容詞修飾，表「競爭激烈的市場」。",
+                words: "competitive adj. 競爭激烈的；marketplace n. 市場；demand for 對……的需求",
+                grammar: "a + 形容詞 competitive + 單數名詞 marketplace。",
+                opts_trans: ["名詞：競爭", "形容詞：競爭的（正確）", "動詞：競爭", "副詞：競爭地"],
+                why: "修飾名詞 marketplace 須選形容詞 competitive。",
+                trans: "然而，要在競爭激烈的市場中生存需要聰明的行銷計畫。"
+              }
+            },
+            {
+              id: "k2", no: 2,
+              options: ["If so", "After all", "For short", "For this reason"],
+              ans: 3, answer: "For this reason", pts: 4,
+              ex: {
+                clue: "前句指出生存需要聰明行銷計畫，「因此／基於這個原因」，許多零售商不只提供折扣。",
+                words: "for this reason 基於這個原因；if so 如果真是這樣；after all 畢竟；for short 簡稱",
+                grammar: "轉折連接副詞片語置於句首，後接逗號。",
+                opts_trans: ["如果真是這樣", "畢竟", "簡稱", "基於這個原因（正確）"],
+                why: "因果承接前句「需要聰明行銷計畫」與後句「採用整合零售」，選 (D)。",
+                trans: "基於這個原因，許多零售商做的不只是提供折扣。"
+              }
+            },
+            {
+              id: "k3", no: 3,
+              options: ["that", "who", "this", "what"],
+              ans: 0, answer: "that", pts: 4,
+              ex: {
+                clue: "It is this connection ___ gives customers ... 為強調句，強調事物 this connection 須用 that。",
+                words: "connection n. 連結；flexible adj. 彈性的，靈活的",
+                grammar: "強調句：It is + 事物（this connection）+ that + 動詞（gives）。",
+                opts_trans: ["that（強調事物，正確）", "who（僅用於強調人）", "this", "what"],
+                why: "強調物體或抽象概念 this connection 時只能用 that。",
+                trans: "正是這種連結帶給顧客更有彈性的購物體驗。"
+              }
+            },
+            {
+              id: "k4", no: 4,
+              options: ["deliver", "to deliver", "delivered", "delivering"],
+              ans: 2, answer: "delivered", pts: 4,
+              ex: {
+                clue: "使役動詞 have + 受詞（their items）+ 過去分詞（delivered），表示「物品被送到家裡」。",
+                words: "deliver vt. 運送，遞送；have sth. done 讓某物被……",
+                grammar: "受詞 their items 與 deliver 為被動關係，故用過去分詞 delivered。",
+                opts_trans: ["原形動詞（表主動）", "不定詞", "過去分詞（表被動，正確）", "現在分詞"],
+                why: "商品無法自己運送，是「被送到」家中，故選 delivered。",
+                trans: "顧客可以在實體店面購物，或是在網路下單並讓商品送到家中。"
+              }
+            },
+            {
+              id: "k5", no: 5,
+              options: ["escape from", "figure out", "pick up", "focus on"],
+              ans: 2, answer: "pick up", pts: 4,
+              ex: {
+                clue: "顧客可以在任何分店「領取」線上訂購的商品（pick up their online orders）。",
+                words: "pick up 領取，取貨；escape from 逃離；figure out 搞懂；focus on 專注於",
+                grammar: "情態助動詞 can 後接原形動詞片語 pick up。",
+                opts_trans: ["逃離", "搞懂，想出", "領取，取貨（正確）", "專注於"],
+                why: "搭配受詞 online orders 與地點 at any branch，唯有 pick up 符合購物取貨情境。",
+                trans: "此外，人們可以在任何分店領取他們的線上訂單。"
+              }
+            }
+          ]
+        },
+        {
+          id: "p2",
+          title: "綜合測驗 II",
+          text: "A membership system is a common method of promotion. Many stores recommend that customers __6__ members to get more discounts. However, Costco uses a different membership system to maintain customer __7__. Although customers have to pay a yearly fee to shop in its stores, they can get special deals __8__. This approach also brings in huge profits and helps Costco __9__ from other retailers. __10__ this example shows, a good marketing strategy can create a win-win situation. The key is to build stronger connections with customers.",
+          questions: [
+            {
+              id: "k6", no: 6,
+              options: ["become", "to become", "becoming", "became"],
+              ans: 0, answer: "become", pts: 4,
+              ex: {
+                clue: "動詞 recommend（建議）接 that 子句時，子句動詞須用「(should) + 原形動詞」，故選 become。",
+                words: "recommend vt. 建議，推薦；membership system 會員制度",
+                grammar: "recommend that + S + (should) + VR。",
+                opts_trans: ["原形動詞（省略 should，正確）", "不定詞", "動名詞／現在分詞", "過去式"],
+                why: "recommend that 子句內固定使用原形動詞 become。",
+                trans: "許多商店建議顧客成為會員以獲得更多折扣。"
+              }
+            },
+            {
+              id: "k7", no: 7,
+              options: ["loyalty", "policy", "branch", "battle"],
+              ans: 0, answer: "loyalty", pts: 4,
+              ex: {
+                clue: "會員制度是用來維持顧客「忠誠度（customer loyalty）」。",
+                words: "loyalty [ˋlɔɪəltɪ] n. [U] 忠誠，忠實；maintain customer loyalty 維持顧客忠誠度",
+                grammar: "customer loyalty 為常見商管複合名詞片語。",
+                opts_trans: ["忠誠度（正確）", "政策", "分店", "競爭，戰役"],
+                why: "Costco 會員制的目的是建立並維持顧客忠誠度，選 (A)。",
+                trans: "然而，好市多採用不同的會員制度來維持顧客忠誠度。"
+              }
+            },
+            {
+              id: "k8", no: 8,
+              options: ["by accident", "in detail", "on display", "in return"],
+              ans: 3, answer: "in return", pts: 4,
+              ex: {
+                clue: "雖然顧客得付年費，但可以獲得特別優惠「作為回報（in return）」。",
+                words: "in return 作為回報；by accident 意外地；in detail 詳細地；on display 展示中",
+                grammar: "置於句尾表交換對價關係。",
+                opts_trans: ["意外地，偶然地", "詳細地", "展示中，陳列中", "作為回報（正確）"],
+                why: "付出年費換取特別優惠，正是「作為回報」，選 (D)。",
+                trans: "雖然顧客必須支付年費才能在其門市購物，但他們能獲得特別優惠作為回報。"
+              }
+            },
+            {
+              id: "k9", no: 9,
+              options: ["back down", "stand out", "calm down", "turn out"],
+              ans: 1, answer: "stand out", pts: 4,
+              ex: {
+                clue: "這種做法幫助 Costco 從其他零售商中「脫穎而出（stand out from ...）」。",
+                words: "stand out 脫穎而出；back down 退縮；calm down 冷靜；turn out 結果證明",
+                grammar: "help + O + (to) VR：helps Costco stand out。",
+                opts_trans: ["退讓，屈服", "脫穎而出（正確）", "冷靜下來", "結果是"],
+                why: "搭配介系詞 from other retailers，唯有 stand out 語意正確。",
+                trans: "這種方法也帶來龐大利潤，並幫助好市多從其他零售商中脫穎而出。"
+              }
+            },
+            {
+              id: "k10", no: 10,
+              options: ["If", "For", "Or", "As"],
+              ans: 3, answer: "As", pts: 4,
+              ex: {
+                clue: "「正如這個例子所示（As this example shows）」，固定以連接詞 As 引導。",
+                words: "as conj. 正如……；win-win situation 雙贏局面",
+                grammar: "As + S + shows / As you can see（正如……所見）。",
+                opts_trans: ["如果", "為了／因為", "或者", "正如（正確）"],
+                why: "引導「正如上述例子所顯示」，標準用法為 As this example shows。",
+                trans: "正如這個例子所顯示的，良好的行銷策略能創造雙贏的局面。"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      id: "sec6",
+      shortTitle: "句型練習",
+      title: "測驗 2｜三、句型練習",
+      subtitle: "每題 8 分，共 40 分（合併句子、強調句改寫與句子重組）",
+      type: "sentence",
+      points: 40,
+      questions: [
+        {
+          id: "s1", no: 1,
+          task: "The tour guide suggests it. / Visitors should spend a day exploring the town.（用 suggest that 合併）",
+          answer: "The tour guide suggests that visitors (should) spend a day exploring the town.",
+          accept: [
+            "The tour guide suggests that visitors (should) spend a day exploring the town.",
+            "The tour guide suggests that visitors spend a day exploring the town.",
+            "The tour guide suggests that visitors should spend a day exploring the town."
+          ],
+          pts: 8,
+          ex: {
+            clue: "用 that 子句取代受詞 it，suggest 後接虛擬語氣「visitors (should) spend ...」。",
+            words: "tour guide 導遊；explore vt. 探索；spend + 時間 + V-ing 花時間做某事",
+            grammar: "suggest that + S + (should) + VR。",
+            trans: "導遊建議遊客應該花一天探索這座城鎮。"
+          }
+        },
+        {
+          id: "s2", no: 2,
+          task: "<u>Aunt Huang</u> gave us a box of pineapple cakes.（畫底線部分用強調句 It … 改寫）",
+          answer: "It was Aunt Huang who gave us a box of pineapple cakes.",
+          accept: [
+            "It was Aunt Huang who gave us a box of pineapple cakes.",
+            "It was Aunt Huang that gave us a box of pineapple cakes."
+          ],
+          pts: 8,
+          ex: {
+            clue: "原句動詞為過去式 gave，故強調句開頭用 It was，被強調對象 Aunt Huang 為人，後接 who 或 that。",
+            words: "pineapple cake 鳳梨酥",
+            grammar: "強調句過去式：It was + 人（Aunt Huang）+ who/that + gave ...。",
+            trans: "正是黃阿姨給了我們一盒鳳梨酥。"
+          }
+        },
+        {
+          id: "s3", no: 3,
+          task: "so late / we / Lily insisted / not stay out / that（句子重組）",
+          answer: "Lily insisted that we not stay out so late.",
+          accept: [
+            "Lily insisted that we not stay out so late."
+          ],
+          pts: 8,
+          ex: {
+            clue: "主要子句為 Lily insisted，that 子句為否定祈使／意志語氣：we (should) not stay out so late。",
+            words: "insist vt. 堅持；stay out 在外逗留，晚歸",
+            grammar: "insist that + S + (should) not + VR（否定詞 not 置於原形動詞前，不可用 don’t / didn’t）。",
+            trans: "Lily 堅持我們不要在外面待到那麼晚。"
+          }
+        },
+        {
+          id: "s4", no: 4,
+          task: "pollutes / the smoke from the factory / the air around it / that / It is（句子重組）",
+          answer: "It is the smoke from the factory that pollutes the air around it.",
+          accept: [
+            "It is the smoke from the factory that pollutes the air around it."
+          ],
+          pts: 8,
+          ex: {
+            clue: "強調句句型：It is + the smoke from the factory + that + pollutes the air around it.。",
+            words: "pollute vt. 汙染；factory n. 工廠",
+            grammar: "It is + 被強調主詞（不可數名詞 smoke）+ that + 單數動詞 pollutes。",
+            trans: "正是工廠排出的煙汙染了周遭的空氣。"
+          }
+        },
+        {
+          id: "s5", no: 5,
+          task: "that / Zack demanded / the store / the broken electric fan / replace（句子重組）",
+          answer: "Zack demanded that the store replace the broken electric fan.",
+          accept: [
+            "Zack demanded that the store replace the broken electric fan."
+          ],
+          pts: 8,
+          ex: {
+            clue: "主要子句 Zack demanded，後接 that 子句：the store (should) replace the broken electric fan。",
+            words: "demand vt. 強烈要求；electric fan 電風扇；replace vt. 更換，取代",
+            grammar: "demand that + 單數主詞（the store）+ 原形動詞（replace），不可加 -s。",
+            trans: "Zack 要求那家商店更換那台壞掉的電風扇。"
+          }
+        }
+      ]
+    }
+  ]
+};
+</script>
+<script src="../assets/exam-engine.js"></script>
+</body>
+</html>
