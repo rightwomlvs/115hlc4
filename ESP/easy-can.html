@@ -1,0 +1,954 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>英文易開罐｜L01–L06 基礎扶助補給站（翰林技英 Choice 第四冊）</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link data-b4-fonts="1" href="https://fonts.googleapis.com/css2?family=Crimson+Pro:wght@600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600;700&family=Noto+Sans+TC:wght@400;500;700&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg-canvas: #F8FAFC;
+    --bg-surface: #FFFFFF;
+    --bg-subtle: #F1F5F9;
+    --border-default: #E2E8F0;
+    --border-strong: #CBD5E1;
+    --text-primary: #0F172A;
+    --text-secondary: #475569;
+    --text-muted: #64748B;
+    --accent: #2563EB;
+    --accent-hover: #1D4ED8;
+    --accent-soft: #EFF6FF;
+    --accent-border: #BFDBFE;
+    --success: #16A34A;
+    --success-soft: #F0FDF4;
+    --danger: #DC2626;
+    --danger-soft: #FEF2F2;
+    --amber: #D97706;
+    --amber-soft: #FFFBEB;
+  }
+
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; width: 100%; overflow-x: clip; }
+  body {
+    background: var(--bg-canvas);
+    color: var(--text-primary);
+    font-family: 'Inter', 'Noto Sans TC', system-ui, -apple-system, sans-serif;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+  .wrap { max-width: 1060px; margin: 0 auto; padding: 16px; }
+  @media (min-width: 768px) { .wrap { padding: 24px; } }
+
+  /* Top nav */
+  .topbar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 16px; }
+  .back-link {
+    display: inline-flex; align-items: center; gap: 6px;
+    font-size: 13.5px; font-weight: 600; color: var(--text-secondary); text-decoration: none;
+    background: var(--bg-surface); border: 1px solid var(--border-strong);
+    padding: 8px 14px; border-radius: 10px; transition: border-color .15s, color .15s;
+  }
+  .back-link:hover { border-color: var(--accent); color: var(--accent); }
+  .unit-tag { font-family: 'JetBrains Mono', monospace; font-size: 12px; color: var(--text-muted); font-weight: 600; }
+
+  /* Hero */
+  .hero {
+    background: var(--bg-surface);
+    border: 1px solid var(--border-default);
+    border-radius: 16px;
+    padding: 20px 22px;
+    margin-bottom: 16px;
+    box-shadow: 0 1px 2px rgba(15, 23, 42, 0.05);
+  }
+  .hero-row { display: flex; flex-wrap: wrap; align-items: flex-start; justify-content: space-between; gap: 12px; }
+  .hero h1 {
+    font-family: 'Plus Jakarta Sans', 'Noto Sans TC', sans-serif;
+    font-size: clamp(22px, 3vw, 28px); font-weight: 800; letter-spacing: -0.02em;
+    margin: 0 0 6px; color: var(--text-primary); line-height: 1.25;
+  }
+  .hero p { margin: 0; font-size: 14.5px; color: var(--text-secondary); max-width: 720px; }
+  .hero-badge {
+    background: var(--accent-soft); border: 1px solid var(--accent-border); color: var(--accent);
+    font-size: 12px; font-weight: 700; padding: 5px 12px; border-radius: 9999px; white-space: nowrap;
+  }
+
+  /* 6 Lesson Bento Tabs */
+  .lesson-nav {
+    display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; margin-bottom: 16px;
+  }
+  @media (min-width: 640px) { .lesson-nav { grid-template-columns: repeat(3, 1fr); } }
+  @media (min-width: 960px) { .lesson-nav { grid-template-columns: repeat(6, 1fr); } }
+  .lesson-btn {
+    border: 1px solid var(--border-default); background: var(--bg-surface); color: var(--text-secondary);
+    border-radius: 12px; padding: 10px 11px; text-align: left; cursor: pointer;
+    font-family: inherit; transition: border-color .15s, background-color .15s, color .15s;
+    display: flex; flex-direction: column; gap: 2px;
+  }
+  .lesson-btn:hover { border-color: var(--accent); color: var(--text-primary); }
+  .lesson-btn.active { background: var(--accent); border-color: var(--accent); color: #FFFFFF; }
+  .l-code { font-family: 'JetBrains Mono', monospace; font-size: 11px; font-weight: 700; opacity: 0.85; }
+  .l-title { font-size: 13px; font-weight: 700; line-height: 1.3; }
+  .l-theme { font-size: 11px; opacity: 0.85; }
+
+  /* Lesson Header Banner */
+  .lesson-banner {
+    background: var(--bg-surface); border: 1px solid var(--border-default); border-radius: 16px;
+    padding: 16px 20px; margin-bottom: 16px;
+    display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px;
+    box-shadow: 0 1px 2px rgba(15, 23, 42, 0.05);
+  }
+  .lb-meta { font-family: 'JetBrains Mono', monospace; font-size: 12px; font-weight: 700; color: var(--accent); }
+  .lb-h2 {
+    font-family: 'Plus Jakarta Sans', 'Noto Sans TC', sans-serif;
+    font-size: 20px; font-weight: 800; margin: 2px 0; color: var(--text-primary);
+  }
+  .lb-sub { font-size: 13.5px; color: var(--text-secondary); margin: 0; }
+
+  /* Cards */
+  .card {
+    background: var(--bg-surface);
+    border: 1px solid var(--border-default);
+    border-radius: 16px;
+    padding: 20px;
+    margin-bottom: 16px;
+    box-shadow: 0 1px 2px rgba(15, 23, 42, 0.05);
+  }
+  .card-head {
+    display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px;
+    margin-bottom: 14px;
+  }
+  .card-head h3 {
+    font-family: 'Plus Jakarta Sans', 'Noto Sans TC', sans-serif;
+    font-size: 17.5px; font-weight: 800; letter-spacing: -0.015em; margin: 0; color: var(--text-primary);
+  }
+  .card-sub { margin: 2px 0 0; font-size: 13.5px; color: var(--text-secondary); }
+
+  /* Buttons */
+  .btn {
+    display: inline-flex; align-items: center; justify-content: center; gap: 6px;
+    font-family: inherit; font-size: 13px; font-weight: 600;
+    padding: 8px 13px; border-radius: 9px; border: 1px solid var(--border-strong);
+    background: var(--bg-surface); color: var(--text-primary); cursor: pointer;
+    transition: background-color .15s, border-color .15s, color .15s;
+  }
+  .btn:hover { border-color: var(--accent); color: var(--accent); }
+  .btn-primary { background: var(--accent); border-color: var(--accent); color: #FFFFFF; }
+  .btn-primary:hover { background: var(--accent-hover); border-color: var(--accent-hover); color: #FFFFFF; }
+  .btn-soft { background: var(--accent-soft); border-color: var(--accent-border); color: var(--accent); }
+  .btn-soft:hover { background: #DBEAFE; color: var(--accent-hover); }
+  .btn-sm { padding: 5px 10px; font-size: 12px; border-radius: 8px; }
+
+  /* Section 1: Big Friendly Flashcards */
+  .flash-grid {
+    display: grid; grid-template-columns: repeat(1, minmax(0, 1fr)); gap: 12px;
+  }
+  @media (min-width: 600px) { .flash-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  @media (min-width: 920px) { .flash-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+
+  .f-card {
+    border: 1px solid var(--border-default); background: var(--bg-canvas);
+    border-radius: 14px; padding: 15px 16px;
+    display: flex; flex-direction: column; justify-content: space-between; gap: 10px;
+    transition: border-color .15s, background-color .15s;
+  }
+  .f-card:hover { border-color: var(--accent-border); background: var(--bg-surface); }
+  .f-top { display: flex; align-items: flex-start; justify-content: space-between; gap: 8px; }
+  .f-word {
+    font-family: 'Crimson Pro', serif; font-size: 25px; font-weight: 700;
+    color: var(--text-primary); line-height: 1.15; word-break: break-word;
+  }
+  .f-pos-row { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin-top: 4px; }
+  .f-pos {
+    font-family: 'JetBrains Mono', monospace; font-size: 11px; font-weight: 700;
+    background: var(--bg-subtle); color: var(--text-secondary); padding: 2px 7px; border-radius: 6px;
+  }
+  .f-ipa {
+    font-family: 'JetBrains Mono', 'Lucida Sans Unicode', monospace; font-size: 12.5px; color: var(--text-muted);
+  }
+  .f-zh { font-size: 16px; font-weight: 700; color: var(--accent); margin-top: 6px; }
+  .f-sent {
+    background: var(--bg-surface); border: 1px solid var(--border-default); border-radius: 10px;
+    padding: 9px 11px; font-size: 13px; line-height: 1.5;
+  }
+  .f-sent-en { color: var(--text-primary); font-weight: 500; }
+  .f-sent-zh { color: var(--text-secondary); font-size: 12.5px; margin-top: 3px; }
+  .f-sent-foot { display: flex; justify-content: flex-end; margin-top: 5px; }
+
+  .tts-ico {
+    width: 32px; height: 32px; border-radius: 8px; border: 1px solid var(--border-default);
+    background: var(--bg-surface); color: var(--text-secondary); cursor: pointer;
+    display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0; font-size: 15px;
+    transition: border-color .15s, color .15s, background-color .15s;
+  }
+  .tts-ico:hover { border-color: var(--accent); color: var(--accent); background: var(--accent-soft); }
+
+  .phrase-strip {
+    display: grid; grid-template-columns: 1fr; gap: 10px; margin-top: 14px;
+    padding-top: 14px; border-top: 1px dashed var(--border-strong);
+  }
+  @media (min-width: 720px) { .phrase-strip { grid-template-columns: repeat(3, 1fr); } }
+  .ph-box {
+    border: 1px solid var(--accent-border); background: var(--accent-soft); border-radius: 12px; padding: 12px 14px;
+    display: flex; flex-direction: column; justify-content: space-between; gap: 6px;
+  }
+  .ph-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 8px; }
+  .ph-en { font-family: 'Crimson Pro', serif; font-size: 20px; font-weight: 700; color: var(--text-primary); line-height: 1.2; }
+  .ph-zh { font-size: 13.5px; font-weight: 700; color: var(--accent); margin-top: 2px; }
+  .ph-ex { font-size: 12.5px; color: var(--text-primary); line-height: 1.45; }
+  .ph-ex-zh { font-size: 12px; color: var(--text-secondary); margin-top: 2px; }
+
+  /* Section 2: 1-Minute Grammar Scaffold */
+  .gram-grid { display: grid; grid-template-columns: 1fr; gap: 12px; }
+  @media (min-width: 780px) { .gram-grid { grid-template-columns: 1fr 1fr; } }
+  .g-card {
+    border: 1px solid var(--border-default); border-radius: 14px; padding: 16px; background: var(--bg-canvas);
+  }
+  .g-badge {
+    display: inline-block; font-size: 11px; font-weight: 700; padding: 2px 9px; border-radius: 9999px;
+    background: var(--amber-soft); color: #92400E; border: 1px solid #FDE68A; margin-bottom: 6px;
+  }
+  .g-title { font-size: 16px; font-weight: 800; color: var(--text-primary); margin: 0 0 8px; }
+  .g-formula {
+    font-family: 'JetBrains Mono', 'Noto Sans TC', monospace; font-size: 13.5px; font-weight: 700;
+    background: var(--bg-surface); border: 1.5px solid var(--accent-border); color: var(--accent);
+    border-radius: 10px; padding: 9px 12px; margin-bottom: 8px;
+  }
+  .g-tip { font-size: 13.5px; color: var(--text-secondary); margin: 0 0 10px; }
+  .g-ex-list { display: grid; gap: 8px; }
+  .g-ex {
+    display: flex; align-items: center; justify-content: space-between; gap: 8px;
+    background: var(--bg-surface); border: 1px solid var(--border-default); border-radius: 10px; padding: 9px 12px;
+  }
+  .g-ex-en { font-size: 13.5px; font-weight: 600; color: var(--text-primary); }
+  .g-ex-zh { font-size: 12.5px; color: var(--text-secondary); margin-top: 2px; }
+
+  /* Section 3: Foundation Check Quiz */
+  .quiz-bar {
+    display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px;
+    background: var(--bg-subtle); border: 1px solid var(--border-default); border-radius: 12px;
+    padding: 10px 14px; margin-bottom: 12px;
+  }
+  .q-card {
+    border: 1px solid var(--border-default); border-radius: 12px; padding: 14px 16px; margin-bottom: 10px;
+    background: var(--bg-surface);
+  }
+  .q-stem { font-size: 14.5px; font-weight: 600; color: var(--text-primary); margin: 0 0 10px; line-height: 1.55; }
+  .q-no { font-family: 'JetBrains Mono', monospace; color: var(--accent); margin-right: 6px; font-weight: 700; }
+  .opt-grid { display: grid; gap: 7px; grid-template-columns: 1fr; }
+  @media (min-width: 600px) { .opt-grid { grid-template-columns: repeat(2, 1fr); } }
+  .opt-btn {
+    text-align: left; font-family: inherit; font-size: 13.5px; padding: 9px 12px;
+    border-radius: 9px; border: 1px solid var(--border-strong); background: var(--bg-canvas);
+    color: var(--text-primary); cursor: pointer; transition: border-color .15s, background-color .15s;
+  }
+  .opt-btn:hover:not(:disabled) { border-color: var(--accent); background: var(--accent-soft); }
+  .opt-btn.correct { background: var(--success-soft); border-color: var(--success); color: #14532D; font-weight: 700; }
+  .opt-btn.wrong { background: var(--danger-soft); border-color: var(--danger); color: #7F1D1D; }
+  .opt-btn:disabled { cursor: default; }
+  .q-ex {
+    margin-top: 9px; padding: 9px 12px; border-radius: 9px;
+    font-size: 13px; line-height: 1.55; background: var(--bg-subtle); border-left: 3px solid var(--accent);
+    display: none;
+  }
+  .q-ex.show { display: block; }
+  .q-ex.ok { background: var(--success-soft); border-left-color: var(--success); }
+  .q-ex.bad { background: var(--danger-soft); border-left-color: var(--danger); }
+
+  .toast {
+    position: fixed; bottom: 20px; left: 50%; transform: translateX(-50%);
+    background: var(--text-primary); color: #FFFFFF; font-size: 13px; font-weight: 600;
+    padding: 9px 16px; border-radius: 10px; box-shadow: 0 6px 20px rgba(15, 23, 42, 0.25);
+    opacity: 0; pointer-events: none; transition: opacity .2s; z-index: 50;
+  }
+  .toast.show { opacity: 1; }
+  footer { text-align: center; font-size: 12px; color: var(--text-muted); margin-top: 24px; padding-bottom: 12px; }
+
+  /* Print-only Single-Lesson A4 Support Worksheet */
+  .print-worksheet { display: none; }
+  @media print {
+    @page { size: A4 portrait; margin: 13mm 15mm; }
+    body { background: #FFFFFF !important; color: #000000 !important; font-size: 10.5pt; line-height: 1.45; }
+    .topbar, .hero, .lesson-nav, .lesson-banner, .card, footer, .toast { display: none !important; }
+    .wrap { max-width: 100%; padding: 0; }
+    .print-worksheet { display: block !important; }
+    .pw-title { font-size: 15pt; font-weight: 800; border-bottom: 2px solid #0F172A; padding-bottom: 4px; margin: 0 0 3px; }
+    .pw-sub { font-size: 9.5pt; color: #475569; margin: 0 0 8px; }
+    .pw-meta { display: flex; flex-wrap: wrap; gap: 14px; font-size: 10pt; margin-bottom: 10px; }
+    .pw-sec { font-size: 11pt; font-weight: 800; background: #F1F5F9 !important; -webkit-print-color-adjust: exact; print-color-adjust: exact; padding: 4px 8px; margin: 10px 0 6px; border-left: 3px solid #0F172A; }
+    .pw-table { width: 100%; border-collapse: collapse; margin-bottom: 8px; font-size: 9.5pt; }
+    .pw-table th, .pw-table td { border: 1px solid #475569; padding: 5px 7px; text-align: left; vertical-align: top; }
+    .pw-table th { background: #F8FAFC !important; -webkit-print-color-adjust: exact; print-color-adjust: exact; font-weight: 700; }
+    .pw-gram { border: 1px solid #64748B; border-radius: 4px; padding: 7px 10px; margin-bottom: 7px; font-size: 9.5pt; break-inside: avoid; }
+    .pw-q { margin-bottom: 7px; font-size: 9.5pt; break-inside: avoid; }
+    .pw-opts { display: grid; grid-template-columns: 1fr 1fr; gap: 2px 12px; padding-left: 16px; margin-top: 2px; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="topbar">
+    <a class="back-link" href="../index.html">← 返回首頁總覽</a>
+    <span class="unit-tag">ESP · 英文易開罐 · L01–L06 基礎扶助</span>
+  </div>
+
+  <header class="hero">
+    <div class="hero-row">
+      <div>
+        <h1>英文易開罐 — L01–L06 基礎扶助補給站</h1>
+        <p>專為減壓學習與差異化扶助設計：每課精選核心單字與片語、一分鐘白話句型公式、課文基礎小檢核，以及可單課列印的 A4 學生練習單。</p>
+      </div>
+      <span class="hero-badge">每課核心精簡 · 零壓力自學</span>
+    </div>
+  </header>
+
+  <nav class="lesson-nav" id="lessonNav" aria-label="課次切換"></nav>
+
+  <div class="lesson-banner" id="lessonBanner"></div>
+
+  <!-- 1. Core Vocabulary & Phrases -->
+  <section class="card">
+    <div class="card-head">
+      <div>
+        <h3>1. 基礎核心單字＆片語大字卡</h3>
+        <p class="card-sub">精選本課最重要高頻詞彙與片語，點擊喇叭聆聽慢速清楚的美式發音。</p>
+      </div>
+      <button type="button" class="btn btn-soft btn-sm" id="playAllWordsBtn">🔊 依序朗讀本課單字</button>
+    </div>
+    <div class="flash-grid" id="flashGrid"></div>
+    <div class="phrase-strip" id="phraseStrip"></div>
+  </section>
+
+  <!-- 2. 1-Minute Grammar Scaffold -->
+  <section class="card">
+    <div class="card-head">
+      <div>
+        <h3>2. 重點句型一分鐘鷹架</h3>
+        <p class="card-sub">用白話公式拆解本課 2 個核心文法，搭配生活化例句立刻套用。</p>
+      </div>
+    </div>
+    <div class="gram-grid" id="gramGrid"></div>
+  </section>
+
+  <!-- 3. Foundation Check Quiz -->
+  <section class="card">
+    <div class="card-head">
+      <div>
+        <h3>3. 課文基礎小檢核（5 題）</h3>
+        <p class="card-sub">從基本字義與核心句型出發，即時看解析，答錯也能輕鬆再學一次。</p>
+      </div>
+      <button type="button" class="btn btn-sm" id="resetLessonQuizBtn">↺ 重新練習本課</button>
+    </div>
+    <div class="quiz-bar">
+      <span style="font-size:13.5px;font-weight:700;">本課得分：<span id="lessonScore" style="font-family:'JetBrains Mono',monospace;color:var(--accent);">0</span> / 100</span>
+      <span id="lessonProgress" style="font-size:12.5px;color:var(--text-secondary);">已完成 0 / 5 題</span>
+    </div>
+    <div id="lessonQuizContainer"></div>
+  </section>
+
+  <footer>翰林技英 Choice 第四冊 · 英文易開罐（L01–L06 基礎扶助教材）· 僅供課堂差異化教學與學生複習使用。</footer>
+
+  <!-- Print-only Single-Lesson Clean A4 Worksheet -->
+  <div class="print-worksheet" id="printWorksheet"></div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+"use strict";
+
+/* ===== L01-L06 FOUNDATION DATA (Cross-checked with vocab-data.js & Easy Can Teacher Guide) ===== */
+const LESSONS = [
+  {
+    id: "L01",
+    code: "LESSON 01",
+    shortTitle: "分手後向前走",
+    title: "Moving Forward After a Breakup",
+    theme: "生命教育",
+    desc: "學會表達情緒與轉折，並掌握「過去完成式」與「非限定關係子句」。",
+    words: [
+      { word: "breakup", pos: "n. [C]", ipa: "[ˋbrek͵ʌp]", zh: "分手", en: "They had a clean breakup and stayed good friends.", enZh: "他們和平分手了，並繼續當好朋友。" },
+      { word: "jealous", pos: "adj.", ipa: "[ˋdʒɛləs]", zh: "吃醋的，嫉妒的", en: "Tom felt jealous when his friend got a new car.", enZh: "當 Tom 的朋友買了新車時，他感到嫉妒。" },
+      { word: "spicy", pos: "adj.", ipa: "[ˋspaɪsɪ]", zh: "辛辣的", en: "My sister ate some spicy soup yesterday.", enZh: "我妹妹昨天喝了一些辛辣的湯。" },
+      { word: "regret", pos: "vt.", ipa: "[rɪˋgrɛt]", zh: "懊悔，惋惜", en: "I regret not studying hard for the English test.", enZh: "我懊悔沒有為英文考試努力讀書。" },
+      { word: "argument", pos: "n. [C, U]", ipa: "[ˋɑrgjəmənt]", zh: "爭吵，爭執", en: "The two brothers had a bad argument last night.", enZh: "那對兄弟昨晚發生了一場嚴重的爭吵。" },
+      { word: "mess", pos: "n. [sing.]", ipa: "[mɛs]", zh: "混亂；髒亂", en: "The children made a big mess in the living room.", enZh: "孩子們把客廳弄得一團亂。" },
+      { word: "weird", pos: "adj.", ipa: "[wɪrd]", zh: "奇怪的，怪異的", en: "Nobody dares to tell Alec that his hairstyle is weird.", enZh: "沒有人敢告訴亞歷克他的髮型很奇怪。" }
+    ],
+    phrases: [
+      { phrase: "calm down", zh: "冷靜", en: "Taking a deep breath can help you calm down.", enZh: "深呼吸可以幫助你冷靜下來。" },
+      { phrase: "figure out", zh: "搞懂，弄明白", en: "I need to figure out how to fix this broken drawer.", enZh: "我要搞懂怎麼修理這個壞掉的抽屜。" },
+      { phrase: "on purpose", zh: "故意地", en: "He broke the cup on purpose to make his sister angry.", enZh: "他故意打破杯子惹他姊姊生氣。" }
+    ],
+    grammar: [
+      {
+        tag: "句型公式 1",
+        title: "過去完成式（比過去更早發生的事）",
+        formula: "S + had + Vpp（否定：S + had not / never + Vpp）",
+        tip: "兩個過去事件比先後：「先發生」用 had + Vpp，「後發生」用過去簡單式。",
+        examples: [
+          { en: "The train had left when we arrived at the station.", zh: "當我們到達車站時，火車早就已經開走了。" },
+          { en: "She had never seen snow before she went to Japan.", zh: "她去日本之前，從來沒有看過雪。" }
+        ]
+      },
+      {
+        tag: "句型公式 2",
+        title: "非限定關係子句（加逗號補充說明）",
+        formula: "專有名詞／明確對象 , who / which + V ...",
+        tip: "主角已經很明確（人名、地名、唯一的家人），逗號後只做補充；不可用 that，也不可省略。",
+        examples: [
+          { en: "My mother, who is good at baking, made a cake for me.", zh: "我媽媽擅長烘焙，她為我做了一個蛋糕。" },
+          { en: "I hate spicy food, which is his favorite.", zh: "我討厭辛辣食物，那卻是他的最愛。" }
+        ]
+      }
+    ],
+    quiz: [
+      { id: "l1q1", stem: "Taking a deep breath can help you ______ when you feel angry.", opts: ["calm down", "on purpose", "break up", "make a mess"], ans: 0, ex: "calm down 意為「冷靜下來」，符合生氣時深呼吸的情境。" },
+      { id: "l1q2", stem: "Don’t believe the rumor. He didn’t hurt you ______; it was just an accident.", opts: ["in particular", "on purpose", "in return", "at first sight"], ans: 1, ex: "on purpose 意為「故意地」；不是故意的只是意外。" },
+      { id: "l1q3", stem: "Tom felt ______ because his brother got a brand-new phone.", opts: ["spicy", "weird", "jealous", "crispy"], ans: 2, ex: "jealous 意為「吃醋的、嫉妒的」。" },
+      { id: "l1q4", stem: "When Mia arrived in the classroom, the exam ______ already ______.", opts: ["has; started", "had; started", "was; starting", "is; started"], ans: 1, ex: "到達教室是過去式（arrived），考試更早開始，故用過去完成式 had started。" },
+      { id: "l1q5", stem: "My sister, ______ lives in Japan, comes home once a year.", opts: ["that", "which", "who", "what"], ans: 2, ex: "先行詞 My sister 為人且前面有逗號（非限定用法），不可用 that，應選 who。" }
+    ]
+  },
+  {
+    id: "L02",
+    code: "LESSON 02",
+    shortTitle: "真假還是 AI？",
+    title: "Real, Fake, or AI?",
+    theme: "資訊教育",
+    desc: "認識網路查證與 AI 風險字彙，並練習與現在事實相反的假設語氣。",
+    words: [
+      { word: "content", pos: "n. [U]", ipa: "[ˋkɑntɛnt]", zh: "內容", en: "This creator produces excellent content.", enZh: "這位創作者產出的內容都很精彩。" },
+      { word: "criticize", pos: "vt. vi.", ipa: "[ˋkrɪtə͵saɪz]", zh: "批評，批判", en: "Don’t criticize my food choices.", enZh: "不要批評我的飲食選擇。" },
+      { word: "accurate", pos: "adj.", ipa: "[ˋækjərət]", zh: "準確的，精確的", en: "His memory of the event is very accurate.", enZh: "他對這個事件的記憶非常準確。" },
+      { word: "spot", pos: "vt.", ipa: "[spɑt]", zh: "注意到，看見", en: "I spotted a furry cat on the street.", enZh: "我在街上看到了一隻毛茸茸的貓。" },
+      { word: "digitally", pos: "adv.", ipa: "[ˋdɪdʒɪtəlɪ]", zh: "數位地", en: "All of our photos are stored digitally.", enZh: "我們所有照片都以數位方式保存。" },
+      { word: "false", pos: "adj.", ipa: "[fɔls]", zh: "錯誤的；假的", en: "The rumor spread quickly, but it was completely false.", enZh: "謠言很快傳開了，但全都是假的。" },
+      { word: "spread", pos: "vi. vt.", ipa: "[sprɛd]", zh: "散播", en: "The news started to spread quickly across social media.", enZh: "這個消息開始迅速在社群媒體散播。" },
+      { word: "alert", pos: "adj.", ipa: "[əˋlɝt]", zh: "警覺的", en: "The guide is always alert to danger.", enZh: "導遊對危險總是保持警覺。" }
+    ],
+    phrases: [
+      { phrase: "in particular", zh: "特別是，尤其是", en: "I love sports, swimming in particular.", enZh: "我喜歡運動，特別是游泳。" },
+      { phrase: "turn out", zh: "結果是", en: "The party turned out to be much more fun than I expected.", enZh: "這場派對結果比我預期的還要好玩。" },
+      { phrase: "no longer", zh: "不再", en: "Tom no longer lives in Keelung. He moved to Tainan.", enZh: "湯姆不再住在基隆了，他搬去了台南。" }
+    ],
+    grammar: [
+      {
+        tag: "句型公式 1",
+        title: "與現在事實相反的假設語氣",
+        formula: "If + S + were / V-ed, S + would / could / might + VR",
+        tip: "口訣「時態退一步」：假設現在不可能的事，if 條件句用過去式，be 動詞一律用 were！",
+        examples: [
+          { en: "If I had wings, I could fly out of the classroom.", zh: "如果我有翅膀，我就能飛出教室了。" },
+          { en: "If she were here, she would know how to solve this problem.", zh: "如果她在這裡，她就會知道怎麼解決這個問題。" }
+        ]
+      },
+      {
+        tag: "句型公式 2",
+        title: "單數不定代名詞對比",
+        formula: "總數為 2：one ... the other ... ／ 總數 ≥ 3：one ... another ... (the other)",
+        tip: "只有兩個東西時，「剩下最後那一個」要加 the（the other）；數量很多只舉兩個則用 another。",
+        examples: [
+          { en: "Chloe bought two T-shirts. One is white, and the other is black.", zh: "Chloe 買了兩件 T 恤。一件是白色，另一件是黑色。" },
+          { en: "I have many classes today. One is English, and another is math.", zh: "我今天有很多課。一堂是英文，還有一堂是數學。" }
+        ]
+      }
+    ],
+    quiz: [
+      { id: "l2q1", stem: "Before you share a post online, make sure the information is ______.", opts: ["false", "accurate", "jealous", "weird"], ans: 1, ex: "分享貼文前應確認資訊是「準確的（accurate）」。" },
+      { id: "l2q2", stem: "People should stay ______ when reading unknown messages on social media.", opts: ["alert", "spicy", "mess", "false"], ans: 0, ex: "stay alert 意為「保持警覺」。" },
+      { id: "l2q3", stem: "The rainy trip ______ to be wonderful because we visited a great museum.", opts: ["figured out", "calmed down", "turned out", "picked up"], ans: 2, ex: "turn out to be ... 意為「結果是……」。" },
+      { id: "l2q4", stem: "If AI ______ always accurate, researchers wouldn’t need to warn us.", opts: ["is", "was", "were", "are"], ans: 2, ex: "與現在事實相反的假設語氣，if 子句中的 be 動詞一律用 were。" },
+      { id: "l2q5", stem: "Here are two photos of the same cat. One has eyebrows, and ______ doesn’t.", opts: ["another", "the other", "others", "other"], ans: 1, ex: "明確指出共有「兩張（two photos）」照片，一個用 One，剩下的那一個用 the other。" }
+    ]
+  },
+  {
+    id: "L03",
+    code: "LESSON 03",
+    shortTitle: "性別不設限",
+    title: "Your Job, Your Choice: No Gender Limits",
+    theme: "性別平等教育",
+    desc: "認識職場多元職業詞彙，並掌握「現在分詞片語」與「複數列舉代名詞」。",
+    words: [
+      { word: "nanny", pos: "n. [C]", ipa: "[ˋnænɪ]", zh: "保姆", en: "Mrs. Liam is looking for a patient nanny.", enZh: "Liam 太太正在找一位有耐心的保姆。" },
+      { word: "cosmetics", pos: "n. [pl.]", ipa: "[kɑzˋmɛtɪks]", zh: "化妝品", en: "The store sells a variety of cosmetics.", enZh: "這家商店販售各種化妝品。" },
+      { word: "associate", pos: "vt.", ipa: "[əˋsoʃɪet]", zh: "與……聯想，聯結", en: "We associate this brand with good quality.", enZh: "我們把這個品牌與良好的品質聯想在一起。" },
+      { word: "overcome", pos: "vt.", ipa: "[͵ovɚˋkʌm]", zh: "克服，戰勝", en: "He overcame the challenge and achieved success.", enZh: "他克服了挑戰並獲得成功。" },
+      { word: "ignore", pos: "vt.", ipa: "[ɪgˋnor]", zh: "忽視，忽略", en: "Do not ignore any warnings from the guide.", enZh: "不要忽視導遊的任何警告。" },
+      { word: "leak", pos: "n. [C]", ipa: "[lik]", zh: "漏洞，裂縫", en: "The plumber found a leak in the bathroom.", enZh: "水管工人在浴室裡發現了一個漏洞。" },
+      { word: "separate", pos: "vt. vi.", ipa: "[ˋsɛpə͵ret]", zh: "劃分，分開", en: "The fence separates the garden from the street.", enZh: "這道柵欄將花園和街道分開。" }
+    ],
+    phrases: [
+      { phrase: "care for", zh: "照顧／看護（某人）", en: "He quit his job to care for his sick mother.", enZh: "他辭去工作來照顧生病的母親。" },
+      { phrase: "play a key role", zh: "扮演重要的角色", en: "Technology plays a key role in modern life.", enZh: "科技在現代生活中扮演重要的角色。" },
+      { phrase: "regardless of", zh: "無論，不管", en: "He goes jogging every morning regardless of the weather.", enZh: "不管天氣如何，他每天早上都去慢跑。" }
+    ],
+    grammar: [
+      {
+        tag: "句型公式 1",
+        title: "關係子句簡化成現在分詞片語（表主動）",
+        formula: "N + who / which / that + V  →  N + V-ing",
+        tip: "三步驟：1. 刪關代　2. 主動動詞變 V-ing　3. 若原為 be + V-ing 直接省掉 be 動詞。",
+        examples: [
+          { en: "Do you know the woman standing over there?", zh: "你認識站在那邊的那位女士嗎？" },
+          { en: "A restaurant serving sushi has just opened down the street.", zh: "一間供應壽司的餐廳剛在街尾開幕。" }
+        ]
+      },
+      {
+        tag: "句型公式 2",
+        title: "複數不定代名詞列舉",
+        formula: "兩群全數：some ... the others ... ／ 多種舉例：some ... others ... still others ...",
+        tip: "限定「只有兩種」時，剩下全部用 the others；「不限定範圍」列舉則用 others、still others。",
+        examples: [
+          { en: "In the library, some students are reading, and the others are doing homework.", zh: "在圖書館裡，一些學生在看書，剩下的學生都在寫功課。" },
+          { en: "How do people relax? Some exercise, others travel, and still others listen to music.", zh: "大家怎麼放鬆？有些人運動，有些人旅遊，還有些人聽音樂。" }
+        ]
+      }
+    ],
+    quiz: [
+      { id: "l3q1", stem: "After five years of hard training, she finally ______ the physical challenges.", opts: ["ignored", "overcame", "separated", "leaked"], ans: 1, ex: "overcame（overcome 過去式）意為「克服」體能上的挑戰。" },
+      { id: "l3q2", stem: "Parents ______ in a child’s early development.", opts: ["play a key role", "calm down", "turn out", "on purpose"], ans: 0, ex: "play a key role 意為「扮演重要角色」。" },
+      { id: "l3q3", stem: "Everyone should be able to choose their dream job ______ gender.", opts: ["in particular", "no longer", "regardless of", "figure out"], ans: 2, ex: "regardless of 意為「無論、不管（性別）」。" },
+      { id: "l3q4", stem: "The man ______ that car over there is my cousin Bob.", opts: ["fix", "fixes", "fixing", "fixed"], ans: 2, ex: "人主動「修理（fix）」車子，關係子句簡化成現在分詞片語 fixing。" },
+      { id: "l3q5", stem: "Chloe only wears two kinds of shoes. Some are sneakers, and ______ are boots.", opts: ["another", "the other", "others", "the others"], ans: 3, ex: "明確指出只有兩種（two kinds），且為複數名詞 shoes，剩下全部用 the others。" }
+    ]
+  },
+  {
+    id: "L04",
+    code: "LESSON 04",
+    shortTitle: "廚房裡的科學",
+    title: "Science in the Kitchen",
+    theme: "生活科學",
+    desc: "看懂食譜與料理科學字彙，並練習「過去分詞片語」與「until / not ... until」。",
+    words: [
+      { word: "ingredient", pos: "n. [C]", ipa: "[ɪnˋgridɪənt]", zh: "（食品的）材料、成份", en: "We need to prepare fresh ingredients for the soup.", enZh: "我們需要為這道湯準備新鮮的食材。" },
+      { word: "peel", pos: "vt.", ipa: "[pil]", zh: "剝皮", en: "He likes to peel bananas from the bottom.", enZh: "他喜歡從底端剝香蕉皮。" },
+      { word: "surface", pos: "n. [C]", ipa: "[ˋsɝfɪs]", zh: "表面", en: "The surface of the lake is very calm today.", enZh: "今天的湖面非常平靜。" },
+      { word: "steam", pos: "n. [U]", ipa: "[stim]", zh: "蒸氣", en: "The vegetables were cooked slowly using steam.", enZh: "這些蔬菜是用蒸氣慢慢炊熟的。" },
+      { word: "layer", pos: "n. [C]", ipa: "[ˋleɚ]", zh: "層", en: "This chocolate cake has three layers.", enZh: "這個巧克力蛋糕有三層。" },
+      { word: "escape", pos: "vi. vt.", ipa: "[əˋskep]", zh: "脫離，逃離", en: "Close the window to stop the cool air from escaping.", enZh: "關好窗戶以防止冷空氣跑掉。" },
+      { word: "master", pos: "n. [C]", ipa: "[ˋmæstɚ]", zh: "大師，專家", en: "She trained for years to become a master chef.", enZh: "她受訓多年以成為一名大廚師。" }
+    ],
+    phrases: [
+      { phrase: "in the end", zh: "最後", en: "We walked for hours and, in the end, we found the house.", enZh: "我們走了好幾個小時，最後終於找到了那棟房子。" },
+      { phrase: "as long as", zh: "只要", en: "You can go out as long as you finish your homework.", enZh: "只要你完成作業，就可以出門。" },
+      { phrase: "thanks to", zh: "由於，幸虧", en: "We found a good seat thanks to our early arrival.", enZh: "由於提早到，我們找到了好座位。" }
+    ],
+    grammar: [
+      {
+        tag: "句型公式 1",
+        title: "關係子句簡化成過去分詞片語（表被動）",
+        formula: "N + who / which / that + be + Vpp  →  N + Vpp",
+        tip: "當名詞是被動的對象（例如「被廚師煮的菜」、「被停在這裡的車」），直接留 Vpp 放在名詞後面。",
+        examples: [
+          { en: "The dishes cooked by the chef make me hungry.", zh: "這位廚師煮的菜讓我肚子好餓。" },
+          { en: "Cars parked in this area will be towed away.", zh: "停在這個區域的車輛將會被拖吊。" }
+        ]
+      },
+      {
+        tag: "句型公式 2",
+        title: "until（直到…為止）與 not ... until（直到…才…）",
+        formula: "持續動作 + until + 結束點 ／ not + 動作 + until + 開始點",
+        tip: "until 是「一直做直到某時才停」；not ... until 是「之前都沒做，直到某時才開始」。",
+        examples: [
+          { en: "The museum is open until 6 p.m.", zh: "博物館會一直開門到下午六點為止。" },
+          { en: "Don’t put the meat in until the pan is hot enough.", zh: "直到平底鍋夠熱了，才把肉放進去。" }
+        ]
+      }
+    ],
+    quiz: [
+      { id: "l4q1", stem: "Before cutting the potatoes into strips, remember to ______ them first.", opts: ["escape", "steam", "peel", "criticize"], ans: 2, ex: "切成長條前要先「削皮／剝皮（peel）」。" },
+      { id: "l4q2", stem: "Fresh ______ are the key to making delicious homemade soup.", opts: ["layers", "ingredients", "surfaces", "masters"], ans: 1, ex: "ingredients 意為「食材、成分」。" },
+      { id: "l4q3", stem: "______ you understand a little science, cooking becomes much easier.", opts: ["As long as", "In the end", "On purpose", "In particular"], ans: 0, ex: "As long as 意為「只要」，引導條件句。" },
+      { id: "l4q4", stem: "We like all the food ______ at this restaurant.", opts: ["serve", "serving", "served", "to serve"], ans: 2, ex: "food 是「被供應（is served）」的，簡化後用過去分詞 served 修飾。" },
+      { id: "l4q5", stem: "Johnny ______ have dinner ______ 9 p.m. because he worked late.", opts: ["didn’t; until", "did; until", "doesn’t; before", "had; until"], ans: 0, ex: "表示「直到晚上九點才吃晚餐」，應使用 not ... until ...，過去式為 didn't ... until。" }
+    ]
+  },
+  {
+    id: "L05",
+    code: "LESSON 05",
+    shortTitle: "超市龍頭爭霸戰",
+    title: "The Supermarket War",
+    theme: "商業行銷",
+    desc: "學會零售與行銷高頻單字，並掌握「建議／要求動詞接原形」與「強調句」。",
+    words: [
+      { word: "competitive", pos: "adj.", ipa: "[kəmˋpɛtətɪv]", zh: "競爭激烈的；具競爭力的", en: "Only strong companies survive in this competitive industry.", enZh: "只有實力強大的公司才能在這個競爭激烈的產業生存。" },
+      { word: "battle", pos: "n. [C]", ipa: "[ˋbætḷ]", zh: "作戰，競爭；戰役", en: "Smartphone companies are in a battle to attract customers.", enZh: "智慧型手機公司正陷入吸引顧客的競爭戰。" },
+      { word: "delivery", pos: "n. [C]", ipa: "[dɪˋlɪvərɪ]", zh: "運送，傳遞", en: "They offer free delivery on orders over two hundred dollars.", enZh: "他們為兩百元以上訂單提供免費運送。" },
+      { word: "encourage", pos: "vt.", ipa: "[ɪnˋkɝɪdʒ]", zh: "鼓勵", en: "A good teacher knows how to encourage students.", enZh: "好老師懂得如何鼓勵學生。" },
+      { word: "display", pos: "n. [C]", ipa: "[dɪˋsple]", zh: "陳列，擺設", en: "The new phones are on display in the window.", enZh: "新手機正陳列在櫥窗裡。" },
+      { word: "location", pos: "n. [C]", ipa: "[loˋkeʃən]", zh: "地點，位置", en: "The restaurant is in a good location.", enZh: "這間餐廳的地段位置很好。" },
+      { word: "strategy", pos: "n. [C]", ipa: "[ˋstrætədʒɪ]", zh: "策略", en: "Reading is a good strategy for learning English.", enZh: "閱讀是學習英文的好策略。" },
+      { word: "promote", pos: "vt.", ipa: "[prəˋmot]", zh: "促銷，推廣；晉升", en: "Influencers get paid to promote products online.", enZh: "網紅透過在網路上推廣產品來獲得報酬。" }
+    ],
+    phrases: [
+      { phrase: "pick up", zh: "取（某物）；接（某人）", en: "Don’t forget to pick up the package you ordered.", enZh: "別忘了去領你訂購的包裹。" },
+      { phrase: "stand out", zh: "出眾，脫穎而出", en: "This hotel stands out thanks to its nice location.", enZh: "這間飯店因其絕佳地點而顯得出眾。" },
+      { phrase: "in return", zh: "作為交換，反饋", en: "Members pay a yearly fee and get special deals in return.", enZh: "會員繳交年費，並獲得特別優惠作為回饋。" }
+    ],
+    grammar: [
+      {
+        tag: "句型公式 1",
+        title: "要求／命令／建議／堅持（that 子句用原形）",
+        formula: "S + require / order / suggest / recommend / insist + that + S + (not) VR / be Vpp",
+        tip: "that 後方省略了 should，所以不管主詞是誰、也不管主要動詞是不是過去式，動詞都要用「原形」或「not + 原形」！",
+        examples: [
+          { en: "The teacher requires that students finish their homework on time.", zh: "老師要求學生必須準時完成作業。" },
+          { en: "Doctors suggest that patients not drive after taking this medicine.", zh: "醫生建議病患服藥後不要開車。" }
+        ]
+      },
+      {
+        tag: "句型公式 2",
+        title: "It is/was ... that/who ... 強調句",
+        formula: "It is / was + 【要強調的部分】 + that / who + 句子其他部分",
+        tip: "把你想強調的人、事、時、地放在 It is/was 和 that 中間；強調「人」時可用 who 代替 that。",
+        examples: [
+          { en: "It is understanding customers that makes a business stand out.", zh: "正是「了解顧客」這件事讓企業脫穎而出。" },
+          { en: "It was Amber who ate dumplings at lunchtime.", zh: "午餐時間吃水餃的人就是 Amber。" }
+        ]
+      }
+    ],
+    quiz: [
+      { id: "l5q1", stem: "You can order groceries online and ______ your items at the local store.", opts: ["pick up", "stand out", "turn out", "calm down"], ans: 0, ex: "pick up 意為「去領取（訂購的物品）」。" },
+      { id: "l5q2", stem: "Good humor and real-life stories help the brand’s ads ______ from others.", opts: ["pick up", "stand out", "care for", "break up"], ans: 1, ex: "stand out 意為「脫穎而出、顯得出眾」。" },
+      { id: "l5q3", stem: "The company is trying a new marketing ______ to attract younger shoppers.", opts: ["strategy", "delivery", "battle", "location"], ans: 0, ex: "marketing strategy 意為「行銷策略」。" },
+      { id: "l5q4", stem: "The website rules require that members ______ their accounts with others.", opts: ["don’t share", "not share", "didn’t share", "not sharing"], ans: 1, ex: "require + that + S + (should) not + 原形動詞，否定直接加 not + VR，故選 not share。" },
+      { id: "l5q5", stem: "It was Professor Anderson ______ discovered a new species of frog in 1996.", opts: ["which", "what", "who", "whom"], ans: 2, ex: "強調句的對象為人名 Professor Anderson（當主詞），可用 who 或 that，故選 who。" }
+    ]
+  },
+  {
+    id: "L06",
+    code: "LESSON 06",
+    shortTitle: "動漫展大冒險",
+    title: "My Comic-Con Adventures",
+    theme: "多元文化教育",
+    desc: "認識動漫展覽與文化詞彙，並掌握「虛受詞 it」與「How / What 感嘆句」。",
+    words: [
+      { word: "adventure", pos: "n. [C]", ipa: "[ədˋvɛntʃɚ]", zh: "冒險，歷險", en: "The boys want to have an adventure in the woods.", enZh: "男孩們想去森林裡來場冒險。" },
+      { word: "animation", pos: "n. [C, U]", ipa: "[͵ænəˋmeʃən]", zh: "動畫（片）", en: "The children love watching Japanese animation.", enZh: "孩子們喜歡看日本動畫。" },
+      { word: "costume", pos: "n. [C]", ipa: "[ˋkɑstjum]", zh: "（特殊場合所穿的）服裝", en: "She wore a special costume to the party.", enZh: "她穿著一套特別的服裝去參加派對。" },
+      { word: "disappoint", pos: "vt.", ipa: "[͵dɪsəˋpɔɪnt]", zh: "使……失望", en: "His bad attitude disappoints his parents.", enZh: "他的不良態度讓父母感到很失望。" },
+      { word: "contrast", pos: "n. [U, C]", ipa: "[ˋkɑn͵træst]", zh: "對比，差異", en: "Last week’s test was hard. By contrast, this week’s was easy.", enZh: "上週的考試很難；相較之下，這週的簡單多了。" },
+      { word: "exhibition", pos: "n. [C, U]", ipa: "[͵ɛksəˋbɪʃən]", zh: "展覽", en: "The exhibition features a lot of traditional clothing.", enZh: "這場展覽展示了許多傳統服飾。" },
+      { word: "unforgettable", pos: "adj.", ipa: "[͵ʌnfɚˋgɛtəbḷ]", zh: "難忘的", en: "We had an unforgettable night at the concert.", enZh: "我們在演唱會度過了一個難忘的夜晚。" }
+    ],
+    phrases: [
+      { phrase: "a couple of", zh: "幾個，兩三個", en: "I will be ready in a couple of minutes.", enZh: "我幾分鐘後就會準備好。" },
+      { phrase: "look out for", zh: "密切注意", en: "Please look out for cars when you cross the street.", enZh: "過馬路時請密切注意來車。" },
+      { phrase: "check out", zh: "察看，逛逛", en: "There is an interesting exhibition this weekend. Let’s check it out.", enZh: "這週末有個有趣的展覽，我們去看看吧。" }
+    ],
+    grammar: [
+      {
+        tag: "句型公式 1",
+        title: "虛受詞 it（避免頭重腳輕）",
+        formula: "S + find / make / consider + it + adj. + (for sb.) + to V",
+        tip: "因為「to V」這件事太長，先用 it 佔在受詞位置，再把真正的動作「to V」放到句尾！",
+        examples: [
+          { en: "You’ll find it easy to spend a whole day there.", zh: "你會發覺在那裡待上一整天非常輕鬆。" },
+          { en: "The app makes it easy for tourists to find their way.", zh: "這款應用程式讓觀光客很容易找到路。" }
+        ]
+      },
+      {
+        tag: "句型公式 2",
+        title: "How 與 What 感嘆句",
+        formula: "How + adj./adv. (+ S + V)! ／ What (+ a/an + adj.) + N (+ S + V)!",
+        tip: "看到名詞（例如 a cool costume / great luck）就用 What；只有形容詞或副詞就用 How！",
+        examples: [
+          { en: "What a cool costume you are wearing!", zh: "你穿的這套服裝真是太酷了！" },
+          { en: "How wonderful the exhibition was!", zh: "這場展覽真是太棒了！" }
+        ]
+      }
+    ],
+    quiz: [
+      { id: "l6q1", stem: "Many cosplayers wear a superhero ______ at San Diego Comic-Con.", opts: ["contrast", "costume", "exhibition", "adventure"], ans: 1, ex: "costume 意為「（特殊場合或角色扮演所穿的）服裝」。" },
+      { id: "l6q2", stem: "Both conventions offer fans an ______ experience full of fun memories.", opts: ["unforgettable", "disappointed", "accurate", "jealous"], ans: 0, ex: "充滿美好回憶的體驗是「難忘的（unforgettable）」。" },
+      { id: "l6q3", stem: "We only have to wait ______ days until the ticket results come out.", opts: ["in the end", "as long as", "a couple of", "regardless of"], ans: 2, ex: "a couple of 意為「幾天／幾個」。" },
+      { id: "l6q4", stem: "Heavy traffic often makes ______ hard for me to arrive on time.", opts: ["that", "this", "it", "them"], ans: 2, ex: "虛受詞固定用 it，代替後方的真受詞 to arrive on time。" },
+      { id: "l6q5", stem: "______ a lovely dog he has!", opts: ["How", "What", "Which", "Where"], ans: 1, ex: "後方有單數可數名詞片語 a lovely dog，感嘆句應用 What。" }
+    ]
+  }
+];
+
+/* ===== STATE & HELPERS ===== */
+let activeLessonId = "L01";
+const quizState = {};
+LESSONS.forEach(l => { quizState[l.id] = {}; });
+
+function esc(s) {
+  return String(s == null ? "" : s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+}
+
+function showToast(msg) {
+  const t = document.getElementById("toast");
+  t.textContent = msg;
+  t.classList.add("show");
+  clearTimeout(showToast._tid);
+  showToast._tid = setTimeout(() => t.classList.remove("show"), 2200);
+}
+
+function speakText(text) {
+  if (!window.speechSynthesis) {
+    showToast("此瀏覽器不支援語音朗讀");
+    return;
+  }
+  try {
+    window.speechSynthesis.cancel();
+    const u = new SpeechSynthesisUtterance(text);
+    u.lang = "en-US";
+    u.rate = 0.85;
+    const vs = window.speechSynthesis.getVoices ? window.speechSynthesis.getVoices() : [];
+    const pref = vs.find(v => (v.name || "").includes("Google US English")) ||
+                 vs.find(v => /^en[-_]?US/i.test(v.lang || ""));
+    if (pref) u.voice = pref;
+    window.speechSynthesis.speak(u);
+  } catch (e) {
+    showToast("無法播放語音");
+  }
+}
+
+function getLesson() {
+  return LESSONS.find(l => l.id === activeLessonId) || LESSONS[0];
+}
+
+/* ===== RENDERERS ===== */
+function renderNav() {
+  const nav = document.getElementById("lessonNav");
+  nav.innerHTML = LESSONS.map(l => `
+    <button type="button" class="lesson-btn${l.id === activeLessonId ? " active" : ""}" data-lid="${l.id}">
+      <span class="l-code">${esc(l.code)}</span>
+      <span class="l-title">${esc(l.shortTitle)}</span>
+      <span class="l-theme">${esc(l.theme)}</span>
+    </button>
+  `).join("");
+  nav.querySelectorAll(".lesson-btn").forEach(btn => {
+    btn.addEventListener("click", () => {
+      activeLessonId = btn.dataset.lid;
+      if (window.speechSynthesis) window.speechSynthesis.cancel();
+      renderAll();
+    });
+  });
+}
+
+function renderBanner(L) {
+  document.getElementById("lessonBanner").innerHTML = `
+    <div>
+      <div class="lb-meta">${esc(L.code)} · ${esc(L.theme)} · 核心單字 ${L.words.length}＋片語 ${L.phrases.length}</div>
+      <h2 class="lb-h2">${esc(L.title)}（${esc(L.shortTitle)}）</h2>
+      <p class="lb-sub">${esc(L.desc)}</p>
+    </div>
+    <button type="button" class="btn btn-primary" id="printLessonBtn">🖨 列印本課 A4 學習單</button>
+  `;
+  document.getElementById("printLessonBtn").addEventListener("click", () => {
+    renderPrintWorksheet(L);
+    window.print();
+  });
+}
+
+function renderVocab(L) {
+  const fg = document.getElementById("flashGrid");
+  fg.innerHTML = L.words.map(w => `
+    <div class="f-card">
+      <div>
+        <div class="f-top">
+          <div>
+            <div class="f-word">${esc(w.word)}</div>
+            <div class="f-pos-row">
+              <span class="f-pos">${esc(w.pos)}</span>
+              <span class="f-ipa">${esc(w.ipa)}</span>
+            </div>
+          </div>
+          <button type="button" class="tts-ico" data-speak="${esc(w.word)}" title="唸單字 ${esc(w.word)}" aria-label="唸單字 ${esc(w.word)}">🔊</button>
+        </div>
+        <div class="f-zh">${esc(w.zh)}</div>
+      </div>
+      <div class="f-sent">
+        <div class="f-sent-en">${esc(w.en)}</div>
+        <div class="f-sent-zh">${esc(w.enZh)}</div>
+        <div class="f-sent-foot">
+          <button type="button" class="btn btn-sm" data-speak="${esc(w.en)}">🔊 聽例句</button>
+        </div>
+      </div>
+    </div>
+  `).join("");
+
+  const ps = document.getElementById("phraseStrip");
+  ps.innerHTML = L.phrases.map(p => `
+    <div class="ph-box">
+      <div class="ph-head">
+        <div>
+          <div class="ph-en">${esc(p.phrase)}</div>
+          <div class="ph-zh">${esc(p.zh)}</div>
+        </div>
+        <button type="button" class="tts-ico" data-speak="${esc(p.phrase + '. ' + p.en)}" title="朗讀片語與例句" aria-label="朗讀 ${esc(p.phrase)}">🔊</button>
+      </div>
+      <div>
+        <div class="ph-ex">${esc(p.en)}</div>
+        <div class="ph-ex-zh">${esc(p.enZh)}</div>
+      </div>
+    </div>
+  `).join("");
+
+  document.querySelectorAll("#flashGrid [data-speak], #phraseStrip [data-speak]").forEach(btn => {
+    btn.addEventListener("click", () => speakText(btn.dataset.speak));
+  });
+}
+
+function renderGrammar(L) {
+  const gg = document.getElementById("gramGrid");
+  gg.innerHTML = L.grammar.map(g => `
+    <div class="g-card">
+      <span class="g-badge">${esc(g.tag)}</span>
+      <h4 class="g-title">${esc(g.title)}</h4>
+      <div class="g-formula">${esc(g.formula)}</div>
+      <p class="g-tip">${esc(g.tip)}</p>
+      <div class="g-ex-list">
+        ${g.examples.map(ex => `
+          <div class="g-ex">
+            <div>
+              <div class="g-ex-en">${esc(ex.en)}</div>
+              <div class="g-ex-zh">${esc(ex.zh)}</div>
+            </div>
+            <button type="button" class="tts-ico" data-speak="${esc(ex.en)}" title="朗讀例句" aria-label="朗讀例句">🔊</button>
+          </div>
+        `).join("")}
+      </div>
+    </div>
+  `).join("");
+
+  gg.querySelectorAll("[data-speak]").forEach(btn => {
+    btn.addEventListener("click", () => speakText(btn.dataset.speak));
+  });
+}
+
+function renderQuiz(L) {
+  const st = quizState[L.id];
+  const qc = document.getElementById("lessonQuizContainer");
+  qc.innerHTML = L.quiz.map((q, qi) => {
+    const chosen = st[qi];
+    const optsHtml = q.opts.map((opt, oi) => {
+      let cls = "opt-btn";
+      if (chosen !== undefined) {
+        if (oi === q.ans) cls += " correct";
+        else if (oi === chosen && oi !== q.ans) cls += " wrong";
+      }
+      return `<button type="button" class="${cls}" data-qi="${qi}" data-oi="${oi}" ${chosen !== undefined ? "disabled" : ""}>(${String.fromCharCode(65 + oi)}) ${esc(opt)}</button>`;
+    }).join("");
+    const answered = chosen !== undefined;
+    const isOk = chosen === q.ans;
+    return `
+      <div class="q-card">
+        <p class="q-stem"><span class="q-no">Q${qi + 1}.</span>${esc(q.stem)}</p>
+        <div class="opt-grid">${optsHtml}</div>
+        <div class="q-ex ${answered ? "show " + (isOk ? "ok" : "bad") : ""}">
+          ${answered ? (isOk ? "<strong>太棒了，答對囉！</strong> " : "<strong>再看一次也沒關係，我們一起看重點：</strong> ") + esc(q.ex) : ""}
+        </div>
+      </div>
+    `;
+  }).join("");
+
+  qc.querySelectorAll(".opt-btn").forEach(btn => {
+    btn.addEventListener("click", () => {
+      const qi = Number(btn.dataset.qi);
+      const oi = Number(btn.dataset.oi);
+      if (st[qi] !== undefined) return;
+      st[qi] = oi;
+      renderQuiz(L);
+    });
+  });
+
+  const answered = Object.keys(st).length;
+  const correct = L.quiz.filter((q, idx) => st[idx] === q.ans).length;
+  document.getElementById("lessonScore").textContent = String(correct * 20);
+  document.getElementById("lessonProgress").textContent = `已完成 ${answered} / ${L.quiz.length} 題`;
+}
+
+function renderPrintWorksheet(L) {
+  const pw = document.getElementById("printWorksheet");
+  pw.innerHTML = `
+    <h1 class="pw-title">英文易開罐 基礎扶助學習單｜${esc(L.code)} ${esc(L.shortTitle)}</h1>
+    <div class="pw-sub">翰林技英 Choice 第四冊（${esc(L.title)} · ${esc(L.theme)}）</div>
+    <div class="pw-meta">
+      <span>班級：____________</span>
+      <span>座號：______</span>
+      <span>姓名：________________</span>
+      <span>日期：____/____/____</span>
+    </div>
+
+    <div class="pw-sec">一、核心單字與片語（共 ${L.words.length} 單字＋${L.phrases.length} 片語）</div>
+    <table class="pw-table">
+      <thead>
+        <tr>
+          <th style="width:20%;">單字 / 片語</th>
+          <th style="width:16%;">詞性 / 音標</th>
+          <th style="width:20%;">中文意思</th>
+          <th>課本生活例句</th>
+        </tr>
+      </thead>
+      <tbody>
+        ${L.words.map(w => `
+          <tr>
+            <td><strong>${esc(w.word)}</strong></td>
+            <td>${esc(w.pos)}<br><small>${esc(w.ipa)}</small></td>
+            <td>${esc(w.zh)}</td>
+            <td>${esc(w.en)}<br><small>${esc(w.enZh)}</small></td>
+          </tr>
+        `).join("")}
+        ${L.phrases.map(p => `
+          <tr>
+            <td><strong>${esc(p.phrase)}</strong></td>
+            <td>phr.</td>
+            <td>${esc(p.zh)}</td>
+            <td>${esc(p.en)}<br><small>${esc(p.enZh)}</small></td>
+          </tr>
+        `).join("")}
+      </tbody>
+    </table>
+
+    <div class="pw-sec">二、重點句型一分鐘公式</div>
+    ${L.grammar.map((g, i) => `
+      <div class="pw-gram">
+        <div><strong>${i + 1}. ${esc(g.title)}</strong>｜<code>${esc(g.formula)}</code></div>
+        <div style="margin:2px 0;color:#334155;">${esc(g.tip)}</div>
+        <div>例：${esc(g.examples[0].en)}（${esc(g.examples[0].zh)}）</div>
+      </div>
+    `).join("")}
+
+    <div class="pw-sec">三、課文基礎小檢核（共 ${L.quiz.length} 題，請選出最適合的答案）</div>
+    ${L.quiz.map((q, qi) => `
+      <div class="pw-q">
+        <div><strong>(　) ${qi + 1}.</strong> ${esc(q.stem)}</div>
+        <div class="pw-opts">${q.opts.map((o, oi) => `<span>(${String.fromCharCode(65 + oi)}) ${esc(o)}</span>`).join("")}</div>
+      </div>
+    `).join("")}
+  `;
+}
+
+function renderAll() {
+  const L = getLesson();
+  renderNav();
+  renderBanner(L);
+  renderVocab(L);
+  renderGrammar(L);
+  renderQuiz(L);
+  renderPrintWorksheet(L);
+}
+
+/* ===== BUTTON EVENTS ===== */
+document.getElementById("playAllWordsBtn").addEventListener("click", () => {
+  const L = getLesson();
+  const list = L.words.map(w => w.word).concat(L.phrases.map(p => p.phrase)).join(", ");
+  speakText(list);
+});
+
+document.getElementById("resetLessonQuizBtn").addEventListener("click", () => {
+  const L = getLesson();
+  quizState[L.id] = {};
+  renderQuiz(L);
+  showToast("已重新開始本課小檢核");
+});
+
+/* ===== INIT ===== */
+renderAll();
+</script>
+</body>
+</html>
