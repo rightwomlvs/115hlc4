@@ -1,0 +1,585 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>L05 The Supermarket War｜句型手冊互動練習（翰林技英 Choice 第四冊）</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link data-b4-fonts="1" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600;700&family=Noto+Sans+TC:wght@400;500;700&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/exam-engine.css">
+</head>
+<body>
+<div id="exam-root"></div>
+<script>
+"use strict";
+window.EXAM_META = {
+  unit: "L05",
+  unitEn: "The Supermarket War",
+  unitZh: "句型手冊（p.38–45）｜四大句型小試身手（60 分）＋實力測驗（100 分）",
+  badge: "Lesson 5｜115下 技高英文 Choice 版（四）句型手冊",
+  theme: "teal",
+  mode: "standard",
+  gateKey: null,
+  homeUrl: "../index.html",
+  configUrl: "../config.json",
+  sourceNote: "題目來源：翰林出版 115 下技高英文 Choice 版（四）句型手冊 Lesson 5（p.38–45，解答 p.57）。本頁面為互動教學練習教材，僅供課堂使用。"
+};
+
+window.DATA = {
+  num: 5,
+  en: "The Supermarket War",
+  zh: "句型手冊（小試身手＋實力測驗）",
+  sections: [
+    {
+      id: "sp1c",
+      shortTitle: "句型1選擇",
+      title: "句型 1 小試身手｜意志動詞 + that + S + (should) VR（選擇題）",
+      subtitle: "require / demand / order / suggest / recommend / insist + that + S + (should) VR / not VR / be Vpp（5 分）",
+      type: "choice",
+      points: 5,
+      questions: [
+        {
+          id: "sp1_1", no: 1,
+          stem: "The travel guidebook suggests that tourists ___ out too late in this area.",
+          options: ["don’t stay", "not to stay", "not stay", "not staying"],
+          ans: 2, answer: "not stay", pts: 5,
+          ex: {
+            clue: "意志動詞 suggests 後接 that 子句表示否定建議，省略 should 後直接於原形動詞前加 not → not stay。",
+            words: "travel guidebook 旅遊指南；suggest vt. 建議；stay out 在外逗留",
+            grammar: "S + suggest + that + S + (should) + not + VR。",
+            opts_trans: ["不可使用助動詞 don't（誤）", "不接不定詞 to stay（誤）", "省略 should 的否定原形（正確）", "動名詞不符句構（誤）"],
+            why: "意志動詞的否定子句結構為 (should) not VR，不可用 don’t 或 to stay。",
+            trans: "這本旅遊指南建議遊客不要在這個地區待在外面太晚。"
+          }
+        }
+      ]
+    },
+    {
+      id: "sp1f",
+      shortTitle: "句型1填充",
+      title: "句型 1 小試身手｜意志動詞被動語態（填充題）",
+      subtitle: "依中文完成意志動詞 that 子句被動句型（每格 2 分，共 6 分）",
+      type: "fill",
+      points: 6,
+      questions: [
+        {
+          id: "sp1_2", no: 2,
+          cn: "環保團體堅持當地的樹木應該受到妥善保護（protect）。",
+          en: "The environmental group ((0)) that the local trees ((1)) well ((2)).",
+          blanks: [
+            { label: "", ans: "insists", accept: ["insists", "insisted"] },
+            { label: "", ans: "be", accept: ["be"] },
+            { label: "", ans: "protected", accept: ["protected"] }
+          ],
+          pts: 2,
+          ex: {
+            clue: "「堅持」用單數動詞 insists；「樹木應該被保護」為被動語態，省略 should 後接原形 be + 過去分詞 protected。",
+            words: "environmental group 環保團體；insist vt. 堅持；protect vt. 保護",
+            grammar: "S + insist + that + S + (should) + be + Vpp。",
+            trans: "環保團體堅持當地的樹木應該受到妥善保護。"
+          }
+        }
+      ]
+    },
+    {
+      id: "sp1s",
+      shortTitle: "句型1改寫",
+      title: "句型 1 小試身手｜意志動詞（改寫題）",
+      subtitle: "把 ask 換成 demand 改寫句子（5 分）",
+      type: "sentence",
+      points: 5,
+      questions: [
+        {
+          id: "sp1_3", no: 3,
+          task: "【句子改寫】The customer asked the store manager to apologize to him.（把 ask 換成 demand 改寫）",
+          answer: "The customer demanded that the store manager apologize to him.",
+          accept: [
+            "The customer demanded that the store manager apologize to him.",
+            "The customer demanded that the store manager should apologize to him."
+          ],
+          pts: 5,
+          ex: {
+            clue: "ask sb. to VR 改用 demand 時不可接 to VR，必須改接 that 子句：demanded that + the store manager + (should) apologize（注意：第三人稱單數仍用原形 apologize）。",
+            words: "customer n. 顧客；store manager 店長；demand vt. 要求；apologize vi. 道歉",
+            grammar: "ask + O + to VR → demand + that + S + (should) + VR。",
+            trans: "那位顧客要求店長向他道歉。"
+          }
+        }
+      ]
+    },
+    {
+      id: "sp2s",
+      shortTitle: "句型2改寫",
+      title: "句型 2 小試身手｜強調句 It is / was ... that ...（改寫題）",
+      subtitle: "將畫底線部分改寫成強調句（請寫出完整強調句，每題 5 分，共 15 分）",
+      type: "sentence",
+      points: 15,
+      questions: [
+        {
+          id: "sp2_1", no: 1,
+          task: "【句子改寫】Maggie bought <u>an expensive smartphone</u> for herself.（改寫成強調畫底線部分，請寫出完整強調句）",
+          answer: "It was an expensive smartphone that Maggie bought for herself.",
+          accept: [
+            "It was an expensive smartphone that Maggie bought for herself.",
+            "was an expensive smartphone that Maggie bought for herself."
+          ],
+          pts: 5,
+          ex: {
+            clue: "原句動詞 bought 為過去式，強調受詞（事物）an expensive smartphone，用 It was an expensive smartphone that Maggie bought for herself。",
+            words: "smartphone n. 智慧型手機；for herself 為她自己",
+            grammar: "過去式強調事物：It was + 要強調的受詞 + that + 剩餘子句。",
+            trans: "Maggie 為自己買的是一支昂貴的智慧型手機。"
+          }
+        },
+        {
+          id: "sp2_2", no: 2,
+          task: "【句子改寫】Lena sent <u>her best friend</u> a Christmas card last week.（改寫成強調畫底線部分，請寫出完整強調句）",
+          answer: "It was her best friend that Lena sent a Christmas card last week.",
+          accept: [
+            "It was her best friend that Lena sent a Christmas card last week.",
+            "It was her best friend who Lena sent a Christmas card last week.",
+            "It was her best friend whom Lena sent a Christmas card last week.",
+            "It was her best friend that/who(m) Lena sent a Christmas card last week.",
+            "was her best friend that Lena sent a Christmas card last week.",
+            "was her best friend who Lena sent a Christmas card last week.",
+            "was her best friend whom Lena sent a Christmas card last week.",
+            "was her best friend that/who(m) Lena sent a Christmas card last week."
+          ],
+          pts: 5,
+          ex: {
+            clue: "原句動詞 sent 為過去式，強調對象（人）her best friend，連接詞可用 that、who 或 whom。",
+            words: "send + 人 + 物（寄給某人某物）；Christmas card 聖誕卡",
+            grammar: "過去式強調對象（人）：It was + 人 + that / who(m) + 剩餘子句。",
+            trans: "Lena 上星期寄聖誕卡給的是她最好的朋友。"
+          }
+        },
+        {
+          id: "sp2_3", no: 3,
+          task: "【句子改寫】People can find a variety of local foods <u>at this night market</u>.（改寫成強調畫底線部分，請寫出完整強調句）",
+          answer: "It is at this night market that people can find a variety of local foods.",
+          accept: [
+            "It is at this night market that people can find a variety of local foods.",
+            "is at this night market that people can find a variety of local foods."
+          ],
+          pts: 5,
+          ex: {
+            clue: "原句為現在式 can find，強調地點介系詞片語 at this night market，不可遺漏介系詞 at。",
+            words: "a variety of 各式各樣的；local food 當地美食；night market 夜市",
+            grammar: "現在式強調地點：It is + 地方介系詞片語 + that + 剩餘子句。",
+            trans: "人們正是在這個夜市可以找到各式各樣的當地美食。"
+          }
+        }
+      ]
+    },
+    {
+      id: "sp3s",
+      shortTitle: "句型3合併",
+      title: "句型 3 小試身手｜不只 A 而且 B：not only A but (also) B（合併題）",
+      subtitle: "注意對稱結構與主詞動詞一致（每題 5 分，共 15 分）",
+      type: "sentence",
+      points: 15,
+      questions: [
+        {
+          id: "sp3_1", no: 1,
+          task: "【句子合併】The library provides books for students. / The library provides digital resources for students.（用 not only ... but also 合併）",
+          answer: "The library provides not only books but also digital resources for students.",
+          accept: [
+            "The library provides not only books but also digital resources for students.",
+            "The library provides not only books but digital resources for students."
+          ],
+          pts: 5,
+          ex: {
+            clue: "兩句共用主詞與動詞 The library provides 及受詞後方的 for students，將兩個受詞 books 與 digital resources 用 not only ... but also 連接。",
+            words: "provide A for B 提供 A 給 B；digital resource 數位資源",
+            grammar: "A 與 B 皆為名詞片語，結構對稱。",
+            trans: "這座圖書館不僅為學生提供書籍，也提供數位資源。"
+          }
+        },
+        {
+          id: "sp3_2", no: 2,
+          task: "【句子合併】Arthur cooked dinner tonight. / Arthur cleaned the living room tonight.（用 not only ... but also 合併）",
+          answer: "Arthur not only cooked dinner but also cleaned the living room tonight.",
+          accept: [
+            "Arthur not only cooked dinner but also cleaned the living room tonight.",
+            "Arthur not only cooked dinner but cleaned the living room tonight."
+          ],
+          pts: 5,
+          ex: {
+            clue: "兩句主詞均為 Arthur，將兩個過去式動詞片語 cooked dinner 與 cleaned the living room 用 not only ... but also 連接，時間 tonight 置於句尾。",
+            words: "cook dinner 煮晚餐；living room 客廳",
+            grammar: "A 與 B 皆為過去式動詞片語，時態一致。",
+            trans: "Arthur 今晚不僅煮了晚餐，還打掃了客廳。"
+          }
+        },
+        {
+          id: "sp3_3", no: 3,
+          task: "【句子合併】The shoes are on sale today. / The wallet you want is on sale, too.（用 not only ... but also 合併）",
+          answer: "Not only the shoes but also the wallet you want is on sale today.",
+          accept: [
+            "Not only the shoes but also the wallet you want is on sale today.",
+            "Not only the shoes but the wallet you want is on sale today."
+          ],
+          pts: 5,
+          ex: {
+            clue: "連接兩個主詞時，動詞須與 B（較靠近動詞的 the wallet you want，單數）一致，因此 be 動詞必須用單數 is！",
+            words: "on sale 特價中；wallet n. 皮夾",
+            grammar: "Not only A（複數）but also B（單數）+ 單數動詞 is（就近一致原則）。",
+            trans: "不只這雙鞋子，連你想要的皮夾今天也在特價中。"
+          }
+        }
+      ]
+    },
+    {
+      id: "sp4c",
+      shortTitle: "句型4選擇",
+      title: "句型 4 小試身手｜使役動詞 Causative Verbs（選擇題）",
+      subtitle: "S + make / have / let + O + VR / (be) Vpp（每題 5 分，共 10 分）",
+      type: "choice",
+      points: 10,
+      questions: [
+        {
+          id: "sp4_1", no: 1,
+          stem: "The coach let the players ___ two days off after the game.",
+          options: ["had", "have", "having", "to have"],
+          ans: 1, answer: "have", pts: 5,
+          ex: {
+            clue: "使役動詞 let + 受詞（the players，主動休假）+ 原形動詞 VR → have。",
+            words: "coach n. 教練；two days off 兩天休假",
+            grammar: "let + O + VR（主動動作用原形，不可加 to）。",
+            opts_trans: ["過去式（誤）", "原形動詞（正確）", "現在分詞（誤）", "不定詞（誤）"],
+            why: "使役動詞 let 後方受詞主動執行動作時，補語只能用原形動詞 have。",
+            trans: "比賽結束後，教練讓球員放了兩天假。"
+          }
+        },
+        {
+          id: "sp4_2", no: 2,
+          stem: "The strong typhoon made the airport ___ most flights.",
+          options: ["cancel", "cancels", "canceled", "canceling"],
+          ans: 0, answer: "cancel", pts: 5,
+          ex: {
+            clue: "使役動詞 made + 受詞（the airport，主動取消後方受詞 most flights）+ 原形動詞 → cancel。",
+            words: "typhoon n. 颱風；airport n. 機場；cancel vt. 取消；flight n. 航班",
+            grammar: "make + O + VR（受詞後另有受詞 most flights，為主動關係）。",
+            opts_trans: ["原形動詞（正確）", "第三人稱單數（誤）", "過去式／分詞（誤）", "現在分詞（誤）"],
+            why: "機場「取消」多數航班為主動動作，make 的主動補語須用原形 (A) cancel。",
+            trans: "強烈颱風迫使機場取消了大多數的航班。"
+          }
+        }
+      ]
+    },
+    {
+      id: "sp4f",
+      shortTitle: "句型4填充",
+      title: "句型 4 小試身手｜使役動詞被動補語（填充題）",
+      subtitle: "依中文與提示動詞填入正確動詞形式（每格 2 分，共 4 分）",
+      type: "fill",
+      points: 4,
+      questions: [
+        {
+          id: "sp4_3", no: 3,
+          cn: "為了保護環境，市政府今天早上派人清除（remove）河裡的塑膠垃圾。",
+          en: "To protect the environment, the city government ((0)) a lot of plastic waste ((1)) from the river this morning.",
+          blanks: [
+            { label: "", ans: "had", accept: ["had", "made"] },
+            { label: "", ans: "removed", accept: ["removed"] }
+          ],
+          pts: 2,
+          ex: {
+            clue: "市政府「安排／請人」清除垃圾（this morning 為過去時間），使役動詞用 had；「塑膠垃圾是被清除的」，受詞補語用過去分詞 removed。",
+            words: "city government 市政府；plastic waste 塑膠垃圾；remove vt. 清除，移除",
+            grammar: "have + O（物）+ Vpp（受詞被動接受該動作）。",
+            trans: "為了保護環境，市政府今天早上派人清除了河裡的大量塑膠垃圾。"
+          }
+        }
+      ]
+    },
+    {
+      id: "test1",
+      shortTitle: "實力測驗1",
+      title: "實力測驗｜一、語法測驗",
+      subtitle: "綜合檢核四大核心句型（每題 3 分，共 30 分）",
+      type: "choice",
+      points: 30,
+      questions: [
+        {
+          id: "st1", no: 1,
+          stem: "It ___ next Monday that Lisa will have an interview for her dream job.",
+          options: ["is", "was", "does", "did"],
+          ans: 0, answer: "is", pts: 3,
+          ex: {
+            clue: "強調句「It is/was ... that ...」固定用 be 動詞開頭，不用助動詞 does/did；後方時間為未來的 next Monday（will have），強調句 be 動詞用現在式 It is。",
+            words: "interview n. 面試；dream job 夢想的工作",
+            grammar: "強調句固定結構：It is + 未來時間 + that + S + will + VR（不用 It will be）。",
+            opts_trans: ["現在式 be 動詞（正確）", "過去式 be 動詞（時間不符）", "助動詞誤用", "助動詞誤用"],
+            why: "強調句不可用 does/did，且事件尚未發生（next Monday），故選 (A) is。",
+            trans: "Lisa 正是下週一要參加她夢想工作的面試。"
+          }
+        },
+        {
+          id: "st2", no: 2,
+          stem: "The school nurse suggested that Jonathan ___ PE class today.",
+          options: ["not attend", "doesn’t attend", "not attending", "not attended"],
+          ans: 0, answer: "not attend", pts: 3,
+          ex: {
+            clue: "意志動詞 suggested 後接 that 子句，否定式為 (should) not + 原形動詞 → not attend。",
+            words: "school nurse 校護；attend vt. 參加，出席；PE class 體育課",
+            grammar: "S + suggest + that + S + (should) + not + VR。",
+            opts_trans: ["省略 should 的否定原形（正確）", "不可用一般助動詞 doesn't", "缺助動詞且為 V-ing 誤用", "過去分詞誤用"],
+            why: "意志動詞建議子句的否定形式直接用 not + VR，不加 do/does/did。",
+            trans: "校護建議 Jonathan 今天不要參加體育課。"
+          }
+        },
+        {
+          id: "st3", no: 3,
+          stem: "It was last night that Grace ___ a chocolate cake for her best friend.",
+          options: ["bakes", "baked", "baking", "will bake"],
+          ans: 1, answer: "baked", pts: 3,
+          ex: {
+            clue: "強調焦點為過去時間 last night（It was last night），後方 that 子句動詞時態須一致，用過去式 baked。",
+            words: "bake vt. 烘焙，烤；chocolate cake 巧克力蛋糕",
+            grammar: "強調句時態一致：It was + 過去時間 + that + S + 過去式動詞。",
+            opts_trans: ["現在式（時態不符）", "過去式（正確）", "分詞缺助動詞", "未來式（時態不符）"],
+            why: "last night 與 It was 皆表明為過去事件，唯有 (B) baked 時態正確。",
+            trans: "Grace 正是昨晚為她最好的朋友烤了一個巧克力蛋糕。"
+          }
+        },
+        {
+          id: "st4", no: 4,
+          stem: "Owen had the important message ___ to his client by his assistant.",
+          options: ["send", "sends", "sent", "sending"],
+          ans: 2, answer: "sent", pts: 3,
+          ex: {
+            clue: "使役動詞 had 的受詞為「重要訊息（the important message）」，且後方有「by his assistant（被助理）」，訊息是被寄出的，故用過去分詞 sent。",
+            words: "client n. 客戶；assistant n. 助理",
+            grammar: "have + O（物）+ Vpp（send-sent-sent）。",
+            opts_trans: ["原形表主動（訊息不會自己寄）", "第三人稱單數誤用", "過去分詞表被動（正確）", "現在分詞誤用"],
+            why: "受詞 message 與 send 之間為被動關係，須選過去分詞 (C) sent。",
+            trans: "Owen 請他的助理把那則重要訊息傳送給他的客戶。"
+          }
+        },
+        {
+          id: "st5", no: 5,
+          stem: "The tour guide recommended that tourists ___ out for pickpockets in the crowded market.",
+          options: ["watching", "watch", "be watched", "to watch"],
+          ans: 1, answer: "watch", pts: 3,
+          ex: {
+            clue: "意志動詞 recommended 後接 that 子句，「遊客應小心扒手（watch out for）」為主動語意，用原形動詞 watch。",
+            words: "tour guide 導遊；watch out for 小心提防；pickpocket n. 扒手；crowded adj. 擁擠的",
+            grammar: "S + recommend + that + S + (should) + VR。",
+            opts_trans: ["現在分詞誤用", "原形動詞主動（正確）", "被動誤用（非被觀看）", "不定詞誤用"],
+            why: "遊客主動提防扒手，省略 should 後使用原形 (B) watch。",
+            trans: "導遊建議遊客在擁擠的市場裡要小心扒手。"
+          }
+        },
+        {
+          id: "st6", no: 6,
+          stem: "An urgent（緊急的）message from his family made him ___ the party early.",
+          options: ["to leave", "left", "leaving", "leave"],
+          ans: 3, answer: "leave", pts: 3,
+          ex: {
+            clue: "使役動詞 made + 受詞 him + 主動動作補語，必須用原形動詞 leave。",
+            words: "urgent adj. 緊急的；leave vt. 離開；early adv. 提早",
+            grammar: "make + O + VR（主動動作用原形，禁用 to V）。",
+            opts_trans: ["禁用不定詞 to leave", "過去式誤用", "現在分詞誤用", "原形動詞（正確）"],
+            why: "make 的主動受詞補語不加 to，固定用原形 (D) leave。",
+            trans: "一則來自家人的緊急訊息讓他提早離開了派對。"
+          }
+        },
+        {
+          id: "st7", no: 7,
+          stem: "Not only Rory but also several travel bloggers ___ this hotel.",
+          options: ["recommends", "recommend", "recommending", "be recommended"],
+          ans: 1, answer: "recommend", pts: 3,
+          ex: {
+            clue: "Not only A but also B 作主詞時，動詞單複數須與「較靠近動詞的 B」一致；B 為複數名詞 several travel bloggers，故用複數動詞 recommend。",
+            words: "travel blogger 旅遊部落客；recommend vt. 推薦",
+            grammar: "Not only A（單數）but also B（複數）+ 複數動詞（就近原則）。",
+            opts_trans: ["單數動詞（誤跟 Rory）", "複數原形現在式（正確）", "分詞非主要動詞", "原形 be 缺助動詞"],
+            why: "動詞應配合 B（several travel bloggers 複數），因此選 (B) recommend。",
+            trans: "不只 Rory，還有好幾位旅遊部落客都推薦這間飯店。"
+          }
+        },
+        {
+          id: "st8", no: 8,
+          stem: "Patricia refused to let her plans ___ by a little bad weather.",
+          options: ["was changed", "to change", "be changed", "changed"],
+          ans: 2, answer: "be changed", pts: 3,
+          ex: {
+            clue: "使役動詞 let + 受詞（her plans，計畫是被改變的），注意 let 的被動受詞補語必須保留原形 be + Vpp，不可省略 be！",
+            words: "refuse to VR 拒絕做……；bad weather 壞天氣",
+            grammar: "let + O（物）+ be + Vpp（與 make/have 直接用 Vpp 不同，let 須保留 be）。",
+            opts_trans: ["不接帶時態的 was", "不定詞誤用", "原形 be + 過去分詞（正確）", "let 後被動不可省略 be"],
+            why: "這是 let 與 make/have 最重要的區別：let + O + be + Vpp，故選 (C) be changed。",
+            trans: "Patricia 拒絕讓她的計畫因為一點壞天氣而被改變。"
+          }
+        },
+        {
+          id: "st9", no: 9,
+          stem: "The restaurant manager ordered that all the expired（過期的）food ___ away.",
+          options: ["throw", "throwing", "threw", "be thrown"],
+          ans: 3, answer: "be thrown", pts: 3,
+          ex: {
+            clue: "意志動詞 ordered 後接 that 子句，「所有過期食物」是被丟掉的（throw away），省略 should 後須用被動形式 be thrown。",
+            words: "expired adj. 過期的；throw away 丟棄",
+            grammar: "S + order + that + S + (should) + be + Vpp。",
+            opts_trans: ["主動原形（食物不會自己丟）", "現在分詞誤用", "過去式誤用", "被動原形 be + Vpp（正確）"],
+            why: "food 與 throw away 為被動關係，意志動詞子句被動用 (D) be thrown。",
+            trans: "餐廳經理下令將所有過期食物全數丟棄。"
+          }
+        },
+        {
+          id: "st10", no: 10,
+          stem: "The recipe instructions are not only clear but also ___ to follow.",
+          options: ["easily", "are easy", "easy", "they are easy"],
+          ans: 2, answer: "easy", pts: 3,
+          ex: {
+            clue: "not only A but also B 兩側詞性必須對稱！are not only 後面是形容詞 clear，因此 but also 後面也須接形容詞 easy。",
+            words: "recipe n. 食譜；instruction n. 步驟說明；follow vt. 依循",
+            grammar: "not only + adj. (clear) + but also + adj. (easy) 對等平行結構。",
+            opts_trans: ["副詞（詞性不對稱）", "前面已有共用動詞 are（重複）", "形容詞（與 clear 對稱，正確）", "子句結構不對稱"],
+            why: "A 為形容詞 clear，故 B 也須為單純的形容詞 (C) easy。",
+            trans: "這份食譜的步驟說明不僅清楚，而且很容易照著做。"
+          }
+        }
+      ]
+    },
+    {
+      id: "test2",
+      shortTitle: "實力測驗2",
+      title: "實力測驗｜二、填充",
+      subtitle: "依中文完成句子（每格 5 分，共 35 分）",
+      type: "fill",
+      points: 35,
+      questions: [
+        {
+          id: "stf1", no: 1,
+          cn: "就是這股特別的風味吸引了許多顧客。",
+          en: "((0)) ((1)) this special flavor ((2)) attracts many customers.",
+          blanks: [
+            { label: "", ans: "It", accept: ["It", "it"] },
+            { label: "", ans: "is", accept: ["is"] },
+            { label: "", ans: "that", accept: ["that"] }
+          ],
+          pts: 5,
+          ex: {
+            clue: "後方動詞 attracts 為現在式，強調事物「this special flavor」，套用強調句 It is ... that ...。",
+            words: "flavor n. 風味，味道；attract vt. 吸引；customer n. 顧客",
+            grammar: "現在式強調主詞（事物）：It is + 主詞 + that + 動詞 ...。",
+            trans: "就是這股特別的風味吸引了許多顧客。"
+          }
+        },
+        {
+          id: "stf2", no: 2,
+          cn: "科技不僅能讓運動員充分發揮訓練的成效，還能幫助他們避免運動傷害。【統 112 年】",
+          en: "Technology allows athletes to ((0)) ((1)) get the most out of their training ((2)) ((3)) stay injury free.",
+          blanks: [
+            { label: "", ans: "not", accept: ["not"] },
+            { label: "", ans: "only", accept: ["only"] },
+            { label: "", ans: "but", accept: ["but"] },
+            { label: "", ans: "also", accept: ["also"] }
+          ],
+          pts: 5,
+          ex: {
+            clue: "「不僅……而且……」連接兩個原形動詞片語（get the most out of ... 與 stay injury free），固定填入 not only ... but also。",
+            words: "athlete n. 運動員；get the most out of 充分發揮／從……獲得最大收穫；injury free 免於受傷",
+            grammar: "allow O to + not only VR1 but also VR2。",
+            trans: "科技不僅能讓運動員充分發揮訓練的成效，還能幫助他們避免運動傷害。"
+          }
+        }
+      ]
+    },
+    {
+      id: "test3",
+      shortTitle: "實力測驗3",
+      title: "實力測驗｜三、句型練習",
+      subtitle: "句子重組、改寫與合併（每題 7 分，共 35 分）",
+      type: "sentence",
+      points: 35,
+      questions: [
+        {
+          id: "sts1", no: 1,
+          task: "【句子重組】printed / had / Teachers / before the final test started / all exam papers",
+          answer: "Teachers had all exam papers printed before the final test started.",
+          accept: [
+            "Teachers had all exam papers printed before the final test started."
+          ],
+          pts: 7,
+          ex: {
+            clue: "主詞 Teachers，使役動詞 had + 受詞 all exam papers（考卷是被印製的）+ 過去分詞 printed，最後接時間子句 before the final test started。",
+            words: "exam paper 考卷；print vt. 印刷，列印；final test 期末考",
+            grammar: "S + had + O（物）+ Vpp + 時間副詞子句。",
+            trans: "老師們在期末考開始前就把所有考卷印好了。"
+          }
+        },
+        {
+          id: "sts2", no: 2,
+          task: "【句子重組】Not only / several bridges / were damaged by the earthquake / the main road / but also",
+          answer: "Not only the main road but also several bridges were damaged by the earthquake.",
+          accept: [
+            "Not only the main road but also several bridges were damaged by the earthquake."
+          ],
+          pts: 7,
+          ex: {
+            clue: "對等動詞為複數 were damaged，根據就近一致原則，靠近動詞的 B 須是複數 several bridges，因此順序為 Not only the main road but also several bridges。",
+            words: "main road 主要道路；bridge n. 橋樑；damage vt. 損壞；earthquake n. 地震",
+            grammar: "Not only A（單數）but also B（複數）+ 複數動詞 were damaged。",
+            trans: "不僅主要道路，好幾座橋樑也被地震損壞了。"
+          }
+        },
+        {
+          id: "sts3", no: 3,
+          task: "【句子重組】insisted / we stay / that / Vanessa’s mother / for dinner",
+          answer: "Vanessa’s mother insisted that we stay for dinner.",
+          accept: [
+            "Vanessa’s mother insisted that we stay for dinner.",
+            "Vanessa's mother insisted that we stay for dinner."
+          ],
+          pts: 7,
+          ex: {
+            clue: "主詞 Vanessa’s mother，意志動詞 insisted + that 子句 we stay（省略 should 保留原形）for dinner。",
+            words: "insist vt. 堅持；stay for dinner 留下來吃晚餐",
+            grammar: "S + insisted + that + S + (should) + VR。",
+            trans: "Vanessa 的媽媽堅持要我們留下來吃晚餐。"
+          }
+        },
+        {
+          id: "sts4", no: 4,
+          task: "【句子改寫】<u>A careless mistake</u> caused the company to lose an important customer.（用 It is / was ... that 改寫成強調畫底線部分）",
+          answer: "It was a careless mistake that caused the company to lose an important customer.",
+          accept: [
+            "It was a careless mistake that caused the company to lose an important customer."
+          ],
+          pts: 7,
+          ex: {
+            clue: "原句動詞 caused 為過去式，將主詞 A careless mistake 放入 It was ... that 中間即可（注意句中改為小寫 a）。",
+            words: "careless mistake 粗心的錯誤；cause O to VR 導致某人做……；customer n. 顧客",
+            grammar: "過去式強調主詞（事物）：It was + a careless mistake + that + caused ...。",
+            trans: "正是一個粗心的錯誤導致該公司失去了一位重要的客戶。"
+          }
+        },
+        {
+          id: "sts5", no: 5,
+          task: "【句子合併】The museum requires it. / Visitors should not touch the paintings on display.（用 require that 合併）",
+          answer: "The museum requires that visitors not touch the paintings on display.",
+          accept: [
+            "The museum requires that visitors not touch the paintings on display.",
+            "The museum requires that visitors should not touch the paintings on display.",
+            "The museum requires that visitors (should) not touch the paintings on display."
+          ],
+          pts: 7,
+          ex: {
+            clue: "將第一句的受詞 it 換成 that 子句，放入第二句 Visitors (should) not touch the paintings on display（可省略 should）。",
+            words: "museum n. 博物館；require vt. 要求；touch vt. 觸碰；on display 展示中",
+            grammar: "S + require + that + S + (should) + not + VR。",
+            trans: "博物館規定參觀者不得觸碰展出的畫作。"
+          }
+        }
+      ]
+    }
+  ]
+};
+</script>
+<script src="../assets/exam-engine.js"></script>
+</body>
+</html>
