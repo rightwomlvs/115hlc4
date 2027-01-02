@@ -1,0 +1,505 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>L06 S+V 句構挑戰｜My Comic-Con Adventures｜翰林技英 Choice 第四冊</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link data-b4-fonts="1" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600;700&family=Noto+Sans+TC:wght@400;500;700&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="stylesheet" href="../assets/sv-engine.css">
+</head>
+<body class="bg-slate-100 min-h-screen text-slate-800">
+<div id="sv-root"></div>
+<script>
+"use strict";
+window.SV_DATA = {
+  title: "L06 My Comic-Con Adventures — S+V Challenge",
+  subtitle: "逐段拆解課文 Podcast 全部 29 個句子（涵蓋虛受詞 it、What/How 感嘆句、as... as can 與 have difficulty V-ing），依序點擊每組主詞 (S) 與動詞 (V)！",
+  homeUrl: "../index.html",
+  tabs: [
+    { id: "intro", label: "開場｜Podcast 導入" },
+    { id: "sdcc", label: "聖地牙哥動漫展｜SDCC" },
+    { id: "tce", label: "臺北漫博｜TCE" },
+    { id: "compare", label: "比較與結語｜共同點" }
+  ],
+  sentences: [
+    /* Intro */
+    {
+      section: "intro",
+      words: ["Hello and", "welcome back", "to Animation Station."],
+      pairs: [
+        { subject: null, verb: "welcome back", skip: true }
+      ],
+      translation: {
+        parts: [
+          { text: "大家好，" },
+          { text: "（我）", type: "s", implicit: true },
+          { text: "歡迎（各位）回到", type: "v" },
+          { text: "動畫電台（開場問候語省略主詞）。" }
+        ]
+      }
+    },
+    {
+      section: "intro",
+      words: ["I’m", "Dan Chen."],
+      pairs: [
+        { subject: null, verb: "I’m", skip: true }
+      ],
+      translation: {
+        parts: [
+          { text: "我", type: "s", implicit: true },
+          { text: "是", type: "v" },
+          { text: "陳丹（縮寫 I’m = I am）。" }
+        ]
+      }
+    },
+    {
+      section: "intro",
+      words: ["Summer vacation", "is", "right around the corner."],
+      pairs: [
+        { subject: "Summer vacation", verb: "is" }
+      ],
+      translation: {
+        parts: [
+          { text: "暑假", type: "s" },
+          { text: "就", type: "v" },
+          { text: "近在眼前了（right around the corner）。" }
+        ]
+      }
+    },
+    {
+      section: "intro",
+      words: ["How exciting!"],
+      pairs: [
+        { subject: null, verb: "How exciting!", skip: true }
+      ],
+      translation: {
+        parts: [
+          { text: "（這件事）", type: "s", implicit: true },
+          { text: "真是", type: "v" },
+          { text: "令人興奮啊！（感嘆句 How + adj.，省略 it is）" }
+        ]
+      }
+    },
+    {
+      section: "intro",
+      words: ["A lot of listeners", "have been asking", "me", "about comic conventions lately."],
+      pairs: [
+        { subject: "A lot of listeners", verb: "have been asking" }
+      ],
+      translation: {
+        parts: [
+          { text: "很多聽眾", type: "s" },
+          { text: "最近一直問", type: "v" },
+          { text: "我" },
+          { text: "關於動漫展的事（現在完成進行式）。" }
+        ]
+      }
+    },
+    {
+      section: "intro",
+      words: ["So today", "let’s chat", "about two big ones—San Diego Comic-Con and the Taipei Comic Exhibition."],
+      pairs: [
+        { subject: null, verb: "let’s chat", skip: true }
+      ],
+      translation: {
+        parts: [
+          { text: "所以今天（我們）", type: "s", implicit: true },
+          { text: "來聊聊", type: "v" },
+          { text: "兩個大型動漫展——聖地牙哥動漫展與臺北漫畫博覽會。" }
+        ]
+      }
+    },
+    {
+      section: "intro",
+      words: ["If", "you’re thinking about", "checking them out yourself,", "here", "are", "some tips based on my own experiences."],
+      pairs: [
+        { subject: null, verb: "you’re thinking about", skip: true },
+        { subject: "some tips based on my own experiences.", verb: "are" }
+      ],
+      translation: {
+        parts: [
+          { text: "如果（你）", type: "s", implicit: true },
+          { text: "正考慮", type: "v" },
+          { text: "親自去看看（checking them out），" },
+          { text: "這裡" },
+          { text: "有", type: "v" },
+          { text: "一些根據我自身經驗的小建議（here are + 主詞 倒裝句）。", type: "s" }
+        ]
+      }
+    },
+
+    /* SDCC */
+    {
+      section: "sdcc",
+      words: ["I", "went", "to San Diego Comic-Con", "last year."],
+      pairs: [
+        { subject: "I", verb: "went" }
+      ],
+      translation: {
+        parts: [
+          { text: "我", type: "s" },
+          { text: "去了", type: "v" },
+          { text: "聖地牙哥動漫展" },
+          { text: "在去年。" }
+        ]
+      }
+    },
+    {
+      section: "sdcc",
+      words: ["It’s held", "every July in California", "and", "attracts", "local and international fans."],
+      pairs: [
+        { subject: null, verb: "It’s held", skip: true },
+        { subject: null, verb: "attracts", skip: true }
+      ],
+      translation: {
+        parts: [
+          { text: "它（SDCC）", type: "s", implicit: true },
+          { text: "被舉辦", type: "v" },
+          { text: "於每年七月的加州，" },
+          { text: "並且" },
+          { text: "吸引", type: "v" },
+          { text: "在地和國際粉絲。" }
+        ]
+      }
+    },
+    {
+      section: "sdcc",
+      words: ["One of my favorite moments", "was", "getting an early look at some new superhero films."],
+      pairs: [
+        { subject: "One of my favorite moments", verb: "was" }
+      ],
+      translation: {
+        parts: [
+          { text: "我最喜歡的時刻之一", type: "s" },
+          { text: "是", type: "v" },
+          { text: "搶先看到一些新的超級英雄電影。" }
+        ]
+      }
+    },
+    {
+      section: "sdcc",
+      words: ["I", "also spotted", "a couple of Hollywood stars."],
+      pairs: [
+        { subject: "I", verb: "also spotted" }
+      ],
+      translation: {
+        parts: [
+          { text: "我", type: "s" },
+          { text: "也看見了", type: "v" },
+          { text: "幾位好萊塢明星（a couple of）。" }
+        ]
+      }
+    },
+    {
+      section: "sdcc",
+      words: ["What a moment", "that", "was!"],
+      pairs: [
+        { subject: "that", verb: "was!" }
+      ],
+      translation: {
+        parts: [
+          { text: "多麼難得的時刻啊！" },
+          { text: "那", type: "s" },
+          { text: "真是", type: "v" },
+          { text: "（感嘆句 What + a/an + N + S + be!）" }
+        ]
+      }
+    },
+    {
+      section: "sdcc",
+      words: ["The cosplayers at SDCC", "are", "fantastic, too."],
+      pairs: [
+        { subject: "The cosplayers at SDCC", verb: "are" }
+      ],
+      translation: {
+        parts: [
+          { text: "在 SDCC 的角色扮演者", type: "s" },
+          { text: "也", type: "v" },
+          { text: "棒極了。" }
+        ]
+      }
+    },
+    {
+      section: "sdcc",
+      words: ["Some", "wear", "superhero costumes", "while", "others", "dress up", "as video game characters."],
+      pairs: [
+        { subject: "Some", verb: "wear" },
+        { subject: "others", verb: "dress up" }
+      ],
+      translation: {
+        parts: [
+          { text: "有些人", type: "s" },
+          { text: "穿", type: "v" },
+          { text: "超級英雄服裝，" },
+          { text: "而（對比連接詞 while）" },
+          { text: "其他人", type: "s" },
+          { text: "裝扮成", type: "v" },
+          { text: "電玩遊戲角色。" }
+        ]
+      }
+    },
+    {
+      section: "sdcc",
+      words: ["This convention", "has", "plenty of unique merchandise", "that", "won’t disappoint", "you."],
+      pairs: [
+        { subject: "This convention", verb: "has" },
+        { subject: "that", verb: "won’t disappoint" }
+      ],
+      translation: {
+        parts: [
+          { text: "這場大會", type: "s" },
+          { text: "有", type: "v" },
+          { text: "大量獨特的周邊商品，" },
+          { text: "（它們）", type: "s" },
+          { text: "不會讓……失望", type: "v" },
+          { text: "你（關係代名詞 that 引導形容詞子句）。" }
+        ]
+      }
+    },
+    {
+      section: "sdcc",
+      words: ["You’ll find", "it", "easy", "to spend a whole day there."],
+      pairs: [
+        { subject: null, verb: "You’ll find", skip: true }
+      ],
+      translation: {
+        parts: [
+          { text: "你", type: "s", implicit: true },
+          { text: "會發覺", type: "v" },
+          { text: "（虛受詞 it）" },
+          { text: "很容易" },
+          { text: "在那裡待上一整天（真受詞 to spend...）。" }
+        ]
+      }
+    },
+    {
+      section: "sdcc",
+      words: ["The tickets", "sell out", "fast,", "so", "grab", "one", "as soon as", "you", "can!"],
+      pairs: [
+        { subject: "The tickets", verb: "sell out" },
+        { subject: null, verb: "grab", skip: true },
+        { subject: "you", verb: "can!" }
+      ],
+      translation: {
+        parts: [
+          { text: "門票", type: "s" },
+          { text: "賣光", type: "v" },
+          { text: "得很快，" },
+          { text: "所以（你）", type: "s", implicit: true },
+          { text: "快點搶", type: "v" },
+          { text: "一張" },
+          { text: "盡可能快（as soon as + sb. + can）" },
+          { text: "你", type: "s" },
+          { text: "所能！", type: "v" }
+        ]
+      }
+    },
+
+    /* Taipei Comic Exhibition */
+    {
+      section: "tce",
+      words: ["Now,", "let’s fly over", "to the other side of the globe."],
+      pairs: [
+        { subject: null, verb: "let’s fly over", skip: true }
+      ],
+      translation: {
+        parts: [
+          { text: "現在，（我們）", type: "s", implicit: true },
+          { text: "飛到", type: "v" },
+          { text: "地球的另一端吧。" }
+        ]
+      }
+    },
+    {
+      section: "tce",
+      words: ["In contrast to SDCC,", "the Taipei Comic Exhibition", "mainly features", "manga and anime."],
+      pairs: [
+        { subject: "the Taipei Comic Exhibition", verb: "mainly features" }
+      ],
+      translation: {
+        parts: [
+          { text: "與 SDCC 相比（In contrast to），" },
+          { text: "臺北漫畫博覽會", type: "s" },
+          { text: "主要以……為特色", type: "v" },
+          { text: "日本漫畫和動畫。" }
+        ]
+      }
+    },
+    {
+      section: "tce",
+      words: ["Most of the cosplayers", "you", "see", "here", "are inspired", "by Japanese comics and animated films, like One Piece or Demon Slayer."],
+      pairs: [
+        { subject: "you", verb: "see" },
+        { subject: "Most of the cosplayers", verb: "are inspired" }
+      ],
+      translation: {
+        parts: [
+          { text: "大部分的角色扮演者", type: "s" },
+          { text: "你", type: "s" },
+          { text: "看到", type: "v" },
+          { text: "在這裡，" },
+          { text: "是受到啟發", type: "v" },
+          { text: "由日本漫畫與動畫片（如《航海王》或《鬼滅之刃》）。" }
+        ]
+      }
+    },
+    {
+      section: "tce",
+      words: ["This celebration of pop culture in Taipei", "attracts", "hundreds of thousands of fans", "every July or August."],
+      pairs: [
+        { subject: "This celebration of pop culture in Taipei", verb: "attracts" }
+      ],
+      translation: {
+        parts: [
+          { text: "這場在臺北的流行文化盛會", type: "s" },
+          { text: "吸引", type: "v" },
+          { text: "數十萬名粉絲" },
+          { text: "在每年七月或八月。" }
+        ]
+      }
+    },
+    {
+      section: "tce",
+      words: ["Various products from famous anime series", "make", "it", "difficult for fans", "to decide what to buy."],
+      pairs: [
+        { subject: "Various products from famous anime series", verb: "make" }
+      ],
+      translation: {
+        parts: [
+          { text: "來自知名動漫系列的各式商品", type: "s" },
+          { text: "使", type: "v" },
+          { text: "（虛受詞 it）" },
+          { text: "對粉絲而言很難" },
+          { text: "決定該買什麼（真受詞 to decide...）。" }
+        ]
+      }
+    },
+    {
+      section: "tce",
+      words: ["The atmosphere at this exhibition", "is", "chill and friendly", "though", "you", "may sometimes have", "difficulty moving through the crowds."],
+      pairs: [
+        { subject: "The atmosphere at this exhibition", verb: "is" },
+        { subject: "you", verb: "may sometimes have" }
+      ],
+      translation: {
+        parts: [
+          { text: "這場展覽的氛圍", type: "s" },
+          { text: "是", type: "v" },
+          { text: "輕鬆且友善的，" },
+          { text: "雖然" },
+          { text: "你", type: "s" },
+          { text: "有時可能會有", type: "v" },
+          { text: "困難（have difficulty V-ing）在人群中移動。" }
+        ]
+      }
+    },
+
+    /* Compare & Closing */
+    {
+      section: "compare",
+      words: ["SDCC", "is", "all about big stars and movies", "while", "the Taipei Comic Exhibition", "is", "a paradise for manga and anime fans."],
+      pairs: [
+        { subject: "SDCC", verb: "is" },
+        { subject: "the Taipei Comic Exhibition", verb: "is" }
+      ],
+      translation: {
+        parts: [
+          { text: "SDCC", type: "s" },
+          { text: "全都是關於", type: "v" },
+          { text: "大明星與電影，" },
+          { text: "而（對比 while）" },
+          { text: "臺北漫博", type: "s" },
+          { text: "是", type: "v" },
+          { text: "漫畫與日本動畫迷的天堂。" }
+        ]
+      }
+    },
+    {
+      section: "compare",
+      words: ["Still,", "these two conventions", "have", "a lot in common."],
+      pairs: [
+        { subject: "these two conventions", verb: "have" }
+      ],
+      translation: {
+        parts: [
+          { text: "儘管如此，" },
+          { text: "這兩場動漫展", type: "s" },
+          { text: "有", type: "v" },
+          { text: "許多共同點（have a lot in common）。" }
+        ]
+      }
+    },
+    {
+      section: "compare",
+      words: ["From huge crowds and creative cosplayers to exciting products,", "both", "offer", "unforgettable experiences."],
+      pairs: [
+        { subject: "both", verb: "offer" }
+      ],
+      translation: {
+        parts: [
+          { text: "從龐大人潮、有創意的角色扮演者到令人興奮的商品，" },
+          { text: "兩者都", type: "s" },
+          { text: "提供", type: "v" },
+          { text: "難忘的體驗。" }
+        ]
+      }
+    },
+    {
+      section: "compare",
+      words: ["These events", "prove", "that", "imagination", "speaks", "a language", "that", "everyone", "understands."],
+      pairs: [
+        { subject: "These events", verb: "prove" },
+        { subject: "imagination", verb: "speaks" },
+        { subject: "everyone", verb: "understands." }
+      ],
+      translation: {
+        parts: [
+          { text: "這些活動", type: "s" },
+          { text: "證明了", type: "v" },
+          { text: "想像力", type: "s" },
+          { text: "說著", type: "v" },
+          { text: "一種語言，" },
+          { text: "每個人都", type: "s" },
+          { text: "能理解的。", type: "v" }
+        ]
+      }
+    },
+    {
+      section: "compare",
+      words: ["All right!", "That’s", "it for today."],
+      pairs: [
+        { subject: null, verb: "That’s", skip: true }
+      ],
+      translation: {
+        parts: [
+          { text: "好啦！" },
+          { text: "今天（內容）", type: "s", implicit: true },
+          { text: "就是", type: "v" },
+          { text: "這樣了（That’s it for today.）。" }
+        ]
+      }
+    },
+    {
+      section: "compare",
+      words: ["Thanks for joining me", "and", "look out for", "my next episode soon."],
+      pairs: [
+        { subject: null, verb: "look out for", skip: true }
+      ],
+      translation: {
+        parts: [
+          { text: "謝謝收聽，" },
+          { text: "並請（你們）", type: "s", implicit: true },
+          { text: "密切關注", type: "v" },
+          { text: "我很快推出的下一集節目（祈使句省略主詞）。" }
+        ]
+      }
+    }
+  ]
+};
+</script>
+<script src="../assets/sv-engine.js"></script>
+</body>
+</html>
