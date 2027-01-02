@@ -1,0 +1,752 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>R56 第 5～6 課複習｜學習評量卷（翰林技英 Choice 第四冊）</title>
+<link rel="stylesheet" href="../assets/exam-engine.css">
+<style>
+  .passage .ptitle:has(.rc-body) > span{width:100%}
+  .passage p:empty{display:none}
+  .rc-title{font-weight:700;color:var(--accent-dark);font-size:15px;margin-bottom:8px;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:6px}
+  .rc-body{font-weight:400;color:#1f2430;font-size:14.8px;line-height:1.8}
+  .rc-body p{margin:0 0 8px}
+  .rc-body p:last-child{margin-bottom:0}
+  .map-card{background:#f8fafc;border:2px solid #0f172a;border-radius:14px;padding:12px;margin:10px 0 8px;box-shadow:0 3px 10px rgba(15,23,42,.08)}
+  .map-grid{display:grid;grid-template-columns:1.48fr 1fr;gap:12px;align-items:stretch}
+  .map-svg-wrap{background:#fff;border:1.5px solid #cbd5e1;border-radius:10px;overflow:hidden;display:flex;align-items:center;justify-content:center;padding:6px}
+  .map-svg-wrap svg{width:100%;height:auto;display:block;max-height:390px}
+  .map-legend{background:#fff;border:1.5px solid #cbd5e1;border-radius:10px;padding:10px 12px;display:flex;flex-direction:column;justify-content:center;gap:5px}
+  .map-legend-title{font-size:13px;font-weight:800;color:#0f766e;border-bottom:1.5px solid #e2e8f0;padding-bottom:4px;margin-bottom:2px;letter-spacing:.03em}
+  .legend-row{display:grid;grid-template-columns:30px 1fr;align-items:center;gap:8px;font-size:12.8px;line-height:1.35;color:#1e293b}
+  .legend-badge{display:inline-flex;align-items:center;justify-content:center;height:22px;min-width:26px;padding:0 4px;border-radius:999px;background:#334155;color:#fff;font-weight:800;font-size:11.5px;font-family:ui-sans-serif,system-ui,sans-serif}
+  .legend-badge.sq{border-radius:5px;background:#0f172a;font-size:10px}
+  .legend-badge.it{font-style:italic;font-family:Georgia,serif}
+  .legend-badge.dark{background:#0f766e}
+  @media (max-width:740px){.map-grid{grid-template-columns:1fr}.map-legend{display:grid;grid-template-columns:1fr 1fr;gap:6px 10px}.map-legend-title{grid-column:1 / -1}}
+  @media (max-width:460px){.map-legend{grid-template-columns:1fr}}
+  @media print{.map-card{border-color:#000 !important;box-shadow:none !important;background:#fff !important}.map-svg-wrap,.map-legend{border-color:#666 !important}.legend-badge{background:#fff !important;color:#000 !important;border:1.5px solid #000}}
+</style>
+</head>
+<body>
+<div id="exam-root"></div>
+<script>
+"use strict";
+window.EXAM_META = {
+  unit: "R56",
+  unitEn: "Review: Lessons 5–6",
+  unitZh: "第 5～6 課複習（L05 超市行銷戰＋L06 動漫展冒險）｜G4K 學習評量卷：作答、計分、四類詳解與 A4 列印",
+  badge: "Review L5–L6｜115下 技高英文 Choice 版（四）學習評量卷（第 9 回）",
+  theme: "teal",
+  mode: "standard",
+  gateKey: "assessments",
+  homeUrl: "../index.html",
+  configUrl: "../config.json",
+  sourceNote: "題目來源：翰林出版 115 下技術型高中 G4K 學習評量卷－英文（4）C 版（第 5～6 課複習）。本頁面為互動教學練習教材，僅供課堂使用。"
+};
+
+window.DATA = {
+  num: 9,
+  en: "Review: Lessons 5–6",
+  zh: "第 5～6 課複習（L05 The Supermarket War / L06 My Comic-Con Adventures）",
+  sections: [
+    {
+      id: "sec1",
+      shortTitle: "文意字彙",
+      title: "一、文意字彙",
+      subtitle: "每題 2 分，共 20 分（1～7 題依句意選字；8～10 題選出與畫底線字意思最接近的答案）",
+      type: "choice",
+      points: 20,
+      questions: [
+        {
+          id: "v1", no: 1,
+          stem: "Preparing for the college entrance exam is always a tough personal ___.",
+          options: ["battle", "celebration", "paradise", "atmosphere"],
+          ans: 0, answer: "battle", pts: 2,
+          ex: {
+            clue: "準備大學入學考試總是一場艱辛的個人「戰役／挑戰」。",
+            words: "battle [ˋbætḷ] n. [C] 戰役，奮戰；entrance exam 入學考；tough adj. 艱辛的",
+            grammar: "動名詞片語 Preparing for ... 作主詞，搭配單數動詞 is。",
+            opts_trans: ["戰役，奮戰", "慶祝活動", "天堂", "氣氛"],
+            why: "形容備考的艱苦歷程，只有 battle 貼切。",
+            trans: "準備大學入學考試總是一場艱辛的個人戰役。"
+          }
+        },
+        {
+          id: "v2", no: 2,
+          stem: "Most foreign travelers arriving in Taiwan fly into Taoyuan ___ Airport.",
+          options: ["Located", "Unique", "Effective", "International"],
+          ans: 3, answer: "International", pts: 2,
+          ex: {
+            clue: "多數抵達台灣的外國旅客會飛抵桃園「國際」機場。",
+            words: "international [͵ɪntɚˋnæʃənəl] adj. 國際的；traveler n. 旅客",
+            grammar: "arriving in Taiwan 為現在分詞片語後位修飾 travelers。",
+            opts_trans: ["位於……的", "獨特的", "有效的", "國際的"],
+            why: "外國旅客入境飛抵的是桃園國際機場（Taoyuan International Airport），選 International。",
+            trans: "大多數抵達台灣的外國旅客會飛進桃園國際機場。"
+          }
+        },
+        {
+          id: "v3", no: 3,
+          stem: "The new bookstore is in a great ___, right across from our school.",
+          options: ["adventure", "promotion", "location", "contrast"],
+          ans: 2, answer: "location", pts: 2,
+          ex: {
+            clue: "這家新書店位於絕佳的「地點／位置」，就在我們學校正對面。",
+            words: "location [loˋkeʃən] n. [C] 地點，位置；across from 在……對面",
+            grammar: "in a great location（在很棒的位置）。",
+            opts_trans: ["冒險", "促銷，晉升", "地點，位置", "對比"],
+            why: "後方說明在學校對面，故指地理位置 location。",
+            trans: "那家新書店位在絕佳的地點，就在我們學校正對面。"
+          }
+        },
+        {
+          id: "v4", no: 4,
+          stem: "Many of my classmates came to the party in funny animal ___.",
+          options: ["profits", "costumes", "features", "episodes"],
+          ans: 1, answer: "costumes", pts: 2,
+          ex: {
+            clue: "我的許多同學穿著搞笑的動物「服裝／裝扮」來參加派對。",
+            words: "costume [ˋkɑstjum] n. [C] 裝扮服裝，戲服；come in + 服裝（穿著……前來）",
+            grammar: "複數名詞搭配 many of my classmates。",
+            opts_trans: ["利潤", "裝扮，服裝", "特色", "（影集）一集"],
+            why: "派對穿的動物角色裝扮為 costumes。",
+            trans: "我的許多同學穿著有趣的動物服裝來參加派對。"
+          }
+        },
+        {
+          id: "v5", no: 5,
+          stem: "Besides selling online, the company also has many ___ stores across the country.",
+          options: ["loyal", "physical", "disappointed", "animated"],
+          ans: 1, answer: "physical", pts: 2,
+          ex: {
+            clue: "除了網路銷售，這家公司在全國各地還有許多「實體」店面。",
+            words: "physical [ˋfɪzɪkḷ] adj. 實體的，身體的；physical store 實體店面；besides prep. 除了……之外（還有）",
+            grammar: "besides + V-ing（除了做某事之外還……）。",
+            opts_trans: ["忠誠的", "實體的", "失望的", "動畫的；生氣勃勃的"],
+            why: "與 selling online 相對的門市即為 physical stores。",
+            trans: "除了在網路上銷售，這家公司在全國各地還有許多實體店面。"
+          }
+        },
+        {
+          id: "v6", no: 6,
+          stem: "Our teacher ___ us to speak up in class without worrying about making mistakes.",
+          options: ["exhibits", "displays", "encourages", "celebrates"],
+          ans: 2, answer: "encourages", pts: 2,
+          ex: {
+            clue: "我們老師「鼓勵」我們在課堂上大聲發表意見，不必擔心犯錯。",
+            words: "encourage [ɪnˋkɝɪdʒ] vt. 鼓勵；encourage sb. to VR 鼓勵某人做……；speak up 大聲說出",
+            grammar: "without + V-ing（不用擔心……）。",
+            opts_trans: ["展覽", "展示", "鼓勵", "慶祝"],
+            why: "搭配受詞與不定詞（encourage us to speak up），選 encourages。",
+            trans: "我們老師鼓勵我們在課堂上勇於發言，不要擔心犯錯。"
+          }
+        },
+        {
+          id: "v7", no: 7,
+          stem: "I need to update your information. What are your ___ address and phone number?",
+          options: ["current", "profitable", "global", "negative"],
+          ans: 0, answer: "current", pts: 2,
+          ex: {
+            clue: "我需要更新你的資料，你「目前的／現在的」地址與電話號碼是什麼？",
+            words: "current [ˋkɝənt] adj. 目前的，現行的；update vt. 更新",
+            grammar: "形容詞 current 修飾複合名詞片語 address and phone number。",
+            opts_trans: ["目前的，現行的", "有利潤的", "全球的", "負面的"],
+            why: "更新個資是為了確認目前最新連絡方式，選 current。",
+            trans: "我需要更新你的資料。你目前的地址和電話號碼是什麼？"
+          }
+        },
+        {
+          id: "v8", no: 8,
+          stem: "（同義字）People all around the <u>globe</u> are worried about climate（氣候）change.",
+          options: ["spot", "world", "layer", "label"],
+          ans: 1, answer: "world", pts: 2,
+          ex: {
+            clue: "畫底線字 globe（地球，世界）最接近 world；around the globe = around the world。",
+            words: "globe [glob] n. 地球，世界（SYN world）；climate change 氣候變遷",
+            grammar: "be worried about 對……感到擔憂。",
+            opts_trans: ["地點，斑點", "世界", "層", "標籤"],
+            why: "all around the globe 意為「全世界」，與 world 同義。",
+            trans: "世界各地的人們都對氣候變遷感到擔憂。"
+          }
+        },
+        {
+          id: "v9", no: 9,
+          stem: "（同義字）It takes hard work for Ken to <u>maintain</u> good grades in every subject.",
+          options: ["keep up", "turn out", "cope with", "look through"],
+          ans: 0, answer: "keep up", pts: 2,
+          ex: {
+            clue: "畫底線字 maintain（維持，保持）與片語 keep up（維持，保持水準）同義。",
+            words: "maintain [menˋten] vt. 維持，保持（SYN keep up）；grade n. 成績",
+            grammar: "It takes + 代價/努力 + for sb. to VR。",
+            opts_trans: ["維持，保持", "結果是", "應付，處理", "瀏覽"],
+            why: "維持各科好成績，maintain = keep up。",
+            trans: "對 Ken 而言，要維持每一科的好成績需要付出許多努力。"
+          }
+        },
+        {
+          id: "v10", no: 10,
+          stem: "（同義字）I always skip the annoying（惱人的，討厭的）short YouTube <u>commercials</u>.",
+          options: ["comments", "judgments", "documents", "advertisements"],
+          ans: 3, answer: "advertisements", pts: 2,
+          ex: {
+            clue: "畫底線字 commercials（電視或網路廣告）與 advertisements（廣告）同義。",
+            words: "commercial [kəˋmɝʃəl] n. [C] 商業廣告（SYN advertisement）；skip vt. 跳過；annoying adj. 惱人的",
+            grammar: "複數名詞 commercials 對應複數 advertisements。",
+            opts_trans: ["評論", "判斷", "文件", "廣告"],
+            why: "YouTube 影片前常會被跳過的短廣告即 commercials / advertisements。",
+            trans: "我總是跳過那些惱人的 YouTube 短廣告。"
+          }
+        }
+      ]
+    },
+    {
+      id: "sec2",
+      shortTitle: "語法測驗",
+      title: "二、語法測驗",
+      subtitle: "每題 2 分，共 16 分（核心文法：suggest/order 假設語氣、It is/was ... that ... 強調句、虛受詞 it、How/What 感嘆句）",
+      type: "choice",
+      points: 16,
+      questions: [
+        {
+          id: "g11", no: 11,
+          stem: "Our English teacher suggests that every student ___ extra magazine articles during the holidays.",
+          options: ["to read", "reading", "be read", "read"],
+          ans: 3, answer: "read", pts: 2,
+          ex: {
+            clue: "suggest + that + S + (should) + 原形動詞；即使主詞 every student 為單數，動詞仍用原形 read（不加 -s）。",
+            words: "suggest vt. 建議；extra adj. 額外的；article n. 文章",
+            grammar: "建議類動詞（suggest/recommend/insist/order）後接 that 子句省略 should，保留原形動詞 VR。",
+            opts_trans: ["不定詞（錯）", "動名詞（錯）", "被動原形（錯，學生主動閱讀）", "原形動詞（正確）"],
+            why: "學生主動閱讀文章且受 suggests that 支配，故選原形動詞 read。",
+            trans: "我們的英文老師建議每位學生在假期期間多讀額外的雜誌文章。"
+          }
+        },
+        {
+          id: "g12", no: 12,
+          stem: "The coach ordered that the rude player ___ from the basketball team.",
+          options: ["removes", "removing", "be removed", "remove"],
+          ans: 2, answer: "be removed", pts: 2,
+          ex: {
+            clue: "order + that + S + (should) + VR，但球員是「被」從籃球隊開除／移除，故用被動原形 be removed。",
+            words: "order vt. 命令；rude adj. 無禮的；remove vt. 移除，開除",
+            grammar: "命令動詞後 that 子句被動結構：(should) + be + Vpp。",
+            opts_trans: ["三單動詞（錯）", "現在分詞（錯）", "被動原形（正確）", "主動原形（錯）"],
+            why: "rude player 與 remove 為被動關係，省略 should 後選 be removed。",
+            trans: "教練下令將那位無禮的球員從籃球隊中除名。"
+          }
+        },
+        {
+          id: "g13", no: 13,
+          stem: "It ___ their love for baseball that brings many Taiwanese people together.",
+          options: ["is", "was", "has", "does"],
+          ans: 0, answer: "is", pts: 2,
+          ex: {
+            clue: "強調句 It is/was ... that ...，後面主要動詞 brings 為現在式，故強調句 be 動詞也須用現在式 is。",
+            words: "bring ... together 使……凝聚在一起",
+            grammar: "分裂強調句：It is + [強調主詞] + that + 現在式動詞 brings。",
+            opts_trans: ["is（現在式，正確）", "was（過去式，時態不合）", "has（非強調句動詞）", "does（非強調句動詞）"],
+            why: "強調句只用 be 動詞（is/was），依後面 brings 判斷為現在事實，選 is。",
+            trans: "正是對棒球的熱愛，讓許多台灣人凝聚在一起。"
+          }
+        },
+        {
+          id: "g14", no: 14,
+          stem: "It was in the school library that my parents first ___ each other.",
+          options: ["meet", "met", "have met", "meeting"],
+          ans: 1, answer: "met", pts: 2,
+          ex: {
+            clue: "強調句 It was in the school library that ...，was 表示過去發生的事件，且 first 指「第一次見面」，後方動詞用過去式 met。",
+            words: "each other 彼此；school library 學校圖書館",
+            grammar: "分裂強調句：It was + [地點介系詞片語] + that + 過去式動詞。",
+            opts_trans: ["現在式（時態錯）", "過去式（正確）", "現在完成式（不搭過去特定時刻 first）", "分詞（缺主要動詞）"],
+            why: "搭配 It was 與過去初次相遇的事件，選過去式 met。",
+            trans: "我父母第一次遇見彼此的地方正是在學校圖書館。"
+          }
+        },
+        {
+          id: "g15", no: 15,
+          stem: "I find ___ exciting to explore new cities on my own.",
+          options: ["what", "one", "it", "that"],
+          ans: 2, answer: "it", pts: 2,
+          ex: {
+            clue: "虛受詞 it 句型：find + it + adj. + to V；原本受詞 to explore new cities on my own 太長，用 it 佔受詞位置。",
+            words: "explore vt. 探索；on one’s own 獨自地",
+            grammar: "S + find/make/consider + it + adj. + (for sb.) + to VR。",
+            opts_trans: ["疑問詞／感嘆詞", "代名詞", "虛受詞 it（正確）", "指示代名詞"],
+            why: "虛受詞固定只能使用 it。",
+            trans: "我覺得獨自探索新城市很令人興奮。"
+          }
+        },
+        {
+          id: "g16", no: 16,
+          stem: "How ___ the dancer moves across the stage!",
+          options: ["smoothly", "smooth", "smoothness", "smoother"],
+          ans: 0, answer: "smoothly", pts: 2,
+          ex: {
+            clue: "How 感嘆句：How + adj./adv. + S + V!；後方動詞是一般動詞 moves（非連綴動詞），須用副詞 smoothly 修飾。",
+            words: "smoothly [ˋsmuðlɪ] adv. 流暢地，平順地；stage n. 舞台",
+            grammar: "How + 副詞 + 主詞 + 一般動詞！",
+            opts_trans: ["副詞（正確）", "形容詞", "名詞", "形容詞比較級"],
+            why: "修飾動作 moves 必須選副詞 smoothly。",
+            trans: "那位舞者在舞台上移動得多麼流暢啊！"
+          }
+        },
+        {
+          id: "g17", no: 17,
+          stem: "Doctors consider it ___ for people to drink water throughout the day.",
+          options: ["necessarily", "necessary", "necessity", "to be necessary"],
+          ans: 1, answer: "necessary", pts: 2,
+          ex: {
+            clue: "虛受詞 it 句型：consider + it + adj. + (for sb.) + to V；it 後面需接形容詞作受詞補語，選 necessary。",
+            words: "consider vt. 認為；necessary adj. 必要的；throughout the day 整天",
+            grammar: "S + consider + it + adj. + for sb. + to VR。",
+            opts_trans: ["副詞", "形容詞（正確）", "名詞", "不符標準精簡結構"],
+            why: "補充說明 it（喝水這件事）的性質，應填入形容詞 necessary。",
+            trans: "醫生認為人們整天多喝水是有必要的。"
+          }
+        },
+        {
+          id: "g18", no: 18,
+          stem: "___ creative ideas the team brought to the meeting!",
+          options: ["When", "Why", "How", "What"],
+          ans: 3, answer: "What", pts: 2,
+          ex: {
+            clue: "感嘆句後方為名詞片語 creative ideas（adj. + 複數名詞），故須由 What 引導：What + adj. + 複數名詞 + S + V!。",
+            words: "creative adj. 有創意的；bring ... to the meeting 把……帶到會議中",
+            grammar: "What + (a/an) + adj. + N + S + V!（ideas 為複數不加 a）。",
+            opts_trans: ["不用於感嘆句", "不用於感嘆句", "後接形容詞或副詞", "What（後接名詞片語，正確）"],
+            why: "中心詞為名詞 ideas，必選 What。",
+            trans: "這個團隊為會議帶來了多麼有創意的點子啊！"
+          }
+        }
+      ]
+    },
+    {
+      id: "sec3",
+      shortTitle: "綜合測驗",
+      title: "三、綜合測驗",
+      subtitle: "每題 2 分，共 10 分（依短文文意選出最適合空格的答案，點擊數字可跳轉詳解）",
+      type: "cloze",
+      points: 10,
+      passages: [
+        {
+          id: "p1",
+          title: "綜合測驗（第 19～23 題）",
+          text: "<i>One Piece</i>（《航海王》）is a famous Japanese comic that has fans worldwide. Recently, a <i>One Piece</i> card game has become one of the most popular items __19__ anime fans. That’s because this trading card game allows players to actively take part in the adventures. However, some cards are so rare that many beginners have difficulty __20__ them in local card shops. Some collectors are even willing to spend __21__ ten thousand dollars on a single card with special pictures from the comic. Experienced players recommend that beginners __22__ with a simple set of cards so that they don’t spend too much money. __23__, this card game is not just a toy. It brings fans together and makes collecting fun.",
+          questions: [
+            {
+              id: "k19", no: 19,
+              options: ["from", "until", "among", "since"],
+              ans: 2, answer: "among", pts: 2,
+              ex: {
+                clue: "最高級 one of the most popular items 常與介系詞 among 連用，表示「在（動漫迷這個群體）之中」最受歡迎。",
+                words: "among prep. 在……（三者以上）之中；trading card game 集換式卡牌遊戲",
+                grammar: "one of the + 最高級 + 複數名詞 + among + 群體。",
+                opts_trans: ["從……", "直到", "在……之中", "自從"],
+                why: "表達在動漫迷之間最熱門的周邊商品，選 among。",
+                trans: "近來，《航海王》卡牌遊戲已成為動漫迷之間最受歡迎的商品之一。"
+              }
+            },
+            {
+              id: "k20", no: 20,
+              options: ["finding", "to find", "found", "find"],
+              ans: 0, answer: "finding", pts: 2,
+              ex: {
+                clue: "固定用法 have difficulty (in) + V-ing（做某事有困難）。",
+                words: "have difficulty + V-ing 做……有困難；rare adj. 稀有的；beginner n. 新手",
+                grammar: "difficulty 後接動名詞 V-ing。",
+                opts_trans: ["動名詞（正確）", "不定詞（錯）", "過去分詞（錯）", "原形動詞（錯）"],
+                why: "套用 have difficulty + V-ing，故選 finding。",
+                trans: "然而，有些卡片非常稀有，許多新手在當地卡牌店很難找到它們。"
+              }
+            },
+            {
+              id: "k21", no: 21,
+              options: ["instead of", "up to", "regardless of", "thanks to"],
+              ans: 1, answer: "up to", pts: 2,
+              ex: {
+                clue: "空格前為 spend（花費），後方為金額 ten thousand dollars（一萬元），選 up to（多達，高達）。",
+                words: "up to 高達，多達；collector n. 收藏家；be willing to + VR 願意做……",
+                grammar: "spend + up to + 金額 + on + 物品。",
+                opts_trans: ["代替，而不是", "高達，多達", "不管，無論", "多虧"],
+                why: "形容收藏家願意花費的金額上限，只有 up to 合理。",
+                trans: "有些收藏家甚至願意花高達一萬元買一張印有漫畫特殊圖案的卡片。"
+              }
+            },
+            {
+              id: "k22", no: 22,
+              options: ["to start", "starting", "started", "start"],
+              ans: 3, answer: "start", pts: 2,
+              ex: {
+                clue: "recommend + that + S + (should) + VR，建議某人做某事，子句省略 should 保留原形動詞 start。",
+                words: "recommend vt. 建議，推薦；experienced adj. 有經驗的；so that 以便",
+                grammar: "recommend that + 複數主詞 beginners + 原形動詞 start。",
+                opts_trans: ["不定詞（錯）", "動名詞（錯）", "過去式（錯）", "原形動詞（正確）"],
+                why: "符合建議類動詞後接 that 子句的假設原形動詞規則，選 start。",
+                trans: "資深玩家建議新手先從一組簡單的基礎卡牌開始，這樣才不會花太多錢。"
+              }
+            },
+            {
+              id: "k23", no: 23,
+              options: ["By contrast", "In return", "By accident", "In conclusion"],
+              ans: 3, answer: "In conclusion", pts: 2,
+              ex: {
+                clue: "最後一句總結全文「總而言之，這款卡牌遊戲不只是玩具，它把粉絲凝聚在一起」。",
+                words: "in conclusion 總而言之；by contrast 相較之下；in return 作為回報；by accident 意外地",
+                grammar: "In conclusion 置於結尾句首並加逗號引導結論。",
+                opts_trans: ["相較之下", "作為回報", "意外地，不小心", "總而言之，結論是"],
+                why: "為文章最終總結句，故選 (D) In conclusion。",
+                trans: "總而言之，這款卡牌遊戲不只是一個玩具；它將粉絲凝聚在一起，讓收藏變得充滿樂趣。"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      id: "sec4",
+      shortTitle: "對話測驗",
+      title: "四、對話",
+      subtitle: "每題 3 分，共 15 分（根據對話選出最適當的答案）",
+      type: "choice",
+      points: 15,
+      questions: [
+        {
+          id: "d24", no: 24,
+          stem: "Ethan: How do you like the new jacket you bought online?<br>Chloe: Honestly, ___.<br>Ethan: That’s too bad. You should consider returning it.<br>Chloe: Yeah, I think I will ask for a full refund today.",
+          options: [
+            "it arrived much earlier than scheduled",
+            "the quality is not as good as I expected",
+            "it is the warmest jacket I have",
+            "it fits me perfectly"
+          ],
+          ans: 1, answer: "the quality is not as good as I expected", pts: 3,
+          ex: {
+            clue: "Ethan 接著說「真可惜，你應該考慮退貨」，Chloe 也回「我想今天申請全額退款」，可見 Chloe 對外套不滿意。",
+            words: "full refund 全額退款；quality n. 品質；consider + V-ing 考慮做……",
+            grammar: "not as + adj. + as ... 不如……一樣……。",
+            opts_trans: ["它比預定時間早很多到達", "品質不如我預期的好（正確）", "這是我最保暖的外套", "它非常合身"],
+            why: "唯有 (B) 說明對商品不滿意，進而想退貨退款。",
+            trans: "Ethan：你覺得你在網路上買的新外套怎麼樣？<br>Chloe：老實說，品質不如我預期的好。<br>Ethan：太可惜了，你應該考慮退貨。<br>Chloe：是啊，我想我今天會申請全額退款。"
+          }
+        },
+        {
+          id: "d25", no: 25,
+          stem: "Customer: Excuse me, I ordered chicken, but I got fish instead.<br>Waiter: I’m sorry for the mistake. ___<br>Customer: Thank you.<br>Waiter: I’ll bring you the right dish as soon as possible.",
+          options: [
+            "You should clean it up yourself.",
+            "Let me take care of that for you.",
+            "We are closing in ten minutes.",
+            "May I take your order now?"
+          ],
+          ans: 1, answer: "Let me take care of that for you.", pts: 3,
+          ex: {
+            clue: "服務生為送錯餐道歉並馬上接著說會盡快送上正確餐點，中間應禮貌表示「讓我替您處理（Let me take care of that for you.）」。",
+            words: "take care of 處理，照料；as soon as possible 盡快；instead adv. 反而，代替",
+            grammar: "Let me + 原形動詞（讓我來……）。",
+            opts_trans: ["你應該自己清理乾淨。", "讓我替您處理這件事（正確）。", "我們十分鐘後打烊。", "現在可以幫您點餐了嗎？"],
+            why: "服務生送錯餐時的專業致歉與協助用語，選 (B)。",
+            trans: "顧客：不好意思，我點的是雞肉，但送來的卻是魚。<br>服務生：很抱歉出錯了，讓我為您處理。<br>顧客：謝謝你。<br>服務生：我會盡快為您送上正確的餐點。"
+          }
+        },
+        {
+          id: "d26", no: 26,
+          stem: "Amy: We’re almost at the checkout. How would you like to pay?<br>Grace: I usually pay in cash. Oh, no! I forgot my wallet!<br>Amy: Don’t worry. ___<br>Grace: Oh, right! I almost forgot I have mobile payment on my phone.",
+          options: [
+            "You can pay with your phone here.",
+            "You are not alone.",
+            "You can ask for a printed receipt.",
+            "You can buy one and get one free."
+          ],
+          ans: 0, answer: "You can pay with your phone here.", pts: 3,
+          ex: {
+            clue: "Grace 忘了帶錢包，Amy 安慰她別擔心，下一句 Grace 說「對喔，我差點忘了手機裡有行動支付」，可知 Amy 提醒「這裡可以用手機付款」。",
+            words: "checkout n. 結帳台；pay in cash 付現；mobile payment 行動支付；printed receipt 紙本收據",
+            grammar: "pay with + 付款工具（用手機付款）。",
+            opts_trans: ["這裡可以用手機付款（正確）。", "你不孤單。", "你可以索取紙本收據。", "你可以買一送一。"],
+            why: "直接引出 Grace 想起手機行動支付的句子是 (A)。",
+            trans: "Amy：我們快輪到結帳了，你想怎麼付款？<br>Grace：我通常付現。喔不！我忘了帶錢包！<br>Amy：別擔心，這裡可以用手機付款。<br>Grace：對喔！我差點忘了我手機裡有行動支付。"
+          }
+        },
+        {
+          id: "d27", no: 27,
+          stem: "Clerk: Would you like to become a member? You can earn points every time you shop here.<br>Customer: That sounds good. Is there a membership fee?<br>Clerk: Yes, it’s NT$1,500 a year.<br>Customer: On second thought, ___. I’ll pass, but thanks anyway.<br>Clerk: No problem!",
+          options: [
+            "that’s a good deal",
+            "keep the change",
+            "I’ll put this one back",
+            "I don’t shop here very often"
+          ],
+          ans: 3, answer: "I don’t shop here very often", pts: 3,
+          ex: {
+            clue: "得知年費要 1,500 元後，顧客改口「再想了一下……我還是不用了（I’ll pass）」，理由應是「我不常在這裡購物」。",
+            words: "membership fee 會費；on second thought 再仔細想想；I’ll pass 我不用了，我放棄；earn points 集點",
+            grammar: "every time + S + V（每次……的時候）。",
+            opts_trans: ["那很划算", "不用找零了", "我把這件放回去", "我不常在這裡購物（正確）"],
+            why: "說明不辦付費會員的合理理由，唯有 (D) 符合語意。",
+            trans: "店員：您想成為會員嗎？每次在這裡購物都能集點喔。<br>顧客：聽起來不錯，要會費嗎？<br>店員：是的，一年新台幣 1,500 元。<br>顧客：再想了一下，我不常來這裡購物。我還是先不用了，但還是謝謝。<br>店員：沒問題！"
+          }
+        },
+        {
+          id: "d28", no: 28,
+          stem: "Customer: Excuse me, ___. It doesn’t work.<br>Clerk: I’m sorry to hear that. Do you have the receipt?<br>Customer: Yes, here it is. I bought it yesterday.<br>Clerk: All right. Let me get you a new one.",
+          options: [
+            "I’d like to get a discount",
+            "I don’t use a credit card",
+            "I’d like to exchange this light bulb",
+            "I’ve decided to buy a second one"
+          ],
+          ans: 2, answer: "I’d like to exchange this light bulb", pts: 3,
+          ex: {
+            clue: "顧客說「它壞了／不會亮（It doesn’t work.）」，店員檢查收據後說「讓我拿一個新的給您」，可知顧客是要換貨。",
+            words: "exchange vt. 交換，退換貨；light bulb 燈泡；receipt n. 收據，發票",
+            grammar: "would like to + VR（想要做……）。",
+            opts_trans: ["我想要打折", "我不使用信用卡", "我想換這個燈泡（正確）", "我決定再買第二個"],
+            why: "搭配 It doesn't work 與拿一個新的換給顧客，選 (C)。",
+            trans: "顧客：不好意思，我想換這個燈泡，它不會亮。<br>店員：聽到這消息很抱歉。請問您有收據嗎？<br>顧客：有的，在這裡，我昨天買的。<br>店員：好的，讓我拿一個新的給您。"
+          }
+        }
+      ]
+    },
+    {
+      id: "sec5a",
+      shortTitle: "閱讀 A",
+      title: "五、閱讀測驗（A 篇：第 29～31 題）",
+      subtitle: "每題 3 分，共 9 分（閱讀美食節活動地圖與圖例後作答）",
+      type: "cloze",
+      points: 9,
+      passages: [
+        {
+          id: "ra",
+          title: "<div class='rc-title'><span>Reading A｜Food Festival Event Map（美食節活動地圖）</span></div><div class='rc-body'><p><i>The event map below helps visitors find their way around the food festival. Read the map and answer the questions.</i></p><div class='map-card'><div class='map-grid'><div class='map-svg-wrap'><svg viewBox='0 0 430 330' role='img' aria-label='Food Festival Event Map showing Entrance E at the bottom, Ticket Counter T and Information Desk i, Parking P at bottom left, Food Zones A to D across the middle, ATM and Restrooms, Beverage Zone I and Cooking Demo Area H on the right, Dining Area J in front of Food Truck Area G, and Farmer Market F at top right'><rect x='0' y='0' width='430' height='330' rx='10' fill='#e2e8f0'/><rect x='22' y='28' width='386' height='272' rx='22' fill='#f8fafc' stroke='#475569' stroke-width='3'/><rect x='30' y='36' width='370' height='256' rx='18' fill='#ffffff' stroke='#94a3b8' stroke-width='1.5'/><circle cx='54' cy='24' r='16' fill='#64748b'/><path d='M48 16v7m2-7v7m2-7v7m-2 0v9m6-16c2 0 3 2.5 3 5.5s-1 4.5-3 4.5v6' stroke='#fff' stroke-width='1.7' fill='none' stroke-linecap='round'/><rect x='94' y='8' width='242' height='40' rx='18' fill='#334155'/><text x='215' y='26' text-anchor='middle' fill='#ffffff' font-size='15' font-weight='800' font-family='sans-serif'>Food Festival</text><text x='215' y='41' text-anchor='middle' fill='#e2e8f0' font-size='11.5' font-weight='700' font-family='sans-serif'>Event Map</text><g fill='#94a3b8' opacity='.85'><circle cx='44' cy='82' r='11'/><circle cx='39' cy='112' r='10'/><circle cx='38' cy='144' r='10'/><circle cx='38' cy='178' r='10'/><circle cx='390' cy='86' r='11'/><circle cx='394' cy='118' r='10'/><circle cx='394' cy='150' r='10'/><circle cx='394' cy='182' r='10'/><circle cx='392' cy='236' r='10'/><circle cx='384' cy='266' r='11'/><circle cx='120' cy='276' r='9'/><circle cx='286' cy='276' r='9'/></g><rect x='66' y='56' width='166' height='60' rx='8' fill='#f1f5f9' stroke='#94a3b8' stroke-width='1.5'/><circle cx='149' cy='69' r='10' fill='#475569'/><text x='149' y='73' text-anchor='middle' fill='#fff' font-size='12' font-weight='800'>G</text><g transform='translate(75,83)'><rect x='0' y='6' width='36' height='18' rx='3' fill='#64748b'/><rect x='36' y='11' width='10' height='13' rx='2' fill='#475569'/><rect x='5' y='9' width='22' height='6' fill='#e2e8f0'/><circle cx='9' cy='25' r='4' fill='#1e293b'/><circle cx='35' cy='25' r='4' fill='#1e293b'/></g><g transform='translate(127,83)'><rect x='0' y='6' width='36' height='18' rx='3' fill='#64748b'/><rect x='36' y='11' width='10' height='13' rx='2' fill='#475569'/><rect x='5' y='9' width='22' height='6' fill='#e2e8f0'/><circle cx='9' cy='25' r='4' fill='#1e293b'/><circle cx='35' cy='25' r='4' fill='#1e293b'/></g><g transform='translate(179,83)'><rect x='0' y='6' width='36' height='18' rx='3' fill='#64748b'/><rect x='36' y='11' width='10' height='13' rx='2' fill='#475569'/><rect x='5' y='9' width='22' height='6' fill='#e2e8f0'/><circle cx='9' cy='25' r='4' fill='#1e293b'/><circle cx='35' cy='25' r='4' fill='#1e293b'/></g><rect x='246' y='56' width='128' height='60' rx='8' fill='#f1f5f9' stroke='#94a3b8' stroke-width='1.5'/><circle cx='310' cy='69' r='10' fill='#475569'/><text x='310' y='73' text-anchor='middle' fill='#fff' font-size='12' font-weight='800'>F</text><g transform='translate(254,84)'><path d='M0 8h34l-3-8H3z' fill='#64748b'/><rect x='3' y='8' width='28' height='18' fill='#e2e8f0' stroke='#475569' stroke-width='1.2'/><line x1='11' y1='0' x2='11' y2='8' stroke='#fff' stroke-width='1.4'/><line x1='23' y1='0' x2='23' y2='8' stroke='#fff' stroke-width='1.4'/></g><g transform='translate(294,84)'><path d='M0 8h34l-3-8H3z' fill='#64748b'/><rect x='3' y='8' width='28' height='18' fill='#e2e8f0' stroke='#475569' stroke-width='1.2'/><line x1='11' y1='0' x2='11' y2='8' stroke='#fff' stroke-width='1.4'/><line x1='23' y1='0' x2='23' y2='8' stroke='#fff' stroke-width='1.4'/></g><g transform='translate(334,84)'><path d='M0 8h34l-3-8H3z' fill='#64748b'/><rect x='3' y='8' width='28' height='18' fill='#e2e8f0' stroke='#475569' stroke-width='1.2'/><line x1='11' y1='0' x2='11' y2='8' stroke='#fff' stroke-width='1.4'/><line x1='23' y1='0' x2='23' y2='8' stroke='#fff' stroke-width='1.4'/></g><rect x='92' y='126' width='196' height='46' rx='8' fill='#94a3b8' stroke='#475569' stroke-width='1.5'/><circle cx='190' cy='139' r='10' fill='#1e293b'/><text x='190' y='143' text-anchor='middle' fill='#fff' font-size='12' font-weight='800'>J</text><g stroke='#ffffff' stroke-width='1.6' fill='none'><path d='M108 164h16M116 155v9M110 155h12'/><circle cx='106' cy='161' r='2' fill='#fff'/><circle cx='126' cy='161' r='2' fill='#fff'/><path d='M154 164h16M162 155v9M156 155h12'/><circle cx='152' cy='161' r='2' fill='#fff'/><circle cx='172' cy='161' r='2' fill='#fff'/><path d='M202 164h16M210 155v9M204 155h12'/><circle cx='200' cy='161' r='2' fill='#fff'/><circle cx='220' cy='161' r='2' fill='#fff'/><path d='M248 164h16M256 155v9M250 155h12'/><circle cx='246' cy='161' r='2' fill='#fff'/><circle cx='266' cy='161' r='2' fill='#fff'/></g><g transform='translate(54,158)'><circle cx='13' cy='13' r='11' fill='#fff' stroke='#334155' stroke-width='1.8'/><circle cx='10' cy='9' r='2' fill='#334155'/><path d='M8 12h4v6h-4z' fill='#334155'/><circle cx='17' cy='9' r='2' fill='#334155'/><path d='M14 12h6l-1 6h-4z' fill='#334155'/></g><rect x='51' y='186' width='32' height='18' rx='4' fill='#334155'/><text x='67' y='199' text-anchor='middle' fill='#fff' font-size='10.5' font-weight='800'>ATM</text><g transform='translate(92,184)'><rect x='0' y='0' width='40' height='58' rx='7' fill='#fff' stroke='#334155' stroke-width='1.6'/><path d='M11 22h18a9 9 0 0 0-18 0zM18 11h4v2h-4zM8 24h24' fill='#334155' stroke='#334155' stroke-width='1.2'/><circle cx='20' cy='41' r='10' fill='#334155'/><text x='20' y='45' text-anchor='middle' fill='#fff' font-size='12' font-weight='800'>A</text></g><g transform='translate(140,184)'><rect x='0' y='0' width='40' height='58' rx='7' fill='#fff' stroke='#334155' stroke-width='1.6'/><path d='M11 19a9 9 0 0 0 18 0H11zM14 18l5-8M21 18l5-8' fill='#334155' stroke='#334155' stroke-width='1.4'/><circle cx='20' cy='41' r='10' fill='#334155'/><text x='20' y='45' text-anchor='middle' fill='#fff' font-size='12' font-weight='800'>B</text></g><g transform='translate(188,184)'><rect x='0' y='0' width='40' height='58' rx='7' fill='#fff' stroke='#334155' stroke-width='1.6'/><path d='M11 20h18v7H11zM14 16h12v4H14zM20 11v5' fill='#334155' stroke='#334155' stroke-width='1.2'/><circle cx='20' cy='41' r='10' fill='#334155'/><text x='20' y='45' text-anchor='middle' fill='#fff' font-size='12' font-weight='800'>C</text></g><g transform='translate(236,184)'><rect x='0' y='0' width='40' height='58' rx='7' fill='#fff' stroke='#334155' stroke-width='1.6'/><path d='M14 17c0-4 3-7 6-7s6 3 6 7c0 5-3 9-6 9s-6-4-6-9z' fill='#334155'/><path d='M20 10c2-3 5-3 6-1' stroke='#334155' stroke-width='1.5' fill='none'/><circle cx='20' cy='41' r='10' fill='#334155'/><text x='20' y='45' text-anchor='middle' fill='#fff' font-size='12' font-weight='800'>D</text></g><g transform='translate(302,150)'><rect x='0' y='0' width='46' height='34' rx='7' fill='#fff' stroke='#334155' stroke-width='1.6'/><path d='M14 12a4 4 0 0 1 18 0c2 0 3 2 1 4H13c-2-2-1-4 1-4zM15 16h16v4H15z' fill='#334155'/><circle cx='23' cy='25' r='9' fill='#334155'/><text x='23' y='29' text-anchor='middle' fill='#fff' font-size='11' font-weight='800'>H</text></g><g transform='translate(302,190)'><rect x='0' y='0' width='46' height='52' rx='7' fill='#fff' stroke='#334155' stroke-width='1.6'/><path d='M17 14h12l-2 15h-8zM23 14l4-6' fill='#334155' stroke='#334155' stroke-width='1.4'/><circle cx='23' cy='40' r='9' fill='#334155'/><text x='23' y='44' text-anchor='middle' fill='#fff' font-size='11' font-weight='800'>I</text></g><g transform='translate(356,204)'><circle cx='13' cy='13' r='11' fill='#fff' stroke='#334155' stroke-width='1.8'/><circle cx='10' cy='9' r='2' fill='#334155'/><path d='M8 12h4v6h-4z' fill='#334155'/><circle cx='17' cy='9' r='2' fill='#334155'/><path d='M14 12h6l-1 6h-4z' fill='#334155'/></g><g transform='translate(40,224)'><rect x='0' y='0' width='50' height='48' rx='6' fill='#cbd5e1' stroke='#475569' stroke-width='1.5'/><line x1='26' y1='8' x2='46' y2='8' stroke='#fff' stroke-width='1.5'/><line x1='26' y1='22' x2='46' y2='22' stroke='#fff' stroke-width='1.5'/><line x1='26' y1='36' x2='46' y2='36' stroke='#fff' stroke-width='1.5'/><rect x='6' y='24' width='20' height='18' rx='4' fill='#334155'/><text x='16' y='37' text-anchor='middle' fill='#fff' font-size='12' font-weight='800'>P</text></g><g transform='translate(148,258)'><circle cx='12' cy='12' r='10' fill='#334155'/><text x='12' y='16' text-anchor='middle' fill='#fff' font-size='11.5' font-weight='800'>T</text><rect x='26' y='4' width='22' height='15' rx='2' fill='#64748b'/><line x1='30' y1='9' x2='44' y2='9' stroke='#fff' stroke-width='1.5'/></g><g transform='translate(222,258)'><circle cx='12' cy='12' r='10' fill='#334155'/><text x='12' y='16' text-anchor='middle' fill='#fff' font-size='12' font-style='italic' font-weight='800' font-family='Georgia,serif'>i</text><text x='28' y='16' fill='#475569' font-size='10.5' font-weight='700'>Info</text></g><rect x='172' y='284' width='86' height='26' rx='6' fill='#475569'/><circle cx='215' cy='297' r='10' fill='#0f766e' stroke='#fff' stroke-width='1.5'/><text x='215' y='301' text-anchor='middle' fill='#fff' font-size='12' font-weight='800'>E</text></svg></div><div class='map-legend'><div class='map-legend-title'>MAP LEGEND（區域圖例）</div><div class='legend-row'><span class='legend-badge'>A</span><span>International Food Zone</span></div><div class='legend-row'><span class='legend-badge'>B</span><span>Local Food Zone</span></div><div class='legend-row'><span class='legend-badge'>C</span><span>Dessert Zone</span></div><div class='legend-row'><span class='legend-badge'>D</span><span>Organic Food Zone</span></div><div class='legend-row'><span class='legend-badge'>F</span><span>Farmer’s Market (Fresh Produce)</span></div><div class='legend-row'><span class='legend-badge'>G</span><span>Food Truck Area</span></div><div class='legend-row'><span class='legend-badge'>H</span><span>Cooking Demo Area</span></div><div class='legend-row'><span class='legend-badge'>I</span><span>Beverage Zone</span></div><div class='legend-row'><span class='legend-badge'>J</span><span>Dining Area</span></div><div class='legend-row'><span class='legend-badge dark'>E</span><span>Entrance</span></div><div class='legend-row'><span class='legend-badge'>T</span><span>Ticket Counter</span></div><div class='legend-row'><span class='legend-badge it'>i</span><span>Information Desk</span></div><div class='legend-row'><span class='legend-badge'>🚻</span><span>Restrooms</span></div><div class='legend-row'><span class='legend-badge sq'>ATM</span><span>ATM</span></div><div class='legend-row'><span class='legend-badge sq'>P</span><span>Parking</span></div></div></div></div></div>",
+          text: "",
+          questions: [
+            {
+              id: "r29", no: 29,
+              stem: "What can’t you do at the food festival?",
+              options: [
+                "Withdraw money if you don’t have enough cash.",
+                "Find a space to park your car.",
+                "Buy fresh vegetables from local farmers.",
+                "Enjoy a live music performance."
+              ],
+              ans: 3, answer: "Enjoy a live music performance.", pts: 3,
+              ex: {
+                clue: "對照活動地圖與圖例：設有 ATM 可提款 (A)、停車場 P 可停車 (B)、F 區農夫市集販售生鮮蔬果 (C)，地圖上並無音樂舞台或現場演奏區 (D)。",
+                words: "withdraw money 提款；fresh produce 生鮮農產品；performance n. 表演",
+                grammar: "can’t + VR 表「不能做某事」。",
+                opts_trans: ["若現金不足可提款（有 ATM）。", "找車位停車（有 P 停車場）。", "向當地農夫買新鮮蔬菜（有 F 區）。", "欣賞現場音樂表演（地圖未設置，正確）。"],
+                why: "只有現場音樂表演不在地圖設施與活動區域中，故選 (D)。",
+                trans: "你在這個美食節不能做什麼？→ 欣賞現場音樂表演。"
+              }
+            },
+            {
+              id: "r30", no: 30,
+              stem: "Where is the dining area?",
+              options: [
+                "It’s next to the beverage zone.",
+                "It’s in front of the food truck area.",
+                "It’s next to the parking area.",
+                "It’s to the right of the entrance."
+              ],
+              ans: 1, answer: "It’s in front of the food truck area.", pts: 3,
+              ex: {
+                clue: "圖例中 J 為 Dining Area（用餐區），地圖位置就在中央偏上方、餐車區 G（Food Truck Area）的正前方、主要展區 A～D 後方。",
+                words: "dining area 用餐區；in front of 在……前面；beverage zone 飲料區",
+                grammar: "Where is ... 詢問地點位置。",
+                opts_trans: ["它在飲料區（I）旁邊。", "它在餐車區（G）的前面（正確）。", "它在停車場（P）旁邊。", "它在入口（E）的右邊。"],
+                why: "從地圖相對位置來看，J 正位於 G 餐車區前方，選 (B)。",
+                trans: "用餐區在哪裡？→ 它在餐車區的前面。"
+              }
+            },
+            {
+              id: "r31", no: 31,
+              stem: "Sandra is interested in trying food from different countries and watching cooking shows. Which two areas should she visit?",
+              options: ["A and G.", "A and H.", "B and H.", "D and F."],
+              ans: 1, answer: "A and H.", pts: 3,
+              ex: {
+                clue: "想品嘗各國美食（trying food from different countries）應前往 A 區 International Food Zone（異國美食區）；想看烹飪秀（watching cooking shows）應前往 H 區 Cooking Demo Area（烹飪示範區）。",
+                words: "demo n. 示範（demonstration 的簡稱）；international adj. 國際的；be interested in 對……有興趣",
+                grammar: "be interested in + V-ing（對做……感興趣）。",
+                opts_trans: ["A 異國美食區和 G 餐車區。", "A 異國美食區和 H 烹飪示範區（正確）。", "B 在地美食區和 H 烹飪示範區。", "D 有機食品區和 F 農夫市集。"],
+                why: "異國美食對應 A、烹飪示範對應 H，故選 (B) A and H。",
+                trans: "Sandra 有興趣品嘗各國美食並觀看烹飪秀，她應該造訪哪兩個區域？→ A 區和 H 區。"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      id: "sec5b",
+      shortTitle: "閱讀 B",
+      title: "五、閱讀測驗（B 篇：第 32～34 題）",
+      subtitle: "每題 3 分，共 9 分（閱讀短文後作答）",
+      type: "cloze",
+      points: 9,
+      passages: [
+        {
+          id: "rb",
+          title: "Reading B｜快閃店（Pop-up Shops）為何興起？",
+          text: "Have you ever noticed a new shop on a busy street, only to find it gone a few days later? Some shops even stay open for just a few hours. These temporary stores are called pop-up shops（快閃店）.<br><br>Why are pop-up shops becoming so popular with companies? First, they cost less than opening a regular store. This allows companies to test new products without spending too much money. Also, since pop-up shops are only open for a short time, customers are more likely to visit before they close.<br><br>For example, a bubble tea brand opened a pop-up shop for two weeks to introduce a new drink. The drink sold out on the very first day. Many customers posted photos online, attracting even more visitors. After seeing how popular the drink was, the company decided to open a regular store on the same street a month later.<br><br>For customers, pop-up shops offer something new and exciting. Since each shop is different, there’s always something interesting to discover.",
+          questions: [
+            {
+              id: "r32", no: 32,
+              stem: "What is the main idea of the passage?",
+              options: [
+                "How to open a new restaurant.",
+                "Why shopping online is popular.",
+                "Why companies open temporary shops.",
+                "How to take better photos in a store."
+              ],
+              ans: 2, answer: "Why companies open temporary shops.", pts: 3,
+              ex: {
+                clue: "第一段定義臨時商店為 pop-up shops，第二、三段說明企業喜愛開快閃店的原因（成本低、可測試新品、吸引人潮並評估開常態店），第四段補充對顧客的吸引力；全文主軸在於為何企業開設臨時快閃店。",
+                words: "temporary adj. 暫時的，臨時的；regular store 常態門市；bubble tea 珍珠奶茶",
+                grammar: "only to + VR 表出乎意料的結果（結果卻發現……）。",
+                opts_trans: ["如何開一家新餐廳。", "為何網購很受歡迎。", "為何企業開設臨時商店（正確）。", "如何在店裡拍出更好的照片。"],
+                why: "temporary shops 即首段提到的 pop-up shops，故選 (C)。",
+                trans: "這篇文章的主旨是什麼？→ 為何企業開設臨時商店。"
+              }
+            },
+            {
+              id: "r33", no: 33,
+              stem: "According to paragraph 3, what was the procedure when a company used a pop-up shop to test a new product?<br><span style='font-size:13.8px;color:#334155'>a. The company opened a regular store.　b. More people visited the pop-up shop.<br>c. Customers shared photos of the shop online.　d. The brand introduced a new product at a pop-up shop.</span>",
+              options: ["d → b → c → a", "d → c → b → a", "c → d → a → b", "c → d → b → a"],
+              ans: 1, answer: "d → c → b → a", pts: 3,
+              ex: {
+                clue: "第三段時序：① 開快閃店推廣新飲品 (d) → ② 顧客在網路分享照片 (c) → ③ 吸引更多訪客前來 (b) → ④ 一個月後在同一條街開設常態門市 (a)。",
+                words: "procedure n. 程序，步驟；sell out 售罄；attract vt. 吸引",
+                grammar: "attracting even more visitors 為現在分詞片語表附帶結果。",
+                opts_trans: ["d → b → c → a", "d → c → b → a（正確）", "c → d → a → b", "c → d → b → a"],
+                why: "先分享照片（posted photos online），才吸引更多訪客（attracting even more visitors），故 c 在 b 之前，選 (B)。",
+                trans: "根據第三段，某公司利用快閃店測試新產品的過程為何？→ d → c → b → a。"
+              }
+            },
+            {
+              id: "r34", no: 34,
+              stem: "According to the passage, who is most likely to enjoy visiting pop-up shops?",
+              options: [
+                "People who always shop at the same store.",
+                "People who like comparing prices.",
+                "People who like new and fun things.",
+                "People who hate spending too much time shopping."
+              ],
+              ans: 2, answer: "People who like new and fun things.", pts: 3,
+              ex: {
+                clue: "最後一段明確指出：For customers, pop-up shops offer something new and exciting. Since each shop is different, there’s always something interesting to discover.",
+                words: "be likely to + VR 很有可能……；discover vt. 發現",
+                grammar: "who is most likely to ... 關係子句修飾先行詞。",
+                opts_trans: ["總是在同一家店購物的人。", "喜歡比價的人。", "喜歡新鮮有趣事物的人（正確）。", "討厭花太多時間購物的人。"],
+                why: "new and exciting 與 something interesting 對應 (C) new and fun things。",
+                trans: "根據本文，誰最有可能喜歡逛快閃店？→ 喜歡新鮮有趣事物的人。"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      id: "sec6",
+      shortTitle: "翻譯填充",
+      title: "六、填充",
+      subtitle: "每格 2 分，共 8 分（依中文與提示字母完成片語）",
+      type: "fill",
+      points: 8,
+      questions: [
+        {
+          id: "f35", no: 35,
+          cn: "你應該留意這家書店這個週末的特價優惠，並順便去看看他們剛到的新書。",
+          en: "You should ((0)) ((1)) for special offers at the bookstore and check out their new arrivals this weekend.",
+          blanks: [
+            {label: "(l)", ans: "look", accept: ["look"]},
+            {label: "", ans: "out", accept: ["out"]}
+          ],
+          pts: 2,
+          ex: {
+            clue: "第五課重點片語「留意，注意（某事物）」為 look out for；搭配後方介系詞 for，空格填入 look out。",
+            words: "look out for 留意，密切注意；special offer 特價優惠；check out 看看；new arrivals 新到貨",
+            grammar: "should + 原形動詞 look，與後面原形動詞 check out 平行。",
+            trans: "你應該留意這家書店這個週末的特價優惠，並去看看他們新到的書。"
+          }
+        },
+        {
+          id: "f36", no: 36,
+          cn: "校車會在好幾個站點停靠，接學生上車。",
+          en: "The school bus ((0)) ((1)) students at several stops.",
+          blanks: [
+            {label: "(p)", ans: "picks", accept: ["picks"]},
+            {label: "", ans: "up", accept: ["up"]}
+          ],
+          pts: 2,
+          ex: {
+            clue: "第六課重點片語「接載（某人）」為 pick up；主詞 The school bus 為第三人稱單數且表常態習慣，動詞須加 -s 寫作 picks。",
+            words: "pick up 接送，搭載；stop n. [C] 站牌，停靠站",
+            grammar: "第三人稱單數現在簡單式：picks up。",
+            trans: "校車在好幾個站點停靠接學生上車。"
+          }
+        }
+      ]
+    },
+    {
+      id: "sec7",
+      shortTitle: "句型練習",
+      title: "七、句型練習",
+      subtitle: "第 37～38 題每題 4 分，第 39 題 5 分，共 13 分（句子重組與強調句改寫）",
+      type: "sentence",
+      points: 13,
+      questions: [
+        {
+          id: "s37", no: 37,
+          task: "replace the broken product / The store manager / she could / promised to / as soon as（句子重組）",
+          answer: "The store manager promised to replace the broken product as soon as she could.",
+          accept: [
+            "The store manager promised to replace the broken product as soon as she could."
+          ],
+          pts: 4,
+          ex: {
+            clue: "主詞 The store manager 後接動詞片語 promised to replace the broken product，再接時間副詞片語 as soon as she could（盡她所能盡快）。",
+            words: "promise to + VR 承諾做……；replace vt. 更換；as soon as sb. can/could 盡某人所能盡快",
+            grammar: "broken 為過去分詞當形容詞修飾 product；could 與 promised 維持過去時態一致。",
+            trans: "店經理承諾會盡快更換損壞的產品。"
+          }
+        },
+        {
+          id: "s38", no: 38,
+          task: "from the table / feel free to / If / you get hungry, / take some cookies（句子重組）",
+          answer: "If you get hungry, feel free to take some cookies from the table.",
+          accept: [
+            "If you get hungry, feel free to take some cookies from the table."
+          ],
+          pts: 4,
+          ex: {
+            clue: "由大寫 If 引導條件子句 If you get hungry,，主要子句為祈使句片語 feel free to take some cookies from the table.。",
+            words: "feel free to + VR 請隨意做某事；get hungry 餓了",
+            grammar: "If + 現在簡單式條件子句, 原形動詞開頭祈使句。",
+            trans: "如果你餓了，請隨意拿桌上的餅乾吃。"
+          }
+        },
+        {
+          id: "s39", no: 39,
+          task: "Pop star Taylor Swift held her dream wedding <u>at Madison Square Garden</u> in 2026.（用強調句 It is/was … that … 強調畫線部分，改寫本句）",
+          answer: "It was at Madison Square Garden that pop star Taylor Swift held her dream wedding in 2026.",
+          accept: [
+            "It was at Madison Square Garden that pop star Taylor Swift held her dream wedding in 2026."
+          ],
+          pts: 5,
+          ex: {
+            clue: "原句動詞 held 為過去式，故強調句開頭用 It was，接著放入強調地點 at Madison Square Garden，加上 that 後依序接回句子的其餘部分。",
+            words: "dream wedding 夢幻婚禮；pop star 流行巨星",
+            grammar: "分裂強調句：It was + [地點介系詞片語] + that + 原句其餘部分。",
+            trans: "流行巨星 Taylor Swift 正是在 2026 年於麥迪遜廣場花園舉辦她的夢幻婚禮。"
+          }
+        }
+      ]
+    }
+  ]
+};
+</script>
+<script src="../assets/exam-engine.js"></script>
+</body>
+</html>
