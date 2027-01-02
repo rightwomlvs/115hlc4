@@ -1,0 +1,1190 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>商英大進擊｜商教學會英語能力測驗三級衝刺專區（翰林技英 Choice 第四冊）</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link data-b4-fonts="1" href="https://fonts.googleapis.com/css2?family=Crimson+Pro:wght@600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600;700&family=Noto+Sans+TC:wght@400;500;700&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg-canvas: #F8FAFC;
+    --bg-surface: #FFFFFF;
+    --bg-subtle: #F1F5F9;
+    --border-default: #E2E8F0;
+    --border-strong: #CBD5E1;
+    --text-primary: #0F172A;
+    --text-secondary: #475569;
+    --text-muted: #64748B;
+    --accent: #2563EB;
+    --accent-hover: #1D4ED8;
+    --accent-soft: #EFF6FF;
+    --accent-border: #BFDBFE;
+    --success: #16A34A;
+    --success-soft: #F0FDF4;
+    --danger: #DC2626;
+    --danger-soft: #FEF2F2;
+    --amber: #D97706;
+    --amber-soft: #FFFBEB;
+  }
+
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; width: 100%; overflow-x: clip; }
+  body {
+    background: var(--bg-canvas);
+    color: var(--text-primary);
+    font-family: 'Inter', 'Noto Sans TC', system-ui, -apple-system, sans-serif;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+  .wrap { max-width: 1060px; margin: 0 auto; padding: 16px; }
+  @media (min-width: 768px) { .wrap { padding: 24px; } }
+
+  /* Top nav */
+  .topbar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 16px; }
+  .back-link {
+    display: inline-flex; align-items: center; gap: 6px;
+    font-size: 13.5px; font-weight: 600; color: var(--text-secondary); text-decoration: none;
+    background: var(--bg-surface); border: 1px solid var(--border-strong);
+    padding: 8px 14px; border-radius: 10px; transition: border-color .15s, color .15s;
+  }
+  .back-link:hover { border-color: var(--accent); color: var(--accent); }
+  .unit-tag { font-family: 'JetBrains Mono', monospace; font-size: 12px; color: var(--text-muted); font-weight: 600; }
+
+  /* Hero */
+  .hero {
+    background: var(--bg-surface);
+    border: 1px solid var(--border-default);
+    border-radius: 16px;
+    padding: 20px 22px;
+    margin-bottom: 16px;
+    box-shadow: 0 1px 2px rgba(15, 23, 42, 0.05);
+  }
+  .hero-row { display: flex; flex-wrap: wrap; align-items: flex-start; justify-content: space-between; gap: 12px; }
+  .hero h1 {
+    font-family: 'Plus Jakarta Sans', 'Noto Sans TC', sans-serif;
+    font-size: clamp(22px, 3vw, 28px); font-weight: 800; letter-spacing: -0.02em;
+    margin: 0 0 6px; color: var(--text-primary); line-height: 1.25;
+  }
+  .hero p { margin: 0; font-size: 14.5px; color: var(--text-secondary); max-width: 720px; }
+  .hero-badge {
+    background: var(--accent-soft); border: 1px solid var(--accent-border); color: var(--accent);
+    font-size: 12px; font-weight: 700; padding: 5px 12px; border-radius: 9999px; white-space: nowrap;
+  }
+
+  /* Module Tabs */
+  .module-nav {
+    display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; margin-bottom: 18px;
+  }
+  @media (min-width: 720px) { .module-nav { grid-template-columns: repeat(4, 1fr); } }
+  .mod-btn {
+    border: 1px solid var(--border-default); background: var(--bg-surface); color: var(--text-secondary);
+    border-radius: 12px; padding: 11px 12px; text-align: left; cursor: pointer;
+    font-family: inherit; transition: border-color .15s, background-color .15s, color .15s;
+    display: flex; flex-direction: column; gap: 2px;
+  }
+  .mod-btn:hover { border-color: var(--accent); color: var(--text-primary); }
+  .mod-btn.active { background: var(--accent); border-color: var(--accent); color: #FFFFFF; }
+  .mod-num { font-family: 'JetBrains Mono', monospace; font-size: 11px; font-weight: 700; opacity: 0.85; }
+  .mod-lbl { font-size: 13.5px; font-weight: 700; line-height: 1.3; }
+
+  .module-panel { display: none; }
+  .module-panel.active { display: block; }
+
+  /* Card */
+  .card {
+    background: var(--bg-surface);
+    border: 1px solid var(--border-default);
+    border-radius: 16px;
+    padding: 20px;
+    margin-bottom: 16px;
+    box-shadow: 0 1px 2px rgba(15, 23, 42, 0.05);
+  }
+  .card-head {
+    display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px;
+    margin-bottom: 14px;
+  }
+  .card-head h2 {
+    font-family: 'Plus Jakarta Sans', 'Noto Sans TC', sans-serif;
+    font-size: 18px; font-weight: 800; letter-spacing: -0.015em; margin: 0; color: var(--text-primary);
+  }
+  .card-sub { margin: 2px 0 0; font-size: 13.5px; color: var(--text-secondary); }
+
+  /* Buttons & Pills */
+  .btn {
+    display: inline-flex; align-items: center; justify-content: center; gap: 6px;
+    font-family: inherit; font-size: 13px; font-weight: 600;
+    padding: 8px 13px; border-radius: 9px; border: 1px solid var(--border-strong);
+    background: var(--bg-surface); color: var(--text-primary); cursor: pointer;
+    transition: background-color .15s, border-color .15s, color .15s;
+  }
+  .btn:hover { border-color: var(--accent); color: var(--accent); }
+  .btn-primary { background: var(--accent); border-color: var(--accent); color: #FFFFFF; }
+  .btn-primary:hover { background: var(--accent-hover); border-color: var(--accent-hover); color: #FFFFFF; }
+  .btn-soft { background: var(--accent-soft); border-color: var(--accent-border); color: var(--accent); }
+  .btn-soft:hover { background: #DBEAFE; color: var(--accent-hover); }
+  .btn-sm { padding: 5px 10px; font-size: 12px; border-radius: 8px; }
+
+  .pill-row { display: flex; flex-wrap: wrap; gap: 7px; margin-bottom: 14px; }
+  .pill {
+    padding: 6px 13px; border-radius: 9999px; font-size: 12.5px; font-weight: 600;
+    border: 1px solid var(--border-default); background: var(--bg-subtle); color: var(--text-secondary);
+    cursor: pointer; font-family: inherit; transition: all .15s;
+  }
+  .pill:hover { border-color: var(--accent); color: var(--accent); }
+  .pill.active { background: var(--text-primary); border-color: var(--text-primary); color: #FFFFFF; }
+
+  /* Tab 1: Strategy & Logic Tables */
+  .bento-two { display: grid; grid-template-columns: 1fr; gap: 12px; }
+  @media (min-width: 760px) { .bento-two { grid-template-columns: 1fr 1fr; } }
+
+  .logic-box {
+    border: 1px solid var(--border-default); border-radius: 12px; padding: 14px 16px;
+    background: var(--bg-canvas);
+  }
+  .logic-box h3 {
+    margin: 0 0 8px; font-size: 15px; font-weight: 700; color: var(--text-primary);
+    display: flex; align-items: center; justify-content: space-between; gap: 8px;
+  }
+  .tag-pill {
+    font-size: 11px; font-weight: 700; padding: 2px 8px; border-radius: 9999px;
+    background: var(--accent-soft); color: var(--accent); border: 1px solid var(--accent-border);
+  }
+  .tag-amber { background: var(--amber-soft); color: #92400E; border-color: #FDE68A; }
+
+  .data-table-wrap { width: 100%; overflow-x: auto; }
+  .data-table {
+    width: 100%; border-collapse: collapse; font-size: 13.5px; background: var(--bg-surface);
+    border: 1px solid var(--border-default); border-radius: 10px; overflow: hidden;
+  }
+  .data-table th, .data-table td {
+    border-bottom: 1px solid var(--border-default); padding: 9px 11px; text-align: left; vertical-align: top;
+  }
+  .data-table th {
+    background: var(--bg-subtle); font-weight: 700; color: var(--text-primary); font-size: 12.5px;
+  }
+  .data-table tr:last-child td { border-bottom: none; }
+  .code-chip {
+    display: inline-block; font-family: 'JetBrains Mono', monospace; font-size: 12px; font-weight: 600;
+    background: var(--bg-subtle); border: 1px solid var(--border-default); border-radius: 6px;
+    padding: 1px 6px; color: var(--text-primary);
+  }
+  .mini-ex-box {
+    margin-top: 12px; padding-top: 12px; border-top: 1px dashed var(--border-strong);
+  }
+  .mini-ex-title {
+    font-size: 13px; font-weight: 700; color: var(--accent); margin-bottom: 8px;
+    display: flex; align-items: center; justify-content: space-between;
+  }
+
+  /* Tab 2: High-Frequency Phrases */
+  .phrase-grid {
+    display: grid; grid-template-columns: repeat(1, minmax(0, 1fr)); gap: 10px;
+  }
+  @media (min-width: 600px) { .phrase-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  @media (min-width: 900px) { .phrase-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+
+  .p-card {
+    border: 1px solid var(--border-default); background: var(--bg-canvas);
+    border-radius: 12px; padding: 13px 14px;
+    display: flex; flex-direction: column; justify-content: space-between; gap: 8px;
+    transition: border-color .15s, background-color .15s;
+  }
+  .p-card:hover { border-color: var(--accent-border); background: var(--bg-surface); }
+  .p-top { display: flex; align-items: flex-start; justify-content: space-between; gap: 8px; }
+  .p-en { font-family: 'Crimson Pro', serif; font-size: 19px; font-weight: 700; color: var(--text-primary); line-height: 1.25; }
+  .p-zh { font-size: 13.5px; font-weight: 600; color: var(--accent); margin-top: 2px; }
+  .p-ex { font-size: 12.5px; color: var(--text-secondary); line-height: 1.5; border-top: 1px dashed var(--border-default); padding-top: 7px; }
+  .p-ex-zh { font-size: 12px; color: var(--text-muted); margin-top: 2px; }
+  .p-meta { display: flex; align-items: center; justify-content: space-between; gap: 6px; margin-top: 2px; }
+  .p-cat {
+    font-size: 10.5px; font-weight: 700; padding: 2px 8px; border-radius: 9999px;
+    background: var(--bg-subtle); color: var(--text-secondary); border: 1px solid var(--border-default);
+  }
+  .p-ref { font-family: 'JetBrains Mono', monospace; font-size: 10.5px; color: var(--text-muted); }
+
+  .tts-ico {
+    width: 30px; height: 30px; border-radius: 8px; border: 1px solid var(--border-default);
+    background: var(--bg-surface); color: var(--text-secondary); cursor: pointer;
+    display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0; font-size: 14px;
+    transition: border-color .15s, color .15s, background-color .15s;
+  }
+  .tts-ico:hover { border-color: var(--accent); color: var(--accent); background: var(--accent-soft); }
+
+  /* Tab 3: Mock Exam */
+  .score-hud {
+    position: sticky; top: 8px; z-index: 20;
+    display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px;
+    background: var(--bg-surface); border: 1px solid var(--border-strong); border-radius: 12px;
+    padding: 9px 14px; margin-bottom: 14px;
+    box-shadow: 0 2px 8px rgba(15, 23, 42, 0.06);
+  }
+  .score-num { font-family: 'JetBrains Mono', monospace; font-weight: 700; font-variant-numeric: tabular-nums; color: var(--accent); }
+  .passage-box {
+    background: var(--bg-canvas); border: 1px solid var(--border-default); border-radius: 12px;
+    padding: 15px 17px; margin-bottom: 14px; font-size: 14.5px; line-height: 1.75; color: var(--text-primary);
+  }
+  .passage-head {
+    display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px;
+    margin-bottom: 8px;
+  }
+  .passage-tag {
+    font-size: 12px; font-weight: 700; color: var(--accent); background: var(--accent-soft);
+    border: 1px solid var(--accent-border); padding: 2px 10px; border-radius: 9999px;
+  }
+  .blank-num {
+    display: inline-block; font-family: 'JetBrains Mono', monospace; font-weight: 700; font-size: 12.5px;
+    background: var(--accent-soft); color: var(--accent); border: 1px solid var(--accent-border);
+    border-radius: 6px; padding: 0 6px; margin: 0 2px;
+  }
+  .sched-table {
+    width: 100%; border-collapse: collapse; margin: 10px 0; font-size: 13px; background: var(--bg-surface);
+  }
+  .sched-table th, .sched-table td { border: 1px solid var(--border-strong); padding: 6px 9px; text-align: left; }
+  .sched-table th { background: var(--bg-subtle); font-weight: 700; }
+
+  /* Question Cards */
+  .q-card {
+    border: 1px solid var(--border-default); border-radius: 12px; padding: 13px 15px; margin-bottom: 10px;
+    background: var(--bg-surface);
+  }
+  .q-stem { font-size: 14.5px; font-weight: 600; color: var(--text-primary); margin: 0 0 9px; line-height: 1.55; }
+  .q-no { font-family: 'JetBrains Mono', monospace; color: var(--accent); margin-right: 6px; font-weight: 700; }
+  .opt-grid { display: grid; gap: 7px; grid-template-columns: 1fr; }
+  @media (min-width: 600px) { .opt-grid { grid-template-columns: repeat(2, 1fr); } }
+  .opt-btn {
+    text-align: left; font-family: inherit; font-size: 13.5px; padding: 8px 12px;
+    border-radius: 9px; border: 1px solid var(--border-strong); background: var(--bg-canvas);
+    color: var(--text-primary); cursor: pointer; transition: border-color .15s, background-color .15s;
+  }
+  .opt-btn:hover:not(:disabled) { border-color: var(--accent); background: var(--accent-soft); }
+  .opt-btn.correct { background: var(--success-soft); border-color: var(--success); color: #14532D; font-weight: 700; }
+  .opt-btn.wrong { background: var(--danger-soft); border-color: var(--danger); color: #7F1D1D; }
+  .opt-btn:disabled { cursor: default; }
+  .q-ex {
+    margin-top: 9px; padding: 9px 12px; border-radius: 9px;
+    font-size: 13px; line-height: 1.55; background: var(--bg-subtle); border-left: 3px solid var(--accent);
+    display: none;
+  }
+  .q-ex.show { display: block; }
+  .q-ex.ok { background: var(--success-soft); border-left-color: var(--success); }
+  .q-ex.bad { background: var(--danger-soft); border-left-color: var(--danger); }
+
+  /* Tab 4: Past Exams Quick Index */
+  .session-cards { display: grid; gap: 12px; }
+  .s-card {
+    border: 1px solid var(--border-default); border-radius: 14px; padding: 16px; background: var(--bg-canvas);
+  }
+  .s-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 10px; }
+  .s-title { font-size: 16px; font-weight: 800; color: var(--text-primary); }
+
+  .toast {
+    position: fixed; bottom: 20px; left: 50%; transform: translateX(-50%);
+    background: var(--text-primary); color: #FFFFFF; font-size: 13px; font-weight: 600;
+    padding: 9px 16px; border-radius: 10px; box-shadow: 0 6px 20px rgba(15, 23, 42, 0.25);
+    opacity: 0; pointer-events: none; transition: opacity .2s; z-index: 50;
+  }
+  .toast.show { opacity: 1; }
+  footer { text-align: center; font-size: 12px; color: var(--text-muted); margin-top: 24px; padding-bottom: 12px; }
+
+  /* Print-only Clean A4 Mock Exam Sheet */
+  .print-exam { display: none; }
+  @media print {
+    @page { size: A4 portrait; margin: 12mm 14mm; }
+    body { background: #FFFFFF !important; color: #000000 !important; font-size: 10pt; line-height: 1.45; }
+    .topbar, .hero, .module-nav, .module-panel, footer, .toast { display: none !important; }
+    .wrap { max-width: 100%; padding: 0; }
+    .print-exam { display: block !important; }
+    .pe-title { font-size: 14.5pt; font-weight: 800; border-bottom: 2px solid #0F172A; padding-bottom: 4px; margin: 0 0 4px; }
+    .pe-meta { display: flex; flex-wrap: wrap; gap: 14px; font-size: 9.5pt; margin-bottom: 10px; color: #334155; }
+    .pe-sec { font-size: 11pt; font-weight: 800; background: #F1F5F9 !important; -webkit-print-color-adjust: exact; print-color-adjust: exact; padding: 4px 8px; margin: 10px 0 6px; border-left: 3px solid #0F172A; }
+    .pe-passage { border: 1px solid #94A3B8; padding: 7px 10px; margin-bottom: 8px; font-size: 9.5pt; break-inside: avoid; }
+    .pe-q { margin-bottom: 6px; font-size: 9.5pt; break-inside: avoid; }
+    .pe-opts { display: grid; grid-template-columns: 1fr 1fr; gap: 2px 12px; margin-top: 2px; padding-left: 16px; }
+    .pe-sched { width: 100%; border-collapse: collapse; margin: 5px 0; font-size: 8.5pt; }
+    .pe-sched th, .pe-sched td { border: 1px solid #64748B; padding: 3px 6px; text-align: left; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="topbar">
+    <a class="back-link" href="../index.html">← 返回首頁總覽</a>
+    <span class="unit-tag">ESP · 商英大進擊 · 商教學會第三級衝刺</span>
+  </div>
+
+  <header class="hero">
+    <div class="hero-row">
+      <div>
+        <h1>商英大進擊 — 商教學會英語能力測驗三級衝刺專區</h1>
+        <p>彙整歷屆命題核心文法邏輯、高頻商業片語、第 27–30 屆試題速查表，以及完整 20 題第三級模擬試題（支援即時批改與 A4 試卷列印）。</p>
+      </div>
+      <span class="hero-badge">全書 P2–P72 精華</span>
+    </div>
+  </header>
+
+  <nav class="module-nav" aria-label="商英學習模組切換">
+    <button type="button" class="mod-btn active" data-mod="m1">
+      <span class="mod-num">TAB 1</span>
+      <span class="mod-lbl">歷屆命題精華攻略</span>
+    </button>
+    <button type="button" class="mod-btn" data-mod="m2">
+      <span class="mod-num">TAB 2</span>
+      <span class="mod-lbl">高頻片語與商業表達</span>
+    </button>
+    <button type="button" class="mod-btn" data-mod="m3">
+      <span class="mod-num">TAB 3</span>
+      <span class="mod-lbl">第三級模擬試題實戰</span>
+    </button>
+    <button type="button" class="mod-btn" data-mod="m4">
+      <span class="mod-num">TAB 4</span>
+      <span class="mod-lbl">第 27–30 屆歷屆速查表</span>
+    </button>
+  </nav>
+
+  <!-- ===== TAB 1: STRATEGY & MINI EXERCISES ===== -->
+  <section id="m1" class="module-panel active">
+    <div class="card">
+      <div class="card-head">
+        <div>
+          <h2>一、連接詞、轉承詞與介系詞邏輯（P2–P3）</h2>
+          <p class="card-sub">先看空格後是「完整子句 (S+V)」還是「名詞／V-ing」，再依語意邏輯選詞。</p>
+        </div>
+        <span class="tag-pill">高頻必考</span>
+      </div>
+      <div class="data-table-wrap">
+        <table class="data-table">
+          <thead>
+            <tr><th style="width:15%;">語意功能</th><th style="width:28%;">關鍵詞彙與詞性</th><th>經典例句與考題實例</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>否則 / 條件</strong></td>
+              <td><span class="code-chip">轉</span> otherwise（否則）<br><span class="code-chip">連</span> unless（除非）</td>
+              <td>Bring the ticket; <strong>otherwise</strong>, you can’t enter the museum.<br>You can’t use this computer <strong>unless</strong> you know the password.</td>
+            </tr>
+            <tr>
+              <td><strong>舉例說明</strong></td>
+              <td><span class="code-chip">轉</span> for example / for instance<br><span class="code-chip">介</span> such as（例如）</td>
+              <td>The stories about them are set in actual places <strong>such as</strong> New York City.（第 28 屆）</td>
+            </tr>
+            <tr>
+              <td><strong>總結歸納</strong></td>
+              <td><span class="code-chip">轉</span> in short / in brief / in a word</td>
+              <td><strong>In short</strong>, cosplay is a great way to show your love for a character.（第 30 屆 #44）</td>
+            </tr>
+            <tr>
+              <td><strong>是否 / 選擇</strong></td>
+              <td><span class="code-chip">連</span> whether ... (or not)<br><span class="code-chip">連</span> whether ... or ...</td>
+              <td>I was not sure <strong>whether</strong> I was ready to seek a job.（第 29 屆 #46）</td>
+            </tr>
+            <tr>
+              <td><strong>讓步 / 轉折</strong></td>
+              <td><span class="code-chip">轉</span> nevertheless（然而）<br><span class="code-chip">介</span> despite / in spite of（儘管）</td>
+              <td><strong>Nevertheless</strong>, plastic is also hurting our lives.（第 29 屆 #41）<br>... <strong>despite</strong> all the different flavors now on the market.（第 29 屆）</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="mini-ex-box">
+        <div class="mini-ex-title">
+          <span>隨堂演練 P3（3 題）</span>
+          <button type="button" class="btn btn-sm" onclick="resetMiniQuiz('p3')">↺ 重做本區</button>
+        </div>
+        <div id="miniQuizP3"></div>
+      </div>
+    </div>
+
+    <div class="bento-two">
+      <div class="card">
+        <div class="card-head">
+          <div>
+            <h2>二、完成式主動與被動（P4–P5）</h2>
+            <p class="card-sub">搭配時間線與關鍵時間詞精準判斷時態。</p>
+          </div>
+        </div>
+        <div class="data-table-wrap">
+          <table class="data-table">
+            <thead><tr><th>時態＼語態</th><th>主動 (Active)</th><th>被動 (Passive)</th></tr></thead>
+            <tbody>
+              <tr>
+                <td><strong>現在完成式</strong><br><small style="color:var(--text-muted);">since / for / so far</small></td>
+                <td><span class="code-chip">have/has + Vpp</span><br><small>have received 29M views so far（第 27 屆）</small></td>
+                <td><span class="code-chip">have/has + been + Vpp</span><br><small>have never been translated（第 26 屆）</small></td>
+              </tr>
+              <tr>
+                <td><strong>過去完成式</strong><br><small style="color:var(--text-muted);">before / by the time</small></td>
+                <td><span class="code-chip">had + Vpp</span><br><small>It was thought Jerry had stolen...</small></td>
+                <td><span class="code-chip">had + been + Vpp</span><br><small>She had been impressed...（第 25 屆）</small></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="logic-box" style="margin-top:12px;">
+          <h3>動名詞與不定詞高頻句型（P5）</h3>
+          <ul style="margin:0;padding-left:18px;font-size:13.5px;">
+            <li><strong>阻止做某事：</strong><span class="code-chip">stop + O + from + V-ing</span></li>
+            <li><strong>介系詞接動名詞：</strong><span class="code-chip">by / without / after / before + V-ing</span></li>
+            <li><strong>允許／要求做某事：</strong><span class="code-chip">allow / ask + O + to V</span></li>
+            <li><strong>別無選擇只好：</strong><span class="code-chip">have no choice but to V</span></li>
+          </ul>
+        </div>
+        <div class="mini-ex-box">
+          <div class="mini-ex-title">
+            <span>隨堂演練 P5（2 題）</span>
+            <button type="button" class="btn btn-sm" onclick="resetMiniQuiz('p5')">↺ 重做本區</button>
+          </div>
+          <div id="miniQuizP5"></div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-head">
+          <div>
+            <h2>三、「也／也不」與隱性否定（P6–P7）</h2>
+            <p class="card-sub">注意 <code>seldom, rarely, hardly, scarcely, never, barely</code> 皆表否定！</p>
+          </div>
+        </div>
+        <div class="data-table-wrap">
+          <table class="data-table">
+            <thead><tr><th>類型</th><th>關鍵結構與位置</th><th>例句重點</th></tr></thead>
+            <tbody>
+              <tr>
+                <td><strong>肯定「也」</strong></td>
+                <td><span class="code-chip">too</span>（句尾）<br><span class="code-chip">also</span>（一般 V 前 / be V 後）<br><span class="code-chip">as well</span>（句尾）</td>
+                <td>I like English, <strong>too</strong>.<br>Tom <strong>also</strong> enjoys reading.<br>Andy speaks Japanese <strong>as well</strong>.</td>
+              </tr>
+              <tr>
+                <td><strong>連同「以及」</strong></td>
+                <td><span class="code-chip">A as well as B</span><br><small style="color:var(--text-muted);">動詞單複數由 <strong>A</strong> 決定</small></td>
+                <td>Julia, as well as her friends, <strong>is</strong> coming with us.</td>
+              </tr>
+              <tr>
+                <td><strong>否定「也不」</strong></td>
+                <td><span class="code-chip">either</span>（否定句尾）<br><span class="code-chip">neither / nor + be/助V + S</span></td>
+                <td>I don’t like coffee, <strong>either</strong>.<br>Jeff doesn’t like coffee. <strong>Neither do I.</strong></td>
+              </tr>
+              <tr>
+                <td><strong>兩者皆不</strong></td>
+                <td><span class="code-chip">neither A nor B + V</span><br><small style="color:var(--text-muted);">動詞單複數由 <strong>B</strong> 決定</small></td>
+                <td>Neither the teacher nor the students <strong>were</strong> late.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="mini-ex-box">
+          <div class="mini-ex-title">
+            <span>隨堂演練 P7（2 題）</span>
+            <button type="button" class="btn btn-sm" onclick="resetMiniQuiz('p7')">↺ 重做本區</button>
+          </div>
+          <div id="miniQuizP7"></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-head">
+        <div>
+          <h2>四、閱讀測驗四大題型攻略（P11）</h2>
+          <p class="card-sub">商教學會三級閱讀測驗每篇 5 題，掌握四大解題路徑可大幅提升作答速度與準確率。</p>
+        </div>
+        <span class="tag-pill tag-amber">實戰心法</span>
+      </div>
+      <div class="bento-two">
+        <div class="logic-box">
+          <h3>1. 主旨題 (Main Idea / Best Title)</h3>
+          <p style="margin:0;font-size:13.5px;color:var(--text-secondary);">先看首段主題句與末段結論，再抓反覆出現的核心名詞；正確答案必須能<strong>涵蓋全文</strong>，不可只涵蓋單一段落。<br><small style="color:var(--text-muted);">對應歷屆：第 30 屆 #55, #56｜第 28 屆 #51｜第 27 屆 #55</small></p>
+        </div>
+        <div class="logic-box">
+          <h3>2. 是非／細節題 (Detail / True or Not True)</h3>
+          <p style="margin:0;font-size:13.5px;color:var(--text-secondary);">先圈出題幹中的人名、數字、時間、地點或專有名詞，再回原文定位。注意選項常用<strong>同義改寫</strong>，不一定照抄原字。<br><small style="color:var(--text-muted);">對應歷屆：第 30 屆 #53, #57｜第 28 屆 #53, #57</small></p>
+        </div>
+        <div class="logic-box">
+          <h3>3. 推論題 (Inference)</h3>
+          <p style="margin:0;font-size:13.5px;color:var(--text-secondary);">答案不能超出文章證據範圍。可優先排除語氣過度絕對的選項（如 <code>always / only / all / never</code>），選最合理、保守的推論。<br><small style="color:var(--text-muted);">對應歷屆：第 28 屆 #54｜第 27 屆 #60</small></p>
+        </div>
+        <div class="logic-box">
+          <h3>4. 字義推測題 (Vocabulary in Context)</h3>
+          <p style="margin:0;font-size:13.5px;color:var(--text-secondary);">細讀目標字前後一句，尋找定義、舉例、對比或因果線索，同時利用<strong>詞性一致</strong>原則先刪去不合語法的選項。<br><small style="color:var(--text-muted);">對應歷屆：第 30 屆 #52, #59｜第 27 屆 #53</small></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== TAB 2: HIGH-FREQUENCY PHRASES ===== -->
+  <section id="m2" class="module-panel">
+    <div class="card">
+      <div class="card-head">
+        <div>
+          <h2>高頻片語與商業表達精選（共 24 組 · P8–P10）</h2>
+          <p class="card-sub">依商英命題精華 P8–P10 整理核心動詞片語與篇章表達，點擊喇叭即可聆聽美式發音。</p>
+        </div>
+      </div>
+      <div class="pill-row" id="phraseFilters"></div>
+      <div class="phrase-grid" id="phraseGrid"></div>
+    </div>
+  </section>
+
+  <!-- ===== TAB 3: MOCK EXAM ===== -->
+  <section id="m3" class="module-panel">
+    <div class="card">
+      <div class="card-head">
+        <div>
+          <h2>商教學會第三級模擬試題實戰（P66–P71 · 共 20 題）</h2>
+          <p class="card-sub">完整收錄綜合測驗 2 篇（1–10 題）與閱讀測驗 2 篇（11–20 題），對齊 P72 官方解答並附繁中詳解。</p>
+        </div>
+        <div style="display:flex;flex-wrap:wrap;gap:8px;">
+          <button type="button" class="btn btn-soft btn-sm" id="toggleAllExBtn">顯示全部詳解</button>
+          <button type="button" class="btn btn-sm" id="printExamBtn">🖨 列印 A4 試卷</button>
+          <button type="button" class="btn btn-sm" id="resetMockBtn">↺ 重新作答</button>
+        </div>
+      </div>
+
+      <div class="score-hud">
+        <span style="font-size:13.5px;font-weight:700;">即時成績：<span class="score-num" id="mockScore">0</span> / 100 分</span>
+        <span id="mockProgress" style="font-size:12.5px;color:var(--text-secondary);">已作答 0 / 20 題（每題 5 分）</span>
+      </div>
+
+      <div id="mockExamContainer"></div>
+    </div>
+  </section>
+
+  <!-- ===== TAB 4: PAST EXAMS INDEX ===== -->
+  <section id="m4" class="module-panel">
+    <div class="card">
+      <div class="card-head">
+        <div>
+          <h2>第 27–30 屆歷屆試題速查表（P12–P65）</h2>
+          <p class="card-sub">快速瀏覽近四屆商英三級各篇閱讀主題、核心文法與片語考點，考前總複習一目了然。</p>
+        </div>
+      </div>
+      <div class="pill-row" id="sessionFilters"></div>
+      <div class="session-cards" id="sessionContainer"></div>
+    </div>
+  </section>
+
+  <footer>翰林技英 Choice 第四冊 · 商英大進擊（ESP）· 商教學會英語能力測驗三級衝刺教材，僅供課堂教學與練習使用。</footer>
+
+  <!-- Print-only Clean A4 Student Mock Exam Sheet -->
+  <div class="print-exam" id="printExamSheet">
+    <h1 class="pe-title">商教學會英語能力測驗 第三級模擬試題（A4 學生練習卷）</h1>
+    <div class="pe-meta">
+      <span>科別／班級：________________</span>
+      <span>座號：______</span>
+      <span>姓名：________________</span>
+      <span>得分：________ / 100</span>
+    </div>
+    <div id="peContent"></div>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+"use strict";
+
+/* ===== 1. DATA: TAB 1 MINI EXERCISES (P3, P5, P7 + P72 KEYS) ===== */
+const MINI_EXERCISES = {
+  p3: [
+    {
+      id: "p3-1",
+      no: 1,
+      stem: "Don’t call me ______ it’s an emergency.",
+      opts: ["such as", "otherwise", "in spite of", "unless"],
+      ans: 3,
+      ex: "句意為「除非發生緊急狀況，否則別打給我」，後接完整子句 it's an emergency，應選連接詞 unless（除非）。官方解答：D。"
+    },
+    {
+      id: "p3-2",
+      no: 2,
+      stem: "______ its small size, the restaurant can hold more than fifty customers.",
+      opts: ["Despite", "Although", "Whether", "Unless"],
+      ans: 0,
+      ex: "空格後為名詞片語 its small size，表讓步語氣「儘管空間不大」，介系詞用 Despite（Although 後需接完整子句）。官方解答：A。"
+    },
+    {
+      id: "p3-3",
+      no: 3,
+      stem: "The test was long, the questions were difficult, and I ran out of time. ______, it was tough.",
+      opts: ["Nevertheless", "In a word", "For instance", "Otherwise"],
+      ans: 1,
+      ex: "前文列舉三個考試很難的原因，最後一句做總結，故選 In a word（總而言之）。官方解答：B。"
+    }
+  ],
+  p5: [
+    {
+      id: "p5-1",
+      no: 1,
+      stem: "Similar mistakes _______ several times.",
+      opts: ["made", "have made", "have been made", "are making"],
+      ans: 2,
+      ex: "主詞「類似的錯誤」為複數且與 make 呈被動關係，搭配 several times（已經發生多次），應選現在完成被動式 have been made。官方解答：C。"
+    },
+    {
+      id: "p5-2",
+      no: 2,
+      stem: "We have no choice but ______ the meeting until next week.",
+      opts: ["to postpone", "postponing", "to postponing", "postponed"],
+      ans: 0,
+      ex: "固定句型 have no choice but to V 意為「別無選擇只好……」，故選不定詞 to postpone。官方解答：A。"
+    }
+  ],
+  p7: [
+    {
+      id: "p7-1",
+      no: 1,
+      stem: "We rely on the support of our members, donors and volunteers, ______ income from charities and business activities.（第 25 屆 #50）",
+      opts: ["but also", "also", "as well as", "as well"],
+      ans: 2,
+      ex: "題幹前方沒有 not only，無法配對 but also；連接前後兩個名詞片語「以及……的收入」，應選對等連接片語 as well as。官方解答：C。"
+    },
+    {
+      id: "p7-2",
+      no: 2,
+      stem: "Janet could hardly finish the task, ______.（第 25 屆 #30）",
+      opts: ["nor could May", "so could May", "neither couldn't May", "May can, either"],
+      ans: 0,
+      ex: "hardly 為隱性否定副詞（幾乎不能），表示「May 也不能」應採否定倒裝句 nor + 助動詞 + 主詞（nor could May）。官方解答：A。"
+    }
+  ]
+};
+
+/* ===== 2. DATA: TAB 2 HIGH-FREQUENCY PHRASES (24 ITEMS FROM P8-P10) ===== */
+const PHRASE_CATS = [
+  { id: "all", label: "全部（24）" },
+  { id: "phrasal", label: "核心動詞片語（12）" },
+  { id: "situation", label: "新聞與應變情境（6）" },
+  { id: "logic", label: "商業邏輯與立場（6）" }
+];
+
+const PHRASE_ITEMS = [
+  { id: "ph01", cat: "phrasal", catLabel: "動詞片語", en: "come up with", zh: "想出（點子、計畫）", ex: "In creating doodles, the team has to come up with fresh ideas.", exZh: "在創作塗鴉時，團隊必須想出新點子。", ref: "第 26 屆 #48" },
+  { id: "ph02", cat: "phrasal", catLabel: "動詞片語", en: "when it comes to", zh: "當談到……時", ex: "When it comes to food, Italians take their time.", exZh: "當談到食物時，義大利人會慢慢來。", ref: "第 28 屆" },
+  { id: "ph03", cat: "phrasal", catLabel: "動詞片語", en: "turn into", zh: "變成；改編成", ex: "Many of Stephen King’s novels were turned into movies.", exZh: "史蒂芬．金的許多小說都被改編成電影。", ref: "第 26 屆" },
+  { id: "ph04", cat: "phrasal", catLabel: "動詞片語", en: "turn down", zh: "拒絕；調低（音量）", ex: "Sarah turned down the job offer because of the low pay.", exZh: "因為薪水太低，莎拉拒絕了這份工作邀約。", ref: "第 30 屆 #31" },
+  { id: "ph05", cat: "phrasal", catLabel: "動詞片語", en: "go through", zh: "經歷（困難、過程）", ex: "We went through many difficulties together.", exZh: "我們一起經歷了許多困難。", ref: "P8 核心" },
+  { id: "ph06", cat: "phrasal", catLabel: "動詞片語", en: "go after", zh: "追求（目標、夢想）", ex: "Sandra now knows her life purpose, and she will go after it.", exZh: "Sandra 現在知道她的人生目標，並將去追求它。", ref: "第 28 屆" },
+  { id: "ph07", cat: "phrasal", catLabel: "動詞片語", en: "go out of control", zh: "失控", ex: "If the situation may go out of control, ask a trusted friend for help.", exZh: "如果情況可能失控，可請信任的朋友幫忙。", ref: "第 30 屆" },
+  { id: "ph08", cat: "phrasal", catLabel: "動詞片語", en: "look into", zh: "調查", ex: "The police are looking into the accident.", exZh: "警方正在調查這起事故。", ref: "P9 核心" },
+  { id: "ph09", cat: "phrasal", catLabel: "動詞片語", en: "take action", zh: "採取行動", ex: "We need to take action to cut our use of plastic.", exZh: "我們需要採取行動來減少塑膠的使用。", ref: "第 29 屆 #45" },
+  { id: "ph10", cat: "phrasal", catLabel: "動詞片語", en: "take part in", zh: "參加、參與", ex: "88 teenagers took part in the ice cream survey.", exZh: "88 位青少年參與了這項冰淇淋調查。", ref: "第 29 屆 #56" },
+  { id: "ph11", cat: "phrasal", catLabel: "動詞片語", en: "make up", zh: "組成；編造", ex: "Ten members make up the team.", exZh: "十位成員組成這個團隊。", ref: "P9 核心" },
+  { id: "ph12", cat: "phrasal", catLabel: "動詞片語", en: "put off", zh: "延後、推遲", ex: "We had to put off the meeting until next week.", exZh: "我們必須把會議延後到下週。", ref: "P9 核心" },
+
+  { id: "ph13", cat: "situation", catLabel: "應變情境", en: "have an effect on", zh: "對……有影響", ex: "The earthquake had a huge effect on the city.", exZh: "這場地震對該城市造成了巨大的影響。", ref: "P10 急救篇" },
+  { id: "ph14", cat: "situation", catLabel: "應變情境", en: "suffer from", zh: "遭受（傷痛、損失）", ex: "Many people suffered from serious injuries.", exZh: "許多人遭受了嚴重的傷勢。", ref: "P10 急救篇" },
+  { id: "ph15", cat: "situation", catLabel: "應變情境", en: "on standby", zh: "待命（準備應變）", ex: "All medical staff were on standby for emergencies.", exZh: "所有醫護人員皆待命以應對緊急狀況。", ref: "P10 急救篇" },
+  { id: "ph16", cat: "situation", catLabel: "應變情境", en: "in case of", zh: "萬一、以防萬一", ex: "Keep a human operator on standby in case of trouble.", exZh: "安排真人操作員待命，以防發生問題。", ref: "第 30 屆 / P10" },
+  { id: "ph17", cat: "situation", catLabel: "應變情境", en: "in an effort to", zh: "為了（致力於……）", ex: "In an effort to save people, rescue teams drove at high speed.", exZh: "為了拯救傷患，搜救隊高速趕往災區。", ref: "第 29 屆 / P10" },
+  { id: "ph18", cat: "situation", catLabel: "應變情境", en: "be delighted with", zh: "對……感到滿意", ex: "Many fans are delighted with his performances.", exZh: "許多影迷對他的表現感到十分滿意。", ref: "P10 娛樂篇" },
+
+  { id: "ph19", cat: "logic", catLabel: "商業邏輯", en: "in terms of", zh: "就……而言；從……方面來看", ex: "In terms of food, you have to visit Shih-lin Night Market.", exZh: "就美食而言，你一定要造訪士林夜市。", ref: "第 24 屆" },
+  { id: "ph20", cat: "logic", catLabel: "商業邏輯", en: "based on", zh: "根據……；以……為基礎", ex: "Our choices often are based on how well companies market a product.", exZh: "我們的選擇往往取決於公司行銷產品的能力。", ref: "第 27 屆" },
+  { id: "ph21", cat: "logic", catLabel: "商業邏輯", en: "according to", zh: "根據……；依照……", ex: "According to the passage, what is the key to sales?", exZh: "根據這篇文章，銷售成功的關鍵為何？", ref: "第 27 屆 #52" },
+  { id: "ph22", cat: "logic", catLabel: "商業邏輯", en: "stick with", zh: "堅持；繼續採用", ex: "Stick with a decision once you have made it.", exZh: "一旦做出了決定，就要堅持下去。", ref: "第 30 屆" },
+  { id: "ph23", cat: "logic", catLabel: "商業邏輯", en: "in line with", zh: "符合；與……一致", ex: "The company created slogans in line with consumers’ desire.", exZh: "該公司創造出符合消費者渴望的標語。", ref: "第 27 屆" },
+  { id: "ph24", cat: "logic", catLabel: "商業邏輯", en: "be concerned about", zh: "擔心、掛念", ex: "Many families are concerned about the victims.", exZh: "許多家屬都很擔心受災者的安危。", ref: "P10 急救篇" }
+];
+
+/* ===== 3. DATA: TAB 3 MOCK EXAM (P66-P71, 20 QUESTIONS + P72 OFFICIAL KEYS) ===== */
+const MOCK_PASSAGES = [
+  {
+    id: "s3_t1",
+    section: "Section III: Integrated Test 綜合測驗 · Text 1",
+    title: "Why Chopping Onions Makes Us Cry（切洋蔥流淚的原理）",
+    speakText: "Chopping onions can quickly bring tears to our eyes. This happens because an onion is made up of many small cells containing different chemicals. When the onion is cut, these cells break open and release the chemicals into the air. After the chemicals reach our eyes, they react with the moisture there and produce a weak acid. As a result, our eyes become irritated, and their tear glands begin producing tears to wash the acid away. In other words, crying while chopping onions is the body's way of protecting the eyes. There are several ways to reduce this effect. Chilling an onion before cutting into it slows down the chemical reaction. Chopping it under running water may also carry away some of the gas. In addition, using a sharp knife causes less damage to the onion's cells. A dull knife breaks more cells and releases more chemicals. Although these methods may not stop the tears completely, they can make preparing onions more comfortable.",
+    html: `<p>Chopping onions can quickly bring tears to our eyes. This happens because an onion is made up of many small cells containing different chemicals. When the onion is cut, these cells break open and release the chemicals into the air. After the chemicals reach our eyes, they react with the moisture there and produce a weak acid. As a result, our eyes become <span class="blank-num">1</span>, and their tear glands begin producing tears to wash the acid away. <span class="blank-num">2</span>, crying while chopping onions is the body’s way of protecting the eyes.</p>
+    <p>There are several ways to reduce this effect. Chilling an onion before cutting into it slows down the chemical reaction. Chopping it under running water may also <span class="blank-num">3</span> some of the gas. In addition, using a sharp knife causes less damage <span class="blank-num">4</span> the onion’s cells. <span class="blank-num">5</span> Although these methods may not stop the tears completely, they can make preparing onions more comfortable.</p>`,
+    questions: [
+      { id: "m1", no: 1, stem: "第 1 題空格應填入：", opts: ["irritated", "delighted", "exhausted", "satisfied"], ans: 0, ex: "弱酸接觸眼睛會造成刺激不適，使淚腺分泌淚水沖走酸性物質，故選 irritated（受到刺激的／不適的）；delighted（高興的）、exhausted（精疲力竭的）、satisfied（滿意的）。" },
+      { id: "m2", no: 2, stem: "第 2 題空格應填入：", opts: ["In contrast", "For example", "In other words", "On the contrary"], ans: 2, ex: "前句解釋「眼睛分泌淚水沖走弱酸」，後句換句話說「這就是身體保護眼睛的方式」，故選 In other words（換句話說）。" },
+      { id: "m3", no: 3, stem: "第 3 題空格應填入：", opts: ["carry away", "turn down", "come up with", "put off"], ans: 0, ex: "在流動的水下切洋蔥可以「帶走」部分氣體，故選 carry away；turn down（拒絕／調小）、come up with（想出）、put off（延後）。" },
+      { id: "m4", no: 4, stem: "第 4 題空格應填入：", opts: ["among", "during", "beyond", "to"], ans: 3, ex: "cause damage to + N 為固定介系詞搭配，意為「對……造成損害」，故選 to。" },
+      { id: "m5", no: 5, stem: "第 5 題空格應填入：", opts: [
+        "A dull knife breaks more cells and releases more chemicals.",
+        "A fresh onion usually contains fewer cells than an old one.",
+        "A large knife should always be washed in cold water first.",
+        "A skilled cook can cut an onion without using any tools."
+      ], ans: 0, ex: "前句說明「使用鋒利的刀對洋蔥細胞傷害較小」，緊接著補充對比「鈍刀會破壞更多細胞並釋放更多化學物質」，前後語意最連貫，故選 A。" }
+    ]
+  },
+  {
+    id: "s3_t2",
+    section: "Section III: Integrated Test 綜合測驗 · Text 2",
+    title: "Earworms: Songs Stuck in Your Mind（洗腦神曲「耳蟲效應」）",
+    speakText: "Most people have experienced a song playing repeatedly in their minds. This common experience is called an earworm, although it has nothing to do with a real worm. Songs with short, simple tunes and repeated words are especially likely to become memorable. Researchers believe this happens because the brain naturally tries to complete familiar patterns. An earworm may suddenly appear when a person is bored or performing an ordinary task, such as walking or cleaning. Although it is usually harmless, hearing the same part of a song repeatedly can be quite distracting. Some people deal with the problem by listening to the entire song. This may help because the brain finally receives the ending it has been expecting. Others focus on a different activity or chew gum to prevent the song from returning. Trying too hard to forget a song may actually make it return more often. The next time a tune enters your mind, relaxing may therefore work better than fighting against it.",
+    html: `<p>Most people have experienced a song playing repeatedly in their minds. This common experience is called an “earworm,” although it has nothing to do with a real worm. Songs with short, simple tunes and repeated words are especially likely to become <span class="blank-num">6</span>. Researchers believe this happens because the brain naturally tries to complete familiar patterns.</p>
+    <p>An earworm may suddenly appear <span class="blank-num">7</span> a person is bored or performing an ordinary task, such as walking or cleaning. Although it is usually harmless, hearing the same part of a song repeatedly can be quite <span class="blank-num">8</span>. Some people deal with the problem by listening to the entire song. This may help because the brain finally receives the ending it has been expecting. Others focus on a different activity or chew gum to <span class="blank-num">9</span> the song <span class="blank-num">9</span> returning.</p>
+    <p><span class="blank-num">10</span> The next time a tune enters your mind, relaxing may therefore work better than fighting against it.</p>`,
+    questions: [
+      { id: "m6", no: 6, stem: "第 6 題空格應填入：", opts: ["forgetful", "memorable", "doubtful", "harmful"], ans: 1, ex: "旋律簡短、歌詞重複的歌曲特別容易讓人「難忘、記在腦海裡」，故選 memorable。" },
+      { id: "m7", no: 7, stem: "第 7 題空格應填入：", opts: ["when", "unless", "whether", "whereas"], ans: 0, ex: "耳蟲效應常「在……的時候」突然出現（當人無聊或做日常瑣事時），故選時間連接詞 when。" },
+      { id: "m8", no: 8, stem: "第 8 題空格應填入：", opts: ["convenient", "independent", "distracting", "valuable"], ans: 2, ex: "Although 帶出轉折「雖然通常無害，但反覆聽到同一段歌相當『讓人分心』」，故選 distracting。" },
+      { id: "m9", no: 9, stem: "第 9 題空格應填入：", opts: ["allow … to", "prevent … from", "turn … into", "take … away"], ans: 1, ex: "prevent + O + from + V-ing 為固定搭配「防止／阻止某事發生（防止歌曲一直回來）」，故選 B。" },
+      { id: "m10", no: 10, stem: "第 10 題空格應填入：", opts: [
+        "Scientists have already discovered a medicine that removes earworms.",
+        "Only professional musicians experience songs repeating in their minds.",
+        "Listening to more music is the only effective solution to an earworm.",
+        "Trying too hard to forget a song may actually make it return more often."
+      ], ans: 3, ex: "後句有 therefore（因此），結論是「放鬆比硬去對抗更有效」，故前句應為「太努力想忘記反而會讓旋律更常回來」，選 D。" }
+    ]
+  },
+  {
+    id: "s4_t1",
+    section: "Section IV: Reading Comprehension 閱讀測驗 · Text 1",
+    title: "Green Valley Farm: Smart Agriculture Day（智慧農業體驗活動公告）",
+    speakText: "Would you like to discover how technology is changing agriculture? Join us for a day of hands-on activities at Green Valley Farm. Date: Saturday, March 21. Time: 9:00 a.m. to 4:00 p.m. Meeting point: Green Valley Farm Visitor Center. Fee: 500 NT dollars per person, including lunch and activity materials. Participants must be at least twelve years old. Comfortable shoes, a hat, and a water bottle are strongly recommended. All electronic equipment needed for the activities will be provided. However, participants should bring a smartphone if they want to save the information collected by their plant sensors. Outdoor activities may be changed or moved indoors in case of heavy rain. Participants will be informed of any major schedule changes by text message before 7:00 a.m. on the event day. Those who cancel before March 14 will receive a full refund. No refunds will be given after that date.",
+    html: `<p>Would you like to discover how technology is changing agriculture? Join us for a day of hands-on activities at Green Valley Farm.</p>
+    <p><strong>Event Information:</strong><br>
+    Date: Saturday, March 21 ｜ Time: 9:00 a.m. – 4:00 p.m.<br>
+    Meeting point: Green Valley Farm Visitor Center ｜ Fee: NT$500 per person, including lunch and activity materials</p>
+    <table class="sched-table">
+      <thead><tr><th>Time</th><th>Activity</th><th>Location</th></tr></thead>
+      <tbody>
+        <tr><td>9:00 – 9:30</td><td>Registration and safety instructions</td><td>Visitor Center</td></tr>
+        <tr><td>9:30 – 10:40</td><td>Drone demonstration</td><td>Rice Field</td></tr>
+        <tr><td>10:50 – 12:00</td><td>Smart greenhouse tour</td><td>Greenhouse A</td></tr>
+        <tr><td>12:00 – 1:00</td><td>Lunch break</td><td>Farm Restaurant</td></tr>
+        <tr><td>1:00 – 2:20</td><td>Fruit-picking robot workshop</td><td>Technology Center</td></tr>
+        <tr><td>2:30 – 3:40</td><td>Make your own plant sensor</td><td>Classroom 2</td></tr>
+        <tr><td>3:40 – 4:00</td><td>Quiz and gift collection</td><td>Visitor Center</td></tr>
+      </tbody>
+    </table>
+    <p><strong>Important Information:</strong><br>
+    Participants must be at least twelve years old. Comfortable shoes, a hat, and a water bottle are strongly recommended. All electronic equipment needed for the activities will be provided. However, participants should bring a smartphone if they want to save the information collected by their plant sensors.</p>
+    <p>Outdoor activities may be changed or moved indoors in case of heavy rain. Participants will be informed of any major schedule changes by text message before 7:00 a.m. on the event day. Those who cancel before March 14 will receive a full refund. No refunds will be given after that date.</p>`,
+    questions: [
+      { id: "m11", no: 11, stem: "What is the main purpose of this text?", opts: [
+        "To hire workers for Green Valley Farm.",
+        "To explain the history of farming machines.",
+        "To introduce a technology-related farm event.",
+        "To sell electronic equipment to farmers."
+      ], ans: 2, ex: "主旨題：全文介紹 Green Valley Farm 結合無人機、智慧溫室、採果機器人與植物感測器的體驗日活動，故選 C。" },
+      { id: "m12", no: 12, stem: "Where should participants go to learn about fruit-picking robots?", opts: [
+        "Greenhouse A.",
+        "Technology Center.",
+        "Classroom 2.",
+        "Visitor Center."
+      ], ans: 1, ex: "細節定位題：對照時刻表 1:00 – 2:20 Fruit-picking robot workshop 地點為 Technology Center，故選 B。" },
+      { id: "m13", no: 13, stem: "What does “Those” in the last paragraph refer to?", opts: [
+        "Schedule changes.",
+        "Outdoor activities.",
+        "Text messages.",
+        "Participants."
+      ], ans: 3, ex: "指代題：前句主詞為 Participants，接著寫 Those who cancel before March 14 will receive a full refund，故 Those 指「參與者 (Participants)」，選 D。" },
+      { id: "m14", no: 14, stem: "The word “recommended” in the Important Information section is closest in meaning to ________.", opts: [
+        "suggested",
+        "repaired",
+        "discovered",
+        "supplied"
+      ], ans: 0, ex: "字義推測題：Comfortable shoes, a hat, and a water bottle are strongly recommended（強烈建議攜帶／穿著），與 suggested 最接近，選 A。" },
+      { id: "m15", no: 15, stem: "What can be inferred from the information?", opts: [
+        "A ten-year-old student may join the event without an adult.",
+        "Participants have to prepare their own electronic equipment.",
+        "Some activities may be affected by the weather.",
+        "Anyone can receive a refund after March 14."
+      ], ans: 2, ex: "推論題：末段指出 Outdoor activities may be changed or moved indoors in case of heavy rain，可知部分活動會受天氣影響，選 C。（A 須滿 12 歲；B 電子設備由主辦方提供；D 三月十四日後不退費。）" }
+    ]
+  },
+  {
+    id: "s4_t2",
+    section: "Section IV: Reading Comprehension 閱讀測驗 · Text 2",
+    title: "Airport Therapy-Dog Programs（機場療癒犬計畫）",
+    speakText: "Airports can be stressful places. Passengers may worry about missing flights, finding the correct gate, or going through security checks. To help travelers feel calmer, a growing number of airports have introduced therapy-dog programs. Unlike security dogs, therapy dogs do not search for dangerous objects. Their job is to provide comfort. They are carefully selected because they must remain calm around crowds, loud noises, and rolling luggage. Each dog works with a trained handler and usually wears a special vest so passengers can easily recognize it. Travelers are allowed to pet the dogs after asking the handlers for permission. A short interaction with a friendly animal can ease stress and help nervous passengers take their minds off their worries. Therapy dogs may be especially helpful to children who are afraid of flying or people whose flights have been delayed. However, handlers understand that not everyone feels comfortable around dogs. They watch travelers' reactions and keep the animals at a suitable distance when necessary. These programs cannot solve every airport problem, but they offer a simple way to make traveling more pleasant. Sometimes a friendly face and a wagging tail are enough to improve a difficult day.",
+    html: `<p>Airports can be stressful places. Passengers may worry about missing flights, finding the correct gate, or going through security checks. To help travelers feel calmer, a growing number of airports have introduced therapy-dog programs.</p>
+    <p>Unlike security dogs, therapy dogs do not search for dangerous objects. Their job is to provide comfort. They are carefully selected because they must remain calm around crowds, loud noises, and rolling luggage. Each dog works with a trained handler and usually wears a special vest so passengers can easily recognize it.</p>
+    <p>Travelers are allowed to pet the dogs after asking the handlers for permission. A short interaction with a friendly animal can ease stress and help nervous passengers take their minds off their worries. Therapy dogs may be especially helpful to children who are afraid of flying or people whose flights have been delayed.</p>
+    <p>However, handlers understand that not everyone feels comfortable around dogs. They watch travelers’ reactions and keep the animals at a suitable distance when necessary. These programs cannot solve every airport problem, but they offer a simple way to make traveling more pleasant. Sometimes a friendly face and a wagging tail are enough to improve a difficult day.</p>`,
+    questions: [
+      { id: "m16", no: 16, stem: "What is the main purpose of the passage?", opts: [
+        "To explain how dogs are transported by airplane.",
+        "To describe therapy-dog programs at airports.",
+        "To compare different methods of training dogs.",
+        "To warn passengers about animals at airports."
+      ], ans: 1, ex: "主旨題：全文介紹機場引進「療癒犬計畫」的目的、工作方式與對旅客的幫助，故選 B。" },
+      { id: "m17", no: 17, stem: "How are therapy dogs different from security dogs?", opts: [
+        "Therapy dogs provide comfort instead of searching for danger.",
+        "Therapy dogs are allowed to walk around without handlers.",
+        "Therapy dogs are trained to carry passengers’ luggage.",
+        "Therapy dogs work only when flights are delayed."
+      ], ans: 0, ex: "細節題：第二段明確指出 Unlike security dogs, therapy dogs do not search for dangerous objects. Their job is to provide comfort. 故選 A。" },
+      { id: "m18", no: 18, stem: "What does “it” in the second paragraph refer to?", opts: [
+        "The trained handler.",
+        "The airport.",
+        "The special vest.",
+        "The therapy dog."
+      ], ans: 3, ex: "指代題：Each dog works with a trained handler and usually wears a special vest so passengers can easily recognize it. 穿著背心是為了讓旅客認出「這隻療癒犬」，故選 D。" },
+      { id: "m19", no: 19, stem: "Why do handlers watch travelers’ reactions?", opts: [
+        "To find out whether travelers have missed their flights.",
+        "To decide whether a traveler feels comfortable around dogs.",
+        "To check whether travelers are carrying dangerous objects.",
+        "To teach travelers how to take care of animals."
+      ], ans: 1, ex: "細節題：第四段開頭說明並不是每個人在狗旁邊都感到自在，因此訓犬員會觀察反應並視需要保持距離，故選 B。" },
+      { id: "m20", no: 20, stem: "The word “ease” in the third paragraph is closest in meaning to ________.", opts: [
+        "hide",
+        "cause",
+        "reduce",
+        "examine"
+      ], ans: 2, ex: "字義推測題：ease stress 意為「舒緩／減輕壓力」，與 reduce（減少）意思最相近，故選 C。" }
+    ]
+  }
+];
+
+/* ===== 4. DATA: TAB 4 PAST EXAMS (27th–30th QUICK REFERENCE) ===== */
+const PAST_SESSIONS = [
+  {
+    id: "s30",
+    name: "第 30 屆（P12–P17 / 解析 P36–P43）",
+    badge: "最新收錄",
+    parts: [
+      { part: "綜合測驗 Text 1", topic: "Cosplay（角色服裝扮演文化）", focus: "使役動詞 make + O + VR、Of all + 複數名詞、In short 總結、allow sb. to V", tips: "第 44 題結尾段做歸納選 In short；第 45 題考 allow you to use。" },
+      { part: "綜合測驗 Text 2", topic: "VR / AR / MR / XR 虛擬與延展實境", focus: "By means of（藉由）、分詞構句（having you feel）、add A to B、the former ... the latter", tips: "第 49 題依 AR「擴增」定義選 adds; to；第 50 題與 former 對稱選 latter。" },
+      { part: "閱讀測驗 Text 1", topic: "Uber Eats 東京機器人外送服務", focus: "字義推測 rolled out (= introduced)、細節定位（方形車頭燈、六輪、室外等餐）、未來目標（送到門口）", tips: "第 51 題看圖配對 square headlight eyes and six wheels。" },
+      { part: "閱讀測驗 Text 2", topic: "面對分手的三個建議（Stay firm / Be honest / Self-care）", focus: "主旨題（How to End a Relationship）、NOT true 細節反向判斷、significant other 字義推測", tips: "第 60 題區分文中意見與非本文主張（未說分手是 rude）。" }
+    ]
+  },
+  {
+    id: "s29",
+    name: "第 29 屆（P18–P23 / 解析 P44–P49）",
+    badge: "圖表＋公告題",
+    parts: [
+      { part: "綜合測驗 Text 1", topic: "塑膠的便利與環境危機（Plastic Waste）", focus: "Nevertheless 轉折、It takes 時間 to V、主詞 tons 單複數一致、take action 採取行動", tips: "第 43 題 Around nine million tons of it 動詞看複數 tons，選 enter。" },
+      { part: "綜合測驗 Text 2", topic: "暑假打工經驗分享（Part-time Job）", focus: "whether（是否）、make the decision、be nervous about、For example 舉例", tips: "第 46 題 I was not sure 後接「是否」選 whether。" },
+      { part: "閱讀測驗 Text 1", topic: "公司合併文具政策公告＋圓餅圖（Stationery Policy）", focus: "公告信格式（To/From/Date/Re）、圓餅圖最大浪費項目（A4 Copy paper）、獎勵條件判斷", tips: "注意條件限制：每月低於 250 units 且持續超過 3 個月才可獲獎金。" },
+      { part: "閱讀測驗 Text 2", topic: "青少年冰淇淋口味調查＋長條圖（Ice Cream Survey）", focus: "長條圖數據比較（Strawberry 與 Raspberry 高度相近）、despite + N、經典口味判斷", tips: "第 59 題題幹問 NOT a classic flavor，文中僅香草、巧克力、草莓為經典，選 Raspberry。" }
+    ]
+  },
+  {
+    id: "s28",
+    name: "第 28 屆（P24–P29 / 解析 P50–P57）",
+    badge: "生活文化＋表格圖表",
+    parts: [
+      { part: "綜合測驗 Text 1", topic: "義大利慢食文化 vs 美國速食（Slow Meals）", focus: "However 轉折、take one’s time、否定句尾 either、By + V-ing（藉由）、tell（分辨）", tips: "第 43 題否定句尾「也不」選 either；第 45 題 tell 表示「分辨成分」。" },
+      { part: "綜合測驗 Text 2", topic: "Sandra 的職業探索與願景板（Vision Board）", focus: "steady job、because + 子句 vs because of + N、at first sight、cut out（剪下）", tips: "第 48 題空格後為完整子句 she doesn't like kids，選連接詞 because。" },
+      { part: "閱讀測驗 Text 1", topic: "漫威影業與超級英雄電影（Marvel Studios）", focus: "主旨辨析（Marvel Studios vs Marvel Comics）、排除過度絕對字眼（only）、together with (= as well as)", tips: "第 54 題排錯法：先刪去含 only 的絕對選項 B、C。" },
+      { part: "閱讀測驗 Text 2", topic: "珍珠奶茶與五家手搖飲評比表＋長條圖（Bubble Milk Tea）", focus: "表格與雙數列直條圖判讀（Price vs Calories）、toppings 辨識、NOT included 比較項目", tips: "第 60 題對照表格數字，40–70 為價格，350–415 為熱量，選 A。" }
+    ]
+  },
+  {
+    id: "s27",
+    name: "第 27 屆（P30–P35 / 解析 P58–P65）",
+    badge: "職場性別＋環保報告",
+    parts: [
+      { part: "綜合測驗 Text 1", topic: "疫情下南韓女性職場薪資差距（Equal Pay）", focus: "過去式動詞 faced、According to、關係副詞 where（表領域空間）、suffer wage cuts", tips: "第 44 題 two areas 後接完整子句，表「在這兩個領域中」選關係副詞 where。" },
+      { part: "綜合測驗 Text 2", topic: "時尚美妝影音部落客（Fashion Vloggers）", focus: "apply makeup（化妝）、so far 搭現在完成式（videos have received）、share A with B、another、現在分詞 trusting", tips: "第 47 題主詞 The videos 為複數，搭配 so far 選 have received。" },
+      { part: "閱讀測驗 Text 1", topic: "品牌行銷與麥當勞經典標語（Marketing & Slogans）", focus: "寫作開頭手法（問句引導）、rang out (= announced)、in line with、主旨推論", tips: "第 54 題注意對應第二段「符合休閒渴望」的 1971 與 1975 標語。" },
+      { part: "閱讀測驗 Text 2", topic: "澳洲國家廢棄物報告三組長條圖（Waste Report）", focus: "多圖表數據比較（產生量 vs 回收量 vs 掩埋量）、推論題（家庭回收 5.1 < 掩埋 6.3）", tips: "看圖先確認標題、單位（MT）與數字大小再排序。" }
+    ]
+  }
+];
+
+/* ===== HELPERS ===== */
+function esc(s) {
+  return String(s == null ? "" : s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+}
+
+function showToast(msg) {
+  const t = document.getElementById("toast");
+  t.textContent = msg;
+  t.classList.add("show");
+  clearTimeout(showToast._tid);
+  showToast._tid = setTimeout(() => t.classList.remove("show"), 2200);
+}
+
+function speakText(text) {
+  if (!window.speechSynthesis) {
+    showToast("此瀏覽器不支援語音朗讀");
+    return;
+  }
+  try {
+    window.speechSynthesis.cancel();
+    const u = new SpeechSynthesisUtterance(text);
+    u.lang = "en-US";
+    u.rate = 0.9;
+    const vs = window.speechSynthesis.getVoices ? window.speechSynthesis.getVoices() : [];
+    const pref = vs.find(v => (v.name || "").includes("Google US English")) ||
+                 vs.find(v => /^en[-_]?US/i.test(v.lang || ""));
+    if (pref) u.voice = pref;
+    window.speechSynthesis.speak(u);
+  } catch (e) {
+    showToast("無法播放語音");
+  }
+}
+
+/* ===== MODULE SWITCHING ===== */
+document.querySelectorAll(".mod-btn").forEach(btn => {
+  btn.addEventListener("click", () => {
+    const id = btn.dataset.mod;
+    document.querySelectorAll(".mod-btn").forEach(b => b.classList.toggle("active", b === btn));
+    document.querySelectorAll(".module-panel").forEach(p => p.classList.toggle("active", p.id === id));
+    if (window.speechSynthesis) window.speechSynthesis.cancel();
+  });
+});
+
+/* ===== TAB 1: MINI EXERCISES ===== */
+const miniState = { p3: {}, p5: {}, p7: {} };
+
+function renderMiniGroup(key, containerId) {
+  const list = MINI_EXERCISES[key];
+  const st = miniState[key];
+  const el = document.getElementById(containerId);
+  el.innerHTML = list.map((q, qi) => {
+    const chosen = st[qi];
+    const optsHtml = q.opts.map((opt, oi) => {
+      let cls = "opt-btn";
+      if (chosen !== undefined) {
+        if (oi === q.ans) cls += " correct";
+        else if (oi === chosen && oi !== q.ans) cls += " wrong";
+      }
+      return `<button type="button" class="${cls}" data-mk="${key}" data-mq="${qi}" data-mo="${oi}" ${chosen !== undefined ? "disabled" : ""}>(${String.fromCharCode(65 + oi)}) ${esc(opt)}</button>`;
+    }).join("");
+    const answered = chosen !== undefined;
+    const isOk = chosen === q.ans;
+    return `
+      <div class="q-card">
+        <p class="q-stem"><span class="q-no">Q${q.no}.</span>${esc(q.stem)}</p>
+        <div class="opt-grid">${optsHtml}</div>
+        <div class="q-ex ${answered ? "show " + (isOk ? "ok" : "bad") : ""}">
+          ${answered ? (isOk ? "<strong>答對了！</strong> " : "<strong>再看一次：</strong> ") + esc(q.ex) : ""}
+        </div>
+      </div>
+    `;
+  }).join("");
+  el.querySelectorAll(".opt-btn").forEach(btn => {
+    btn.addEventListener("click", () => {
+      const mk = btn.dataset.mk;
+      const mq = Number(btn.dataset.mq);
+      const mo = Number(btn.dataset.mo);
+      if (miniState[mk][mq] !== undefined) return;
+      miniState[mk][mq] = mo;
+      renderMiniGroup(mk, containerId);
+    });
+  });
+}
+
+window.resetMiniQuiz = function (key) {
+  miniState[key] = {};
+  const map = { p3: "miniQuizP3", p5: "miniQuizP5", p7: "miniQuizP7" };
+  renderMiniGroup(key, map[key]);
+};
+
+/* ===== TAB 2: PHRASES ===== */
+let curPhraseCat = "all";
+function renderPhraseFilters() {
+  const el = document.getElementById("phraseFilters");
+  el.innerHTML = PHRASE_CATS.map(c =>
+    `<button type="button" class="pill${c.id === curPhraseCat ? " active" : ""}" data-pcat="${c.id}">${esc(c.label)}</button>`
+  ).join("");
+  el.querySelectorAll(".pill").forEach(b => {
+    b.addEventListener("click", () => {
+      curPhraseCat = b.dataset.pcat;
+      renderPhraseFilters();
+      renderPhraseGrid();
+    });
+  });
+}
+
+function renderPhraseGrid() {
+  const grid = document.getElementById("phraseGrid");
+  const list = curPhraseCat === "all" ? PHRASE_ITEMS : PHRASE_ITEMS.filter(x => x.cat === curPhraseCat);
+  grid.innerHTML = list.map(item => `
+    <div class="p-card">
+      <div>
+        <div class="p-top">
+          <div>
+            <div class="p-en">${esc(item.en)}</div>
+            <div class="p-zh">${esc(item.zh)}</div>
+          </div>
+          <button type="button" class="tts-ico" data-speak="${esc(item.en + '. ' + item.ex)}" title="朗讀片語與例句" aria-label="朗讀 ${esc(item.en)}">🔊</button>
+        </div>
+        <div class="p-ex">
+          <div>${esc(item.ex)}</div>
+          <div class="p-ex-zh">${esc(item.exZh)}</div>
+        </div>
+      </div>
+      <div class="p-meta">
+        <span class="p-cat">${esc(item.catLabel)}</span>
+        <span class="p-ref">${esc(item.ref)}</span>
+      </div>
+    </div>
+  `).join("");
+  grid.querySelectorAll("[data-speak]").forEach(btn => {
+    btn.addEventListener("click", () => speakText(btn.dataset.speak));
+  });
+}
+
+/* ===== TAB 3: MOCK EXAM ===== */
+let mockState = {};
+let showAllEx = false;
+
+function renderMockExam() {
+  const container = document.getElementById("mockExamContainer");
+  container.innerHTML = MOCK_PASSAGES.map(p => {
+    const qHtml = p.questions.map(q => {
+      const st = mockState[q.no];
+      const optsHtml = q.opts.map((opt, oi) => {
+        let cls = "opt-btn";
+        if (st !== undefined) {
+          if (oi === q.ans) cls += " correct";
+          else if (oi === st && oi !== q.ans) cls += " wrong";
+        }
+        return `<button type="button" class="${cls}" data-qno="${q.no}" data-oi="${oi}" ${st !== undefined ? "disabled" : ""}>(${String.fromCharCode(65 + oi)}) ${esc(opt)}</button>`;
+      }).join("");
+      const answered = st !== undefined;
+      const isOk = st === q.ans;
+      const exVisible = answered || showAllEx;
+      const ansLetter = String.fromCharCode(65 + q.ans);
+      return `
+        <div class="q-card">
+          <p class="q-stem"><span class="q-no">${q.no}.</span>${esc(q.stem)}</p>
+          <div class="opt-grid">${optsHtml}</div>
+          <div class="q-ex ${exVisible ? "show " + (answered ? (isOk ? "ok" : "bad") : "") : ""}">
+            ${exVisible ? (answered ? (isOk ? "<strong>答對了！</strong> " : `<strong>正確答案 (${ansLetter})：</strong> `) : `<strong>解答 (${ansLetter})：</strong> `) + esc(q.ex) : ""}
+          </div>
+        </div>
+      `;
+    }).join("");
+
+    return `
+      <div class="passage-box">
+        <div class="passage-head">
+          <div>
+            <span class="passage-tag">${esc(p.section)}</span>
+            <h3 style="margin:6px 0 0;font-size:16px;font-weight:800;">${esc(p.title)}</h3>
+          </div>
+          <button type="button" class="btn btn-sm" data-pspeak="${esc(p.speakText)}">🔊 朗讀短文</button>
+        </div>
+        <div>${p.html}</div>
+      </div>
+      ${qHtml}
+    `;
+  }).join("");
+
+  container.querySelectorAll("[data-pspeak]").forEach(btn => {
+    btn.addEventListener("click", () => speakText(btn.dataset.pspeak));
+  });
+  container.querySelectorAll(".opt-btn").forEach(btn => {
+    btn.addEventListener("click", () => {
+      const qno = Number(btn.dataset.qno);
+      const oi = Number(btn.dataset.oi);
+      if (mockState[qno] !== undefined) return;
+      mockState[qno] = oi;
+      renderMockExam();
+      updateMockScore();
+    });
+  });
+  updateMockScore();
+}
+
+function updateMockScore() {
+  const allQ = MOCK_PASSAGES.flatMap(p => p.questions);
+  const answered = Object.keys(mockState).length;
+  const correct = allQ.filter(q => mockState[q.no] === q.ans).length;
+  document.getElementById("mockScore").textContent = String(correct * 5);
+  document.getElementById("mockProgress").textContent = `已作答 ${answered} / ${allQ.length} 題（每題 5 分）`;
+}
+
+document.getElementById("toggleAllExBtn").addEventListener("click", function () {
+  showAllEx = !showAllEx;
+  this.textContent = showAllEx ? "隱藏未作答詳解" : "顯示全部詳解";
+  renderMockExam();
+});
+
+document.getElementById("resetMockBtn").addEventListener("click", () => {
+  mockState = {};
+  showAllEx = false;
+  document.getElementById("toggleAllExBtn").textContent = "顯示全部詳解";
+  renderMockExam();
+  showToast("已重設模擬試題");
+});
+
+function buildPrintExamSheet() {
+  const pe = document.getElementById("peContent");
+  pe.innerHTML = MOCK_PASSAGES.map(p => {
+    const cleanHtml = p.html
+      .replace(/class="sched-table"/g, 'class="pe-sched"')
+      .replace(/<span class="blank-num">(\d+)<\/span>/g, ' <strong>___($1)___</strong> ');
+    const qHtml = p.questions.map(q => `
+      <div class="pe-q">
+        <div><strong>(　) ${q.no}.</strong> ${esc(q.stem)}</div>
+        <div class="pe-opts">${q.opts.map((o, i) => `<span>(${String.fromCharCode(65 + i)}) ${esc(o)}</span>`).join("")}</div>
+      </div>
+    `).join("");
+    return `
+      <div class="pe-sec">${esc(p.section)} — ${esc(p.title)}</div>
+      <div class="pe-passage">${cleanHtml}</div>
+      ${qHtml}
+    `;
+  }).join("");
+}
+
+document.getElementById("printExamBtn").addEventListener("click", () => {
+  buildPrintExamSheet();
+  window.print();
+});
+
+/* ===== TAB 4: PAST SESSIONS ===== */
+let curSession = "all";
+function renderSessionFilters() {
+  const el = document.getElementById("sessionFilters");
+  const tabs = [{ id: "all", name: "全部屆別（第 27–30 屆）" }, ...PAST_SESSIONS];
+  el.innerHTML = tabs.map(s =>
+    `<button type="button" class="pill${s.id === curSession ? " active" : ""}" data-sid="${s.id}">${esc(s.name.split("（")[0])}</button>`
+  ).join("");
+  el.querySelectorAll(".pill").forEach(b => {
+    b.addEventListener("click", () => {
+      curSession = b.dataset.sid;
+      renderSessionFilters();
+      renderSessions();
+    });
+  });
+}
+
+function renderSessions() {
+  const el = document.getElementById("sessionContainer");
+  const list = curSession === "all" ? PAST_SESSIONS : PAST_SESSIONS.filter(s => s.id === curSession);
+  el.innerHTML = list.map(s => `
+    <div class="s-card">
+      <div class="s-head">
+        <span class="s-title">${esc(s.name)}</span>
+        <span class="tag-pill">${esc(s.badge)}</span>
+      </div>
+      <div class="data-table-wrap">
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th style="width:16%;">題組</th>
+              <th style="width:24%;">文章主題</th>
+              <th style="width:30%;">核心文法／片語考點</th>
+              <th style="width:30%;">解題提示與易錯提醒</th>
+            </tr>
+          </thead>
+          <tbody>
+            ${s.parts.map(pt => `
+              <tr>
+                <td><strong>${esc(pt.part)}</strong></td>
+                <td>${esc(pt.topic)}</td>
+                <td>${esc(pt.focus)}</td>
+                <td style="color:var(--text-secondary);">${esc(pt.tips)}</td>
+              </tr>
+            `).join("")}
+          </tbody>
+        </table>
+      </div>
+    </div>
+  `).join("");
+}
+
+/* ===== INIT ===== */
+renderMiniGroup("p3", "miniQuizP3");
+renderMiniGroup("p5", "miniQuizP5");
+renderMiniGroup("p7", "miniQuizP7");
+renderPhraseFilters();
+renderPhraseGrid();
+renderMockExam();
+renderSessionFilters();
+renderSessions();
+</script>
+</body>
+</html>
