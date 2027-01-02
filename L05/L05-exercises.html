@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>L05 The Supermarket War｜課本 Exercises 互動練習（翰林技英 Choice 第四冊）</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link data-b4-fonts="1" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600;700&family=Noto+Sans+TC:wght@400;500;700&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/exam-engine.css">
+<style>
+  .sec-head .sub.rc-wrap { flex-basis: 100%; order: 3; margin-top: 8px; }
+  .rc-card { display: block; background: #fff; border: 1.5px solid var(--accent-border); border-radius: 12px; padding: 14px 16px; color: #1e293b; font-size: 14.5px; line-height: 1.75; }
+  .rc-p { display: block; margin-bottom: 8px; }
+  .rc-p:last-child { margin-bottom: 0; }
+  .flyer-wrap { display: grid; grid-template-columns: minmax(0, 1.7fr) minmax(0, 1fr); gap: 12px; align-items: start; }
+  .flyer-card { background: linear-gradient(135deg, #fefce8 0%, #fef3c7 100%); border: 2px solid #eab308; border-radius: 14px; padding: 16px 16px 14px; color: #422006; }
+  .flyer-title { display: inline-block; background: #fff; border: 2px solid #ca8a04; border-radius: 999px; padding: 4px 16px; font-family: "Plus Jakarta Sans", "Noto Sans TC", sans-serif; font-weight: 800; font-size: 16px; color: #b45309; margin-bottom: 10px; }
+  .flyer-lead { display: block; font-size: 13.5px; line-height: 1.6; margin-bottom: 8px; color: #713f12; }
+  .flyer-digits { display: block; font-size: 13.5px; line-height: 1.55; margin-bottom: 10px; color: #713f12; }
+  .flyer-digits b { color: #b45309; font-weight: 800; }
+  .flyer-banner { display: block; background: linear-gradient(90deg, #d97706, #ea580c); color: #fff; font-weight: 800; font-style: italic; font-size: 14px; padding: 8px 12px; border-radius: 8px; margin-bottom: 10px; box-shadow: 0 2px 6px rgba(180,83,9,.18); }
+  .flyer-details { display: block; font-size: 13px; color: #713f12; margin-bottom: 10px; }
+  .flyer-details strong { display: block; margin-bottom: 2px; color: #422006; }
+  .flyer-details ul { margin: 4px 0 0; padding-left: 18px; }
+  .flyer-details li { margin-bottom: 2px; }
+  .flyer-foot { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px; font-size: 12.5px; font-weight: 700; color: #92400e; border-top: 1px dashed #eab308; padding-top: 8px; }
+  .menu-card { background: #fffbeb; border: 2px solid #fde68a; border-radius: 14px; padding: 14px; color: #422006; }
+  .menu-title { display: block; text-align: center; font-family: "Plus Jakarta Sans", "Noto Sans TC", sans-serif; font-weight: 800; font-size: 15px; color: #d97706; border-bottom: 1.5px dashed #fcd34d; padding-bottom: 6px; margin-bottom: 8px; }
+  .menu-list { display: flex; flex-direction: column; gap: 6px; }
+  .menu-row { display: flex; justify-content: space-between; align-items: center; font-size: 13.5px; font-weight: 600; background: #fff; border: 1px solid #fef3c7; border-radius: 8px; padding: 6px 10px; }
+  .menu-price { font-family: "JetBrains Mono", monospace; font-weight: 700; color: #b45309; }
+  @media (max-width: 640px) {
+    .flyer-wrap { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+<body>
+<div id="exam-root"></div>
+<script>
+"use strict";
+window.EXAM_META = {
+  unit: "L05",
+  unitEn: "The Supermarket War",
+  unitZh: "課本 Exercises（p.129–131）｜字彙、文法、克漏字、句型翻譯與活動海報閱讀挑戰（100 分）",
+  badge: "Lesson 5｜115下 技高英文 Choice 版（四）課本 Exercises",
+  theme: "fuchsia",
+  mode: "standard",
+  gateKey: null,
+  homeUrl: "../index.html",
+  configUrl: "../config.json",
+  sourceNote: "題目來源：翰林出版 115 下技高英文 Choice 版（四）課本 Lesson 5 Exercises（p.129–131）。本頁面為互動教學練習教材，僅供課堂使用。"
+};
+
+window.DATA = {
+  num: 5,
+  en: "The Supermarket War",
+  zh: "課本 Exercises（p.129–131）",
+  sections: [
+    {
+      id: "sec1a",
+      shortTitle: "字彙填寫",
+      title: "一、Vocabulary（第 1–5 題）文意字彙",
+      subtitle: "依文意與首尾字母提示填入最適當的單字（每題 5 分，共 25 分）",
+      type: "word",
+      points: 25,
+      questions: [
+        {
+          id: "ev1", no: 1,
+          sent: "This <span class='hint'>c l</span> is really cool and makes me want to buy the product.",
+          answer: "commercial", accept: ["commercial"], pts: 5,
+          ex: {
+            clue: "這支「商業廣告」很酷，讓我很想買該產品，首字母 c、字尾 l。",
+            words: "commercial [kəˋmɝʃəl] n. [C] 商業廣告（SYN advertisement）；product n. 產品",
+            grammar: "指示詞 This + 單數名詞 commercial，搭配單數動詞 is。",
+            trans: "這支商業廣告真的很酷，讓我想買這個產品。"
+          }
+        },
+        {
+          id: "ev2", no: 2,
+          sent: "The <span class='hint'>c n</span> of the story helps readers understand the author’s message.",
+          answer: "conclusion", accept: ["conclusion"], pts: 5,
+          ex: {
+            clue: "故事的「結尾／結論」幫助讀者理解作者想傳達的訊息，首字母 c、字尾 n。",
+            words: "conclusion [kənˋkluʒən] n. [C] 結論，結尾（conclude v. 下結論）；message n. 訊息",
+            grammar: "名詞片語 The conclusion of the story 作主詞，配單數動詞 helps。",
+            trans: "這個故事的結尾幫助讀者理解作者所要傳達的訊息。"
+          }
+        },
+        {
+          id: "ev3", no: 3,
+          sent: "This app can help you find the nearest gas station to your current <span class='hint'>l n</span>.",
+          answer: "location", accept: ["location"], pts: 5,
+          ex: {
+            clue: "這個應用程式可以幫你找到離目前「位置」最近的加油站，首字母 l、字尾 n。",
+            words: "location [loˋkeʃən] n. [C] 地點，位置（SYN place, spot, position）；current adj. 目前的；gas station 加油站",
+            grammar: "形容詞 current 修飾名詞 location，置於介系詞 to 之後。",
+            trans: "這個應用程式可以幫你找到離你目前位置最近的加油站。"
+          }
+        },
+        {
+          id: "ev4", no: 4,
+          sent: "The new models on <span class='hint'>d y</span> at the car show attracted much attention.",
+          answer: "display", accept: ["display"], pts: 5,
+          ex: {
+            clue: "車展上「展示／陳列」的新車款吸引許多目光，固定片語 on display，首尾字母 d、y。",
+            words: "on display 陳列，展示（SYN on show）；model n. 車款／模型；attract attention 吸引注意",
+            grammar: "介系詞片語 on display 作後位修飾語，修飾 The new models。",
+            trans: "在車展上展示的新車款吸引了許多人的注意。"
+          }
+        },
+        {
+          id: "ev5", no: 5,
+          sent: "Our teacher uses a step-by-step <span class='hint'>a h</span> to teach math so that we can understand clearly.",
+          answer: "approach", accept: ["approach"], pts: 5,
+          ex: {
+            clue: "老師用循序漸進的「方法」教數學，好讓我們清楚理解，首字母 a、字尾 h。",
+            words: "approach [əˋprotʃ] n. [C] 方法，方式（SYN way, method）；step-by-step adj. 循序漸進的",
+            grammar: "複合形容詞 step-by-step 修飾單數可數名詞 approach。",
+            trans: "我們老師用循序漸進的方法教數學，好讓我們能清楚理解。"
+          }
+        }
+      ]
+    },
+    {
+      id: "sec1b",
+      shortTitle: "同義字彙",
+      title: "一、Vocabulary（第 6 題）同義字選擇",
+      subtitle: "選出最接近畫底線字詞意思的選項（5 分）",
+      type: "choice",
+      points: 5,
+      questions: [
+        {
+          id: "ev6", no: 6,
+          stem: "The hotel has <u>maintained</u> a high standard of service ever since it opened ten years ago.",
+          options: ["figured out", "made up", "kept up", "thought of"],
+          ans: 2, answer: "kept up", pts: 5,
+          ex: {
+            clue: "這間飯店自十年前開幕以來一直「維持」高水準服務，maintain 同義片語為 keep up。",
+            words: "maintain [menˋten] vt. 維持，保持（SYN keep up）；standard n. 水準，標準",
+            grammar: "現在完成式 has + Vpp（maintained / kept up），搭配 ever since 過去時間子句。",
+            opts_trans: ["想出；弄清楚", "編造；組成；和好", "維持，保持（正確）", "想到；考慮"],
+            why: "figured out（想出）、made up（編造／彌補）、thought of（想到）皆與「維持服務水準」語意不符。",
+            trans: "這間飯店自十年前開幕以來，一直維持著高水準的服務。"
+          }
+        }
+      ]
+    },
+    {
+      id: "sec2",
+      shortTitle: "文法選擇",
+      title: "二、Grammar 文法測驗",
+      subtitle: "選擇最適合填入空格的答案，以完成該英文句子（每題 4 分，共 20 分）",
+      type: "choice",
+      points: 20,
+      questions: [
+        {
+          id: "eg1", no: 1,
+          stem: "The instructions on the bag require that you ___ the pasta for 10 minutes.",
+          options: ["cooking", "cooked", "cook", "to cook"],
+          ans: 2, answer: "cook", pts: 4,
+          ex: {
+            clue: "意志動詞 require 後接 that 子句時，子句動詞須用 (should) + 原形動詞，因此選 cook。",
+            words: "instruction n. 說明（常用複數）；require vt. 要求；pasta n. 義大利麵",
+            grammar: "S + require + that + S + (should) + VR（主動用原形動詞）。",
+            opts_trans: ["動名詞／分詞（誤）", "過去式（誤）", "原形動詞（正確）", "不定詞（誤）"],
+            why: "require that + S + (should) VR 中應省略 should 並保留原形動詞 cook，不可加 -ing、-ed 或 to。",
+            trans: "袋子上的說明要求你將義大利麵煮 10 分鐘。"
+          }
+        },
+        {
+          id: "eg2", no: 2,
+          stem: "It was the delicious food ___ made the dinner date so memorable.",
+          options: ["what", "that", "who", "where"],
+          ans: 1, answer: "that", pts: 4,
+          ex: {
+            clue: "此為強調句「It was + 被強調的事物（the delicious food）+ that + 剩餘句子」，強調事物不可用 who。",
+            words: "dinner date 晚餐約會；memorable adj. 難忘的",
+            grammar: "強調句 Cleft Sentence：It is/was + 強調焦點（事物）+ that + 剩餘部分。",
+            opts_trans: ["複合關代，不與 It was 構成強調句", "強調句連接詞（正確）", "僅用於強調人", "關係副詞，不可取代強調受詞／主詞的 that"],
+            why: "被強調焦點為事物 the delicious food，標準強調句只能配 (B) that。",
+            trans: "正是美味的食物讓那場晚餐約會如此難忘。"
+          }
+        },
+        {
+          id: "eg3", no: 3,
+          stem: "The aim of this activity is to demand that all genders ___ treated fairly.",
+          options: ["is", "be", "will", "am"],
+          ans: 1, answer: "be", pts: 4,
+          ex: {
+            clue: "意志動詞 demand 後接 that 子句，「所有性別都被公平對待」為被動語意，故用 (should) + be + Vpp。",
+            words: "aim n. 目的；demand vt. 要求；gender n. 性別；treat vt. 對待；fairly adv. 公平地",
+            grammar: "S + demand + that + S + (should) + be + Vpp（被動語態）。",
+            opts_trans: ["單數現在式（且未用原形）", "原形 be 動詞（正確）", "意志動詞子句不用 will", "第一人稱單數（誤）"],
+            why: "that 子句中省略 should 後必須用原形動詞 be，接過去分詞 treated 構成被動。",
+            trans: "這項活動的目的是要求所有性別都能受到公平的對待。"
+          }
+        },
+        {
+          id: "eg4", no: 4,
+          stem: "___ due to the Black Friday sale that the shopping website crashed.",
+          options: ["It was", "That is", "They were", "They are"],
+          ans: 0, answer: "It was", pts: 4,
+          ex: {
+            clue: "句中出現「... due to the Black Friday sale that the shopping website crashed」，為強調原因的強調句，且 crashed 為過去式，故選 It was。",
+            words: "due to 因為，由於；Black Friday 黑色星期五購物節；crash vi. （系統／網站）當機",
+            grammar: "強調句時態須與主要動詞 crashed 一致，用過去式 It was ... that ...。",
+            opts_trans: ["強調句過去式開頭（正確）", "強調句不用 That 開頭", "主詞須用虛主詞 It，不可用 They", "主詞錯誤且時態不合"],
+            why: "強調句固定以虛主詞 It 開頭，且後方動詞 crashed 為過去式，唯有 (A) It was 正確。",
+            trans: "購物網站正是因為黑色星期五促銷活動而當機的。"
+          }
+        },
+        {
+          id: "eg5", no: 5,
+          stem: "The weather forecast suggested that we ___ prepare for rain tomorrow.",
+          options: ["do", "will", "need", "should"],
+          ans: 3, answer: "should", pts: 4,
+          ex: {
+            clue: "意志動詞 suggested 後接 that 子句，可保留助動詞 should + 原形動詞 prepare。",
+            words: "weather forecast 天氣預報；suggest vt. 建議；prepare for 為……做準備",
+            grammar: "S + suggest + that + S + (should) + VR。",
+            opts_trans: ["不與 suggest 子句搭配作此情態", "意志動詞子句不用 will", "此處為建議非需要，且 need 作情態少用於肯定句", "助動詞 should（正確）"],
+            why: "建議類意志動詞 that 子句的標準助動詞就是 (D) should（可省略亦可保留）。",
+            trans: "天氣預報建議我們明天應該為下雨做好準備。"
+          }
+        }
+      ]
+    },
+    {
+      id: "sec3",
+      shortTitle: "克漏字",
+      title: "三、Cloze 綜合測驗",
+      subtitle: "<span class='rc-wrap'><span class='rc-card'><span class='rc-p'>Many people shop on the Internet nowadays. However, <b><u>&nbsp;1.&nbsp;</u></b> like supermarkets are still important for buying groceries. In Taiwan, supermarkets use different strategies to stay <b><u>&nbsp;2.&nbsp;</u></b>. One method is integrated retail. Customers can order online, <b><u>&nbsp;3.&nbsp;</u></b> their goods in the store, or have them delivered. <b><u>&nbsp;4.&nbsp;</u></b> method is a membership system. People pay a yearly fee, but they get special deals and therefore stay loyal to the store. Some stores use emotional ads that are funny or touching. <b><u>&nbsp;5.&nbsp;</u></b>, customers feel closer to the brand and enjoy shopping there. By understanding what customers want, stores are more likely to succeed in the market.</span></span></span>每題 4 分，共 20 分",
+      type: "choice",
+      points: 20,
+      questions: [
+        {
+          id: "ec1", no: 1,
+          stem: "However, (1) like supermarkets are still important for buying groceries.",
+          options: ["company policies", "physical stores", "huge profits", "special promotions"],
+          ans: 1, answer: "physical stores", pts: 4,
+          ex: {
+            clue: "前句說「如今許多人在網路上購物」，However 轉折指出「像超市這樣的實體店面」對採買日常雜貨仍然很重要。",
+            words: "physical store 實體店面；groceries n. 日常雜貨；policy 政策；profit 利潤；promotion 促銷",
+            grammar: "複數名詞片語 physical stores 作主詞，與複數動詞 are 一致。",
+            opts_trans: ["公司政策", "實體店面（正確）", "鉅額利潤", "特別促銷"],
+            why: "與 Internet shopping（網路購物）形成對比，且舉例為 supermarkets（超市）的只有 (B) physical stores。",
+            trans: "然而，像超市這樣的實體店面對於採買日常雜貨來說仍然很重要。"
+          }
+        },
+        {
+          id: "ec2", no: 2,
+          stem: "In Taiwan, supermarkets use different strategies to stay (2).",
+          options: ["located", "separate", "current", "competitive"],
+          ans: 3, answer: "competitive", pts: 4,
+          ex: {
+            clue: "連綴動詞 stay 後接形容詞，課文提到超市運用不同策略以「保持競爭力」（stay competitive）。",
+            words: "competitive [kəmˋpɛtətɪv] adj. 具競爭力的，競爭激烈的；strategy n. 策略",
+            grammar: "stay + adj.（保持某種狀態）。",
+            opts_trans: ["位於……的", "分開的，獨立的", "目前的，當前的", "具競爭力的（正確）"],
+            why: "依課文與商業情境，業者採行各種策略的目的正是「維持競爭力」，故選 (D)。",
+            trans: "在臺灣，超市會使用不同的策略來保持競爭力。"
+          }
+        },
+        {
+          id: "ec3", no: 3,
+          stem: "Customers can order online, (3) their goods in the store, or have them delivered.",
+          options: ["stand out", "stand in", "pick up", "pick on"],
+          ans: 2, answer: "pick up", pts: 4,
+          ex: {
+            clue: "整合零售讓顧客可以線上訂購、到店「領取」商品（pick up their goods in the store），或選擇宅配到府。",
+            words: "pick up 取（某物）；integrated retail 整合零售；goods n. 商品（複數）",
+            grammar: "三個平行動詞片語由 can 引導：order ..., pick up ..., or have ...。",
+            opts_trans: ["脫穎而出，出眾", "代替；站進去", "領取，拿取（正確）", "欺負，挑剔"],
+            why: "搭配受詞 their goods in the store 表「店內取貨」，只能用本課片語 (C) pick up。",
+            trans: "顧客可以線上訂購、在店內取貨，或是讓人將商品宅配到家。"
+          }
+        },
+        {
+          id: "ec4", no: 4,
+          stem: "(4) method is a membership system.",
+          options: ["Another", "Other", "Others", "The other"],
+          ans: 0, answer: "Another", pts: 4,
+          ex: {
+            clue: "前文列舉 One method（整合零售），後面除了這項還有會員制與情感行銷（共不只兩種），因此第二項單數名詞 method 前用「另一個」Another。",
+            words: "membership system 會員制度；method n. 方法",
+            grammar: "不限定兩項的列舉：One + 單數名詞 ... Another + 單數名詞 ...。",
+            opts_trans: ["另一個（不限定只有兩個，正確）", "其他的（常接複數名詞）", "其他的人／事物（複數代名詞）", "（兩者中的）另一個"],
+            why: "後段還介紹了第三種方法（emotional ads），可知方法不只兩種，故不可用 The other，應選 (A) Another。",
+            trans: "另一種方法則是會員制度。"
+          }
+        },
+        {
+          id: "ec5", no: 5,
+          stem: "(5), customers feel closer to the brand and enjoy shopping there.",
+          options: ["Instead", "As a result", "Likewise", "In conclusion"],
+          ans: 1, answer: "As a result", pts: 4,
+          ex: {
+            clue: "前句為原因（商店使用幽默或感人的情感廣告），後句為結果（顧客感覺與品牌更親近並享受購物），應選「因此／結果」。",
+            words: "as a result 結果，因此（SYN therefore）；emotional ad 情感廣告；brand n. 品牌",
+            grammar: "句首轉承片語：As a result, + 完整子句。",
+            opts_trans: ["相反地，取而代之", "因此，結果（正確）", "同樣地", "總而言之"],
+            why: "前後兩句為明確的因果關係，唯有 (B) As a result 符合文意。",
+            trans: "結果，顧客會覺得與品牌更親近，並喜歡在那裡購物。"
+          }
+        }
+      ]
+    },
+    {
+      id: "sec4a",
+      shortTitle: "引導翻譯",
+      title: "四、Sentences｜Guided Translation 填充",
+      subtitle: "依中文與字首提示完成片語（每格 3 分，共 6 分）",
+      type: "fill",
+      points: 6,
+      questions: [
+        {
+          id: "ef1", no: 1,
+          cn: "有這張折價券，你下次購買時最多可節省百分之三十（打七折）。",
+          en: "With this coupon, you can save ((0)) ((1)) 30% on your next purchase.",
+          blanks: [
+            { label: "(u)", ans: "up", accept: ["up"] },
+            { label: "", ans: "to", accept: ["to"] }
+          ],
+          pts: 3,
+          ex: {
+            clue: "「多達／最多……」對應本課片語 up to + 數字／百分比。",
+            words: "up to 多達……；coupon [ˋkupɑn] n. 折價券；purchase [ˋpɝtʃəs] n. 購買物",
+            grammar: "動詞 save + 介系詞片語 up to 30%（最多省下 30%）。",
+            trans: "有了這張折價券，你下次購買時最多可以節省 30%（打七折）。"
+          }
+        }
+      ]
+    },
+    {
+      id: "sec4b",
+      shortTitle: "重組翻譯",
+      title: "四、Sentences｜Reordering & Translation",
+      subtitle: "句子重組（6 分）與中譯英（每題 5 分，共 10 分），本大題共 16 分",
+      type: "sentence",
+      points: 16,
+      questions: [
+        {
+          id: "es1", no: 1,
+          task: "【句子重組（6 分）】his passion for music / It’s / a great musician / that / makes him（提示：找出要強調的部分）",
+          answer: "It’s his passion for music that makes him a great musician.",
+          accept: [
+            "It’s his passion for music that makes him a great musician.",
+            "It's his passion for music that makes him a great musician.",
+            "It is his passion for music that makes him a great musician."
+          ],
+          pts: 6,
+          ex: {
+            clue: "要強調的焦點是「他對音樂的熱情（his passion for music）」，套入強調句型 It’s + 焦點 + that + makes him a great musician。",
+            words: "passion for 對……的熱情；musician n. 音樂家；make + O + N 使某人成為……",
+            grammar: "強調句：It’s + his passion for music + that + makes him a great musician。",
+            trans: "正是他對音樂的熱情，使他成為一名偉大的音樂家。"
+          }
+        },
+        {
+          id: "es2", no: 2,
+          task: "【中譯英（5 分）】我父母堅持要我每個週末打掃房間。（S + insist that ...）",
+          answer: "My parents insist that I clean my room every weekend.",
+          accept: [
+            "My parents insist that I clean my room every weekend.",
+            "My parents insist that I should clean my room every weekend.",
+            "My parents insist that I clean the room every weekend.",
+            "My parents insist that I should clean the room every weekend.",
+            "My parents insisted that I clean my room every weekend.",
+            "My parents insisted that I should clean my room every weekend.",
+            "My parents insisted that I clean the room every weekend.",
+            "My parents insisted that I should clean the room every weekend."
+          ],
+          pts: 5,
+          ex: {
+            clue: "意志動詞 insist 後接 that 子句，表「堅持要求某人應該做某事」，子句動詞用 (should) + 原形動詞 clean。",
+            words: "insist [ɪnˋsɪst] v. 堅持；clean one's room 打掃房間；every weekend 每個週末",
+            grammar: "S + insist + that + S + (should) + VR。",
+            trans: "我父母堅持要我每個週末打掃房間。"
+          }
+        },
+        {
+          id: "es3", no: 3,
+          task: "【中譯英（5 分）】新沙發是在昨天下午送到我們家的。（It is / was ... that ...）",
+          answer: "It was yesterday afternoon that the new sofa was delivered to our house.",
+          accept: [
+            "It was yesterday afternoon that the new sofa was delivered to our house.",
+            "It was yesterday afternoon that the new sofa was delivered to our home.",
+            "It was yesterday afternoon that the new couch was delivered to our house.",
+            "It was yesterday afternoon that the new couch was delivered to our home.",
+            "It was yesterday afternoon that the new sofa was sent to our house.",
+            "It was yesterday afternoon that the new sofa was sent to our home.",
+            "It was the new sofa that was delivered to our house yesterday afternoon.",
+            "It was the new sofa that was delivered to our home yesterday afternoon."
+          ],
+          pts: 5,
+          ex: {
+            clue: "強調時間「昨天下午（yesterday afternoon）」，因動作發生在過去，強調句開頭用 It was ... that ...，後方「新沙發被送到家」用被動式 was delivered to our house。",
+            words: "sofa / couch n. 沙發；deliver vt. 運送，配送（deliver A to B）；yesterday afternoon 昨天下午",
+            grammar: "過去時態強調句：It was + yesterday afternoon + that + the new sofa was delivered to our house。",
+            trans: "新沙發是在昨天下午送到我們家的。"
+          }
+        }
+      ]
+    },
+    {
+      id: "sec5",
+      shortTitle: "閱讀挑戰",
+      title: "五、Reading Challenge 閱讀下文回答問題",
+      subtitle: "<span class='rc-wrap'><span class='rc-card'><span class='flyer-wrap'><span class='flyer-card'><span class='flyer-title'>Hotpot Corner Grand Opening!</span><span class='flyer-lead'>To celebrate our grand opening, we’re thrilled to announce our “Lucky Number Discount” event!</span><span class='flyer-digits'>If your ID number includes any two of these digits:<br><b>9, 2, or 8</b>, you can enjoy a special treat:</span><span class='flyer-banner'>Book a table for four or more, and one person eats for free!</span><span class='flyer-details'><strong>Details:</strong><ul><li>Please show your ID card when you arrive.</li><li>Discount applies to the lowest-priced item.</li></ul></span><span class='flyer-foot'><span>We look forward to serving you!</span><span>Call us on 0988-656-****</span></span></span><span class='menu-card'><span class='menu-title'>Menu</span><span class='menu-list'><span class='menu-row'><span>• Seafood Hotpot</span><span class='menu-price'>$160</span></span><span class='menu-row'><span>• Kimchi Hotpot</span><span class='menu-price'>$155</span></span><span class='menu-row'><span>• Beef Hotpot</span><span class='menu-price'>$170</span></span></span></span></span></span></span>每題 4 分，共 8 分",
+      type: "choice",
+      points: 8,
+      questions: [
+        {
+          id: "er1", no: 1,
+          stem: "Ryan qualifies for the offer. Which of the following ID numbers is his?",
+          options: [
+            "E335654458.",
+            "A325139566.",
+            "F444753633.",
+            "B459347666."
+          ],
+          ans: 1, answer: "A325139566.", pts: 4,
+          ex: {
+            clue: "海報規定身分證字號須包含「9、2、8 中的任兩個數字」（any two of these digits: 9, 2, or 8）。逐一檢查：A325139566 同時包含 2 與 9。",
+            words: "qualify for 符合……資格；offer n. 優惠；digit n. 數字；include vt. 包含",
+            grammar: "細節比對題：any two of (9, 2, 8) 表示至少包含其中兩個不同數字。",
+            opts_trans: ["僅含數字 8（只有 1 個，不符）", "同時包含 2 與 9（符合 2 個，正確）", "完全沒有 9、2、8（不符）", "僅含數字 9（只有 1 個，不符）"],
+            why: "(A) 只有 8、(C) 都沒有、(D) 只有 9，僅 (B) A325139566 同時具備 2 與 9 兩個幸運數字。",
+            trans: "Ryan 符合優惠資格。以下哪一組身分證字號是他的？→ (B) A325139566。"
+          }
+        },
+        {
+          id: "er2", no: 2,
+          stem: "According to the menu, Ryan and three of his friends ordered two seafood and two beef hotpots. How much will they pay?",
+          options: [
+            "$500.",
+            "$660.",
+            "$490.",
+            "$680."
+          ],
+          ans: 0, answer: "$500.", pts: 4,
+          ex: {
+            clue: "Ryan 和 3 位朋友共 4 人（符合 four or more 一人免費）。他們點了 2 份海鮮鍋（$160 × 2＝$320）和 2 份牛肉鍋（$170 × 2＝$340），共 $660。因「折扣適用於最低價品項」（lowest-priced item），免費折抵 1 份海鮮鍋 $160，實付 $660－$160＝$500。",
+            words: "apply to 適用於；lowest-priced adj. 價格最低的；order vt. 點餐",
+            grammar: "Ryan and three of his friends 共計 4 人；注意細節條款 lowest-priced item。",
+            opts_trans: ["$160 × 1 + $170 × 2 = $500（正確）", "未折抵原價 $660（誤）", "誤扣高價牛肉鍋 $660 - $170 = $490（誤）", "計算錯誤 $680（誤）"],
+            why: "條款明訂折抵所點品項中價格最低者（海鮮鍋 $160，非菜單中未點的泡菜鍋，也非牛肉鍋 $170），因此總金額為 $160 + $170 × 2 = $500。",
+            trans: "根據菜單，Ryan 和三位朋友點了兩份海鮮鍋和兩份牛肉鍋。他們總共要付多少錢？→ (A) $500。"
+          }
+        }
+      ]
+    }
+  ]
+};
+</script>
+<script src="../assets/exam-engine.js"></script>
+</body>
+</html>
