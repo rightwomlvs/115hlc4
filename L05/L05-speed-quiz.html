@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>L05 The Supermarket War｜考速快刷（翰林技英 Choice 第四冊）</title>
+<link rel="stylesheet" href="../assets/exam-engine.css">
+</head>
+<body>
+<div id="exam-root"></div>
+<script>
+"use strict";
+window.EXAM_META = {
+  unit: "L05",
+  unitEn: "The Supermarket War",
+  unitZh: "⚡ 考速快刷模式：自動計時、連對 Combo、課文填空與朗讀特訓",
+  badge: "Lesson 5｜115下 技高英文 Choice 版（四）考速卷（測驗 1＋2＋3）",
+  theme: "amber",
+  mode: "speed",
+  gateKey: "speed_quizzes",
+  homeUrl: "../index.html",
+  configUrl: "../config.json",
+  sourceNote: "題目來源：翰林出版 115 下技高英文 Choice 版（四）考速卷。看圖填字題已依教用原卷圖意轉化為情境提示卡，以便線上快刷與課堂投影。"
+};
+
+window.DATA = {
+  num: 5,
+  en: "The Supermarket War",
+  zh: "考速快刷（單字＋課文填空＋朗讀）",
+  sections: [
+    {
+      id: "sp1",
+      shortTitle: "中選英",
+      title: "測驗 1｜I. 中選英",
+      subtitle: "依據中文定義選擇對應的英文單字代號（每題 10 分，共 50 分）",
+      type: "match",
+      points: 50,
+      wordbank: [
+        {code: "A", word: "deliver"},
+        {code: "B", word: "encourage"},
+        {code: "C", word: "located"},
+        {code: "D", word: "display"},
+        {code: "E", word: "competitive"}
+      ],
+      questions: [
+        {
+          id: "m1", no: 1, prompt: "陳列，擺設", code: "D", answer: "display", pts: 10,
+          ex: {
+            clue: "動詞／名詞「陳列、擺設、展示」，常見於店內商品陳設。",
+            words: "display [dɪˋsple] n. [C] 陳列，擺設；v. 展示；in-store display 店內陳列",
+            grammar: "on display（展示中，陳列中）。",
+            trans: "這個系統要求公司要有線上商店、外送服務與店內陳列。→ This system requires that companies have online stores, delivery services, and in-store displays."
+          }
+        },
+        {
+          id: "m2", no: 2, prompt: "鼓勵", code: "B", answer: "encourage", pts: 10,
+          ex: {
+            clue: "動詞「鼓勵、鼓舞」，字首 en- 加上勇氣 courage。",
+            words: "encourage [ɪnˋkɝɪdʒ] vt. 鼓勵（ANT discourage）；encouragement n. 鼓勵",
+            grammar: "encourage sb. to + VR（鼓勵某人做某事）。",
+            trans: "它連結線上與線下方法，鼓勵顧客養成靈活的購物習慣。→ It connects online and offline methods, encouraging customers to develop flexible shopping habits."
+          }
+        },
+        {
+          id: "m3", no: 3, prompt: "競爭的，競爭激烈的", code: "E", answer: "competitive", pts: 10,
+          ex: {
+            clue: "形容詞「競爭的、競爭激烈的」，來自動詞 compete（競爭）。",
+            words: "competitive [kəmˋpɛtətɪv] adj. 競爭的，競爭激烈的；competition n. 競爭",
+            grammar: "a competitive marketplace（競爭激烈的市場）。",
+            trans: "在如此龐大且競爭激烈的市場中，每家零售商都需要作戰計畫。→ In such a large and competitive marketplace, every retailer needs its own battle plan."
+          }
+        },
+        {
+          id: "m4", no: 4, prompt: "運送", code: "A", answer: "deliver", pts: 10,
+          ex: {
+            clue: "動詞「運送、遞送」，其名詞為 delivery。",
+            words: "deliver [dɪˋlɪvɚ] vt. 運送，傳遞；delivery n. 運送",
+            grammar: "have the goods delivered to one’s home（讓商品送到府上）。",
+            trans: "人們也可以讓人把商品送到家裡。→ People can also have the goods delivered to their homes."
+          }
+        },
+        {
+          id: "m5", no: 5, prompt: "位於……的", code: "C", answer: "located", pts: 10,
+          ex: {
+            clue: "形容詞「位於……的」，常搭配 be 動詞與地點介系詞。",
+            words: "located [ˋloketɪd] adj. 位於……的；location n. 地點，位置",
+            grammar: "be located in/at/on ...（位於……）。",
+            trans: "這家超市位於捷運站對面，交通十分便利。→ This supermarket is located across from the MRT station."
+          }
+        }
+      ]
+    },
+    {
+      id: "sp2",
+      shortTitle: "情境填字",
+      title: "測驗 1｜II. 情境填字（對應考速卷看圖填字）",
+      subtitle: "依提示字詞庫與情境卡填入英文單字（每題 10 分，共 50 分）",
+      type: "word",
+      points: 50,
+      wordbank: ["delivery", "location", "battle", "promote", "strategy"],
+      questions: [
+        {
+          id: "c6", no: 6,
+          cue: {emoji: "📱✨", title: "網紅直播拿著產品推薦", desc: "女子架設手機與環形補光燈進行直播，手持產品微笑比讚向觀眾「推廣、促銷」（v.）"},
+          answer: "promote", accept: ["promote"], pts: 10,
+          placeholder: "從上方字詞庫填入單字",
+          ex: {
+            clue: "直播主透過鏡頭向粉絲介紹與「推廣、促銷」商品，對應動詞 promote。",
+            words: "promote [prəˋmot] vt. 促銷，推廣；promotion n. 促銷活動",
+            grammar: "promote products（推廣產品）。",
+            trans: "她透過直播影片推廣新上市的產品。"
+          }
+        },
+        {
+          id: "c7", no: 7,
+          cue: {emoji: "♟️📋", title: "西洋棋盤上的戰術箭頭圖", desc: "棋盤上擺滿黑白棋子並畫出多條攻防路線箭頭，象徵深思熟慮的「策略、戰略」（n.）"},
+          answer: "strategy", accept: ["strategy"], pts: 10,
+          placeholder: "從上方字詞庫填入單字",
+          ex: {
+            clue: "在棋盤上規劃每一步的攻防路線，對應名詞「策略、戰略」strategy。",
+            words: "strategy [ˋstrætədʒɪ] n. [C] 策略，戰略（複數 strategies）；strategic adj. 策略的",
+            grammar: "marketing strategy（行銷策略）。",
+            trans: "另一項策略聚焦於會員制度。"
+          }
+        },
+        {
+          id: "c8", no: 8,
+          cue: {emoji: "🚚📦", title: "貨車司機雙手捧著包裹", desc: "戴鴨舌帽的快遞員站在敞開的貨車後方，面帶微笑捧著紙箱準備「運送、外送」（n.）"},
+          answer: "delivery", accept: ["delivery"], pts: 10,
+          placeholder: "從上方字詞庫填入單字",
+          ex: {
+            clue: "快遞人員開貨車將包裹送到府上的服務是「運送、遞送」delivery。",
+            words: "delivery [dɪˋlɪvərɪ] n. [U/C] 運送，傳遞；delivery service 宅配／外送服務",
+            grammar: "名詞當修飾語：delivery service / delivery driver。",
+            trans: "他從事包裹運送服務，每天把貨物送到顧客家中。"
+          }
+        },
+        {
+          id: "c9", no: 9,
+          cue: {emoji: "🪢💥", title: "雙方緊握麻繩用力拔河", desc: "左右兩隻手緊抓同一條粗繩彼此拉扯抗衡，展現互不相讓的激烈「交戰、競爭」（n.）"},
+          answer: "battle", accept: ["battle"], pts: 10,
+          placeholder: "從上方字詞庫填入單字",
+          ex: {
+            clue: "雙方緊握繩索拔河較勁的畫面，象徵市場上的激烈「競爭、交戰」battle。",
+            words: "battle [ˋbæt!] n. [C] 作戰，競爭；戰役；battle plan 作戰計畫",
+            grammar: "win the battle（贏得競爭／戰役）。",
+            trans: "超市之間的市場競爭非常激烈。"
+          }
+        },
+        {
+          id: "c10", no: 10,
+          cue: {emoji: "📍🗺️", title: "立體地圖上的黑色定位圖釘", desc: "一枚醒目的 GPS 地標圖釘精準標示在展開的街道地圖上方，指出具體的「地點、位置」（n.）"},
+          answer: "location", accept: ["location"], pts: 10,
+          placeholder: "從上方字詞庫填入單字",
+          ex: {
+            clue: "地圖上的定位圖釘用來標示特定「地點、位置」，對應名詞 location。",
+            words: "location [loˋkeʃən] n. [C] 地點，位置；located adj. 位於……的",
+            grammar: "in many locations（在許多地點）。",
+            trans: "這家連鎖超市在許多地點都設有分店。"
+          }
+        }
+      ]
+    },
+    {
+      id: "sp3",
+      shortTitle: "課文填空I",
+      title: "測驗 2｜I. 課文填空（字詞代號）",
+      subtitle: "依據課文第 1～2 段選出正確字詞（每題 5 分，共 50 分）",
+      type: "cloze",
+      points: 50,
+      wordbank: [
+        {code: "A", word: "competitive"},
+        {code: "B", word: "requires"},
+        {code: "C", word: "According to"},
+        {code: "D", word: "locations"},
+        {code: "E", word: "businesses"},
+        {code: "F", word: "encouraging"},
+        {code: "G", word: "pick up"},
+        {code: "H", word: "These days"},
+        {code: "I", word: "displays"},
+        {code: "J", word: "delivered"}
+      ],
+      passages: [
+        {
+          id: "sp_p1",
+          title: "The Supermarket War（第 1～2 段）",
+          text: "Sandra is giving a presentation in her marketing class.<br><b>The Supermarket War - Sandra Lee</b><br>Good morning, everyone. __1__, even though more and more people prefer online shopping or group purchasing, supermarkets are still good places to shop for groceries. __2__ the current data, sales from supermarkets and warehouse stores have reached up to NT$508 billion a year. In such a large and __3__ marketplace, every retailer needs its own battle plan to win the hearts of shoppers. Today, I’m going to talk about how these __4__ survive in Taiwan’s retail market.<br><br><b>Integrated Retail ▸ Online stores ▸ Delivery services ▸ Physical stores of various sizes</b><br>One effective approach is integrated retail. It connects online and offline methods, __5__ customers to develop flexible shopping habits. This system __6__ that companies have online stores, delivery services, and in-store __7__. Prosperity Plaza is a good example. In addition to its big warehouse stores and smaller 24-hour supermarkets in many __8__, it allows customers to order online and __9__ their items at their local branch. People can also have the goods __10__ to their homes.",
+          questions: [
+            {
+              id: "sk1", no: 1, compact: true,
+              options: ["competitive", "requires", "According to", "locations", "businesses", "encouraging", "pick up", "These days", "displays", "delivered"],
+              ans: 7, answer: "These days", pts: 5,
+              ex: {
+                clue: "位於句首且後接逗號與現在式句子，表示「如今，這年頭」，選 These days。",
+                words: "these days 如今，現今；group purchasing 團購；groceries n. 食品雜貨",
+                grammar: "時間副詞片語放句首修飾整個句子。",
+                trans: "如今，儘管越來越多人偏好網購或團購，超市仍然是購買日用雜貨的好地方。"
+              }
+            },
+            {
+              id: "sk2", no: 2, compact: true,
+              options: ["competitive", "requires", "According to", "locations", "businesses", "encouraging", "pick up", "These days", "displays", "delivered"],
+              ans: 2, answer: "According to", pts: 5,
+              ex: {
+                clue: "後方接名詞片語 the current data（目前資料），表示「根據……」，選 According to。",
+                words: "according to 根據……；current data 目前資料；warehouse store 倉儲量販店；up to 高達",
+                grammar: "According to + 名詞（不可與意見主詞連用，如不可說 according to me）。",
+                trans: "根據目前的資料，超市與量販店的年銷售額已高達新台幣 5,080 億元。"
+              }
+            },
+            {
+              id: "sk3", no: 3, compact: true,
+              options: ["competitive", "requires", "According to", "locations", "businesses", "encouraging", "pick up", "These days", "displays", "delivered"],
+              ans: 0, answer: "competitive", pts: 5,
+              ex: {
+                clue: "與 large 並列修飾名詞 marketplace，表「龐大且競爭激烈的市場」，選 competitive。",
+                words: "competitive adj. 競爭激烈的；retailer n. 零售商；battle plan 作戰計畫",
+                grammar: "such a + 形容詞 1 + and + 形容詞 2 + 單數名詞。",
+                trans: "在如此龐大且競爭激烈的市場中，每家零售商都需要自己的作戰計畫來贏得消費者的心。"
+              }
+            },
+            {
+              id: "sk4", no: 4, compact: true,
+              options: ["competitive", "requires", "According to", "locations", "businesses", "encouraging", "pick up", "These days", "displays", "delivered"],
+              ans: 4, answer: "businesses", pts: 5,
+              ex: {
+                clue: "指示形容詞 these 後須接複數名詞，指前面提到的超市、量販店等「企業／商家（businesses）」。",
+                words: "business n. [C] 商店，企業（複數 businesses）；retail market 零售市場",
+                grammar: "how + 複數主詞 these businesses + 原形動詞 survive。",
+                trans: "今天，我要來談談這些企業如何在台灣的零售市場中生存。"
+              }
+            },
+            {
+              id: "sk5", no: 5, compact: true,
+              options: ["competitive", "requires", "According to", "locations", "businesses", "encouraging", "pick up", "These days", "displays", "delivered"],
+              ans: 5, answer: "encouraging", pts: 5,
+              ex: {
+                clue: "逗號後方無連接詞，以現在分詞 encouraging 引導分詞構句，表示「進而鼓勵顧客……」。",
+                words: "encourage sb. to + VR 鼓勵某人做某事；flexible adj. 靈活的，彈性的",
+                grammar: "分詞構句表附帶結果：..., encouraging customers to develop ...。",
+                trans: "它連結線上與線下方法，鼓勵顧客養成靈活的購物習慣。"
+              }
+            },
+            {
+              id: "sk6", no: 6, compact: true,
+              options: ["competitive", "requires", "According to", "locations", "businesses", "encouraging", "pick up", "These days", "displays", "delivered"],
+              ans: 1, answer: "requires", pts: 5,
+              ex: {
+                clue: "主詞 This system 為第三人稱單數，後接 that 名詞子句且子句動詞為原形 have，選 requires。",
+                words: "require that + S + (should) + VR 要求……",
+                grammar: "本課核心文法：require that companies (should) have ...。",
+                trans: "這個系統要求企業必須擁有線上商店、配送服務以及店內陳列。"
+              }
+            },
+            {
+              id: "sk7", no: 7, compact: true,
+              options: ["competitive", "requires", "According to", "locations", "businesses", "encouraging", "pick up", "These days", "displays", "delivered"],
+              ans: 8, answer: "displays", pts: 5,
+              ex: {
+                clue: "與 online stores、delivery services 並列作 have 的複數受詞，指店內「陳列、擺設（displays）」。",
+                words: "in-store display 店內陳列",
+                grammar: "三者並列為複數名詞：online stores, delivery services, and in-store displays。",
+                trans: "……以及店內陳列。"
+              }
+            },
+            {
+              id: "sk8", no: 8, compact: true,
+              options: ["competitive", "requires", "According to", "locations", "businesses", "encouraging", "pick up", "These days", "displays", "delivered"],
+              ans: 3, answer: "locations", pts: 5,
+              ex: {
+                clue: "many 後接複數名詞，指在許多「地點（locations）」都設有小型 24 小時超市。",
+                words: "location n. [C] 地點，位置；in addition to 除……之外",
+                grammar: "in many locations（在許多地點）。",
+                trans: "除了在許多地點設有大型量販店與較小的 24 小時超市之外……"
+              }
+            },
+            {
+              id: "sk9", no: 9, compact: true,
+              options: ["competitive", "requires", "According to", "locations", "businesses", "encouraging", "pick up", "These days", "displays", "delivered"],
+              ans: 6, answer: "pick up", pts: 5,
+              ex: {
+                clue: "allows customers to order online and ___ their items，線上訂購並在當地分店「領取」商品，選 pick up。",
+                words: "pick up 領取，取貨；local branch 當地分店",
+                grammar: "to order online and (to) pick up ...（對等不定詞省略第二個 to）。",
+                trans: "它允許顧客線上訂購並在當地分店取貨。"
+              }
+            },
+            {
+              id: "sk10", no: 10, compact: true,
+              options: ["competitive", "requires", "According to", "locations", "businesses", "encouraging", "pick up", "These days", "displays", "delivered"],
+              ans: 9, answer: "delivered", pts: 5,
+              ex: {
+                clue: "have the goods ___ to their homes，使役動詞受詞 goods 為「被運送」，用過去分詞 delivered。",
+                words: "have sth. delivered 讓某物被送到……；goods n. [pl.] 商品，貨物",
+                grammar: "使役動詞 have + O + Vpp（表被動）。",
+                trans: "人們也可以讓商品直接送到家中。"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      id: "sp4",
+      shortTitle: "課文填空II",
+      title: "測驗 2｜II. 課文填空（選擇題）",
+      subtitle: "依據課文第 3～5 段選出正確答案（每題 5 分，共 50 分）",
+      type: "cloze",
+      points: 50,
+      passages: [
+        {
+          id: "sp_p2",
+          title: "The Supermarket War（第 3～5 段）",
+          text: "<b>Membership Programs ▸ Special deals ▸ Customer loyalty</b><br>Another strategy focuses on the membership system. Instead of __11__ everyone, some stores try to build closer relationships with smaller groups of customers. Costco uses this idea. This American business requires that people __12__ a yearly fee to shop in its stores, __13__ members get special deals in return. This policy not only brings the company 70% of its profits __14__ helps maintain customer loyalty.<br><br><b>Emotional Marketing ▸ Emotional connections ▸ Humor and real-life experiences</b><br>Sometimes, it’s emotion __15__ can reach customers most easily. Emotional marketing doesn’t try to __16__ products directly. Instead, it makes people laugh, cry, or feel connected to the product in some way. PX Mart knows how this __17__ works. Its ads use playful humor and real-life experiences to get people talking. The company’s commercials often show scenes from daily life or local events, helping viewers see themselves in the stories.<br><br><b>Conclusion ▸ Understanding customers</b><br>__18__ you can see, from technology and loyalty to making emotional connections, it’s understanding customers that makes a business __19__. Thank you for listening. __20__ you have any questions, feel free to ask.",
+          questions: [
+            {
+              id: "sk11", no: 11,
+              options: ["serves", "served", "serve to", "serving"],
+              ans: 3, answer: "serving", pts: 5,
+              ex: {
+                clue: "介系詞片語 Instead of（而不是）後方須接名詞或動名詞 V-ing，故選 serving。",
+                words: "instead of + N/V-ing 而不是；serve vt. 服務",
+                grammar: "介系詞 of 後接動名詞 serving。",
+                opts_trans: ["三單動詞", "過去式／過去分詞", "原形動詞加介系詞", "動名詞（正確）"],
+                why: "Instead of 後必接 V-ing 形式。",
+                trans: "有些商店不服務所有人，而是試著與較小群體的顧客建立更緊密的關係。"
+              }
+            },
+            {
+              id: "sk12", no: 12,
+              options: ["pay", "pays", "paid", "paying"],
+              ans: 0, answer: "pay", pts: 5,
+              ex: {
+                clue: "本課核心文法：requires that people (should) pay ...，require 後接 that 子句須用原形動詞 pay。",
+                words: "yearly fee 年費；require that + S + (should) + VR",
+                grammar: "省略助動詞 should，直接使用原形動詞 pay。",
+                opts_trans: ["原形動詞（正確）", "三單動詞", "過去式", "現在分詞／動名詞"],
+                why: "require that 子句內固定用原形動詞。",
+                trans: "這家美國企業要求人們支付年費才能在其商店購物。"
+              }
+            },
+            {
+              id: "sk13", no: 13,
+              options: ["which", "even", "however", "but"],
+              ans: 3, answer: "but", pts: 5,
+              ex: {
+                clue: "前半句「必須付年費」與後半句「會員得到特別優惠作為回報」語意轉折，且逗號後接完整子句，用對等連接詞 but。",
+                words: "in return 作為回報；special deal 特別優惠",
+                grammar: "對等連接詞 but 連接兩個獨立子句（however 為副詞，不可單獨連接兩句）。",
+                opts_trans: ["關代（前方無先行詞可取代）", "副詞（無法連接兩子句）", "副詞（缺分號）", "對等連接詞（正確）"],
+                why: "唯有對等連接詞 but 能直接連接逗號前後兩個完整子句並表轉折。",
+                trans: "……必須支付年費，但會員可獲得特別優惠作為回報。"
+              }
+            },
+            {
+              id: "sk14", no: 14,
+              options: ["as soon as", "instead of", "but also", "as long as"],
+              ans: 2, answer: "but also", pts: 5,
+              ex: {
+                clue: "前文出現 not only，標準對等關聯連接詞組為 not only ... but also ...（不僅……而且……）。",
+                words: "not only ... but also ... 不但……而且……；maintain customer loyalty 維持顧客忠誠度",
+                grammar: "not only brings ... but also helps ... 連接兩個對等動詞片語。",
+                opts_trans: ["一……就……", "而不是", "而且也（搭配 not only，正確）", "只要"],
+                why: "與前方的 not only 形成固定搭配，必選 but also。",
+                trans: "這項政策不僅為公司帶來七成的利潤，也有助於維持顧客忠誠度。"
+              }
+            },
+            {
+              id: "sk15", no: 15,
+              options: ["how", "that", "what", "who"],
+              ans: 1, answer: "that", pts: 5,
+              ex: {
+                clue: "本課強調句：it’s emotion ___ can reach customers most easily，被強調的對象 emotion（情感）為事物，必用 that。",
+                words: "emotional marketing 情感行銷；reach customers 觸動／觸及顧客",
+                grammar: "強調句：It is + 事物（emotion）+ that + 動詞片語。",
+                opts_trans: ["how（不可用於強調句）", "that（正確）", "what（不可用於強調句）", "who（僅用於人）"],
+                why: "強調非人的概念 emotion 時僅能使用 that。",
+                trans: "有時候，最容易打動顧客的正是情感。"
+              }
+            },
+            {
+              id: "sk16", no: 16,
+              options: ["ignore", "regret", "promote", "encourage"],
+              ans: 2, answer: "promote", pts: 5,
+              ex: {
+                clue: "情感行銷不試圖直接「促銷、推銷」產品，而是透過笑淚與故事引起共鳴。",
+                words: "promote vt. 促銷，推廣；directly adv. 直接地",
+                grammar: "try to + 原形動詞 promote。",
+                opts_trans: ["忽視", "後悔", "促銷，推廣（正確）", "鼓勵"],
+                why: "搭配受詞 products directly 與廣告行銷語境，選 promote。",
+                trans: "情感行銷並不試圖直接推銷產品。"
+              }
+            },
+            {
+              id: "sk17", no: 17,
+              options: ["strategy", "battle", "competition", "price"],
+              ans: 0, answer: "strategy", pts: 5,
+              ex: {
+                clue: "全聯（PX Mart）深知這套行銷「策略（strategy）」如何運作。",
+                words: "strategy n. 策略；commercial n. 廣告；playful humor 俏皮幽默",
+                grammar: "this + 單數名詞 strategy。",
+                opts_trans: ["策略（正確）", "戰役", "競爭", "價格"],
+                why: "指代前文提到的 Emotional marketing，對應單字為 strategy。",
+                trans: "全聯深知這項策略如何運作。"
+              }
+            },
+            {
+              id: "sk18", no: 18,
+              options: ["In", "As", "By", "From"],
+              ans: 1, answer: "As", pts: 5,
+              ex: {
+                clue: "固定表達「正如你所見（As you can see）」，作為演講結尾總結。",
+                words: "as you can see 正如你所見；conclusion n. 結論",
+                grammar: "連接詞 As 引導副詞子句。",
+                opts_trans: ["In", "As（正確）", "By", "From"],
+                why: "句型固定為 As you can see。",
+                trans: "正如各位所見，從科技與忠誠度到建立情感連結……"
+              }
+            },
+            {
+              id: "sk19", no: 19,
+              options: ["make sure", "calm down", "take care", "stand out"],
+              ans: 3, answer: "stand out", pts: 5,
+              ex: {
+                clue: "正是「了解顧客」讓一家企業「脫穎而出（stand out）」。",
+                words: "stand out 脫穎而出；make sure 確保；calm down 冷靜；take care 保重",
+                grammar: "使役動詞 make + 受詞（a business）+ 原形動詞片語 stand out。",
+                opts_trans: ["確保", "冷靜", "保重／小心", "脫穎而出（正確）"],
+                why: "全課總結點出讓企業勝出且與眾不同的是「了解顧客」，選 stand out。",
+                trans: "……正是了解顧客讓一家企業脫穎而出。"
+              }
+            },
+            {
+              id: "sk20", no: 20,
+              options: ["Or", "For", "If", "As"],
+              ans: 2, answer: "If", pts: 5,
+              ex: {
+                clue: "「如果」您有任何問題，請隨時發問（If you have any questions, feel free to ask.）。",
+                words: "feel free to ask 請隨意發問；if conj. 如果",
+                grammar: "條件副詞子句 If + 現在簡單式，主要子句用祈使句。",
+                opts_trans: ["或者", "為了／因為", "如果（正確）", "正如／當……時"],
+                why: "演講結尾邀請提問的慣用語為 If you have any questions, feel free to ask.。",
+                trans: "感謝各位的聆聽。如果您有任何問題，請隨時發問。"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      id: "sp5",
+      shortTitle: "朗讀加分區",
+      title: "測驗 3｜課文大聲唸（朗讀練習・不計分）",
+      subtitle: "點擊各段「🔊 朗讀本段」跟讀，練習語調與關鍵字發音",
+      type: "readaloud",
+      points: 0,
+      items: [
+        {
+          title: "① 開場介紹｜超市與零售戰場",
+          en: "Sandra is giving a presentation in her marketing class. The Supermarket War by Sandra Lee. Good morning, everyone. These days, even though more and more people prefer online shopping or group purchasing, supermarkets are still good places to shop for groceries. According to the current data, sales from supermarkets and warehouse stores have reached up to NT$508 billion a year. In such a large and competitive marketplace, every retailer needs its own battle plan to win the hearts of shoppers. Today, I’m going to talk about how these businesses survive in Taiwan’s retail market.",
+          zh: "Sandra 正在行銷課上進行簡報。《超市大戰》——李珊卓。各位早安。現今儘管越來越多人偏好網購或團購，超市依然是購買食品雜貨的好去處。根據目前資料，超市與量販店的年銷售額已高達新台幣 5,080 億元。在如此龐大且競爭激烈的市場中，每家零售商都需要自己的作戰計畫來贏得消費者的心。今天我要談談這些企業如何在台灣零售市場生存。"
+        },
+        {
+          title: "② 整合零售｜線上線下串聯（Integrated Retail）",
+          en: "One effective approach is integrated retail. It connects online and offline methods, encouraging customers to develop flexible shopping habits. This system requires that companies have online stores, delivery services, and in-store displays. Prosperity Plaza is a good example. In addition to its big warehouse stores and smaller 24-hour supermarkets in many locations, it allows customers to order online and pick up their items at their local branch. People can also have the goods delivered to their homes.",
+          zh: "一種有效的方法是整合零售。它連結線上與線下方式，鼓勵顧客養成彈性的購物習慣。這套系統要求企業具備網路商店、宅配服務與店內陳列。繁榮廣場就是一個好例子。除了在各地設有大型量販店與小型 24 小時超市之外，它還讓顧客能線上訂購並在當地分店取貨，人們也能讓人將商品直接送到家中。"
+        },
+        {
+          title: "③ 會員制度｜建立顧客忠誠（Membership Programs）",
+          en: "Another strategy focuses on the membership system. Instead of serving everyone, some stores try to build closer relationships with smaller groups of customers. Costco uses this idea. This American business requires that people pay a yearly fee to shop in its stores, but members get special deals in return. This policy not only brings the company 70% of its profits but also helps maintain customer loyalty.",
+          zh: "另一項策略聚焦於會員制度。有些商店不服務所有人，而是試著與較小群體的顧客建立更緊密的關係。好市多就採用了這個想法。這家美國企業要求人們支付年費才能進店購物，但會員會得到特別優惠作為回報。這項政策不僅為公司帶來七成利潤，也有助於維持顧客忠誠度。"
+        },
+        {
+          title: "④ 情感行銷｜幽默與生活共鳴（Emotional Marketing）",
+          en: "Sometimes, it’s emotion that can reach customers most easily. Emotional marketing doesn’t try to promote products directly. Instead, it makes people laugh, cry, or feel connected to the product in some way. PX Mart knows how this strategy works. Its ads use playful humor and real-life experiences to get people talking. The company’s commercials often show scenes from daily life or local events, helping viewers see themselves in the stories.",
+          zh: "有時候，最容易打動顧客的正是情感。情感行銷並不試圖直接促銷產品，而是讓人笑、讓人哭，或以某種方式對產品產生連結感。全聯深知這項策略的運作方式。它的廣告運用俏皮幽默與真實生活經驗引發討論。該公司的廣告經常呈現日常生活場景或在地事件，幫助觀眾在故事中看見自己的影子。"
+        },
+        {
+          title: "⑤ 結論總結｜了解顧客脫穎而出（Conclusion）",
+          en: "As you can see, from technology and loyalty to making emotional connections, it’s understanding customers that makes a business stand out. Thank you for listening. If you have any questions, feel free to ask.",
+          zh: "正如各位所見，從科技與忠誠度到建立情感連結，真正讓一家企業脫穎而出的，正是對顧客的了解。感謝各位聆聽。如果有任何問題，請隨時發問。"
+        }
+      ]
+    }
+  ]
+};
+</script>
+<script src="../assets/exam-engine.js"></script>
+</body>
+</html>
