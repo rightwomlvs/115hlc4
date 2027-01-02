@@ -1,0 +1,780 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>R16 第 1～6 課總複習｜進階評量（翰林技英 Choice 第四冊）</title>
+<link rel="stylesheet" href="../assets/exam-engine.css">
+<style>
+  .passage .ptitle:has(.rc-body) > span{width:100%}
+  .passage p:empty{display:none}
+  .rc-title{font-weight:700;color:var(--accent-dark);font-size:15px;margin-bottom:8px;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:6px}
+  .rc-body{font-weight:400;color:#1f2430;font-size:14.8px;line-height:1.8}
+  .rc-body p{margin:0 0 8px}
+  .rc-body p:last-child{margin-bottom:0}
+  .chart-card{background:#fff;border:1.8px solid #cbd5e1;border-radius:12px;padding:12px 14px 10px;margin:10px 0 8px;box-shadow:0 2px 8px rgba(15,23,42,.05)}
+  .chart-card svg{width:100%;height:auto;display:block}
+  .chart-source{text-align:right;font-size:12px;color:#64748b;margin-top:4px;font-style:italic}
+  @media print{.chart-card{border-color:#000 !important;box-shadow:none !important}}
+</style>
+</head>
+<body>
+<div id="exam-root"></div>
+<script>
+"use strict";
+window.EXAM_META = {
+  unit: "R16",
+  unitEn: "Review: Lessons 1–6",
+  unitZh: "第 1～6 課總複習（全冊核心字彙、文法與素養閱讀）｜進階評量卷：作答、計分、四類詳解與 A4 列印",
+  badge: "Review L1–L6｜115下 技高英文 Choice 版（四）進階評量（第 10 回）",
+  theme: "fuchsia",
+  mode: "standard",
+  gateKey: "assessments_adv",
+  homeUrl: "../index.html",
+  configUrl: "../config.json",
+  sourceNote: "題目來源：翰林出版 115 下技高英文 Choice 版（四）進階評量 L01～L06（第 1～6 課總複習）。本頁面為互動教學練習教材，僅供課堂使用。"
+};
+
+window.DATA = {
+  num: 10,
+  en: "Review: Lessons 1–6",
+  zh: "第 1～6 課總複習（L01–L06 全冊總複習）",
+  sections: [
+    {
+      id: "sec1",
+      shortTitle: "文意字彙",
+      title: "一、文意字彙",
+      subtitle: "每題 2 分，共 20 分（1～7 題依句意選字；8～10 題選出與畫底線字意思最接近的答案）",
+      type: "choice",
+      points: 20,
+      questions: [
+        {
+          id: "v1", no: 1,
+          stem: "Anna feels ___ whenever her boyfriend looks at another woman.",
+          options: ["cruel", "jealous", "accurate", "qualified"],
+          ans: 1, answer: "jealous", pts: 2,
+          ex: {
+            clue: "每當男朋友看著別的女人時，Anna 都會感到「吃醋／嫉妒」。",
+            words: "jealous [ˋdʒɛləs] adj. 嫉妒的，吃醋的；whenever conj. 每當",
+            grammar: "連綴動詞 feel + 形容詞 jealous。",
+            opts_trans: ["殘忍的", "嫉妒的，吃醋的", "精準的", "合格的"],
+            why: "描述感情中看到伴侶看異性的反應，只有 jealous 合理。",
+            trans: "每當她男朋友看別的女人時，Anna 都會感到吃醋。"
+          }
+        },
+        {
+          id: "v2", no: 2,
+          stem: "Mosquitoes（蚊子）can ___ dengue fever（登革熱）, so people should avoid mosquito bites.",
+          options: ["spread", "abandon", "maintain", "disappoint"],
+          ans: 0, answer: "spread", pts: 2,
+          ex: {
+            clue: "蚊子能「傳播」登革熱，因此大家應該避免被蚊蟲叮咬。",
+            words: "spread [sprɛd] vt. 傳播，散布；dengue fever 登革熱；mosquito bite 蚊蟲叮咬",
+            grammar: "情態助動詞 can + 原形動詞 spread。",
+            opts_trans: ["傳播，散布", "拋棄", "維持", "使失望"],
+            why: "疾病藉由病媒蚊傳播，固定動詞為 spread。",
+            trans: "蚊子可能會傳播登革熱，所以大家應該避免被蚊子叮咬。"
+          }
+        },
+        {
+          id: "v3", no: 3,
+          stem: "Only five copies of this book still ___, so it is one of the rarest books in the world.",
+          options: ["collapse", "struggle", "deliver", "exist"],
+          ans: 3, answer: "exist", pts: 2,
+          ex: {
+            clue: "這本書目前僅「存在／存世」五本，因此它是世界上最稀有的書之一。",
+            words: "exist [ɪgˋzɪst] vi. 存在，存世；copy n. [C]（書的）本，冊；rare adj. 稀有的",
+            grammar: "Only five copies ... 作複數主詞，搭配原形／複數現在式動詞 exist。",
+            opts_trans: ["倒塌", "掙扎，奮鬥", "遞送", "存在"],
+            why: "說明世上現存數量僅剩五本，選 exist。",
+            trans: "這本書目前世上僅存五本，因此它是世界上最稀有的書之一。"
+          }
+        },
+        {
+          id: "v4", no: 4,
+          stem: "The museum is ___ closed for repairs, but it will reopen to visitors next week.",
+          options: ["likewise", "digitally", "currently", "equally"],
+          ans: 2, answer: "currently", pts: 2,
+          ex: {
+            clue: "這座博物館「目前」因整修而暫時閉館，但下週將重新對外開放。",
+            words: "currently [ˋkɝəntlɪ] adv. 目前，當前；repair n. [C, U] 整修，修理；reopen vi. 重新開放",
+            grammar: "副詞 currently 修飾形容詞 closed（處於閉館狀態）。",
+            opts_trans: ["同樣地", "數位地", "目前，當前", "平等地"],
+            why: "與下句「下週重新開放」對比當前狀態，選 currently。",
+            trans: "這座博物館目前因維修而關閉，但下週將會重新對訪客開放。"
+          }
+        },
+        {
+          id: "v5", no: 5,
+          stem: "Jason ___ the weather warning and went hiking; as a result, he got trapped（受困）in a snowstorm（暴風雪）.",
+          options: ["ignored", "regretted", "criticized", "promoted"],
+          ans: 0, answer: "ignored", pts: 2,
+          ex: {
+            clue: "Jason「忽視」氣象警報執意去爬山，結果受困在暴風雪中。",
+            words: "ignore [ɪgˋnɔr] vt. 忽視，不理會；get trapped 受困；snowstorm n. 暴風雪",
+            grammar: "as a result 結果，因此（連接因果關係）。",
+            opts_trans: ["忽視，不理會", "後悔", "批評", "推廣，晉升"],
+            why: "不理會天氣警告才會登山受困，選 ignored。",
+            trans: "Jason 忽視了天氣警報去健行；結果他受困在一場暴風雪中。"
+          }
+        },
+        {
+          id: "v6", no: 6,
+          stem: "Soon after David took the painkiller（止痛藥）, it began to take ___ and ease（減輕）his terrible headache.",
+          options: ["spot", "approach", "effect", "feature"],
+          ans: 2, answer: "effect", pts: 2,
+          ex: {
+            clue: "固定片語 take effect（生效，發揮藥效）。",
+            words: "take effect 生效，見效；painkiller n. 止痛藥；ease vt. 減輕，緩和",
+            grammar: "began to + 原形動詞 take ... and ease ...。",
+            opts_trans: ["地點，斑點", "方法", "效果，生效", "特色"],
+            why: "止痛藥開始「發揮藥效」並緩解頭痛，固定片語為 take effect。",
+            trans: "David 吃了止痛藥後不久，藥效就開始發作，減輕了他劇烈的頭痛。"
+          }
+        },
+        {
+          id: "v7", no: 7,
+          stem: "Attracting runners from more than forty countries, this marathon has become a truly ___ event.",
+          options: ["weird", "international", "alert", "negative"],
+          ans: 1, answer: "international", pts: 2,
+          ex: {
+            clue: "吸引來自四十多個國家的跑者，這場馬拉松已成為一場真正的「國際性」賽事。",
+            words: "international [͵ɪntɚˋnæʃənəl] adj. 國際的；marathon n. 馬拉松；attract vt. 吸引",
+            grammar: "Attracting runners ... 為現在分詞構句表原因／主動修飾主詞 this marathon。",
+            opts_trans: ["怪異的", "國際性的", "警覺的", "負面的"],
+            why: "有四十多國選手參與，對應 international。",
+            trans: "這場馬拉松吸引了來自四十多個國家的跑者，已成為一場真正的國際盛會。"
+          }
+        },
+        {
+          id: "v8", no: 8,
+          stem: "（同義字）To graduate, Sarah must <u>complete</u> all the required courses before this semester（學期）ends.",
+          options: ["cheer", "finish", "expect", "follow"],
+          ans: 1, answer: "finish", pts: 2,
+          ex: {
+            clue: "畫底線字 complete（完成）與 finish（完成，修畢）同義。",
+            words: "complete [kəmˋplit] vt. 完成（SYN finish）；required course 必修課程；semester n. 學期",
+            grammar: "To graduate 不定詞放句首表目的。",
+            opts_trans: ["歡呼", "完成", "期待", "跟隨"],
+            why: "畢業前必須完成所有必修課，complete = finish。",
+            trans: "為了畢業，Sarah 必須在本學期結束前修完所有必修課程。"
+          }
+        },
+        {
+          id: "v9", no: 9,
+          stem: "（同義字）The images in this VR game are so <u>realistic</u> that players feel like they are really there.",
+          options: ["terrible", "popular", "lifelike", "ordinary"],
+          ans: 2, answer: "lifelike", pts: 2,
+          ex: {
+            clue: "畫底線字 realistic（逼真的，寫實的）與 lifelike（栩栩如生的）同義。",
+            words: "realistic [rɪəˋlɪstɪk] adj. 逼真的（SYN lifelike）；feel like + 子句 感覺好像……",
+            grammar: "so + adj. + that ... 如此……以致於……。",
+            opts_trans: ["糟糕的", "受歡迎的", "逼真的，栩栩如生的", "普通的"],
+            why: "玩家覺得身歷其境，代表畫面極為逼真，realistic = lifelike。",
+            trans: "這款虛擬實境遊戲中的畫面非常逼真，讓玩家感覺自己真的身在其中。"
+          }
+        },
+        {
+          id: "v10", no: 10,
+          stem: "（同義字）Thousands of car lovers flocked（群聚）to the annual（每年的）auto（汽車）<u>exhibition</u> to see the newest electric cars.",
+          options: ["show", "moment", "emotion", "billion"],
+          ans: 0, answer: "show", pts: 2,
+          ex: {
+            clue: "畫底線字 exhibition（展覽，展示會）與 show（展覽，表演）同義；auto exhibition = auto show（車展）。",
+            words: "exhibition [͵ɛksəˋbɪʃən] n. [C] 展覽（SYN show）；flock vi. 群聚；annual adj. 年度的",
+            grammar: "to see ... 不定詞片語表前往車展的目的。",
+            opts_trans: ["展覽，秀", "時刻", "情緒", "十億"],
+            why: "年度汽車展覽（auto exhibition）等同 auto show。",
+            trans: "數以千計的愛車人士湧入這場年度車展，一睹最新款電動車的風采。"
+          }
+        }
+      ]
+    },
+    {
+      id: "sec2",
+      shortTitle: "語法測驗",
+      title: "二、語法測驗",
+      subtitle: "每題 2 分，共 16 分（核心文法：until 時態、過去完成式、分詞修飾、非限定關代、虛受詞 it、強調句、What 感嘆句）",
+      type: "choice",
+      points: 16,
+      questions: [
+        {
+          id: "g11", no: 11,
+          stem: "Annie ___ practicing the song until she could play it without mistakes.",
+          options: ["not kept", "didn’t keep", "kept", "will keep"],
+          ans: 2, answer: "kept", pts: 2,
+          ex: {
+            clue: "語意為「持續練習這首歌直到能零失誤彈奏為止」，表動作持續到某過去時間點為止，須用肯定動詞且配合過去式 could 選 kept。",
+            words: "keep + V-ing 持續做……；without mistakes 沒有失誤地",
+            grammar: "肯定過去式 kept + until + 過去式子句（could play）。",
+            opts_trans: ["文法錯誤（缺助動詞）", "否定過去式（語意相反）", "肯定過去式（正確）", "未來式（時態不合）"],
+            why: "持續練習直到沒有錯誤為止，必須用肯定過去式 kept。",
+            trans: "Annie 持續練習這首歌，直到她能零失誤彈奏為止。"
+          }
+        },
+        {
+          id: "g12", no: 12,
+          stem: "Before the strong typhoon hit the island, we ___ for it.",
+          options: ["will prepare", "have already prepared", "was prepared", "had already prepared"],
+          ans: 3, answer: "had already prepared", pts: 2,
+          ex: {
+            clue: "Before + 過去式（hit）表示「在過去某時間點以前」，強調颱風登陸前就已完成準備，須用過去完成式 had already prepared。",
+            words: "prepare for ... 為……做準備；typhoon n. 颱風",
+            grammar: "Before + 過去式動詞, S + had + (already) + Vpp。",
+            opts_trans: ["未來式（錯）", "現在完成式（錯）", "單數過去被動（主詞與語態皆錯）", "過去完成式（正確）"],
+            why: "動作發生在過去事件（hit）之前，必須使用過去完成式 had already prepared。",
+            trans: "在強颱侵襲這座島嶼之前，我們就已經做好準備了。"
+          }
+        },
+        {
+          id: "g13", no: 13,
+          stem: "Students ___（參加）in the science fair must hand in their projects by Friday.",
+          options: ["participated", "participating", "they participate", "participate"],
+          ans: 1, answer: "participating", pts: 2,
+          ex: {
+            clue: "本句已有主要動詞 must hand in，學生主動「參加（participate in）」科展，故簡化 who participate 為現在分詞 participating 後位修飾。",
+            words: "participate in 參加；science fair 科展；hand in 繳交",
+            grammar: "N + V-ing（主動後位修飾名詞 Students）。",
+            opts_trans: ["過去分詞（被動，錯）", "現在分詞（主動修飾，正確）", "子句缺關代（錯）", "原形動詞（錯）"],
+            why: "participate in 為不及物動詞片語（無被動），且句中已有動詞 must hand in，選 participating。",
+            trans: "參加科學展覽的學生必須在星期五前繳交他們的作品。"
+          }
+        },
+        {
+          id: "g14", no: 14,
+          stem: "The Statue of Liberty ___ was a gift from France to the US, stands as a symbol of freedom.",
+          options: ["that", "which", ", which", ", who"],
+          ans: 2, answer: ", which", pts: 2,
+          ex: {
+            clue: "The Statue of Liberty（自由女神像）為專有名詞指涉明確，後方缺少關係代名詞且應使用非限定關係子句（前加逗號）；先行詞為物且非限定不可用 that，故選 , which。",
+            words: "Statue of Liberty 自由女神像；symbol n. 象徵；freedom n. 自由",
+            grammar: "專有名詞 + , which + V, + 主要動詞（非限定關係子句）。",
+            opts_trans: ["缺逗號且不可用於非限定", "缺逗號（專有名詞後須用非限定逗號隔開）", ", which（正確）", ", who 僅用於人"],
+            why: "句尾已有逗號閉合插入的補充說明子句，前面必須也有逗號配對且指物用 which，選 (C)。",
+            trans: "自由女神像，是法國送給美國的禮物，矗立作為自由的象徵。"
+          }
+        },
+        {
+          id: "g15", no: 15,
+          stem: "This website makes ___ easier for shoppers to compare prices.",
+          options: ["them", "it", "this", "that"],
+          ans: 1, answer: "it", pts: 2,
+          ex: {
+            clue: "虛受詞 it 句型：make + it（虛受詞）+ adj. + for sb. + to V（真受詞 to compare prices）。",
+            words: "compare vt. 比較；shopper n. 購物者",
+            grammar: "S + make + it + 比較級形容詞 + for 人 + to VR。",
+            opts_trans: ["複數代名詞（錯）", "虛受詞 it（正確）", "指示代名詞（錯）", "指示代名詞（錯）"],
+            why: "英文中虛受詞固定為 it。",
+            trans: "這個網站讓購物者更容易比較價格。"
+          }
+        },
+        {
+          id: "g16", no: 16,
+          stem: "The package ___ to the wrong apartment was passed on to the owner by a neighbor.",
+          options: ["delivered", "deliver", "delivering", "was delivered"],
+          ans: 0, answer: "delivered", pts: 2,
+          ex: {
+            clue: "主要動詞為 was passed on，包裹是「被送到」錯誤公寓的（被動），簡化 which was delivered 為過去分詞 delivered 後位修飾。",
+            words: "package n. 包裹；deliver vt. 遞送；pass on 轉交",
+            grammar: "N + Vpp（被動後位修飾名詞 The package）。",
+            opts_trans: ["過去分詞（被動，正確）", "原形動詞（錯）", "現在分詞（主動，錯）", "過去被動式（缺關代 which）"],
+            why: "包裹被誤送，且已有主要動詞 was passed on，選 delivered。",
+            trans: "被送到錯誤公寓的那個包裹由鄰居轉交給了失主。"
+          }
+        },
+        {
+          id: "g17", no: 17,
+          stem: "It was after midnight ___ the rescue team finally located the lost child.",
+          options: ["who", "which", "then", "that"],
+          ans: 3, answer: "that", pts: 2,
+          ex: {
+            clue: "分裂強調句：It is/was + [強調部分] + who/that + 其餘部分；被強調部分 after midnight（時間副詞片語，非人），故選 that。",
+            words: "midnight n. 午夜；rescue team 搜救隊；locate vt. 找到……的位置",
+            grammar: "It was + 時間介系詞片語 + that + S + V。",
+            opts_trans: ["僅用於強調人", "不可用於標準強調句", "副詞（無法連接子句）", "that（正確）"],
+            why: "強調時間副詞片語 after midnight，標準分裂強調句固定選 that。",
+            trans: "正是在午夜過後，搜救隊才終於找到了走失的孩子。"
+          }
+        },
+        {
+          id: "g18", no: 18,
+          stem: "___ terrible weather we had during the hike!",
+          options: ["How", "So", "What", "It’s"],
+          ans: 2, answer: "What", pts: 2,
+          ex: {
+            clue: "weather 為不可數名詞，感嘆句結構為 What + adj. + 不可數名詞 + S + V!（不加 a/an）。",
+            words: "terrible adj. 糟糕的；weather n. [U] 天氣；hike n. 健行",
+            grammar: "What + adj. + 不可數名詞 + S + V!。",
+            opts_trans: ["How 後接形容詞／副詞（不直接接名詞片語）", "非感嘆句開頭", "What（正確）", "無感嘆句結構"],
+            why: "後方為名詞片語 terrible weather，必須由 What 引導感嘆句。",
+            trans: "我們在健行期間遇到的天氣真是太糟糕了！"
+          }
+        }
+      ]
+    },
+    {
+      id: "sec3",
+      shortTitle: "綜合測驗",
+      title: "三、綜合測驗",
+      subtitle: "每題 2 分，共 10 分（依短文文意選出最適合空格的答案，點擊數字可跳轉詳解）",
+      type: "cloze",
+      points: 10,
+      passages: [
+        {
+          id: "p1",
+          title: "綜合測驗（第 19～23 題）",
+          text: "Our class decided to sell homemade cookies at the school fair this year. To attract more customers, our class leader suggested that we __19__ AI to design posters for our stall. The posters __20__ by AI showed colorful pictures of different kinds of cookies. We put them up around the school a few days before the fair. On the day of the event, many students came to our stall and told us that it was the posters __21__ had caught their attention. __22__, we sold all our cookies. After paying for the ingredients, we still made a good __23__. Thanks to AI and everyone’s hard work, our cookie sale was a great success!",
+          questions: [
+            {
+              id: "k19", no: 19,
+              options: ["used", "use", "to use", "using"],
+              ans: 1, answer: "use", pts: 2,
+              ex: {
+                clue: "suggest + that + S + (should) + 原形動詞，雖然主句動詞 suggested 為過去式，但從屬子句省略 should 後仍須填入原形動詞 use。",
+                words: "class leader 班長；stall n. 攤位；school fair 校慶園遊會",
+                grammar: "suggest that + S + (should) + VR（不受主句過去式時態影響）。",
+                opts_trans: ["過去式（錯）", "原形動詞（正確）", "不定詞（錯）", "動名詞（錯）"],
+                why: "套用建議類動詞後接 that 子句的假設原形規則，必選 use。",
+                trans: "為了吸引更多顧客，我們班長建議我們用 AI 為攤位設計海報。"
+              }
+            },
+            {
+              id: "k20", no: 20,
+              options: ["creating", "create", "created", "were created"],
+              ans: 2, answer: "created", pts: 2,
+              ex: {
+                clue: "本句主要動詞為 showed，海報是「被 AI 創作出來（by AI）」的，簡化 which were created 為過去分詞 created 後位修飾 posters。",
+                words: "create vt. 創作；colorful adj. 色彩繽紛的",
+                grammar: "N + Vpp（被動過去分詞片語後位修飾名詞 The posters）。",
+                opts_trans: ["現在分詞（主動，錯）", "原形動詞（錯）", "過去分詞（被動，正確）", "過去被動式（缺關代 which）"],
+                why: "有明確被動提示 by AI，且句中已有主要動詞 showed，選 created。",
+                trans: "由 AI 創作的海報展現了各種不同餅乾的繽紛圖片。"
+              }
+            },
+            {
+              id: "k21", no: 21,
+              options: ["that", "which", "who", "where"],
+              ans: 0, answer: "that", pts: 2,
+              ex: {
+                clue: "結構為分裂強調句 it was the posters ___ had caught their attention（正是那些海報吸引了他們的注意），標準強調句搭配 that。",
+                words: "catch one’s attention 吸引某人的注意",
+                grammar: "分裂強調句：It is/was + [強調名詞 the posters] + that + 其餘部分。",
+                opts_trans: ["that（強調句標準結構，正確）", "一般關代（非強調句首選）", "僅用於人", "關係副詞（地點）"],
+                why: "本句型為 It was ... that ... 強調句，應選標準搭配 (A) that。",
+                trans: "活動當天，許多學生來到我們攤位，告訴我們正是那些海報吸引了他們的注意。"
+              }
+            },
+            {
+              id: "k22", no: 22,
+              options: ["After all", "In general", "In other words", "In the end"],
+              ans: 3, answer: "In the end", pts: 2,
+              ex: {
+                clue: "總結義賣結果：「最後／最終（In the end），我們賣光了所有的餅乾」。",
+                words: "in the end 最後，終於；after all 畢竟；in general 一般而言；in other words 換句話說",
+                grammar: "In the end 置於句首加逗號，總結最終成果。",
+                opts_trans: ["畢竟", "一般來說", "換句話說", "最後，終於（正確）"],
+                why: "交代活動結尾所有餅乾售罄，選 (D) In the end。",
+                trans: "最後，我們賣光了所有的餅乾。"
+              }
+            },
+            {
+              id: "k23", no: 23,
+              options: ["priority", "profit", "paradise", "policy"],
+              ans: 1, answer: "profit", pts: 2,
+              ex: {
+                clue: "扣除食材成本後（After paying for the ingredients），我們仍然賺了一筆不錯的「利潤（profit）」（make a good profit）。",
+                words: "make a profit 獲利，賺取利潤；ingredient n. 食材，原料",
+                grammar: "make a good profit（獲得可觀的利潤）。",
+                opts_trans: ["優先事項", "利潤，收益（正確）", "天堂", "政策"],
+                why: "扣掉成本剩下的淨收益就是 profit。",
+                trans: "在支付食材費用後，我們仍然賺了一筆不錯的利潤。"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      id: "sec4",
+      shortTitle: "對話測驗",
+      title: "四、對話",
+      subtitle: "每題 3 分，共 15 分（根據對話選出最適當的答案）",
+      type: "choice",
+      points: 15,
+      questions: [
+        {
+          id: "d24", no: 24,
+          stem: "Kristina: Ryan messaged me and asked me to be his girlfriend.<br>Sunny: What? In a text? So, what did you reply?<br>Kristina: I said no, of course. But I politely replied, “___.”",
+          options: [
+            "I think you are my type",
+            "I don’t feel the same way",
+            "I have a crush on you",
+            "I have feelings for you"
+          ],
+          ans: 1, answer: "I don’t feel the same way", pts: 3,
+          ex: {
+            clue: "Kristina 說「我當然拒絕了（I said no, of course.）」，所以禮貌回覆的內容應是「我對你沒有同樣的感覺（I don’t feel the same way）」。",
+            words: "feel the same way 有同樣的感覺；be one’s type 是某人的菜；have feelings for sb. 對某人有好感",
+            grammar: "politely adv. 禮貌地（修飾動詞 replied）。",
+            opts_trans: ["我覺得你是我的菜", "我沒有同樣的感覺（正確）", "我暗戀你", "我對你有感覺"],
+            why: "唯有 (B) 表達婉拒告白的拒絕語意，其餘皆為喜歡對方。",
+            trans: "Kristina：Ryan 傳訊息給我，問我要不要當他女朋友。<br>Sunny：什麼？用傳簡訊的？那你回什麼？<br>Kristina：我當然拒絕了，但我很禮貌地回說：「我沒有同樣的感覺。」"
+          }
+        },
+        {
+          id: "d25", no: 25,
+          stem: "Amy: I got an email saying I won a Uniform-Invoice（統一發票）prize. But it asked me to click on a link to give them my details.<br>Kevin: ___, but that sounds like a scam. Don’t click on any link.<br>Amy: I know. I’ll check the official website first.",
+          options: [
+            "I totally agree with you",
+            "There’s no doubt",
+            "I could be wrong",
+            "I think so"
+          ],
+          ans: 2, answer: "I could be wrong", pts: 3,
+          ex: {
+            clue: "Kevin 提醒這可能是詐騙（scam），後面用 but 轉折，語氣客氣地先保留空間「我也有可能判斷錯誤（I could be wrong），但那聽起來像詐騙」。",
+            words: "scam n. [C] 詐騙；Uniform-Invoice 統一發票；official website 官方網站",
+            grammar: "could be wrong（有可能是錯的），用於委婉提出懷疑或警告。",
+            opts_trans: ["我完全同意你", "毫無疑問", "我可能是錯的（正確）", "我也這麼想"],
+            why: "只有 (C) 符合「先示弱保留＋but 提出警訊」的自然口語邏輯。",
+            trans: "Amy：我收到一封電子郵件說我中了統一發票獎，但要我點連結輸入個人資料。<br>Kevin：也許是我多慮了，但那聽起來像詐騙，別點任何連結。<br>Amy：我知道，我會先去官方網站查詢。"
+          }
+        },
+        {
+          id: "d26", no: 26,
+          stem: "Amelia: Sorry, Larry. I promised to help you with your report, but I have to leave early today.<br>Larry: ___ I can finish the rest by myself.<br>Amelia: Thanks for your understanding.",
+          options: [
+            "No worries.",
+            "I got the wrong brand.",
+            "That’s not what I expected.",
+            "Where did you hear that?"
+          ],
+          ans: 0, answer: "No worries.", pts: 3,
+          ex: {
+            clue: "Amelia 為提早離開道歉，Larry 接著說「剩下的我可以自己完成」，最後 Amelia 感謝他的體諒，可知 Larry 大度回答「沒關係（No worries.）」。",
+            words: "No worries. 別擔心／沒關係；the rest 其餘部分；understanding n. 體諒，理解",
+            grammar: "by myself 獨自地。",
+            opts_trans: ["沒關係，別擔心（正確）。", "我拿錯品牌了。", "這不是我預期的。", "你在哪裡聽到的？"],
+            why: "回應同事或同學道歉並自己接手完成報告，選 (A) 最友善自然。",
+            trans: "Amelia：抱歉 Larry，我答應要幫你做報告，但我今天必須提早走。<br>Larry：別擔心，剩下的我可以自己完成。<br>Amelia：謝謝你的體諒。"
+          }
+        },
+        {
+          id: "d27", no: 27,
+          stem: "Evan: Did you see who Jake brought to the exhibition yesterday?<br>Olivia: ___ Who was it?<br>Evan: His ex-girlfriend from high school, and they were totally acting like a couple.<br>Olivia: No way! I thought they stopped talking years ago.",
+          options: [
+            "Never mind.",
+            "I’ll go for it.",
+            "Let’s change the subject.",
+            "No, but you have my attention."
+          ],
+          ans: 3, answer: "No, but you have my attention.", pts: 3,
+          ex: {
+            clue: "Evan 問「你有看到 Jake 昨天帶誰去展覽嗎？」，Olivia 接著追問「是誰啊？（Who was it?）」，可見前面回答「沒有看到，但你成功引起我的好奇了（No, but you have my attention.）」。",
+            words: "have one’s attention 引起某人注意；ex-girlfriend 前女友；I’ll go for it. 我決定試試看。",
+            grammar: "stop + V-ing（停止做某事）。",
+            opts_trans: ["沒關係。", "我決定試試看。", "我們換個話題吧。", "沒有，但你引起我的興趣了（正確）。"],
+            why: "先回答沒看到（No），再表達好奇想聽八卦並追問 Who was it?，選 (D)。",
+            trans: "Evan：你有看到 Jake 昨天帶誰去看展覽嗎？<br>Olivia：沒有，但你成功引起我的注意了，是誰啊？<br>Evan：他高中的前女友，而且他們舉止完全像情侶一樣。<br>Olivia：不會吧！我以為他們好幾年前就不聯絡了。"
+          }
+        },
+        {
+          id: "d28", no: 28,
+          stem: "Bank Staff: Good morning, how can I help you today?<br>Mark: ___<br>Bank Staff: That sounds serious. Let me check your account first. We may need to freeze（凍結）your card for now to prevent（預防，阻止）any more payments.",
+          options: [
+            "I’d like to change my home address.",
+            "I got a payment message, but I didn’t buy anything.",
+            "Could you tell me where to pick up my order?",
+            "I’d like to apply for a new credit card with cashback."
+          ],
+          ans: 1, answer: "I got a payment message, but I didn’t buy anything.", pts: 3,
+          ex: {
+            clue: "銀行行員回覆「這聽起來很嚴重，我先查一下您的帳戶，我們可能需要先凍結卡片以防更多扣款」，可知 Mark 遇到了信用卡疑似被盜刷的問題。",
+            words: "freeze vt. 凍結（資產）；prevent vt. 預防，阻止；cashback n. 現金回饋",
+            grammar: "for now 暫時，目前。",
+            opts_trans: ["我想變更住家地址。", "我收到一則付款通知，但我什麼都沒買（正確）。", "請問在哪裡取貨？", "我想申請一張有現金回饋的新信用卡。"],
+            why: "收到未授權消費通知導致銀行要查帳並凍卡，只有 (B) 符合情境。",
+            trans: "銀行行員：早安，今天有什麼能為您服務的嗎？<br>Mark：我收到一則扣款訊息，但我根本沒有買任何東西。<br>銀行行員：這聽起來很嚴重，讓我先檢查您的帳戶，我們可能需要暫時凍結您的卡片，以防產生更多扣款。"
+          }
+        }
+      ]
+    },
+    {
+      id: "sec5a",
+      shortTitle: "閱讀 A",
+      title: "五、閱讀測驗（A 篇：第 29～31 題）",
+      subtitle: "每題 3 分，共 9 分（閱讀台灣勞動參與率短文與折線圖後作答）",
+      type: "cloze",
+      points: 9,
+      passages: [
+        {
+          id: "ra",
+          title: "<div class='rc-title'><span>Reading A｜台灣男女勞動參與率統計（2014–2023）</span></div><div class='rc-body'><p><i>Read the information and answer the following questions.</i></p><p>According to a government survey in Taiwan, the labor force participation rate（勞動參與率）of women increased from 50.64% in 2014 to 51.82% in 2023. In contrast, the rate for men stayed around 67% during these years.</p><p>Although the difference between men and women is getting smaller, women still have a much lower participation rate. According to government officials, one main reason is that women tend to take on more responsibilities at home. Many women leave their jobs to care for their children or other family members, and some do not return to work afterward. Today, more people believe that both men and women should share family responsibilities. However, the data shows that there is still a long way to go.</p><div class='chart-card'><svg viewBox='0 0 560 264' role='img' aria-label='Line chart of Labor Force Participation Rate in Taiwan from 2014 to 2023 showing Male Participation staying around 66.78% to 67.34% and Female Participation slowly increasing from 50.64% to 51.82%'><text x='280' y='20' text-anchor='middle' fill='#0f172a' font-size='14.5' font-weight='800' font-family='sans-serif'>Labor Force Participation Rate in Taiwan (2014–2023)</text><g transform='translate(142,35)' font-size='11' font-family='sans-serif' fill='#334155'><line x1='0' y1='5' x2='24' y2='5' stroke='#64748b' stroke-width='2'/><polygon points='12,1 16,5 12,9 8,5' fill='#64748b'/><text x='30' y='9' font-weight='600'>Male Participation(%)</text><line x1='164' y1='5' x2='188' y2='5' stroke='#a21caf' stroke-width='2'/><rect x='172.5' y='1.5' width='7' height='7' fill='#a21caf'/><text x='194' y='9' font-weight='600'>Female Participation(%)</text></g><g stroke='#cbd5e1' stroke-width='1'><line x1='52' y1='64' x2='538' y2='64'/><line x1='52' y1='91' x2='538' y2='91'/><line x1='52' y1='118' x2='538' y2='118'/><line x1='52' y1='145' x2='538' y2='145'/><line x1='52' y1='172' x2='538' y2='172'/><line x1='52' y1='199' x2='538' y2='199'/><line x1='52' y1='226' x2='538' y2='226' stroke='#64748b' stroke-width='1.4'/></g><g font-size='10.5' fill='#475569' text-anchor='end' font-family='monospace'><text x='46' y='68'>75</text><text x='46' y='95'>70</text><text x='46' y='122'>65</text><text x='46' y='149'>60</text><text x='46' y='176'>55</text><text x='46' y='203'>50</text><text x='46' y='230'>45</text></g><g font-size='10.5' fill='#334155' text-anchor='middle' font-family='sans-serif' font-weight='600'><text x='75' y='244'>2014</text><text x='124' y='244'>2015</text><text x='173' y='244'>2016</text><text x='222' y='244'>2017</text><text x='271' y='244'>2018</text><text x='320' y='244'>2019</text><text x='369' y='244'>2020</text><text x='418' y='244'>2021</text><text x='467' y='244'>2022</text><text x='516' y='244'>2023</text></g><polyline fill='none' stroke='#64748b' stroke-width='2.2' points='75,108.4 124,107.7 173,106.9 222,106.5 271,105.9 320,105.4 369,105.9 418,107.6 467,106.4 516,106.9'/><g fill='#475569'><polygon points='75,104.4 79,108.4 75,112.4 71,108.4'/><polygon points='124,103.7 128,107.7 124,111.7 120,107.7'/><polygon points='173,102.9 177,106.9 173,110.9 169,106.9'/><polygon points='222,102.5 226,106.5 222,110.5 218,106.5'/><polygon points='271,101.9 275,105.9 271,109.9 267,105.9'/><polygon points='320,101.4 324,105.4 320,109.4 316,105.4'/><polygon points='369,101.9 373,105.9 369,109.9 365,105.9'/><polygon points='418,103.6 422,107.6 418,111.6 414,107.6'/><polygon points='467,102.4 471,106.4 467,110.4 463,106.4'/><polygon points='516,102.9 520,106.9 516,110.9 512,106.9'/></g><g font-size='9.5' fill='#1e293b' text-anchor='middle' font-family='sans-serif' font-weight='700'><text x='75' y='98'>66.78</text><text x='124' y='97'>66.91</text><text x='173' y='96'>67.05</text><text x='222' y='96'>67.13</text><text x='271' y='95'>67.24</text><text x='320' y='94'>67.34</text><text x='369' y='95'>67.24</text><text x='418' y='97'>66.93</text><text x='467' y='96'>67.14</text><text x='516' y='96'>67.05</text></g><polyline fill='none' stroke='#a21caf' stroke-width='2.2' points='75,195.5 124,195.0 173,194.7 222,194.0 271,192.8 320,191.5 369,191.4 418,191.0 467,190.3 516,189.2'/><g fill='#a21caf'><rect x='71.5' y='192' width='7' height='7'/><rect x='120.5' y='191.5' width='7' height='7'/><rect x='169.5' y='191.2' width='7' height='7'/><rect x='218.5' y='190.5' width='7' height='7'/><rect x='267.5' y='189.3' width='7' height='7'/><rect x='316.5' y='188' width='7' height='7'/><rect x='365.5' y='187.9' width='7' height='7'/><rect x='414.5' y='187.5' width='7' height='7'/><rect x='463.5' y='186.8' width='7' height='7'/><rect x='512.5' y='185.7' width='7' height='7'/></g><g font-size='9.5' fill='#86198f' text-anchor='middle' font-family='sans-serif' font-weight='700'><text x='75' y='211'>50.64</text><text x='124' y='211'>50.74</text><text x='173' y='210'>50.8</text><text x='222' y='210'>50.92</text><text x='271' y='209'>51.14</text><text x='320' y='207'>51.39</text><text x='369' y='207'>51.41</text><text x='418' y='207'>51.49</text><text x='467' y='206'>51.61</text><text x='516' y='205'>51.82</text></g></svg><div class='chart-source'>(Source: Executive Yuan)</div></div></div>",
+          text: "",
+          questions: [
+            {
+              id: "r29", no: 29,
+              stem: "What can we learn from the information above?",
+              options: [
+                "The government is trying to improve workplace equality.",
+                "Women’s participation rates are increasing slowly.",
+                "Men’s participation rates are decreasing sharply.",
+                "Men and women face the same family responsibilities."
+              ],
+              ans: 1, answer: "Women’s participation rates are increasing slowly.", pts: 3,
+              ex: {
+                clue: "首段與圖表數據：女性勞參率從 2014 年 50.64% 緩慢上升至 2023 年 51.82%（十年間微幅增加約 1.18 個百分點），完全符合 (B) Women’s participation rates are increasing slowly.。",
+                words: "labor force participation rate 勞動參與率；in contrast 相較之下；sharply adv. 急遽地",
+                grammar: "現在進行式 are increasing 表趨勢變化。",
+                opts_trans: ["政府正努力改善職場平權（文中未提政府措施）。", "女性的勞動參與率正在緩慢上升（正確）。", "男性的參與率急遽下降（維持在 67% 左右）。", "男女面臨相同的家庭責任（女性仍承擔較多）。"],
+                why: "從 50.64% 逐年緩增至 51.82% 即為緩慢上升，選 (B)。",
+                trans: "從以上資訊我們可以得知什麼？→ 女性的勞動參與率正在緩慢上升。"
+              }
+            },
+            {
+              id: "r30", no: 30,
+              stem: "What happened to the gap between men’s and women’s participation rates from 2014 to 2023?",
+              options: [
+                "It disappeared completely.",
+                "It grew larger every year.",
+                "It became a little smaller.",
+                "It stayed exactly the same."
+              ],
+              ans: 2, answer: "It became a little smaller.", pts: 3,
+              ex: {
+                clue: "第二段首句：Although the difference between men and women is getting smaller, ...（差距正在變小）；對照數字 2014 年差距 16.14%、2023 年差距 15.23%，確實稍微縮小了。",
+                words: "gap n. 差距，鴻溝；disappear vi. 消失；completely adv. 完全地",
+                grammar: "become + 比較級形容詞（smaller）表漸變。",
+                opts_trans: ["完全消失了。", "每年都變得更大。", "稍微變小了一點（正確）。", "完全維持不變。"],
+                why: "男女差距僅微幅縮小（16.14% → 15.23%），故選 (C)。",
+                trans: "2014 年至 2023 年間，男女勞動參與率的差距發生了什麼變化？→ 稍微變小了一點。"
+              }
+            },
+            {
+              id: "r31", no: 31,
+              stem: "According to the passage, what is one main reason why women’s labor force participation rate is lower than men’s?",
+              options: [
+                "Women have fewer chances to receive an education.",
+                "Women often spend more time caring for their families.",
+                "Employers often prefer to hire men over women.",
+                "Women generally earn less money than men."
+              ],
+              ans: 1, answer: "Women often spend more time caring for their families.", pts: 3,
+              ex: {
+                clue: "第二段明確指出：one main reason is that women tend to take on more responsibilities at home. Many women leave their jobs to care for their children or other family members ...（承擔更多家庭照顧責任）。",
+                words: "take on 承擔；responsibility n. 責任；employer n. 雇主",
+                grammar: "tend to + VR（傾向於做……）。",
+                opts_trans: ["女性受教育的機會較少。", "女性常花更多時間照顧家庭（正確）。", "雇主偏好雇用男性勝過女性。", "女性普遍賺得比男性少。"],
+                why: "文中提到的主要原因就是女性須離職照顧子女或家人，選 (B)。",
+                trans: "根據本文，女性勞動參與率低於男性的主要原因之一是什麼？→ 女性經常花更多時間照顧家人。"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      id: "sec5b",
+      shortTitle: "閱讀 B",
+      title: "五、閱讀測驗（B 篇：第 32～34 題）",
+      subtitle: "每題 3 分，共 9 分（閱讀短文後作答，點擊空格數字可跳轉詳解）",
+      type: "cloze",
+      points: 9,
+      passages: [
+        {
+          id: "rb",
+          title: "Reading B｜失戀後的療癒與成長",
+          text: "Falling in love is one of the happiest experiences in life, but a breakup can be very painful. When a romantic relationship comes to an end, feeling sad, confused, or angry is a completely normal emotional reaction. Experts suggest that instead of hiding these difficult feelings, accepting them is the most important step toward healing.<br><br>Holding onto anger for too long only stops us from moving forward in life. Therefore, we should try to let go of negative emotions and turn to positive thinking. Embracing a hopeful mindset（思維模式）helps us realize that heartbreak is not the end, but a valuable chance to learn and grow.<br><br>In addition, some people enter our lives for only a short time yet teach us valuable life lessons. By reflecting（反思）on what we have learned from the relationship, such as respect, love, and understanding, we can gradually（逐漸地）recover from deep pain. In time（終究，遲早）, this meaningful experience will help us become wiser and better in the future. [ __34__ ]",
+          questions: [
+            {
+              id: "r32", no: 32,
+              stem: "What is the main idea of this passage?",
+              options: [
+                "Why breakups cause people so much pain.",
+                "How to avoid short-term relationships.",
+                "How accepting a breakup helps us heal and grow.",
+                "Why positive thinking can end all sadness."
+              ],
+              ans: 2, answer: "How accepting a breakup helps us heal and grow.", pts: 3,
+              ex: {
+                clue: "第一段建議「接納負面情緒是療癒最重要一步」，第二段提到「把心碎當作學習與成長的寶貴機會」，第三段說明「反思這段關係能讓我們逐漸康復並變得更智慧」，故全文主旨為接納分手如何幫助我們療癒與成長。",
+                words: "breakup n. 分手；heal vi./vt. 癒合，療癒；mindset n. 思維模式；reflect on 反思",
+                grammar: "accepting them 作主詞搭配單數動詞 is。",
+                opts_trans: ["為什麼分手帶給人們這麼多痛苦。", "如何避免短暫的戀情。", "接納分手如何幫助我們療癒並成長（正確）。", "為什麼正面思考能結束所有悲傷。"],
+                why: "完整涵蓋三段重點（接納情緒 → 療癒 → 學習成長），選 (C)。",
+                trans: "這篇文章的主旨是什麼？→ 接納分手如何幫助我們療癒與成長。"
+              }
+            },
+            {
+              id: "r33", no: 33,
+              stem: "According to the passage, what do experts recommend doing after a breakup?",
+              options: [
+                "Ignoring your anger and only focusing on positive thinking.",
+                "Talking to your friends, family, teachers, or a doctor.",
+                "Starting a new relationship quickly to forget the pain.",
+                "Accepting your feelings instead of trying to hide them."
+              ],
+              ans: 3, answer: "Accepting your feelings instead of trying to hide them.", pts: 3,
+              ex: {
+                clue: "第一段最後一句明確指出：Experts suggest that instead of hiding these difficult feelings, accepting them is the most important step toward healing.",
+                words: "recommend vt. 建議，推薦；instead of 代替，而不是；hide vt. 隱藏",
+                grammar: "instead of + V-ing（而不是……）。",
+                opts_trans: ["忽視你的憤怒並只專注於正面思考。", "跟朋友、家人、老師或醫生傾訴（文中未提）。", "趕快開始一段新戀情以忘記傷痛。", "接納自己的情緒而不是試圖隱藏它們（正確）。"],
+                why: "幾乎原句重現第一段專家建議內容，選 (D)。",
+                trans: "根據本文，專家建議分手後應該怎麼做？→ 接納自己的感受，而不是試圖隱藏它們。"
+              }
+            },
+            {
+              id: "r34", no: 34,
+              stem: "Which of the following is the best concluding sentence to fill in the blank?",
+              options: [
+                "However, getting over a breakup takes a very long time.",
+                "That is to say, every relationship plays a part in shaping our lives.",
+                "Therefore, respect is the only key to a lasting relationship.",
+                "In the end, hiding your feelings is the fastest way to heal."
+              ],
+              ans: 1, answer: "That is to say, every relationship plays a part in shaping our lives.", pts: 3,
+              ex: {
+                clue: "前兩句談到即使是短暫走進我們生命的人，也能教導寶貴的人生課題並讓我們成為更有智慧、更好的人；結尾句應承接這個正面總結「換句話說，每一段關係都在塑造我們的人生中扮演一份角色」。",
+                words: "that is to say 換句話說；play a part in 在……扮演角色；shape vt. 塑造",
+                grammar: "play a part in + V-ing（在……方面發揮作用）。",
+                opts_trans: ["然而，走出分手需要很長時間（與前句正向基調轉折不順）。", "換句話說，每段關係都在塑造我們的人生中扮演角色（正確）。", "因此，尊重是長久關係唯一的關鍵（過於狹隘）。", "最後，隱藏情緒是最快的療癒方法（與全文主張完全相反）。"],
+                why: "用 That is to say 總結「從關係中學習並變得更好」的脈絡，只有 (B) 完美銜接。",
+                trans: "下列哪個句子最適合填入空格作為結論句？→ 換句話說，每段關係都在塑造我們的人生中扮演著角色。"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      id: "sec6",
+      shortTitle: "翻譯填充",
+      title: "六、填充",
+      subtitle: "每格 2 分，共 8 分（依中文與提示字母完成片語）",
+      type: "fill",
+      points: 8,
+      questions: [
+        {
+          id: "f35", no: 35,
+          cn: "Jack 故意把手機留在家裡，好讓自己能專心在圖書館唸書。",
+          en: "Jack left his phone at home ((0)) ((1)) so that he could focus on studying in the library.",
+          blanks: [
+            {label: "", ans: "on", accept: ["on"]},
+            {label: "(p)", ans: "purpose", accept: ["purpose"]}
+          ],
+          pts: 2,
+          ex: {
+            clue: "固定片語「故意地」為 on purpose。",
+            words: "on purpose 故意地；focus on 專注於；so that 以便，為了",
+            grammar: "so that + S + could + VR（表目的）。",
+            trans: "Jack 故意把手機留在家裡，好讓自己能專心在圖書館唸書。"
+          }
+        },
+        {
+          id: "f36", no: 36,
+          cn: "如果你願意嘗試不同的活動，就可能發現興趣真正所在。",
+          en: "If you are ((0)) ((1)) to try different activities, you may find something you really enjoy.",
+          blanks: [
+            {label: "(w)", ans: "willing", accept: ["willing"]},
+            {label: "", ans: "to", accept: ["to"]}
+          ],
+          pts: 2,
+          ex: {
+            clue: "第三課核心片語「願意做某事」為 be willing to + VR。",
+            words: "be willing to + VR 願意做……；activity n. [C] 活動",
+            grammar: "If 條件子句搭配 are willing to + 原形動詞 try。",
+            trans: "如果你願意嘗試不同的活動，你可能會發現自己真正喜歡的事物。"
+          }
+        }
+      ]
+    },
+    {
+      id: "sec7a",
+      shortTitle: "句型練習",
+      title: "七、句型練習（第 37～39 題）",
+      subtitle: "每題 3 分，共 9 分（句子重組、as long as 合併與假設語氣改寫）",
+      type: "sentence",
+      points: 9,
+      questions: [
+        {
+          id: "s37", no: 37,
+          task: "one is shy, / Grace has / another is energetic, / and the other is lazy / three cats:（句子重組）",
+          answer: "Grace has three cats: one is shy, another is energetic, and the other is lazy.",
+          accept: [
+            "Grace has three cats: one is shy, another is energetic, and the other is lazy."
+          ],
+          pts: 3,
+          ex: {
+            clue: "三者限定列舉句型：one ..., another ..., and the other ...。先寫主句 Grace has three cats:，再依序填入三隻貓的個性。",
+            words: "energetic adj. 精力充沛的；shy adj. 害羞的；lazy adj. 懶惰的",
+            grammar: "三者（限定數量 3）：one → another → and the other。",
+            trans: "Grace 養了三隻貓：一隻很害羞，另一隻精力充沛，還有一隻很懶惰。"
+          }
+        },
+        {
+          id: "s38", no: 38,
+          task: "You can return these shoes within seven days. / You keep your receipt.（用 as long as 合併）",
+          answer: "As long as you keep your receipt, you can return these shoes within seven days.",
+          accept: [
+            "As long as you keep your receipt, you can return these shoes within seven days.",
+            "You can return these shoes within seven days as long as you keep your receipt."
+          ],
+          pts: 3,
+          ex: {
+            clue: "as long as（只要）引導條件子句（you keep your receipt），可置於句首加逗號，或置於主要子句後（不加逗號）。",
+            words: "as long as 只要；receipt n. 收據，發票；within seven days 七天內",
+            grammar: "As long as + 現在簡單式條件子句, 主要子句。",
+            trans: "只要你保留收據，你就能在七天內退還這雙鞋。"
+          }
+        },
+        {
+          id: "s39", no: 39,
+          task: "I don’t have a car, so I need to take the crowded subway to work every morning.（用假設語氣 If …改寫）",
+          answer: "If I had a car, I wouldn’t need to take the crowded subway to work every morning.",
+          accept: [
+            "If I had a car, I wouldn't need to take the crowded subway to work every morning.",
+            "If I had a car, I would not need to take the crowded subway to work every morning."
+          ],
+          pts: 3,
+          ex: {
+            clue: "原句為現在事實（沒有車所以需要搭擁擠的地鐵），改寫為與現在事實相反的假設語氣：If I had a car,（由否定變肯定過去式），主要子句改為否定假設 I wouldn’t need to take the crowded subway to work every morning.。",
+            words: "crowded adj. 擁擠的；subway n. 地鐵",
+            grammar: "與現在事實相反假設：If + S + 過去式 (had), S + would/could + not + VR。",
+            trans: "如果我有一輛車，我就不必每天早上搭擁擠的地鐵去上班了。"
+          }
+        }
+      ]
+    },
+    {
+      id: "sec7b",
+      shortTitle: "中譯英",
+      title: "七、中譯英（第 40 題）",
+      subtitle: "每題 4 分，共 4 分（套用 not ... until ... 翻譯完整英文句子）",
+      type: "sentence",
+      points: 4,
+      questions: [
+        {
+          id: "s40", no: 40,
+          task: "這家連鎖餐廳（restaurant chain）直到 2025 年才開了第一家分店。（中譯英）",
+          answer: "This restaurant chain didn’t open its first branch until 2025.",
+          accept: [
+            "This restaurant chain didn't open its first branch until 2025.",
+            "This restaurant chain did not open its first branch until 2025."
+          ],
+          pts: 4,
+          ex: {
+            clue: "第四課核心句型「直到……才……」為 not ... until ...；2025 年為過去事件，用過去否定式 didn’t open its first branch until 2025.。",
+            words: "restaurant chain 連鎖餐廳；branch n. [C] 分店；not ... until ... 直到……才……",
+            grammar: "S + didn’t + VR + until + 過去時間。",
+            trans: "這家連鎖餐廳直到 2025 年才開了第一家分店。"
+          }
+        }
+      ]
+    }
+  ]
+};
+</script>
+<script src="../assets/exam-engine.js"></script>
+</body>
+</html>
