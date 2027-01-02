@@ -1,0 +1,512 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>L06 課本習題｜My Comic-Con Adventures｜翰林技英 Choice 第四冊</title>
+<link rel="stylesheet" href="../assets/exam-engine.css">
+<style>
+  .sec-head .sub.rc-wrap { flex-basis: 100%; order: 3; margin-top: 8px; }
+  .rc-card { display: block; background: #fff; border: 1.5px solid var(--accent-border); border-radius: 12px; padding: 16px; color: #1e293b; font-size: 14px; line-height: 1.65; }
+  .rc-intro { display: block; font-size: 14.5px; margin-bottom: 12px; color: #0f172a; font-weight: 500; }
+  .rc-split { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.08fr); gap: 14px; align-items: stretch; }
+  .ig-card { display: flex; flex-direction: column; border: 1.5px solid #cbd5e1; border-radius: 12px; overflow: hidden; background: #fff; }
+  .ig-photo { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px; padding: 18px 14px; background: linear-gradient(135deg, #1e293b 0%, #334155 55%, #0f172a 100%); color: #f8fafc; text-align: center; }
+  .ig-photo-badge { display: inline-flex; align-items: center; gap: 6px; font-size: 12px; font-weight: 700; padding: 3px 10px; border-radius: 999px; background: rgba(255,255,255,.14); color: #e2e8f0; letter-spacing: .04em; }
+  .ig-photo-title { display: block; font-size: 15px; font-weight: 800; color: #fff; }
+  .ig-photo-sub { display: block; font-size: 12px; color: #cbd5e1; }
+  .ig-bar { display: flex; align-items: center; justify-content: space-between; padding: 9px 12px; border-bottom: 1px solid #e2e8f0; background: #f8fafc; }
+  .ig-user { display: inline-flex; align-items: center; gap: 8px; font-weight: 700; font-size: 13px; color: #0f172a; }
+  .ig-avatar { display: inline-flex; align-items: center; justify-content: center; width: 26px; height: 26px; border-radius: 999px; background: #991b1b; color: #fff; font-size: 10px; font-weight: 800; letter-spacing: .03em; }
+  .ig-icons { display: inline-flex; gap: 8px; font-size: 14px; color: #ef4444; }
+  .ig-body { display: block; padding: 12px 14px; font-size: 13.5px; line-height: 1.65; color: #1e293b; }
+  .ig-body-title { display: block; font-weight: 800; color: #0f172a; margin-bottom: 4px; }
+  .ig-link { color: #0284c7; text-decoration: underline; font-weight: 600; }
+  .reg-card { display: flex; flex-direction: column; border: 1.5px solid #86efac; border-radius: 12px; overflow: hidden; background: #f0fdf4; }
+  .reg-head { display: block; background: #4d7c5b; color: #fff; font-weight: 800; font-size: 14.5px; text-align: center; padding: 9px 12px; }
+  .reg-grid { display: flex; flex-direction: column; flex: 1; background: #fff; }
+  .reg-row { display: grid; grid-template-columns: 118px 1fr; border-top: 1px solid #dcfce7; }
+  .reg-row:first-child { border-top: 0; }
+  .reg-k { display: flex; align-items: center; padding: 8px 11px; background: #ecfdf5; color: #166534; font-weight: 700; font-size: 13px; border-right: 1px solid #dcfce7; }
+  .reg-v { display: flex; flex-direction: column; justify-content: center; padding: 8px 12px; color: #0f172a; font-size: 13.5px; line-height: 1.55; }
+  .reg-chk { display: block; margin: 2px 0; }
+  .reg-chk.on { font-weight: 700; color: #15803d; }
+  .rc-note { display: block; font-size: 12.5px; color: #64748b; margin-top: 10px; border-top: 1px dashed #cbd5e1; padding-top: 6px; }
+  @media (max-width: 680px) {
+    .rc-split { grid-template-columns: 1fr; }
+  }
+  @media (max-width: 440px) {
+    .reg-row { grid-template-columns: 1fr; }
+    .reg-k { border-right: 0; border-bottom: 1px solid #dcfce7; padding: 6px 10px; }
+  }
+</style>
+</head>
+<body>
+<div id="exam-root"></div>
+<script>
+"use strict";
+window.EXAM_META = {
+  unit: "L06",
+  unitEn: "My Comic-Con Adventures",
+  unitZh: "我的動漫展冒險｜課本 Exercises 互動練習（含 IG 活動公告／報名表閱讀挑戰與四類詳解）",
+  badge: "Lesson 6｜115下 技高英文 Choice 版（四）課本習題 p.155–157",
+  theme: "fuchsia",
+  mode: "standard",
+  gateKey: null,
+  homeUrl: "../index.html",
+  configUrl: "../config.json",
+  sourceNote: "題目來源：翰林出版 115 下技高英文 Choice 版（四）課本 Exercises p.155–157。本頁面為互動教學練習教材，僅供課堂使用。"
+};
+
+window.DATA = {
+  num: 6,
+  en: "My Comic-Con Adventures",
+  zh: "課本習題 Exercises",
+  sections: [
+    {
+      id: "sec1a",
+      shortTitle: "字彙 1–5",
+      title: "1. Vocabulary（第 1–5 題）",
+      subtitle: "依文意與首尾字母提示填入最適當的單字（每題 5 分，共 25 分；與第 6 題合佔 30%）",
+      type: "word",
+      points: 25,
+      questions: [
+        {
+          id: "v1", no: 1,
+          sent: "Sam wore a <span class='hint'>c e</span> that made him look like a character in an anime series.",
+          answer: "costume", accept: ["costume"], pts: 5,
+          ex: {
+            clue: "Sam 穿了一套「服裝」，讓他看起來像動畫系列中的角色；前有不定冠詞 a，填入單數名詞。",
+            words: "costume [ˋkɑstjum] n. [C] （特殊場合或活動所穿的）服裝；character n. 角色；anime series 動畫系列",
+            grammar: "that made him look like ... 為修飾 a costume 的關係子句；make + O + VR（使……看起來像）。",
+            trans: "Sam 穿了一套讓他看起來像某部動畫系列角色的服裝。"
+          }
+        },
+        {
+          id: "v2", no: 2,
+          sent: "A typical Korean drama has sixteen <span class='hint'>e es</span> per season.",
+          answer: "episodes", accept: ["episodes"], pts: 5,
+          ex: {
+            clue: "一部典型的韓劇每一季有十六「集」；前面有複數數量 sixteen 且字尾提示 es，填入複數形 episodes。",
+            words: "episode [ˋɛpə͵sod] n. [C] （節目、故事等的）一集；typical adj. 典型的；Korean drama 韓劇；per season 每一季",
+            grammar: "sixteen + 複數可數名詞 episodes。",
+            trans: "一部典型的韓劇每一季有十六集。"
+          }
+        },
+        {
+          id: "v3", no: 3,
+          sent: "There was an exciting <span class='hint'>a e</span> in the stadium as the basketball game was about to begin.",
+          answer: "atmosphere", accept: ["atmosphere"], pts: 5,
+          ex: {
+            clue: "籃球賽即將開始時，體育館裡瀰漫著令人興奮的「氣氛／氛圍」，首尾字母為 a、e。",
+            words: "atmosphere [ˋætməs͵fɪr] n. [U, sing.] 氛圍，氣氛；stadium n. 體育館；be about to VR 即將……",
+            grammar: "There was + an exciting atmosphere（單數）；as 引導時間副詞子句表「當……的時候」。",
+            trans: "當籃球比賽即將開始時，體育館內充滿了令人興奮的氣氛。"
+          }
+        },
+        {
+          id: "v4", no: 4,
+          sent: "This phone <span class='hint'>f es</span> a high-quality camera and is popular with teenagers.",
+          answer: "features", accept: ["features"], pts: 5,
+          ex: {
+            clue: "這支手機「以……為特色／配備」高品質相機，主詞 This phone 為第三人稱單數且為現在式（與 is 並列），動詞加 s 填 features。",
+            words: "feature [ˋfitʃɚ] vt. 以……為特色；high-quality adj. 高品質的；be popular with 受……歡迎",
+            grammar: "This phone features ... and is ...（對等連接詞 and 連接兩個現在式單數動詞）。",
+            trans: "這支手機主打高品質相機，深受青少年歡迎。"
+          }
+        },
+        {
+          id: "v5", no: 5,
+          sent: "Our company is going to expand into <span class='hint'>i l</span> markets by opening offices in North America and Europe.",
+          answer: "international", accept: ["international"], pts: 5,
+          ex: {
+            clue: "公司打算在北美和歐洲開設辦公室，進軍「國際」市場，首尾字母為 i、l。",
+            words: "international [͵ɪntɚˋnæʃənḷ] adj. 國際的（SYN global）；expand into 擴展進入；market n. 市場",
+            grammar: "形容詞 international 修飾複數名詞 markets；by + V-ing（藉由……）。",
+            trans: "我們公司打算藉由在北美洲和歐洲開設辦事處來拓展國際市場。"
+          }
+        }
+      ]
+    },
+    {
+      id: "sec1b",
+      shortTitle: "字彙 6",
+      title: "1. Vocabulary（第 6 題）",
+      subtitle: "選出最接近底線字義的選項（5 分）",
+      type: "choice",
+      points: 5,
+      questions: [
+        {
+          id: "v6", no: 6,
+          stem: "This area is a <u>paradise</u> for wild animals because the government has put a lot of effort into protecting it.",
+          options: ["disease", "passion", "discovery", "heaven"],
+          ans: 3, answer: "heaven", pts: 5,
+          ex: {
+            clue: "政府致力保護此區，使這裡成為野生動物的「天堂，樂園（paradise）」，同義字為 heaven。",
+            words: "paradise [ˋpærə͵daɪs] n. [C] 天堂，樂園（SYN heaven）；put effort into + V-ing 致力於……",
+            grammar: "because 引導原因副詞子句；put a lot of effort into protecting it（into 為介系詞後接 V-ing）。",
+            opts_trans: ["疾病", "熱情", "發現", "天堂，樂園"],
+            why: "唯有 (D) heaven 與 paradise 意義相近，符合動物保護區的正面語意。",
+            trans: "這個地區是野生動物的天堂，因為政府投入了大量心力保護它。"
+          }
+        }
+      ]
+    },
+    {
+      id: "sec2",
+      shortTitle: "語法測驗",
+      title: "2. Grammar 語法測驗",
+      subtitle: "選擇最適合填入空格的答案，以完成該英文句子（每題 4 分，共 20 分）",
+      type: "choice",
+      points: 20,
+      questions: [
+        {
+          id: "g1", no: 1,
+          stem: "Sandy finds it difficult ___ up early in the morning.",
+          options: ["wake", "to wake", "wakes", "waking"],
+          ans: 1, answer: "to wake", pts: 4,
+          ex: {
+            clue: "本課核心句型 1「虛受詞 it」：S + find + it + adj. + to V，真受詞須用不定詞 to wake。",
+            words: "wake up 醒來，起床；early in the morning 一大早",
+            grammar: "Sandy finds it（虛受詞）difficult（受詞補語）to wake up ...（真受詞）。",
+            opts_trans: ["原形動詞", "不定詞（正確）", "第三人稱單數動詞", "動名詞／現在分詞"],
+            why: "虛受詞 it 代替的真受詞置於句尾時，須用不定詞片語 to V（或 that 子句）。",
+            trans: "Sandy 覺得早上早起很困難。"
+          }
+        },
+        {
+          id: "g2", no: 2,
+          stem: "___ a great play! The player jumped really high to catch the ball.",
+          options: ["Such", "What", "How", "So"],
+          ans: 1, answer: "What", pts: 4,
+          ex: {
+            clue: "感嘆詞後方接名詞片語「a great play」（a + adj. + 單數名詞），感嘆句須用 What。",
+            words: "play n. [C] （比賽中的）一次精彩表現／戰術；catch the ball 接住球",
+            grammar: "本課句型 2 感嘆句：What (+ a/an + adj.) + N (+ S + V)!",
+            opts_trans: ["Such 不用於感嘆句首", "What + a/an + adj. + 單數名詞（正確）", "How 後接形容詞或副詞，不接 a + N", "So 不用於此感嘆句結構"],
+            why: "看到不定冠詞 a 與名詞 play 構成的名詞片語，感嘆句應選 (B) What。",
+            trans: "真是精彩的一記好球啊！那名球員跳得真高才接到球。"
+          }
+        },
+        {
+          id: "g3", no: 3,
+          stem: "How ___ the boy answered that math question! He must be smart.",
+          options: ["an easy", "is easily", "easy", "easily"],
+          ans: 3, answer: "easily", pts: 4,
+          ex: {
+            clue: "後方結構為 the boy answered that math question（一般動詞 answered），需要副詞 easily 修飾動詞 answered。",
+            words: "easily adv. 輕易地；math question 數學題；smart adj. 聰明的",
+            grammar: "How + adv. + S + V!（感嘆句中副詞修飾一般動詞）。",
+            opts_trans: ["名詞片語（不可接在 How 後）", "多餘的 be 動詞 is", "形容詞（不能修飾一般動詞 answered）", "副詞（正確修飾 answered）"],
+            why: "句中動詞為一般動詞 answered（非連綴動詞），故 How 後須接副詞 easily。",
+            trans: "那個男孩回答那道數學題目回答得多麼輕鬆啊！他一定很聰明。"
+          }
+        },
+        {
+          id: "g4", no: 4,
+          stem: "The heavy snow made ___ hard to walk safely on the road.",
+          options: ["it", "them", "us", "this"],
+          ans: 0, answer: "it", pts: 4,
+          ex: {
+            clue: "句尾有真受詞不定詞 to walk safely on the road，因此 make 後方的虛受詞固定只能使用 it。",
+            words: "heavy snow 大雪；safely adv. 安全地",
+            grammar: "S + make + it + adj. + to V（虛受詞 it 句型）。",
+            opts_trans: ["虛受詞 it（正確）", "代名詞受格（無法代表後方不定詞）", "代名詞受格（同上）", "指示代名詞（不可作虛受詞）"],
+            why: "英語中只有 it 能擔任形式上的虛受詞，代表後方的不定詞片語。",
+            trans: "這場大雪讓人在路上安全行走變得很困難。"
+          }
+        },
+        {
+          id: "g5", no: 5,
+          stem: "We couldn’t take our eyes off the show. ___ amazing it was!",
+          options: ["What", "Such", "How", "So"],
+          ans: 2, answer: "How", pts: 4,
+          ex: {
+            clue: "空格後緊接形容詞 amazing（沒有名詞），接著接主詞＋be 動詞 it was!，故感嘆詞選 How。",
+            words: "take one’s eyes off ... 把視線從……移開；amazing adj. 令人驚嘆的",
+            grammar: "How + adj. + S + be!（感嘆句）。",
+            opts_trans: ["What 後須接名詞", "Such 不用於感嘆句首", "How + 形容詞 + 主詞 + be（正確）", "So 不用於此感嘆句首"],
+            why: "amazing 為形容詞且後面沒有名詞，感嘆句固定用 How。",
+            trans: "我們完全無法將視線從這場表演移開。它真是太精彩了！"
+          }
+        }
+      ]
+    },
+    {
+      id: "sec3",
+      shortTitle: "綜合測驗",
+      title: "3. Cloze 綜合測驗",
+      subtitle: "依照短文文意，選出一個最適合該空格的答案（每題 4 分，共 20 分）",
+      type: "cloze",
+      points: 20,
+      passages: [
+        {
+          id: "p1",
+          title: "SDCC vs. Taipei Comic Exhibition",
+          text: "Comic-cons create unique experiences for fans with different interests. While some comic conventions focus on Western comics, __1__ highlight manga and anime. For example, San Diego Comic-Con focuses on superhero comics and Hollywood movies. Cosplayers __2__ as characters like Spider-Man. __3__, the Taipei Comic Exhibition is all about manga and anime. Many stalls sell products from popular Japanese __4__ and manga series. Fans won’t have difficulty __5__ something to buy. In short, both events are worth visiting.",
+          questions: [
+            {
+              id: "c1", no: 1,
+              options: ["the other", "another", "other", "others"],
+              ans: 3, answer: "others", pts: 4,
+              ex: {
+                clue: "不限定總數的情況下對比不同動漫展：「一些（some ...）聚焦歐美漫畫，而另一些（others）則主打日本漫畫與動畫」，且後方動詞為複數 highlight。",
+                words: "highlight vt. 強調，突顯；Western comics 西方／歐美漫畫",
+                grammar: "While some ..., others ...（不限定範圍的「一些……，而另一些……」）。",
+                opts_trans: ["（兩者中）剩下的那一個", "（三者以上）另一個（單數）", "其他的（形容詞，後須接名詞）", "另一些（複數代名詞，正確）"],
+                why: "空格作主詞且搭配複數動詞 highlight，表不限定範圍的「其他動漫展」，選 (D) others。",
+                trans: "當一些動漫展聚焦於歐美漫畫時，另一些則以日本漫畫與動畫為亮點。"
+              }
+            },
+            {
+              id: "c2", no: 2,
+              options: ["dress up", "look out for", "check out", "break down"],
+              ans: 0, answer: "dress up", pts: 4,
+              ex: {
+                clue: "角色扮演者（Cosplayers）「裝扮成（dress up as）」像蜘蛛人這樣的角色。",
+                words: "dress up (as ...) 裝扮（成……）；look out for 密切注意；check out 察看；break down 分解／故障",
+                grammar: "dress up as + 角色名詞。",
+                opts_trans: ["裝扮，盛裝打扮", "密切注意", "察看，造訪", "故障，分解"],
+                why: "搭配後方的 as characters like Spider-Man，語意為「裝扮成」，選 (A) dress up。",
+                trans: "角色扮演者會裝扮成像是蜘蛛人這類的角色。"
+              }
+            },
+            {
+              id: "c3", no: 3,
+              options: ["Therefore", "In the end", "By contrast", "As a result"],
+              ans: 2, answer: "By contrast", pts: 4,
+              ex: {
+                clue: "前文講聖地牙哥動漫展以超級英雄漫畫與好萊塢電影為主，此句轉而介紹台北漫畫博覽會完全圍繞日本動漫，前後形成「對比」。",
+                words: "by contrast 相較之下（SYN in contrast）；therefore 因此；in the end 最後；as a result 結果",
+                grammar: "By contrast, + 子句（句首轉折副詞片語，表對比）。",
+                opts_trans: ["因此（因果）", "最後（時間順序）", "相較之下（對比，正確）", "結果（因果）"],
+                why: "比較兩個活動內容的差異，應選表對比關係的本課片語 (C) By contrast。",
+                trans: "相較之下，台北漫畫博覽會完全圍繞著日本漫畫與動畫。"
+              }
+            },
+            {
+              id: "c4", no: 4,
+              options: ["globes", "celebrations", "adventures", "animations"],
+              ans: 3, answer: "animations", pts: 4,
+              ex: {
+                clue: "攤位販售來自日本熱門「動畫（animations）」和漫畫系列的周邊商品。",
+                words: "animation [͵ænəˋmeʃən] n. [C, U] 動畫（片）；stall n. 攤位；globe n. 地球；celebration n. 慶祝活動；adventure n. 冒險",
+                grammar: "popular Japanese animations and manga series（對等名詞片語作介系詞 from 的受詞）。",
+                opts_trans: ["地球", "慶祝活動", "冒險", "動畫（正確）"],
+                why: "與 manga series 並列且屬於動漫展攤位商品來源的字彙為 (D) animations。",
+                trans: "許多攤位販售來自熱門日本動畫與漫畫系列的商品。"
+              }
+            },
+            {
+              id: "c5", no: 5,
+              options: ["find", "finding", "found", "to find"],
+              ans: 1, answer: "finding", pts: 4,
+              ex: {
+                clue: "本課核心句型 4：have difficulty (in) + V-ing（做……有困難），此處為否定 won’t have difficulty finding（不難找到）。",
+                words: "have difficulty (in) V-ing 做……有困難；be worth V-ing 值得……",
+                grammar: "won’t have difficulty + V-ing（省略介系詞 in 的動名詞結構）。",
+                opts_trans: ["原形動詞", "動名詞（正確）", "過去式／過去分詞", "不定詞"],
+                why: "have difficulty 後接動名詞 V-ing，選 (B) finding。",
+                trans: "粉絲們不難找到想買的東西。"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      id: "sec4a",
+      shortTitle: "句型填充",
+      title: "4. Sentences — Guided Translation（填充）",
+      subtitle: "依中文與字首提示完成句子（每格 2 分，共 6 分）",
+      type: "fill",
+      points: 6,
+      questions: [
+        {
+          id: "f1", no: 1,
+          cn: "這兩個計畫看起來類似，但實際上沒有共同點。",
+          en: "The two plans look similar, but they actually ((0)) nothing ((1)) ((2)).",
+          blanks: [
+            {label: "", ans: "have", accept: ["have"]},
+            {label: "", ans: "in", accept: ["in"]},
+            {label: "(c)", ans: "common", accept: ["common"]}
+          ],
+          pts: 2,
+          ex: {
+            clue: "本課核心片語 have ... in common（有……共同點），表「沒有共同點」即 have nothing in common。",
+            words: "have ... in common 有……共同點；have nothing in common 毫無共同點；actually adv. 實際上",
+            grammar: "複數主詞 they + 現在式動詞 have + nothing + in common。",
+            trans: "這兩個計畫看起來類似，但實際上沒有共同點。"
+          }
+        }
+      ]
+    },
+    {
+      id: "sec4b",
+      shortTitle: "重組翻譯",
+      title: "4. Sentences — Reordering & Translation",
+      subtitle: "句子重組（4 分）與中譯英（每題 5 分，共 10 分）；本大題合計 14 分",
+      type: "sentence",
+      points: 14,
+      questions: [
+        {
+          id: "s1", no: 1,
+          task: "【句子重組】as soon as / Please / that problem / you can / cope with",
+          answer: "Please cope with that problem as soon as you can.",
+          accept: ["Please cope with that problem as soon as you can."],
+          pts: 4,
+          ex: {
+            clue: "祈使句以 Please 開頭，接動詞片語 cope with that problem，句尾接本課片語 as soon as you can。",
+            words: "cope with 處理，應付；as soon as one can 盡可能快",
+            grammar: "Please + VR + 受詞 + as soon as you can（句型 3 盡可能……）。",
+            trans: "請盡快處理那個問題。"
+          }
+        },
+        {
+          id: "s2", no: 2,
+          task: "【中譯英】那是一場多麼令人興奮的比賽啊！(How / What ...)（Hint：How 和 What 後面接的詞性不同）",
+          answer: "What an exciting game that is!",
+          accept: [
+            "What an exciting game that is!",
+            "What an exciting game that was!",
+            "What an exciting game it is!",
+            "What an exciting game!",
+            "What an exciting match that is!",
+            "What an exciting match that was!",
+            "How exciting that game is!",
+            "How exciting that game was!",
+            "How exciting the game is!",
+            "How exciting the game was!",
+            "How exciting that match is!",
+            "How exciting that match was!"
+          ],
+          pts: 5,
+          ex: {
+            clue: "可用 What 引導名詞片語（What an exciting game that is!）或用 How 引導形容詞（How exciting that game is!）。",
+            words: "exciting adj. 令人興奮的；game / match n. 比賽",
+            grammar: "感嘆句雙寫法：What + a/an + adj. + N + S + be! 或 How + adj. + S + be!。",
+            trans: "那是一場多麼令人興奮的比賽啊！"
+          }
+        },
+        {
+          id: "s3", no: 3,
+          task: "【中譯英】聽音樂讓我很難專注在回家功課上。（S + make it adj. for sb. to V）",
+          answer: "Listening to music makes it hard for me to focus on my homework.",
+          accept: [
+            "Listening to music makes it hard for me to focus on my homework.",
+            "Listening to music makes it difficult for me to focus on my homework.",
+            "Listening to music makes it hard for me to concentrate on my homework.",
+            "Listening to music makes it difficult for me to concentrate on my homework.",
+            "Listening to music makes it hard for me to focus on homework.",
+            "Listening to music makes it difficult for me to focus on homework."
+          ],
+          pts: 5,
+          ex: {
+            clue: "動名詞片語 Listening to music 當主詞（視為單數，動詞用 makes），後接虛受詞 it hard/difficult for me to focus on my homework。",
+            words: "listen to music 聽音樂；focus on / concentrate on 專注於；homework n. [U] 回家功課",
+            grammar: "V-ing 主詞 + makes + it + adj. + for sb. + to VR。",
+            trans: "聽音樂讓我很難專注在回家功課上。"
+          }
+        }
+      ]
+    },
+    {
+      id: "sec5a",
+      shortTitle: "閱讀挑戰 1",
+      title: "5. Reading Challenge（第 1 題｜主旨判斷）",
+      subtitle: "<span class='rc-wrap'><span class='rc-card'><span class='rc-intro'>Maggie was interested in an event on Instagram, so she filled out the required form.</span><span class='rc-split'><span class='ig-card'><span class='ig-photo'><span class='ig-photo-badge'>📷 Instagram 活動貼文</span><span class='ig-photo-title'>COSPLAY PARTY ANNOUNCEMENT</span><span class='ig-photo-sub'>角色扮演造型展示｜The Costume League 主辦</span></span><span class='ig-bar'><span class='ig-user'><span class='ig-avatar'>TCL</span><span>The Costume League</span></span><span class='ig-icons'>♥ 💬 ➢</span></span><span class='ig-body'><span class='ig-body-title'>Event Announcement</span>This July 10th we’re hosting a cosplay party. Come and join us! Fill out <span class='ig-link'>this form</span> and submit<sup>※</sup> it by June 30. Study your character’s behavior and practice their poses so that you can shine at the party.</span></span><span class='reg-card'><span class='reg-head'>Registration form<sup>※</sup></span><span class='reg-grid'><span class='reg-row'><span class='reg-k'>Name</span><span class='reg-v'>Maggie Wang</span></span><span class='reg-row'><span class='reg-k'>Age</span><span class='reg-v'>17</span></span><span class='reg-row'><span class='reg-k'>Cellphone</span><span class='reg-v'>0933******</span></span><span class='reg-row'><span class='reg-k'>Email</span><span class='reg-v'>mag****@gmail.com</span></span><span class='reg-row'><span class='reg-k'>Character</span><span class='reg-v'>Anya Forger from <em>SPY×FAMILY</em><sup>※</sup></span></span><span class='reg-row'><span class='reg-k'>Costume Details</span><span class='reg-v'><span class='reg-chk on'>☑ all handmade</span><span class='reg-chk'>☐ store-bought items and homemade pieces</span><span class='reg-chk'>☐ all store-bought items</span></span></span></span></span></span><span class='rc-note'>※ submit v. 提交　registration form n. 報名表　SPY×FAMILY（日本動漫）《間諜家家酒》</span></span></span>根據以上圖表回答第 1 題（5 分；與第 2 題合佔 10%）",
+      type: "choice",
+      points: 5,
+      questions: [
+        {
+          id: "r1", no: 1,
+          stem: "What is the main purpose of the text?",
+          options: [
+            "To introduce an anime character.",
+            "To show the popularity of cosplay.",
+            "To provide information on an event.",
+            "To offer tips for creating a costume."
+          ],
+          ans: 2, answer: "To provide information on an event.", pts: 5,
+          ex: {
+            clue: "左側貼文標題為 Event Announcement（活動公告），內容說明活動日期（July 10th）、報名截止日（by June 30）與準備提醒，並附上右側報名表。",
+            words: "purpose n. 目的；announcement n. 公告；submit vt. 提交；registration form 報名表",
+            grammar: "What is the main purpose of ...?（主旨目的題，用不定詞片語 To + VR 回答）。",
+            opts_trans: ["介紹一位動漫角色", "展示角色扮演的受歡迎程度", "提供一項活動的相關資訊（正確）", "提供製作服裝的秘訣"],
+            why: "貼文與報名表皆是為了公告「7 月 10 日 Cosplay 派對」並提供報名資訊。",
+            trans: "這段文本的主要目的是什麼？→ (C) 提供一項活動的相關資訊。"
+          }
+        }
+      ]
+    },
+    {
+      id: "sec5b",
+      shortTitle: "閱讀挑戰 2",
+      title: "5. Reading Challenge（第 2 題｜事項勾選檢核）",
+      subtitle: "Refer to the text and check ☑ what Maggie needs to do.（原題為 5 項複選勾選，請逐項判斷 Maggie「需要做（True）」或「不需要做（False）」；每小題 1 分，共 5 分）",
+      type: "tf",
+      points: 5,
+      questions: [
+        {
+          id: "r2_1", no: "2-1",
+          stem: "Make her own costume.",
+          ans: true, answer: "True", pts: 1,
+          ex: {
+            clue: "在右側報名表 Costume Details（服裝細節）欄位中，Maggie 勾選了 ☑ all handmade（全手工自製），因此她必須自己製作服裝。",
+            words: "handmade adj. 手工製作的；store-bought adj. 商店購買的",
+            grammar: "make one’s own costume（親手製作自己的服裝）。",
+            trans: "自己製作她的服裝。→ ☑ 需要（True）。"
+          }
+        },
+        {
+          id: "r2_2", no: "2-2",
+          stem: "Buy a ticket for this event.",
+          ans: false, answer: "False", pts: 1,
+          ex: {
+            clue: "左側活動公告與右側報名表皆只要求在 6 月 30 日前填表提交報名（Fill out this form and submit it by June 30），全文完全未提及需要購票。",
+            words: "event n. 活動；fill out 填寫",
+            grammar: "依據文本事實判斷，未提及之條件不應勾選。",
+            trans: "為這場活動購買門票。→ ☐ 不需要（False）。"
+          }
+        },
+        {
+          id: "r2_3", no: "2-3",
+          stem: "Submit the registration form before July.",
+          ans: true, answer: "True", pts: 1,
+          ex: {
+            clue: "公告寫明：Fill out this form and submit it by June 30.（在 6 月 30 日前提交報名表），6 月 30 日即為「七月之前（before July）」。",
+            words: "submit vt. 提交；by June 30 在 6 月 30 日（含）之前",
+            grammar: "by + 時間點（不遲於某個時間點）。",
+            trans: "在七月之前提交報名表。→ ☑ 需要（True）。"
+          }
+        },
+        {
+          id: "r2_4", no: "2-4",
+          stem: "Send a picture.",
+          ans: false, answer: "False", pts: 1,
+          ex: {
+            clue: "檢視報名表欄位（Name, Age, Cellphone, Email, Character, Costume Details）與活動公告文字，均無要求附上或寄送照片。",
+            words: "required adj. 規定的，必備的",
+            grammar: "send a picture（寄送照片），文本未作此要求。",
+            trans: "寄送一張照片。→ ☐ 不需要（False）。"
+          }
+        },
+        {
+          id: "r2_5", no: "2-5",
+          stem: "Study her character’s poses.",
+          ans: true, answer: "True", pts: 1,
+          ex: {
+            clue: "公告最後一句提醒參加者：Study your character’s behavior and practice their poses so that you can shine at the party.。",
+            words: "behavior n. 行為舉止；pose n. 姿勢；shine vi. 閃耀，表現亮眼",
+            grammar: "so that + S + can + VR（以便……）。",
+            trans: "研究並練習她所扮演角色的姿勢。→ ☑ 需要（True）。"
+          }
+        }
+      ]
+    }
+  ]
+};
+</script>
+<script src="../assets/exam-engine.js"></script>
+</body>
+</html>
