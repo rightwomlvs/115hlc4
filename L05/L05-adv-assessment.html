@@ -1,0 +1,801 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>L05 The Supermarket War｜進階評量（翰林技英 Choice 第四冊）</title>
+<link rel="stylesheet" href="../assets/exam-engine.css">
+<style>
+  .passage .ptitle:has(.rc-body) > span{width:100%}
+  .passage p:empty{display:none}
+  .rc-title{font-weight:700;color:var(--accent-dark);font-size:15px;margin-bottom:8px;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:6px}
+  .rc-body{font-weight:400;color:#1f2430;font-size:14.8px;line-height:1.8}
+  .rc-body p{margin:0 0 10px}
+  .rc-body p:last-child{margin-bottom:0}
+  .mail-window{background:#fff;border:2px solid #334155;border-radius:10px;overflow:hidden;margin:10px 0 6px;box-shadow:0 3px 12px rgba(15,23,42,.08)}
+  .mail-topbar{background:#1e293b;color:#fff;padding:7px 12px;display:flex;justify-content:space-between;align-items:center;font-size:12.5px;font-weight:700}
+  .mail-win-btns{display:flex;gap:8px;font-size:12px;opacity:.85;font-family:monospace}
+  .mail-meta{background:#f8fafc;border-bottom:1.5px solid #cbd5e1;padding:8px 14px;font-size:13.5px;line-height:1.6}
+  .mail-meta-row{display:flex;gap:10px;padding:3px 0;border-bottom:1px solid #e2e8f0}
+  .mail-meta-row:last-child{border-bottom:none}
+  .mail-label{color:#64748b;font-weight:700;min-width:54px}
+  .mail-val{color:#0f172a;font-weight:600}
+  .mail-content{padding:14px 16px;font-size:14.2px;line-height:1.72;color:#1e293b}
+  .mail-content p{margin:0 0 10px}
+  .mail-content p:last-child{margin-bottom:0}
+  .camp-table-wrap{overflow-x:auto;margin:10px 0 12px}
+  .camp-table{width:100%;border-collapse:collapse;font-size:13.5px;line-height:1.45;background:#fff}
+  .camp-table th,.camp-table td{border:1.5px solid #475569;padding:8px 10px;text-align:center;vertical-align:middle}
+  .camp-table th{background:#f1f5f9;color:#0f172a;font-weight:800}
+  .camp-table td:first-child{text-align:left;font-weight:700;color:#0f172a}
+  .mail-toolbar{background:#f1f5f9;border-top:1.5px solid #cbd5e1;padding:7px 14px;display:flex;justify-content:space-between;align-items:center;font-size:12.5px;color:#475569}
+  .mail-toolbar-left{display:flex;align-items:center;gap:12px}
+  .mail-send-btn{background:#475569;color:#fff;padding:3px 12px;border-radius:5px;font-weight:700;font-size:12px}
+  @media (max-width:640px){
+    .mail-content{padding:11px 10px;font-size:13.5px}
+    .camp-table{font-size:12.2px}
+    .camp-table th,.camp-table td{padding:6px 5px}
+  }
+  @media print{
+    .mail-window{border-color:#000 !important;box-shadow:none !important}
+    .mail-topbar{background:#f3f4f6 !important;color:#000 !important;border-bottom:1.5px solid #000}
+    .camp-table th,.camp-table td{border-color:#000 !important}
+  }
+</style>
+</head>
+<body>
+<div id="exam-root"></div>
+<script>
+"use strict";
+window.EXAM_META = {
+  unit: "L05",
+  unitEn: "The Supermarket War",
+  unitZh: "超市行銷戰略（整合零售、會員制與情感行銷）｜進階評量卷：作答、計分、四類詳解與 A4 列印",
+  badge: "Lesson 5｜115下 技高英文 Choice 版（四）進階評量（第 5 課）",
+  theme: "fuchsia",
+  mode: "standard",
+  gateKey: "assessments_adv",
+  homeUrl: "../index.html",
+  configUrl: "../config.json",
+  sourceNote: "題目來源：翰林出版 115 下技高英文 Choice 版（四）進階評量 L05（第 5 課）。本頁面為互動教學練習教材，僅供課堂使用。"
+};
+
+window.DATA = {
+  num: 5,
+  en: "The Supermarket War",
+  zh: "超市行銷戰略（整合零售、會員制與情感行銷）",
+  sections: [
+    {
+      id: "sec1a",
+      shortTitle: "字彙填空",
+      title: "一、文意字彙（第 1～6 題：字彙填空）",
+      subtitle: "每題 2 分，共 12 分（依首尾字母提示填入適當的字彙）",
+      type: "word",
+      points: 12,
+      questions: [
+        {
+          id: "w1", no: 1,
+          sent: "Fill in your <span class='hint'>c t</span> address so that the package can be delivered to the right place.",
+          answer: "current", accept: ["current"], pts: 2,
+          ex: {
+            clue: "填寫你「目前的」地址，包裹才能送到正確的地方。",
+            words: "current [ˋkɝənt] adj. 當前的，目前的；fill in 填寫；deliver vt. 運送",
+            grammar: "形容詞 current 修飾名詞 address。",
+            trans: "請填寫你目前的地址，這樣包裹才能送到正確的地方。"
+          }
+        },
+        {
+          id: "w2", no: 2,
+          sent: "The company offers high-quality products at <span class='hint'>c e</span> prices to attract more customers.",
+          answer: "competitive", accept: ["competitive"], pts: 2,
+          ex: {
+            clue: "為了吸引更多顧客，公司以「有競爭力的」價格提供高品質產品。",
+            words: "competitive [kəmˋpɛtətɪv] adj. 有競爭力的，競爭激烈的；high-quality adj. 高品質的",
+            grammar: "at competitive prices（以有競爭力的價格）。",
+            trans: "這家公司以具競爭力的價格提供高品質產品，以吸引更多顧客。"
+          }
+        },
+        {
+          id: "w3", no: 3,
+          sent: "Instead of acting without a plan, the team adopted a careful <span class='hint'>s y</span> to ensure the project would finish on time.",
+          answer: "strategy", accept: ["strategy"], pts: 2,
+          ex: {
+            clue: "與「沒有計畫就行動」對比，團隊採用了謹慎的「策略」來確保專案準時完成。",
+            words: "strategy [ˋstrætədʒɪ] n. [C] 策略，戰略；adopt vt. 採用；ensure vt. 確保",
+            grammar: "不定冠詞 a + 形容詞 careful + 單數名詞 strategy。",
+            trans: "團隊沒有盲目行動，而是採用了周全的策略以確保專案準時完成。"
+          }
+        },
+        {
+          id: "w4", no: 4,
+          sent: "My parents <span class='hint'>e e</span> me to follow my dreams, even when they seem difficult to achieve（達成）.",
+          answer: "encourage", accept: ["encourage"], pts: 2,
+          ex: {
+            clue: "即使夢想看似難以達成，父母仍然「鼓勵」我追夢。",
+            words: "encourage [ɪnˋkɝɪdʒ] vt. 鼓勵；achieve vt. 達成，實現",
+            grammar: "encourage sb. to + VR（鼓勵某人做……）；複數主詞 My parents 配原形動詞。",
+            trans: "我的父母鼓勵我追尋夢想，即使它們看起來很難實現。"
+          }
+        },
+        {
+          id: "w5", no: 5,
+          sent: "The store builds customer <span class='hint'>l y</span> by giving customers points they can use to get discounts.",
+          answer: "loyalty", accept: ["loyalty"], pts: 2,
+          ex: {
+            clue: "透過贈送可用來換折扣的點數，商店建立起顧客「忠誠度」。",
+            words: "loyalty [ˋlɔɪəltɪ] n. [U] 忠誠，忠實；customer loyalty 顧客忠誠度；discount n. 折扣",
+            grammar: "不可數名詞 loyalty，無複數形。",
+            trans: "這家商店透過給顧客可折抵消費的點數來建立顧客忠誠度。"
+          }
+        },
+        {
+          id: "w6", no: 6,
+          sent: "To protect students’ safety, the school has a strict（嚴格的）<span class='hint'>p y</span> against bullying（霸凌）.",
+          answer: "policy", accept: ["policy"], pts: 2,
+          ex: {
+            clue: "為了保護學生安全，學校訂有嚴格的反霸凌「政策／規定」。",
+            words: "policy [ˋpɑləsɪ] n. [C] 政策，規定；strict adj. 嚴格的；bullying n. 霸凌",
+            grammar: "a strict policy against + N/V-ing（反對……的嚴格政策）。",
+            trans: "為了保護學生的安全，學校訂有嚴格的反霸凌政策。"
+          }
+        }
+      ]
+    },
+    {
+      id: "sec1b",
+      shortTitle: "字彙選擇",
+      title: "一、文意字彙（第 7～10 題：字彙選擇與同義字）",
+      subtitle: "每題 2 分，共 8 分（7～8 題依句意選字；9～10 題選出與畫底線字意思最接近的答案）",
+      type: "choice",
+      points: 8,
+      questions: [
+        {
+          id: "v7", no: 7,
+          stem: "The company uses social media to ___ its products and connect with younger customers.",
+          options: ["replace", "promote", "conclude", "escape"],
+          ans: 1, answer: "promote", pts: 2,
+          ex: {
+            clue: "公司使用社群媒體來「推廣、促銷」產品並接觸年輕客群。",
+            words: "promote [prəˋmot] vt. 促銷，推廣；social media 社群媒體；connect with 與……建立連結",
+            grammar: "to + 原形動詞 promote 表目的。",
+            opts_trans: ["取代，更換", "促銷，推廣（正確）", "推斷，結束", "逃脫"],
+            why: "用社群媒體向年輕客群宣傳商品即為 promote。",
+            trans: "這家公司利用社群媒體推廣產品，並與年輕顧客建立連結。"
+          }
+        },
+        {
+          id: "v8", no: 8,
+          stem: "The hotel works hard to ___ high standards（標準）of service during the busy travel season.",
+          options: ["ignore", "reduce", "maintain", "separate"],
+          ans: 2, answer: "maintain", pts: 2,
+          ex: {
+            clue: "在旅遊旺季期間，飯店努力「維持」高標準的服務品質。",
+            words: "maintain [menˋten] vt. 維持，保持；standard n. 標準；travel season 旅遊旺季",
+            grammar: "work hard to + 原形動詞 maintain。",
+            opts_trans: ["忽視", "減少", "維持，保持（正確）", "分開，隔開"],
+            why: "與 high standards of service 搭配表示維持品質，選 (C)。",
+            trans: "這家飯店在繁忙的旅遊旺季仍努力維持高標準的服務。"
+          }
+        },
+        {
+          id: "v9", no: 9,
+          stem: "（同義字）Since the first plan failed（未能達成）to solve the problem, the team decided to try a different <u>approach</u>.",
+          options: ["reason", "problem", "method", "result"],
+          ans: 2, answer: "method", pts: 2,
+          ex: {
+            clue: "既然第一個計畫無法解決問題，團隊決定嘗試不同的「方法（approach）」，同義字為 method。",
+            words: "approach [əˋprotʃ] n. [C] 方法，方式（SYN method, way）；fail to + VR 未能……",
+            grammar: "try a different approach/method（嘗試不同的方法）。",
+            opts_trans: ["理由，原因", "問題", "方法，方式（正確）", "結果"],
+            why: "approach 當名詞表示解決問題的方式時，等同於 method。",
+            trans: "由於第一個計畫未能解決問題，團隊決定嘗試不同的方法。"
+          }
+        },
+        {
+          id: "v10", no: 10,
+          stem: "（同義字）With a lake, flowers, and mountain views, this park is a perfect <u>location</u> for wedding photos.",
+          options: ["label", "spot", "advantage", "survey"],
+          ans: 1, answer: "spot", pts: 2,
+          ex: {
+            clue: "有湖泊、花朵與山景，這座公園是拍婚紗照的絕佳「地點（location）」，同義字為 spot。",
+            words: "location [loˋkeʃən] n. [C] 地點，場所（SYN spot, site）；wedding photo 婚紗照",
+            grammar: "a perfect location/spot for ...（……的絕佳地點）。",
+            opts_trans: ["標籤", "地點，場所（正確）", "優勢，好處", "調查"],
+            why: "location 與 spot 皆指特定的地點或場所。",
+            trans: "擁有湖泊、花海與山景，這座公園是拍攝婚紗照的完美地點。"
+          }
+        }
+      ]
+    },
+    {
+      id: "sec2",
+      shortTitle: "語法測驗",
+      title: "二、語法測驗",
+      subtitle: "每題 2 分，共 16 分（核心文法：建議／堅持動詞 + that + S + (should) VR、強調句 It is/was ... that/who ...、分詞構句與使役動詞）",
+      type: "choice",
+      points: 16,
+      questions: [
+        {
+          id: "g11", no: 11,
+          stem: "The doctor recommended that I ___ more sleep and stop staying up so late.",
+          options: ["gotten", "get", "getting", "to get"],
+          ans: 1, answer: "get", pts: 2,
+          ex: {
+            clue: "動詞 recommend 接 that 子句表達建議他人做某事時，句型為 recommend that + S + (should) + VR，故選原形動詞 get。",
+            words: "recommend vt. 建議；stay up late 熬夜",
+            grammar: "recommend that + S + (should) + VR（省略 should 用原形 get）。",
+            opts_trans: ["過去分詞", "原形動詞（正確）", "動名詞／現在分詞", "不定詞"],
+            why: "recommend that 子句內固定用原形動詞（與 stop 平行）。",
+            trans: "醫生建議我多睡覺，不要再這麼晚睡了。"
+          }
+        },
+        {
+          id: "g12", no: 12,
+          stem: "It was ___ who found my missing keys under the passenger seat of her car.",
+          options: ["this morning", "my sister", "the car", "in her car"],
+          ans: 1, answer: "my sister", pts: 2,
+          ex: {
+            clue: "從 It was ... who ... 辨識為強調句，因後方連接詞為 who（且有線索 her car），被強調的對象必為女性人物 my sister。",
+            words: "missing adj. 遺失的；passenger seat 副駕駛座",
+            grammar: "強調句：It is/was + [強調部分：人] + who/that + 句子的其餘部分。",
+            opts_trans: ["今天早上（時間）", "我妹妹／姊姊（人，正確）", "那輛車（物）", "在她車裡（地點）"],
+            why: "who 僅用於強調人物，且配合代名詞 her，選 (B)。",
+            trans: "在車子副駕駛座底下找到我遺失鑰匙的人正是我妹妹。"
+          }
+        },
+        {
+          id: "g13", no: 13,
+          stem: "Denise looked at the old photo for a long time, ___ the happy days of her childhood.",
+          options: ["remember", "remembered", "remembering", "to remember"],
+          ans: 2, answer: "remembering", pts: 2,
+          ex: {
+            clue: "逗號前後無連接詞，Denise 看著舊照片並主動「回憶」童年快樂時光，將 and remembered 簡化為現在分詞構句 remembering。",
+            words: "childhood n. 童年；look at 看著",
+            grammar: "附帶狀況的分詞構句：S + V ..., V-ing ...。",
+            opts_trans: ["原形動詞（缺連接詞）", "過去式／過去分詞（非被動）", "現在分詞（主動分詞構句，正確）", "不定詞（不符同時伴隨語意）"],
+            why: "Denise 主動回憶且逗號後方無對等連接詞，唯有 remembering 正確。",
+            trans: "Denise 看著那張老照片看了許久，回憶起童年的快樂時光。"
+          }
+        },
+        {
+          id: "g14", no: 14,
+          stem: "My mother insists that I ___ floss（用牙線剔牙）every day to keep my teeth healthy.",
+          options: ["can", "might", "may", "should"],
+          ans: 3, answer: "should", pts: 2,
+          ex: {
+            clue: "動詞 insist 接 that 子句表達堅持他人該做某事時，that 子句固定搭配的助動詞為 should。",
+            words: "insist vt. 堅持；floss vi. 用牙線剔牙",
+            grammar: "insist that + S + should + VR。",
+            opts_trans: ["能夠", "可能", "可以／可能", "應該（固定搭配助動詞，正確）"],
+            why: "意志要求類動詞（insist/suggest/require）後之 that 子句限定助動詞 should。",
+            trans: "我媽媽堅持我每天都應該用牙線潔牙，以保持牙齒健康。"
+          }
+        },
+        {
+          id: "g15", no: 15,
+          stem: "It was under the table ___ I found my student ID card.",
+          options: ["that", "and", "so that", "when"],
+          ans: 0, answer: "that", pts: 2,
+          ex: {
+            clue: "強調句型 It was + 地點片語（under the table）+ that + 句子的其餘部分，強調地點副詞時必須用 that（不可用 where）。",
+            words: "student ID card 學生證",
+            grammar: "強調句固定結構：It is/was ... that ...。",
+            opts_trans: ["that（強調句固定連接詞，正確）", "and", "so that", "when"],
+            why: "強調地點片語 under the table 時，強調句只可用 that。",
+            trans: "我正是在桌子底下找到我的學生證的。"
+          }
+        },
+        {
+          id: "g16", no: 16,
+          stem: "The lawyer suggested that I ___ anything until I had read the document carefully.",
+          options: ["not sign", "did not sign", "not signed", "not signing"],
+          ans: 0, answer: "not sign", pts: 2,
+          ex: {
+            clue: "suggest that + S + (should) + VR，否定形式直接將 not 放在原形動詞 sign 前面，不可加助動詞 did。",
+            words: "lawyer n. 律師；sign vt. 簽署；document n. 文件",
+            grammar: "suggest that + S + (should) not + VR。",
+            opts_trans: ["not + 原形動詞（正確）", "誤用過去式助動詞 did", "not + 過去式", "分詞（缺動詞）"],
+            why: "suggest 接建議子句否定形式為 not + 原形動詞。",
+            trans: "律師建議我在仔細閱讀文件之前不要簽任何東西。"
+          }
+        },
+        {
+          id: "g17", no: 17,
+          stem: "It was a delivery driver ___ called me twice while I was taking a shower.",
+          options: ["who", "which", "he", "what"],
+          ans: 0, answer: "who", pts: 2,
+          ex: {
+            clue: "此句為強調句，被強調的對象是人 a delivery driver，後方可用 who 或 that 引導，故選 (A)。",
+            words: "delivery driver 外送員／送貨司機；take a shower 洗澡",
+            grammar: "It is/was + 人 + who/that + 動詞。",
+            opts_trans: ["who（強調人，正確）", "which（指物）", "he（無連接功能）", "what（不可用於強調句）"],
+            why: "被強調對象為人且選項無 that，只能選 who。",
+            trans: "當我在洗澡時打給我兩次的人是一位外送員。"
+          }
+        },
+        {
+          id: "g18", no: 18,
+          stem: "The restaurant owner had the walls ___ to give the place a fresh look.",
+          options: ["to paint", "painting", "painted", "paint"],
+          ans: 2, answer: "painted", pts: 2,
+          ex: {
+            clue: "使役動詞 have + O（the walls）+ Vpp，牆壁是「被」粉刷，因此選表示被動動作的 painted。",
+            words: "restaurant owner 餐廳老闆；fresh look 煥然一新的面貌",
+            grammar: "have + 受詞 + 過去分詞 Vpp（使某物被……）。",
+            opts_trans: ["不定詞", "現在分詞", "過去分詞（表被動，正確）", "原形動詞"],
+            why: "牆壁（the walls）是被粉刷的對象，必用過去分詞 painted。",
+            trans: "餐廳老闆請人把牆壁重新粉刷，讓店裡呈現煥然一新的樣貌。"
+          }
+        }
+      ]
+    },
+    {
+      id: "sec3",
+      shortTitle: "綜合測驗",
+      title: "三、綜合測驗",
+      subtitle: "每題 2 分，共 10 分（依短文文意選出最適合空格的答案，點擊數字可跳轉詳解）",
+      type: "cloze",
+      points: 10,
+      passages: [
+        {
+          id: "p1",
+          title: "綜合測驗（第 19～23 題｜現代家具店的空間體驗與整合銷售）",
+          text: "To increase sales, modern furniture stores create realistic room settings（環境，背景）. All kinds of furniture are __19__ to look like real living spaces, allowing shoppers to picture how these items may look in their homes. It is these room settings __20__ make visitors stay longer and explore more options. __21__, attractive displays alone are not enough in today’s market. Some furniture stores now offer online tools that help customers plan their rooms and try different furniture arrangements（布置，陳設）. Once customers are happy with their designs, they can order the furniture online or __22__ at a physical store. By combining convenient online services with quality products, these stores can __23__. This ensures long-term business success.",
+          questions: [
+            {
+              id: "k19", no: 19,
+              options: ["delivered", "displayed", "mastered", "required"],
+              ans: 1, answer: "displayed", pts: 2,
+              ex: {
+                clue: "各式各樣的家具被「陳列／擺設」成看起來像真實的居家空間。",
+                words: "display vt. 陳列，擺設；realistic adj. 逼真的；room setting 房間場景配置",
+                grammar: "be displayed（現在被動式）。",
+                opts_trans: ["被運送", "被陳列，被擺設（正確）", "被精通", "被要求"],
+                why: "家具在店內擺設成樣品屋情境，選 displayed。",
+                trans: "各式各樣的家具被擺設得像真實的生活空間。"
+              }
+            },
+            {
+              id: "k20", no: 20,
+              options: ["who", "where", "that", "what"],
+              ans: 2, answer: "that", pts: 2,
+              ex: {
+                clue: "強調句 It is these room settings ___ make visitors stay longer ...，被強調對象為事物 these room settings，必須用 that。",
+                words: "explore vt. 探索；visitor n. 訪客",
+                grammar: "It is + 事物（these room settings）+ that + 動詞。",
+                opts_trans: ["who（指人）", "where（表地點）", "that（強調事物，正確）", "what"],
+                why: "強調非人的事物主詞時只能選 that。",
+                trans: "正是這些房間陳設讓訪客停留更久並探索更多選擇。"
+              }
+            },
+            {
+              id: "k21", no: 21,
+              options: ["However", "Therefore", "Moreover", "Likewise"],
+              ans: 0, answer: "However", pts: 2,
+              ex: {
+                clue: "前句稱讚陳設的成效，此句卻說「光靠吸睛的陳列在今日市場是不夠的」，語意明顯轉折，選 However。",
+                words: "however adv. 然而；alone adv. 單獨，光靠",
+                grammar: "However 置於句首並加逗號表轉折。",
+                opts_trans: ["然而（正確）", "因此", "此外", "同樣地"],
+                why: "語意由肯定店內陳設轉折為「僅靠陳設還不夠」，選 (A)。",
+                trans: "然而，在現今的市場上，光有吸引人的陳列是不夠的。"
+              }
+            },
+            {
+              id: "k22", no: 22,
+              options: ["turn it around", "look after it", "pick it up", "care for it"],
+              ans: 2, answer: "pick it up", pts: 2,
+              ex: {
+                clue: "顧客可以在線上訂購家具，或是到實體門市「領取（pick it up）」。",
+                words: "pick up 領取，取貨；arrangement n. 布置，陳設",
+                grammar: "代名詞 it（指代不可數名詞 the furniture）必須放在可分片語動詞 pick 與 up 中間。",
+                opts_trans: ["扭轉局勢", "照顧它", "領取它（正確）", "照顧它"],
+                why: "線上設計完成後下單或在實體店取貨，唯有 pick it up 符合文意。",
+                trans: "一旦顧客對設計感到滿意，就可以線上訂購家具或到實體店面取貨。"
+              }
+            },
+            {
+              id: "k23", no: 23,
+              options: ["show commercials", "keep track of sales", "cut costs", "win customer trust"],
+              ans: 3, answer: "win customer trust", pts: 2,
+              ex: {
+                clue: "結合便利的線上服務與優質產品，能讓這些商店「贏得顧客信任（win customer trust）」，進而確保長遠的商業成功。",
+                words: "win customer trust 贏得顧客信任；long-term adj. 長期的",
+                grammar: "combine A with B 將 A 與 B 結合。",
+                opts_trans: ["播放廣告", "追蹤銷售量", "削減成本", "贏得顧客信任（正確）"],
+                why: "服務與品質兼備能帶來長期商業成功，最合理的結果是贏得顧客信任。",
+                trans: "透過將便利的線上服務與優質產品結合，這些商店能贏得顧客的信任。"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      id: "sec4",
+      shortTitle: "對話測驗",
+      title: "四、對話",
+      subtitle: "每題 3 分，共 15 分（根據對話選出最適當的答案）",
+      type: "choice",
+      points: 15,
+      questions: [
+        {
+          id: "d24", no: 24,
+          stem: "Customer: Excuse me. I bought these shoes yesterday, but they’re too tight around the toes.<br>Clerk: I see. Would you like a refund or an exchange?<br>Customer: ___ I still like the style, so I’d prefer a larger pair.<br>Clerk: No problem. Let me check whether we have the size you want.",
+          options: [
+            "I’d rather look at a different style.",
+            "I’d like to exchange them.",
+            "I’m afraid I left the receipt at home.",
+            "I think I’ll take a full refund."
+          ],
+          ans: 1, answer: "I’d like to exchange them.", pts: 3,
+          ex: {
+            clue: "店員詢問要退費（refund）還是換貨（exchange），顧客說「我還是喜歡這個款式，所以想換一雙大一點的」，代表想「換貨」。",
+            words: "refund n. 退款；exchange n./v. 換貨，交換；tight adj. 緊的；toe n. 腳趾",
+            grammar: "would like to + VR（想要……）。",
+            opts_trans: ["我寧願看別的款式。", "我想換貨。（正確）", "恐怕我把收據忘在家裡了。", "我想我會選擇全額退款。"],
+            why: "承接喜歡原款式並想要大一號尺寸，選 (B)。",
+            trans: "顧客：不好意思，我昨天買了這雙鞋，但腳趾那邊太緊了。<br>店員：我了解了，請問您想要退款還是換貨？<br>顧客：我想換貨。我還是喜歡這個款式，所以想要大一點的尺碼。<br>店員：沒問題，讓我確認一下我們有沒有您要的尺寸。"
+          }
+        },
+        {
+          id: "d25", no: 25,
+          stem: "Mom: Hey, didn’t you say you needed a new jacket for the winter trip?<br>Son: Yeah, I found a really cool one online, but ___.<br>Mom: That’s a good idea. It’s hard to know if clothes will fit when you shop online.<br>Son: Exactly. I’ll go to the mall this weekend.",
+          options: [
+            "it’s too expensive for me",
+            "I want to try it on before buying it",
+            "the clerk refused to give me a refund",
+            "it arrived in the wrong color yesterday"
+          ],
+          ans: 1, answer: "I want to try it on before buying it", pts: 3,
+          ex: {
+            clue: "媽媽接著說「這是個好主意，網購時很難知道衣服合不合身」，兒子也說這週末要去商場，可見兒子想「買之前先試穿」。",
+            words: "try on 試穿；fit vi. 合身；mall n. 購物商場",
+            grammar: "before + V-ing（在……之前）。",
+            opts_trans: ["對我來說太貴了", "我想在購買前先試穿看看（正確）", "店員拒絕退錢給我", "它昨天送來時顏色錯了"],
+            why: "與媽媽討論「網購難知合不合身」以及週末去逛商場呼應的是 (B)。",
+            trans: "媽媽：嘿，你不是說冬季旅行需要一件新外套嗎？<br>兒子：對啊，我在網路上找到一件很帥的，但我想買之前先試穿看看。<br>媽媽：這是好主意，網購時很難確定衣服是否合身。<br>兒子：沒錯，這週末我會去商場看看。"
+          }
+        },
+        {
+          id: "d26", no: 26,
+          stem: "Customer: Excuse me, I just noticed that the price on my receipt is different from the one on the shelf.<br>Clerk: I’m sorry about that. ___<br>Customer: Thanks. I hope it won’t take too long.<br>Clerk: Don’t worry. I’ll check the price and refund the difference right away.",
+          options: [
+            "Do you have a membership card?",
+            "Are you looking for anything in particular?",
+            "Here’s your credit card.",
+            "Let me take care of that for you."
+          ],
+          ans: 3, answer: "Let me take care of that for you.", pts: 3,
+          ex: {
+            clue: "顧客反映收據價格與架上標價不同，店員道歉後表示「讓我來幫您處理」，顧客才說希望不會花太久時間。",
+            words: "take care of 處理，照料；refund the difference 退還差價；receipt n. 收據",
+            grammar: "Let me + 原形動詞（讓我來……）。",
+            opts_trans: ["您有會員卡嗎？", "您在找什麼特定商品嗎？", "這是您的信用卡。", "讓我來為您處理。（正確）"],
+            why: "店員承接道歉並準備去核對價錢退差價，最自然的是 (D)。",
+            trans: "顧客：不好意思，我剛發現收據上的價格和架上的不同。<br>店員：真不好意思，讓我來為您處理。<br>顧客：謝謝，希望不會花太久時間。<br>店員：別擔心，我馬上核對價格並退還差價給您。"
+          }
+        },
+        {
+          id: "d27", no: 27,
+          stem: "Customer: Hi, I’d like to return this lipstick（口紅）. The color looks different from what I expected.<br>Clerk: I’m sorry to hear that. Have you already opened it?<br>Customer: ___<br>Clerk: Sorry, but for safety reasons, we can’t accept returns or exchanges on opened makeup products.",
+          options: [
+            "Yes, I bought it on sale and got a good deal.",
+            "Yes, but the color doesn’t suit me.",
+            "No, I don’t need a shopping bag.",
+            "No, I’m just looking around."
+          ],
+          ans: 1, answer: "Yes, but the color doesn’t suit me.", pts: 3,
+          ex: {
+            clue: "店員問「您已經拆封了嗎？」，接著店員遺憾地說「已拆封的美妝品無法退換貨」，可見顧客回答的是「是的（已經拆開了），但顏色不適合我」。",
+            words: "lipstick n. 口紅；suit vt. 適合；opened adj. 已拆封的；makeup product 美妝產品",
+            grammar: "Yes/No 疑問句 Have you already opened it? 的肯定回應。",
+            opts_trans: ["對，我特價時買的很划算（語意不接）。", "是的，但這個顏色不適合我。（正確）", "不用，我不需要購物袋。", "不用，我只是隨便看看。"],
+            why: "回答 Yes 證實已拆封，導致無法退換貨，選 (B)。",
+            trans: "顧客：嗨，我想退這支口紅，顏色跟我預期的不一樣。<br>店員：真遺憾。請問您已經拆封了嗎？<br>顧客：是的，但這個顏色不適合我。<br>店員：抱歉，基於安全考量，我們無法接受已拆封美妝品的退換貨。"
+          }
+        },
+        {
+          id: "d28", no: 28,
+          stem: "Frank: Hey, Sam. Could you help me check the USB hub（集線器）that I just got?<br>Sam: Sure. ___<br>Frank: There is no reaction when I plug it in.<br>Sam: I’ll need some time. Here’s a spare you can use while I test it.",
+          options: [
+            "I’ll check whether we still have the same model.",
+            "Is there something wrong with it?",
+            "Would you like to try another one first?",
+            "I’ll help you return it."
+          ],
+          ans: 1, answer: "Is there something wrong with it?", pts: 3,
+          ex: {
+            clue: "Frank 說明故障現象「我插上去的時候完全沒反應」，可見 Sam 前一句問的是「它有什麼問題嗎？」。",
+            words: "USB hub USB 集線器；reaction n. 反應；plug in 插上插頭；spare n. 備用品",
+            grammar: "something wrong with + N（某物有問題）。",
+            opts_trans: ["我會確認我們是否還有同型號。", "它有什麼問題嗎？（正確）", "你想先試用另一個嗎？", "我會幫你退貨。"],
+            why: "對方請你幫忙檢查新拿到的集線器，自然先問出什麼問題，選 (B)。",
+            trans: "Frank：嘿，Sam，你能幫我檢查剛拿到的這個 USB 集線器嗎？<br>Sam：沒問題，它有什麼問題嗎？<br>Frank：我插上去完全沒有反應。<br>Sam：我需要點時間檢修。我測試的時候，這顆備用的先給你用。"
+          }
+        }
+      ]
+    },
+    {
+      id: "sec5a",
+      shortTitle: "閱讀 A",
+      title: "五、閱讀測驗（A 篇：第 29～31 題）",
+      subtitle: "每題 3 分，共 9 分（閱讀 Fresh Cup Café 行銷活動績效電子郵件與報表後作答）",
+      type: "cloze",
+      points: 9,
+      passages: [
+        {
+          id: "ra",
+          title: "<div class='rc-title'><span>Reading A｜Fresh Cup Café 行銷活動績效電子郵件</span></div><div class='rc-body'><p>Read the e-mail about marketing campaigns（行銷活動）from Fresh Cup Café and answer the following questions.</p><div class='mail-window'><div class='mail-topbar'><span>New message</span><span class='mail-win-btns'>— &nbsp; ↗ &nbsp; ×</span></div><div class='mail-meta'><div class='mail-meta-row'><span class='mail-label'>To</span><span class='mail-val'>Mark Wu</span></div><div class='mail-meta-row'><span class='mail-label'>Subject</span><span class='mail-val'>October Marketing Campaign Performance Review</span></div></div><div class='mail-content'><p>Hi Mark,</p><p>Here is a performance report for the three marketing campaigns we tested last month.</p><div class='camp-table-wrap'><table class='camp-table'><thead><tr><th scope='col'>Campaign</th><th scope='col'>Cost</th><th scope='col'>Additional Sales<br><small style='font-weight:500;color:#64748b'>(adj. 額外的)</small></th><th scope='col'>Main Target Group</th></tr></thead><tbody><tr><td>A. Buy One, Get One Free</td><td>NT$48,000</td><td>NT$120,000</td><td>New customers<br>Price-sensitive customers</td></tr><tr><td>B. Members’ Reward Points</td><td>NT$30,000</td><td>NT$105,000</td><td>Regular customers</td></tr><tr><td>C. TikTok Videos</td><td>NT$20,000</td><td>NT$72,000</td><td>Customers aged 18–35</td></tr></tbody></table></div><p>Although Campaign A brought in high sales, offering such deals too often may cause customers to wait for discounts. Campaign B brought in the most money after costs and helped keep our regular customers. Campaign C successfully attracted younger customers and increased our online followers though it generated the lowest additional sales.</p><p>Therefore, I suggest keeping both the members’ <b>reward</b>（n. 獎勵）program and TikTok video updates for next season. Let me know what you think.</p><p>Best,<br>Rita Lin, Marketing Specialist, Fresh Cup Café</p></div><div class='mail-toolbar'><div class='mail-toolbar-left'><span class='mail-send-btn'>Send</span><span>📎</span><span>＋</span></div><div><span>🗑 &nbsp;|&nbsp; ＋</span></div></div></div></div>",
+          text: "",
+          questions: [
+            {
+              id: "r29", no: 29,
+              stem: "Which group of people helped increase the café’s online followers?",
+              options: [
+                "New customers.",
+                "Office workers.",
+                "Regular customers.",
+                "People aged 18–35."
+              ],
+              ans: 3, answer: "People aged 18–35.", pts: 3,
+              ex: {
+                clue: "內文提到 Campaign C（TikTok Videos）成功吸引年輕顧客並增加了網路追蹤者，對照表格 Campaign C 的主要目標客群為 Customers aged 18–35。",
+                words: "online follower 網路追蹤者；target group 目標客群",
+                grammar: "表格與內文交叉對照題。",
+                opts_trans: ["新顧客（活動 A 目標）。", "上班族（文中未提及）。", "常客（活動 B 目標）。", "18 至 35 歲的族群（活動 C 目標，正確）。"],
+                why: "增加網路追蹤者的是活動 C，其主要目標客群為 18–35 歲族群，選 (D)。",
+                trans: "哪一群人幫助增加了這家咖啡館的網路追蹤者？→ 18 至 35 歲的族群。"
+              }
+            },
+            {
+              id: "r30", no: 30,
+              stem: "What’s the problem with Campaign A?",
+              options: [
+                "It may cost more than the sales it brings in.",
+                "It may lead consumers to buy only during sales.",
+                "It may lose regular customers.",
+                "It may damage the store’s good name."
+              ],
+              ans: 1, answer: "It may lead consumers to buy only during sales.", pts: 3,
+              ex: {
+                clue: "內文指出：offering such deals too often may cause customers to wait for discounts（太常推出買一送一可能讓顧客只等特價時才買）。",
+                words: "cause sb. to + VR 導致某人……；during sales 在特價期間；wait for 等候",
+                grammar: "lead + O + to + VR（導致／引導……去做……）。",
+                opts_trans: ["成本可能高於帶來的銷售額（成本 48,000＜銷售 120,000）。", "這可能導致消費者只在特價期間購買。（正確）", "這可能會流失常客。", "這可能會損害商店的商譽。"],
+                why: "wait for discounts 同義改寫為 buy only during sales，選 (B)。",
+                trans: "活動 A 的問題是什麼？→ 這可能導致消費者只在特價期間才購買。"
+              }
+            },
+            {
+              id: "r31", no: 31,
+              stem: "Based on Rita’s suggestion, what may Fresh Cup Café do next season?",
+              options: [
+                "Give discounts to office workers who order food for lunch.",
+                "Update its full menu to attract new customers.",
+                "Keep regular customers and attract new ones online.",
+                "Cut marketing spending by canceling all video advertisements."
+              ],
+              ans: 2, answer: "Keep regular customers and attract new ones online.", pts: 3,
+              ex: {
+                clue: "Rita 建議保留「會員點數計畫（維繫常客 Regular customers）」以及「TikTok 影片更新（在線上吸引年輕新顧客）」。",
+                words: "reward program 獎勵計畫；regular customer 常客；cancel vt. 取消",
+                grammar: "suggest + V-ing（建議做某事）。",
+                opts_trans: ["給點午餐的上班族折扣。", "更新完整菜單來吸引新顧客。", "留住常客並在網路上吸引新客群。（正確）", "取消所有影片廣告以削減行銷支出。"],
+                why: "保留 Campaign B（留常客）與 Campaign C（線上吸新客），完全對應 (C)。",
+                trans: "根據 Rita 的建議，Fresh Cup Café 下一季可能會做什麼？→ 留住常客並在網路上吸引新顧客。"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      id: "sec5b",
+      shortTitle: "閱讀 B",
+      title: "五、閱讀測驗（B 篇：第 32～34 題）",
+      subtitle: "每題 3 分，共 9 分（閱讀漢堡王創意行銷活動短文後作答）",
+      type: "cloze",
+      points: 9,
+      passages: [
+        {
+          id: "rb",
+          title: "Reading B｜漢堡王「華堡繞道」創意行銷（The Whopper Detour）",
+          text: "In 2018, Burger King launched an unusual marketing campaign called the Whopper Detour（繞道）. Instead of asking customers to visit Burger King, the company invited them to go near a McDonald’s restaurant. Customers who downloaded the Burger King app could unlock a special deal when they were within about 600 <b>feet</b>（n. 英尺，複數 feet）of a McDonald’s location.<br><br>They could then order a Whopper for only one <b>cent</b>（n. 美分）through the app. Once the order was placed, the app directed them to the nearest Burger King to pick up their meal. Although the idea seemed strange at first, it was a clever way to turn a <b>competitor’s</b>（n. 競爭者）locations into part of a marketing campaign. With thousands of McDonald’s restaurants across the country, Burger King had plenty of <b>opportunities</b>（n. 機會）to reach <b>potential</b>（adj. 潛在的）customers.<br><br>The campaign soon attracted attention online. Many customers shared their experiences on social media. More importantly, it gave people a strong reason to download and use the Burger King app. The Whopper Detour showed that successful marketing does not always require expensive traditional advertising. Sometimes, a creative idea can turn even a competitor’s strength into a business opportunity.",
+          questions: [
+            {
+              id: "r32", no: 32,
+              stem: "What is the main idea of the passage?",
+              options: [
+                "A creative campaign can use competitors to attract customers.",
+                "McDonald’s is more popular than Burger King.",
+                "Social media is an effective way to promote products.",
+                "Mobile apps are replacing traditional fast-food restaurants."
+              ],
+              ans: 0, answer: "A creative campaign can use competitors to attract customers.", pts: 3,
+              ex: {
+                clue: "文章講述漢堡王如何設計創意活動，巧妙利用競爭對手麥當勞的眾多據點來吸引消費者下載 App 並購買餐點，末句更直接總結「有時一個創意點子甚至能把對手的優勢轉化為商機」。",
+                words: "competitor n. 競爭者；potential customer 潛在顧客；detour n. 繞道",
+                grammar: "main idea（主旨大意）須能涵蓋全文核心。",
+                opts_trans: ["創意行銷活動能利用競爭對手來吸引顧客。（正確）", "麥當勞比漢堡王更受歡迎。", "社群媒體是推廣產品的有效方式（僅為次要細節）。", "行動應用程式正在取代傳統速食店。"],
+                why: "全文核心就是「借力使力、利用對手據點吸引顧客的創意行銷」，選 (A)。",
+                trans: "這篇文章的主旨是什麼？→ 創意行銷活動能利用競爭對手來吸引顧客。"
+              }
+            },
+            {
+              id: "r33", no: 33,
+              stem: "Which of the following was NOT a step in getting a Whopper for one cent?",
+              options: [
+                "Downloading the Burger King app.",
+                "Picking up a meal at McDonald’s.",
+                "Going near a McDonald’s restaurant.",
+                "Ordering one through the Burger King app."
+              ],
+              ans: 1, answer: "Picking up a meal at McDonald’s.", pts: 3,
+              ex: {
+                clue: "第二段說明流程：下載 Burger King App → 走到麥當勞 600 英尺內解鎖優惠 → 用 App 下單 1 美分華堡 → App 導引到「最近的漢堡王」取餐。並不是去麥當勞取餐！",
+                words: "direct vt. 指引；pick up 取餐；place an order 下訂單",
+                grammar: "NOT a step 須找出流程中錯誤的敘述。",
+                opts_trans: ["下載漢堡王 App（正確步驟）。", "在麥當勞取餐（錯誤，是到漢堡王取餐）。", "走近麥當勞餐廳（正確步驟）。", "透過漢堡王 App 訂購（正確步驟）。"],
+                why: "餐點當然是在 Burger King 取餐，不可能在 McDonald’s 取餐，選 (B)。",
+                trans: "下列哪一項「不是」獲得一美分華堡的步驟？→ 在麥當勞取餐。"
+              }
+            },
+            {
+              id: "r34", no: 34,
+              stem: "What role did McDonald’s play in Burger King’s campaign?",
+              options: [
+                "It proved that Burger King had better service.",
+                "It worked with Burger King to develop some new products.",
+                "Its locations helped attract more customers.",
+                "It helped their customers to come to a conclusion."
+              ],
+              ans: 2, answer: "Its locations helped attract more customers.", pts: 3,
+              ex: {
+                clue: "第二段提到漢堡王巧妙地「將競爭對手的地點（locations）轉化為行銷活動的一部分」，藉全國數千家麥當勞據點接觸大量潛在顧客。",
+                words: "location n. 地點，據點；reach potential customers 觸及潛在顧客",
+                grammar: "play a role 扮演……角色。",
+                opts_trans: ["它證明漢堡王有更好的服務。", "它與漢堡王合作開發新產品。", "它的據點幫助吸引了更多顧客。（正確）", "它幫助顧客得出結論。"],
+                why: "麥當勞在該活動中扮演的角色就是以其龐大門市據點作為觸及顧客的觸發點，選 (C)。",
+                trans: "麥當勞在漢堡王的這場行銷活動中扮演什麼角色？→ 它的地點幫助吸引了更多顧客。"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      id: "sec6",
+      shortTitle: "翻譯填充",
+      title: "六、填充",
+      subtitle: "每格 2 分，共 8 分（依中文與提示字母完成片語）",
+      type: "fill",
+      points: 8,
+      questions: [
+        {
+          id: "f35", no: 35,
+          cn: "這個活動中心可容納多達五百人。",
+          en: "This activity center can hold ((0)) ((1)) 500 people.",
+          blanks: [
+            {label: "(u)", ans: "up", accept: ["up"]},
+            {label: "", ans: "to", accept: ["to"]}
+          ],
+          pts: 2,
+          ex: {
+            clue: "「多達，高達（數量）」對應片語 up to。",
+            words: "up to 多達，高達；activity center 活動中心；hold vt. 容納",
+            grammar: "hold up to + 數字（容納多達……）。",
+            trans: "這個活動中心可容納多達五百人。"
+          }
+        },
+        {
+          id: "f36", no: 36,
+          cn: "在所有參賽作品中，Daisy 的設計因其創意脫穎而出。",
+          en: "Among all the entries in the contest, Daisy’s design ((0)) ((1)) because of its creativity.",
+          blanks: [
+            {label: "(s)", ans: "stands", accept: ["stands"]},
+            {label: "", ans: "out", accept: ["out"]}
+          ],
+          pts: 2,
+          ex: {
+            clue: "「脫穎而出」對應片語 stand out；主詞 Daisy’s design 為第三人稱單數，現在式動詞須加 -s。",
+            words: "stand out 脫穎而出；entry n. 參賽作品；creativity n. 創意",
+            grammar: "單數主詞 Daisy’s design 搭配動詞 stands。",
+            trans: "在所有參賽作品中，Daisy 的設計因其創意而脫穎而出。"
+          }
+        }
+      ]
+    },
+    {
+      id: "sec7a",
+      shortTitle: "句型練習",
+      title: "七、句型練習（第 37～39 題）",
+      subtitle: "每題 3 分，共 9 分（句子重組、強調句改寫與合併）",
+      type: "sentence",
+      points: 9,
+      questions: [
+        {
+          id: "s37", no: 37,
+          task: "demanded that / as soon as possible / The policeman / move the car away / the driver（句子重組）",
+          answer: "The policeman demanded that the driver move the car away as soon as possible.",
+          accept: [
+            "The policeman demanded that the driver move the car away as soon as possible."
+          ],
+          pts: 3,
+          ex: {
+            clue: "主要子句 The policeman demanded，後接 that 子句：the driver (should) move the car away as soon as possible。",
+            words: "demand vt. 要求；as soon as possible 儘快；move ... away 把……移走",
+            grammar: "demand that + 單數主詞（the driver）+ 原形動詞（move），不可加 -s。",
+            trans: "警察要求駕駛儘快把車子移走。"
+          }
+        },
+        {
+          id: "s38", no: 38,
+          task: "Willie changed his mind <u>after talking to his parents</u>.（將畫底線部分用強調句 It ... 改寫）",
+          answer: "It was after talking to his parents that Willie changed his mind.",
+          accept: [
+            "It was after talking to his parents that Willie changed his mind."
+          ],
+          pts: 3,
+          ex: {
+            clue: "原句動詞 changed 為過去式，強調時間副詞片語 after talking to his parents，結構為 It was + 時間片語 + that + 剩餘子句。",
+            words: "change one’s mind 改變某人的心意",
+            grammar: "強調介系詞時間片語固定用 that 連接（不可用 when）。",
+            trans: "Willie 正是在和父母談過之後才改變心意的。"
+          }
+        },
+        {
+          id: "s39", no: 39,
+          task: "The school has a requirement. / Students’ smartphones must be collected and stored until school ends.（以 require that 合併）",
+          answer: "The school requires that students’ smartphones (should) be collected and stored until school ends.",
+          accept: [
+            "The school requires that students’ smartphones (should) be collected and stored until school ends.",
+            "The school requires that students’ smartphones be collected and stored until school ends.",
+            "The school requires that students’ smartphones should be collected and stored until school ends.",
+            "The school requires that students' smartphones be collected and stored until school ends.",
+            "The school requires that students' smartphones should be collected and stored until school ends."
+          ],
+          pts: 3,
+          ex: {
+            clue: "將第一句名詞 requirement 轉為動詞 requires（搭配單數主詞 The school），把第二句的 must 改為 (should) 接原形被動式 be collected and stored。",
+            words: "require vt. 要求；collect vt. 收集；store vt. 保管，存放",
+            grammar: "require that + S + (should) + be Vpp。",
+            trans: "學校要求學生的智慧型手機必須被集中保管直到放學。"
+          }
+        }
+      ]
+    },
+    {
+      id: "sec7b",
+      shortTitle: "中譯英",
+      title: "七、中譯英（第 40 題）",
+      subtitle: "每題 4 分，共 4 分（依中文翻譯成完整英文句子）",
+      type: "sentence",
+      points: 4,
+      questions: [
+        {
+          id: "s40", no: 40,
+          task: "Carol 上週末幫我搬家，而我請她吃晚餐作為回報。",
+          answer: "Carol helped me move last weekend, and I bought her dinner in return.",
+          accept: [
+            "Carol helped me move last weekend, and I bought her dinner in return.",
+            "Carol helped me move house last weekend, and I bought her dinner in return.",
+            "Carol helped me to move last weekend, and I bought her dinner in return.",
+            "Carol helped me move last weekend, and I treated her to dinner in return."
+          ],
+          pts: 4,
+          ex: {
+            clue: "「幫某人做某事」用 helped me (to) move，「上週末」用過去式；「請她吃晚餐作為回報」用 bought her dinner in return（或 treated her to dinner in return）。",
+            words: "help sb. (to) VR 幫助某人做……；in return 作為回報；buy sb. dinner 請某人吃晚餐",
+            grammar: "兩個過去式對等子句以 , and 連接。",
+            trans: "Carol 上週末幫我搬家，而我請她吃晚餐作為回報。"
+          }
+        }
+      ]
+    }
+  ]
+};
+</script>
+<script src="../assets/exam-engine.js"></script>
+</body>
+</html>
