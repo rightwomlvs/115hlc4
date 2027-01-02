@@ -1,0 +1,1325 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Language Highlights 2｜行銷英語與品牌分析簡報工坊（翰林技英 Choice 第四冊）</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link data-b4-fonts="1" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600;700&family=Noto+Sans+TC:wght@400;500;700&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg-canvas: #F8FAFC;
+    --bg-surface: #FFFFFF;
+    --bg-subtle: #F1F5F9;
+    --border-default: #E2E8F0;
+    --border-strong: #CBD5E1;
+    --text-primary: #0F172A;
+    --text-secondary: #475569;
+    --text-muted: #64748B;
+    --accent: #2563EB;
+    --accent-hover: #1D4ED8;
+    --accent-soft: #EFF6FF;
+    --accent-border: #BFDBFE;
+    --success: #16A34A;
+    --success-soft: #F0FDF4;
+    --danger: #DC2626;
+    --danger-soft: #FEF2F2;
+    --amber: #D97706;
+    --amber-soft: #FFFBEB;
+  }
+
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; width: 100%; overflow-x: clip; }
+  body {
+    background: var(--bg-canvas);
+    color: var(--text-primary);
+    font-family: 'Inter', 'Noto Sans TC', system-ui, -apple-system, sans-serif;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+  .wrap { max-width: 1080px; margin: 0 auto; padding: 16px; }
+  @media (min-width: 768px) { .wrap { padding: 24px; } }
+
+  /* Top nav */
+  .topbar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 16px; }
+  .back-link {
+    display: inline-flex; align-items: center; gap: 6px;
+    font-size: 13.5px; font-weight: 600; color: var(--text-secondary); text-decoration: none;
+    background: var(--bg-surface); border: 1px solid var(--border-strong);
+    padding: 8px 14px; border-radius: 10px; transition: border-color .15s, color .15s;
+  }
+  .back-link:hover { border-color: var(--accent); color: var(--accent); }
+  .unit-tag { font-family: 'JetBrains Mono', monospace; font-size: 12px; color: var(--text-muted); font-weight: 600; }
+
+  /* Hero */
+  .hero {
+    background: var(--bg-surface);
+    border: 1px solid var(--border-default);
+    border-radius: 16px;
+    padding: 20px 22px;
+    margin-bottom: 16px;
+    box-shadow: 0 1px 2px rgba(15, 23, 42, 0.05);
+  }
+  .hero-row { display: flex; flex-wrap: wrap; align-items: flex-start; justify-content: space-between; gap: 12px; }
+  .hero h1 {
+    font-family: 'Plus Jakarta Sans', 'Noto Sans TC', sans-serif;
+    font-size: clamp(22px, 3vw, 28px); font-weight: 800; letter-spacing: -0.02em;
+    margin: 0 0 6px; color: var(--text-primary); line-height: 1.25;
+  }
+  .hero p { margin: 0; font-size: 14.5px; color: var(--text-secondary); max-width: 720px; }
+  .hero-badge {
+    background: var(--accent-soft); border: 1px solid var(--accent-border); color: var(--accent);
+    font-size: 12px; font-weight: 700; padding: 5px 12px; border-radius: 9999px; white-space: nowrap;
+  }
+
+  /* Module Tabs */
+  .module-nav { display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; margin-bottom: 18px; }
+  @media (min-width: 720px) { .module-nav { grid-template-columns: repeat(4, 1fr); } }
+  .mod-btn {
+    border: 1px solid var(--border-default); background: var(--bg-surface); color: var(--text-secondary);
+    border-radius: 12px; padding: 11px 12px; text-align: left; cursor: pointer;
+    font-family: inherit; transition: border-color .15s, background-color .15s, color .15s;
+    display: flex; flex-direction: column; gap: 2px;
+  }
+  .mod-btn:hover { border-color: var(--accent); color: var(--text-primary); }
+  .mod-btn.active { background: var(--accent); border-color: var(--accent); color: #FFFFFF; }
+  .mod-num { font-family: 'JetBrains Mono', monospace; font-size: 11px; font-weight: 700; opacity: 0.85; }
+  .mod-lbl { font-size: 13.5px; font-weight: 700; line-height: 1.3; }
+
+  .module-panel { display: none; }
+  .module-panel.active { display: block; }
+
+  .card {
+    background: var(--bg-surface);
+    border: 1px solid var(--border-default);
+    border-radius: 16px;
+    padding: 20px;
+    margin-bottom: 16px;
+    box-shadow: 0 1px 2px rgba(15, 23, 42, 0.05);
+  }
+  .card-head {
+    display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px;
+    margin-bottom: 14px;
+  }
+  .card-head h2 {
+    font-family: 'Plus Jakarta Sans', 'Noto Sans TC', sans-serif;
+    font-size: 18px; font-weight: 800; letter-spacing: -0.015em; margin: 0; color: var(--text-primary);
+  }
+  .card-sub { margin: 2px 0 0; font-size: 13.5px; color: var(--text-secondary); }
+
+  /* Buttons */
+  .btn {
+    display: inline-flex; align-items: center; justify-content: center; gap: 6px;
+    font-family: inherit; font-size: 13px; font-weight: 600;
+    padding: 8px 13px; border-radius: 9px; border: 1px solid var(--border-strong);
+    background: var(--bg-surface); color: var(--text-primary); cursor: pointer;
+    transition: background-color .15s, border-color .15s, color .15s;
+  }
+  .btn:hover { border-color: var(--accent); color: var(--accent); }
+  .btn-primary { background: var(--accent); border-color: var(--accent); color: #FFFFFF; }
+  .btn-primary:hover { background: var(--accent-hover); border-color: var(--accent-hover); color: #FFFFFF; }
+  .btn-soft { background: var(--accent-soft); border-color: var(--accent-border); color: var(--accent); }
+  .btn-soft:hover { background: #DBEAFE; color: var(--accent-hover); }
+  .btn-sm { padding: 5px 10px; font-size: 12px; border-radius: 8px; }
+
+  /* Filter Pills */
+  .pill-row { display: flex; flex-wrap: wrap; gap: 7px; margin-bottom: 14px; }
+  .pill {
+    padding: 6px 13px; border-radius: 9999px; font-size: 12.5px; font-weight: 600;
+    border: 1px solid var(--border-default); background: var(--bg-subtle); color: var(--text-secondary);
+    cursor: pointer; font-family: inherit; transition: all .15s;
+  }
+  .pill:hover { border-color: var(--accent); color: var(--accent); }
+  .pill.active { background: var(--text-primary); border-color: var(--text-primary); color: #FFFFFF; }
+
+  /* Module 1: Vocab Grid */
+  .vocab-grid { display: grid; grid-template-columns: repeat(1, minmax(0, 1fr)); gap: 12px; }
+  @media (min-width: 560px) { .vocab-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  @media (min-width: 880px) { .vocab-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+
+  .v-card {
+    border: 1px solid var(--border-default); background: var(--bg-canvas);
+    border-radius: 12px; padding: 14px 15px;
+    display: flex; flex-direction: column; justify-content: space-between; gap: 8px;
+    transition: border-color .15s, background-color .15s;
+  }
+  .v-card:hover { border-color: var(--accent-border); background: var(--bg-surface); }
+  .v-top { display: flex; align-items: flex-start; justify-content: space-between; gap: 8px; }
+  .v-en { font-weight: 700; font-size: 15.5px; color: var(--text-primary); line-height: 1.3; word-break: break-word; }
+  .v-zh { font-size: 13.5px; font-weight: 600; color: var(--accent); margin-top: 2px; }
+  .v-desc { font-size: 12.5px; color: var(--text-secondary); line-height: 1.5; margin-top: 2px; }
+  .v-ex { font-size: 12px; color: var(--text-muted); background: var(--bg-surface); border: 1px dashed var(--border-default); border-radius: 8px; padding: 6px 9px; line-height: 1.45; }
+  .v-cat {
+    display: inline-block; font-size: 10.5px; font-weight: 700; padding: 2px 8px; border-radius: 9999px;
+    border: 1px solid transparent; align-self: flex-start;
+  }
+  .cat-channel { background: #E0F2FE; color: #0369A1; border-color: #BAE6FD; }
+  .cat-pricing { background: #FEF3C7; color: #92400E; border-color: #FDE68A; }
+  .cat-promotion { background: #DCFCE7; color: #166534; border-color: #BBF7D0; }
+
+  .tts-ico {
+    width: 30px; height: 30px; border-radius: 8px; border: 1px solid var(--border-default);
+    background: var(--bg-surface); color: var(--text-secondary); cursor: pointer;
+    display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0; font-size: 14px;
+    transition: border-color .15s, color .15s, background-color .15s;
+  }
+  .tts-ico:hover { border-color: var(--accent); color: var(--accent); background: var(--accent-soft); }
+
+  .starter-list { display: grid; gap: 9px; }
+  .starter-item {
+    display: flex; align-items: center; justify-content: space-between; gap: 10px;
+    background: var(--bg-subtle); border: 1px solid var(--border-default); border-radius: 10px;
+    padding: 11px 14px;
+  }
+  .starter-en { font-size: 14px; font-weight: 600; color: var(--text-primary); }
+  .starter-zh { font-size: 12.5px; color: var(--text-secondary); margin-top: 2px; }
+
+  .tier-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; margin-top: 12px; }
+  @media (min-width: 720px) { .tier-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+  .tier-card {
+    border: 1px solid var(--border-default); background: var(--bg-canvas);
+    border-radius: 10px; padding: 10px 12px;
+  }
+  .tier-en { font-family: 'JetBrains Mono', monospace; font-size: 12.5px; font-weight: 700; color: var(--text-primary); }
+  .tier-zh { font-size: 12.5px; font-weight: 700; color: var(--amber); margin-top: 2px; }
+  .tier-ex { font-size: 11.5px; color: var(--text-muted); margin-top: 3px; }
+
+  /* Module 2: Sample Breakdown (Slides vs Speaker Notes) */
+  .toggle-row { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-bottom: 14px; }
+  .chip-toggle {
+    display: inline-flex; align-items: center; gap: 6px; padding: 5px 11px; border-radius: 9999px;
+    font-size: 12px; font-weight: 600; border: 1px solid var(--border-strong); background: var(--bg-surface);
+    color: var(--text-secondary); cursor: pointer; font-family: inherit;
+  }
+  .chip-dot { width: 9px; height: 9px; border-radius: 9999px; display: inline-block; }
+  .chip-toggle.on { color: var(--text-primary); background: var(--bg-subtle); border-color: var(--text-primary); }
+
+  .sample-table { display: grid; gap: 12px; }
+  .sample-row {
+    display: grid; grid-template-columns: 1fr; gap: 10px;
+    border: 1px solid var(--border-default); border-radius: 14px; padding: 14px 16px;
+    background: var(--bg-surface); transition: background-color .15s, border-color .15s;
+  }
+  @media (min-width: 780px) { .sample-row { grid-template-columns: 145px 220px 1fr; gap: 14px; align-items: start; } }
+  .sample-label-col { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+  @media (min-width: 780px) { .sample-label-col { flex-direction: column; align-items: flex-start; gap: 6px; } }
+  .part-badge { font-size: 12px; font-weight: 700; padding: 3px 10px; border-radius: 8px; display: inline-block; }
+
+  .slide-mock {
+    background: #FFFFFF; border: 1.5px solid var(--border-strong); border-radius: 10px;
+    padding: 10px 12px; font-size: 13px; color: var(--text-primary);
+    box-shadow: 0 1px 3px rgba(15, 23, 42, 0.06);
+  }
+  .slide-mock-label { font-family: 'JetBrains Mono', monospace; font-size: 10px; font-weight: 700; color: var(--text-muted); margin-bottom: 4px; text-transform: uppercase; letter-spacing: 0.04em; }
+  .slide-mock h4 { margin: 0 0 4px; font-size: 13.5px; color: var(--accent); font-weight: 800; }
+  .slide-mock ul { margin: 0; padding-left: 16px; line-height: 1.5; }
+  .slide-mock p { margin: 0; line-height: 1.45; }
+
+  .notes-col { min-width: 0; }
+  .notes-label { font-family: 'JetBrains Mono', monospace; font-size: 10px; font-weight: 700; color: var(--text-muted); margin-bottom: 4px; text-transform: uppercase; letter-spacing: 0.04em; }
+  .sample-en { font-size: 14.5px; line-height: 1.7; color: var(--text-primary); margin: 0; }
+  .sample-zh { font-size: 13px; line-height: 1.6; color: var(--text-secondary); margin: 8px 0 0; padding-top: 8px; border-top: 1px dashed var(--border-default); display: none; }
+  .sample-zh.show { display: block; }
+  .sample-tip { font-size: 12px; color: var(--text-muted); margin-top: 6px; }
+
+  .hl-on .sample-row[data-part="opening"] { background: #EFF6FF; border-color: #93C5FD; }
+  .hl-on .sample-row[data-part="target"] { background: #F0F9FF; border-color: #7DD3FC; }
+  .hl-on .sample-row[data-part="pricing"] { background: #FFFBEB; border-color: #FCD34D; }
+  .hl-on .sample-row[data-part="promotion"] { background: #F0FDF4; border-color: #86EFAC; }
+  .hl-on .sample-row[data-part="conclusion"] { background: #F8FAFC; border-color: #94A3B8; }
+
+  .pb-opening { background: #DBEAFE; color: #1E40AF; }
+  .pb-target { background: #E0F2FE; color: #0369A1; }
+  .pb-pricing { background: #FEF3C7; color: #92400E; }
+  .pb-promotion { background: #DCFCE7; color: #166534; }
+  .pb-conclusion { background: #E2E8F0; color: #334155; }
+
+  /* Module 3: Generator */
+  .gen-layout { display: grid; grid-template-columns: 1fr; gap: 16px; }
+  @media (min-width: 920px) { .gen-layout { grid-template-columns: 1.15fr 0.85fr; align-items: start; } }
+
+  .form-section {
+    border: 1px solid var(--border-default); border-radius: 12px; padding: 14px; margin-bottom: 12px;
+    background: var(--bg-canvas);
+  }
+  .form-section:last-child { margin-bottom: 0; }
+  .fs-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 10px; }
+  .fs-title { font-size: 13.5px; font-weight: 700; color: var(--text-primary); display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+  .field-grid { display: grid; grid-template-columns: 1fr; gap: 10px; }
+  @media (min-width: 560px) { .field-grid.two { grid-template-columns: 1fr 1fr; } }
+  .field label { display: block; font-size: 12px; font-weight: 600; color: var(--text-secondary); margin-bottom: 4px; }
+  .field input, .field select, .field textarea {
+    width: 100%; font-family: inherit; font-size: 13.5px; color: var(--text-primary);
+    background: var(--bg-surface); border: 1px solid var(--border-strong); border-radius: 8px;
+    padding: 8px 10px; outline: none; transition: border-color .15s, box-shadow .15s;
+  }
+  .field input:focus, .field select:focus, .field textarea:focus {
+    border-color: var(--accent); box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12);
+  }
+  .field textarea { resize: vertical; min-height: 54px; }
+
+  .check-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 7px; margin-bottom: 8px; }
+  .check-item {
+    display: flex; align-items: center; gap: 7px; font-size: 12.5px; font-weight: 600;
+    background: var(--bg-surface); border: 1px solid var(--border-strong); border-radius: 8px;
+    padding: 7px 10px; cursor: pointer; color: var(--text-primary);
+  }
+  .check-item input { width: auto; accent-color: var(--accent); margin: 0; }
+  .check-item.checked { background: var(--accent-soft); border-color: var(--accent); color: var(--accent-hover); }
+
+  .chip-row { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 8px; }
+  .q-chip {
+    font-size: 12px; font-weight: 600; padding: 4px 10px; border-radius: 9999px;
+    border: 1px solid var(--border-strong); background: var(--bg-surface); color: var(--text-secondary);
+    cursor: pointer; font-family: inherit;
+  }
+  .q-chip.sel { background: var(--accent-soft); border-color: var(--accent); color: var(--accent); }
+
+  .preview-sticky { position: sticky; top: 16px; }
+  .preview-box {
+    background: var(--bg-surface); border: 1.5px solid var(--accent-border); border-radius: 14px; padding: 16px;
+  }
+  .preview-tabs { display: flex; gap: 6px; background: var(--bg-subtle); border: 1px solid var(--border-default); border-radius: 10px; padding: 3px; margin-bottom: 10px; }
+  .ptab-btn {
+    flex: 1; border: none; background: transparent; font-family: inherit; font-size: 12.5px; font-weight: 700;
+    color: var(--text-secondary); padding: 6px 8px; border-radius: 7px; cursor: pointer;
+  }
+  .ptab-btn.active { background: var(--bg-surface); color: var(--accent); box-shadow: 0 1px 2px rgba(15, 23, 42, 0.08); }
+
+  .preview-stats {
+    display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 10px;
+    font-family: 'JetBrains Mono', monospace; font-size: 11.5px; color: var(--text-secondary);
+  }
+  .stat-pill { background: var(--bg-subtle); border: 1px solid var(--border-default); border-radius: 8px; padding: 3px 9px; font-weight: 600; }
+
+  .slides-preview { display: grid; gap: 8px; margin-bottom: 12px; }
+  .sp-card {
+    border: 1px solid var(--border-default); border-left: 4px solid var(--accent);
+    background: var(--bg-canvas); border-radius: 9px; padding: 9px 12px;
+  }
+  .sp-tag { font-family: 'JetBrains Mono', monospace; font-size: 10.5px; font-weight: 700; color: var(--text-muted); margin-bottom: 2px; }
+  .sp-title { font-size: 13.5px; font-weight: 800; color: var(--text-primary); margin-bottom: 3px; }
+  .sp-list { margin: 0; padding-left: 16px; font-size: 12.5px; color: var(--text-secondary); line-height: 1.5; }
+
+  .script-output {
+    font-size: 13.5px; line-height: 1.72; color: var(--text-primary);
+    background: var(--bg-canvas); border: 1px solid var(--border-default); border-radius: 10px;
+    padding: 13px; white-space: pre-wrap; margin-bottom: 12px;
+  }
+  .script-output p { margin: 0 0 9px; }
+  .script-output p:last-child { margin-bottom: 0; }
+  .script-blank { color: var(--accent); font-weight: 600; text-decoration: underline dashed var(--accent-border); }
+
+  .action-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; }
+
+  /* Module 4: Quiz */
+  .quiz-score-bar {
+    display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px;
+    background: var(--bg-subtle); border: 1px solid var(--border-default); border-radius: 12px;
+    padding: 10px 14px; margin-bottom: 14px;
+  }
+  .q-card {
+    border: 1px solid var(--border-default); border-radius: 12px; padding: 14px 16px; margin-bottom: 12px;
+    background: var(--bg-surface);
+  }
+  .q-stem { font-size: 14.5px; font-weight: 600; color: var(--text-primary); margin: 0 0 10px; line-height: 1.55; }
+  .q-no { font-family: 'JetBrains Mono', monospace; color: var(--accent); margin-right: 6px; font-weight: 700; }
+  .opt-grid { display: grid; gap: 7px; }
+  @media (min-width: 600px) { .opt-grid { grid-template-columns: repeat(2, 1fr); } }
+  .opt-btn {
+    text-align: left; font-family: inherit; font-size: 13.5px; padding: 9px 12px;
+    border-radius: 9px; border: 1px solid var(--border-strong); background: var(--bg-canvas);
+    color: var(--text-primary); cursor: pointer; transition: border-color .15s, background-color .15s;
+  }
+  .opt-btn:hover:not(:disabled) { border-color: var(--accent); background: var(--accent-soft); }
+  .opt-btn.correct { background: var(--success-soft); border-color: var(--success); color: #14532D; font-weight: 700; }
+  .opt-btn.wrong { background: var(--danger-soft); border-color: var(--danger); color: #7F1D1D; }
+  .opt-btn:disabled { cursor: default; }
+  .q-ex {
+    margin-top: 10px; padding: 10px 12px; border-radius: 9px;
+    font-size: 13px; line-height: 1.55; background: var(--bg-subtle); border-left: 3px solid var(--accent);
+    display: none;
+  }
+  .q-ex.show { display: block; }
+  .q-ex.ok { background: var(--success-soft); border-left-color: var(--success); }
+  .q-ex.bad { background: var(--danger-soft); border-left-color: var(--danger); }
+
+  .toast {
+    position: fixed; bottom: 20px; left: 50%; transform: translateX(-50%);
+    background: var(--text-primary); color: #FFFFFF; font-size: 13px; font-weight: 600;
+    padding: 9px 16px; border-radius: 10px; box-shadow: 0 6px 20px rgba(15, 23, 42, 0.25);
+    opacity: 0; pointer-events: none; transition: opacity .2s; z-index: 50;
+  }
+  .toast.show { opacity: 1; }
+
+  footer { text-align: center; font-size: 12px; color: var(--text-muted); margin-top: 24px; padding-bottom: 12px; }
+
+  /* Print-only A4 Learning Portfolio Marketing Report */
+  .print-worksheet { display: none; }
+  @media print {
+    @page { size: A4 portrait; margin: 13mm 14mm; }
+    body { background: #FFFFFF !important; color: #000000 !important; font-size: 10.5pt; }
+    .topbar, .hero, .module-nav, .module-panel, footer, .toast { display: none !important; }
+    .wrap { max-width: 100%; padding: 0; }
+    .print-worksheet { display: block !important; }
+    .pw-title { font-size: 15.5pt; font-weight: 800; margin: 0 0 2px; border-bottom: 2px solid #0F172A; padding-bottom: 5px; }
+    .pw-sub { font-size: 9pt; color: #475569; margin: 4px 0 10px; }
+    .pw-meta { display: flex; flex-wrap: wrap; gap: 14px; font-size: 9.5pt; margin-bottom: 12px; }
+    .pw-table { width: 100%; border-collapse: collapse; margin-bottom: 12px; }
+    .pw-table th, .pw-table td { border: 1px solid #334155; padding: 7px 9px; vertical-align: top; text-align: left; font-size: 9.5pt; line-height: 1.5; }
+    .pw-table thead th { background: #F1F5F9 !important; -webkit-print-color-adjust: exact; print-color-adjust: exact; font-weight: 700; }
+    .pw-part { width: 17%; font-weight: 700; background: #F8FAFC !important; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    .pw-slides { width: 31%; }
+    .pw-box { border: 1px solid #334155; padding: 9px 11px; border-radius: 4px; margin-bottom: 10px; }
+    .pw-box h3 { font-size: 10pt; margin: 0 0 5px; }
+    .pw-feedback { min-height: 52px; font-size: 9pt; color: #475569; }
+    .pw-sig { display: flex; justify-content: space-between; font-size: 9pt; margin-top: 8px; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="topbar">
+    <a class="back-link" href="../index.html">← 返回首頁總覽</a>
+    <span class="unit-tag">ESP · Language Highlights 2 · 搭配 L05</span>
+  </div>
+
+  <header class="hero">
+    <div class="hero-row">
+      <div>
+        <h1>English for Specific Purposes: Marketing</h1>
+        <p>行銷英語與品牌分析簡報工坊 — 從 9 大行銷策略、McDonald’s 台灣案例拆解，到同步產出 Slides 重點與講者口說稿的 A4 學習歷程報告單。</p>
+      </div>
+      <span class="hero-badge">課本 p.166–168</span>
+    </div>
+  </header>
+
+  <nav class="module-nav" aria-label="工坊模組切換">
+    <button type="button" class="mod-btn active" data-mod="m1">
+      <span class="mod-num">MODULE 1</span>
+      <span class="mod-lbl">行銷策略與表達句型</span>
+    </button>
+    <button type="button" class="mod-btn" data-mod="m2">
+      <span class="mod-num">MODULE 2</span>
+      <span class="mod-lbl">品牌行銷範文拆解</span>
+    </button>
+    <button type="button" class="mod-btn" data-mod="m3">
+      <span class="mod-num">MODULE 3</span>
+      <span class="mod-lbl">簡報＆講稿產生器</span>
+    </button>
+    <button type="button" class="mod-btn" data-mod="m4">
+      <span class="mod-num">MODULE 4</span>
+      <span class="mod-lbl">行銷英語隨堂檢核</span>
+    </button>
+  </nav>
+
+  <!-- ===== MODULE 1: MARKETING STRATEGIES & EXPRESSIONS ===== -->
+  <section id="m1" class="module-panel active">
+    <div class="card">
+      <div class="card-head">
+        <div>
+          <h2>1. Common Marketing Strategies（9 大常見行銷策略）</h2>
+          <p class="card-sub">依課本 p.166 ① 完整收錄 9 個核心行銷術語，含分類篩選、補充說明與美式發音。</p>
+        </div>
+      </div>
+      <div class="pill-row" id="vocabFilters"></div>
+      <div class="vocab-grid" id="vocabGrid"></div>
+    </div>
+
+    <div class="card">
+      <div class="card-head">
+        <div>
+          <h2>② Talking about how a business or brand sells its products</h2>
+          <p class="card-sub">課本 p.166 四大核心表達句型，分析品牌銷售方式與定價策略必備。</p>
+        </div>
+      </div>
+      <div class="starter-list" id="starterList"></div>
+
+      <h3 style="font-size:14.5px;margin:18px 0 4px;font-weight:800;">定價等級速查（Pricing Strategies）</h3>
+      <p style="font-size:12.5px;color:var(--text-secondary);margin:0;">課本句型中出現的四種常見定價說法：</p>
+      <div class="tier-grid" id="tierGrid"></div>
+    </div>
+  </section>
+
+  <!-- ===== MODULE 2: SAMPLE BREAKDOWN ===== -->
+  <section id="m2" class="module-panel">
+    <div class="card">
+      <div class="card-head">
+        <div>
+          <h2>2. Learning Portfolio: Getting to Know a Business（範文拆解）</h2>
+          <p class="card-sub">課本 p.167 — Example: <strong>McDonald’s in Taiwan</strong> (Henry Huang)，左右對照「投影片重點」與「講者口說稿」。</p>
+        </div>
+        <div style="display:flex;flex-wrap:wrap;gap:8px;">
+          <button type="button" class="btn btn-soft btn-sm" id="toggleAllZhBtn">顯示中文翻譯</button>
+          <button type="button" class="btn btn-primary btn-sm" id="playFullSampleBtn">▶ 朗讀全文</button>
+          <button type="button" class="btn btn-sm" id="stopSampleBtn">■ 停止</button>
+        </div>
+      </div>
+
+      <div class="toggle-row">
+        <span style="font-size:12px;font-weight:700;color:var(--text-muted);">高亮標記：</span>
+        <button type="button" class="chip-toggle on" id="toggleHighlightBtn">
+          <span class="chip-dot" style="background:#2563EB;"></span>色彩區塊標示：開
+        </button>
+      </div>
+
+      <div class="sample-table hl-on" id="sampleTable"></div>
+    </div>
+  </section>
+
+  <!-- ===== MODULE 3: GENERATOR ===== -->
+  <section id="m3" class="module-panel">
+    <div class="card">
+      <div class="card-head">
+        <div>
+          <h2>3. Your Turn 品牌行銷簡報＆講者備忘稿產生器</h2>
+          <p class="card-sub">依課本 p.168 五段結構填寫，右側同步產出「投影片重點 Slides」與「講者口說稿 Speaker Notes」，並可列印成 A4 學習歷程報告單。</p>
+        </div>
+        <div style="display:flex;flex-wrap:wrap;gap:6px;">
+          <button type="button" class="btn btn-soft btn-sm" id="loadMcdBtn">載入麥當勞範例</button>
+          <button type="button" class="btn btn-sm" id="load711Btn">載入超商參考範例</button>
+        </div>
+      </div>
+
+      <div class="gen-layout">
+        <div id="genForm">
+          <!-- Opening -->
+          <div class="form-section">
+            <div class="fs-head">
+              <span class="fs-title"><span class="part-badge pb-opening">Opening</span> 開場與主題</span>
+            </div>
+            <div class="field-grid two">
+              <div class="field">
+                <label for="fGreeting">問候語</label>
+                <select id="fGreeting">
+                  <option value="Good morning.">Good morning.</option>
+                  <option value="Good afternoon.">Good afternoon.</option>
+                  <option value="Hello, everyone.">Hello, everyone.</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="fName">英文姓名（Your name）</label>
+                <input id="fName" type="text" placeholder="例如：Henry Huang">
+              </div>
+            </div>
+            <div class="field" style="margin-top:8px;">
+              <label for="fBrand">分析品牌／產品（Brand / Product）</label>
+              <input id="fBrand" type="text" placeholder="例如：McDonald’s in Taiwan / 7-ELEVEN">
+            </div>
+          </div>
+
+          <!-- Detail 1: Target Customers -->
+          <div class="form-section">
+            <div class="fs-head">
+              <span class="fs-title"><span class="part-badge pb-target">Detail 1</span> Target Customers（目標客群）</span>
+            </div>
+            <label style="display:block;font-size:12px;font-weight:600;color:var(--text-secondary);margin-bottom:5px;">點選目標族群（年齡、族群、家庭型態，可複選）</label>
+            <div class="chip-row" id="targetChips"></div>
+            <div class="field-grid two" style="margin-top:6px;">
+              <div class="field">
+                <label for="fTargetBullets">投影片客群重點（逗號分隔）</label>
+                <input id="fTargetBullets" type="text" placeholder="例如：Children, Teens, Young adults, Families">
+              </div>
+              <div class="field">
+                <label for="fTargetNote">補充原因／消費習慣（英文）</label>
+                <input id="fTargetNote" type="text" placeholder="例如：who enjoy its quick and convenient meals">
+              </div>
+            </div>
+          </div>
+
+          <!-- Detail 2: Pricing -->
+          <div class="form-section">
+            <div class="fs-head">
+              <span class="fs-title"><span class="part-badge pb-pricing">Detail 2</span> Pricing（定價策略）</span>
+            </div>
+            <div class="field-grid two">
+              <div class="field">
+                <label for="fPriceTier">主要定價類型</label>
+                <select id="fPriceTier">
+                  <option value="economy">economy pricing（中低價）</option>
+                  <option value="bargain">bargain pricing（低價）</option>
+                  <option value="competitive">competitive pricing（競爭型）</option>
+                  <option value="premium">premium pricing（頂級高價）</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="fPriceOther">其他定價技巧（Others）</label>
+                <input id="fPriceOther" type="text" placeholder="例如：Odd pricing (NT$49 / NT$99), Bundle selling">
+              </div>
+            </div>
+            <div class="field" style="margin-top:8px;">
+              <label for="fPriceNote">講者補充說明（英文）</label>
+              <textarea id="fPriceNote" placeholder="例如：It also uses odd pricing, like selling products at NT$49 or NT$99 to make them seem cheaper."></textarea>
+            </div>
+          </div>
+
+          <!-- Detail 3: Promotion -->
+          <div class="form-section">
+            <div class="fs-head">
+              <span class="fs-title"><span class="part-badge pb-promotion">Detail 3</span> Promotion（促銷手法，對應課本核取方塊）</span>
+            </div>
+            <div class="check-grid" id="promoChecks"></div>
+            <div class="field-grid two">
+              <div class="field">
+                <label for="fPromoOther">其他促銷方式（Others）</label>
+                <input id="fPromoOther" type="text" placeholder="例如：offering seasonal discounts / giving free gifts">
+              </div>
+              <div class="field">
+                <label for="fPromoExample">具體例子補充（選填）</label>
+                <input id="fPromoExample" type="text" placeholder="例如：in movies and on social media">
+              </div>
+            </div>
+          </div>
+
+          <!-- Conclusion & Closing -->
+          <div class="form-section">
+            <div class="fs-head">
+              <span class="fs-title"><span class="part-badge pb-conclusion">Conclusion</span> Conclusion &amp; Closing（結論與結尾）</span>
+            </div>
+            <div class="field-grid two">
+              <div class="field">
+                <label for="fConc1">重點 1（目標客群面）</label>
+                <input id="fConc1" type="text" placeholder="例如：Clear targets">
+              </div>
+              <div class="field">
+                <label for="fConc2">重點 2（定價面）</label>
+                <input id="fConc2" type="text" placeholder="例如：Smart pricing">
+              </div>
+            </div>
+            <div class="field-grid two" style="margin-top:8px;">
+              <div class="field">
+                <label for="fConc3">重點 3（促銷面）</label>
+                <input id="fConc3" type="text" placeholder="例如：Strong promotions">
+              </div>
+              <div class="field">
+                <label for="fConcSummary">成功原因結語（In short, ...）</label>
+                <input id="fConcSummary" type="text" placeholder="例如：succeeds in Taiwan because of ...（空白自動組裝）">
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Live Dual Preview: Slides & Speaker Notes -->
+        <div class="preview-sticky">
+          <div class="preview-box">
+            <div class="preview-tabs" role="tablist">
+              <button type="button" class="ptab-btn active" data-ptab="slides">投影片重點 Slides</button>
+              <button type="button" class="ptab-btn" data-ptab="notes">講者口說稿 Notes</button>
+            </div>
+            <div class="preview-stats">
+              <span class="stat-pill" id="wordCountPill">0 words</span>
+              <span class="stat-pill" id="timeEstPill">≈ 0 sec</span>
+              <span class="stat-pill">5 slides</span>
+            </div>
+
+            <div id="slidesPreviewWrap" class="slides-preview"></div>
+            <div id="notesPreviewWrap" class="script-output" style="display:none;"></div>
+
+            <div class="action-grid">
+              <button type="button" class="btn btn-primary" id="copyAllBtn">📋 複製講稿＋重點</button>
+              <button type="button" class="btn btn-soft" id="speakNotesBtn">🔊 試聽口說稿</button>
+              <button type="button" class="btn" id="printReportBtn">🖨 列印 A4 報告單</button>
+              <button type="button" class="btn" id="resetGenBtn">↺ 清空重填</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== MODULE 4: QUIZ ===== -->
+  <section id="m4" class="module-panel">
+    <div class="card">
+      <div class="card-head">
+        <div>
+          <h2>4. 行銷英語隨堂檢核（5 題）</h2>
+          <p class="card-sub">即時批改並附上繁中詳解，檢核 9 大策略定義與簡報常用句型。</p>
+        </div>
+        <button type="button" class="btn btn-sm" id="resetQuizBtn">↺ 重新作答</button>
+      </div>
+      <div class="quiz-score-bar">
+        <span style="font-size:13.5px;font-weight:700;">目前得分：<span id="quizScore" style="font-family:'JetBrains Mono',monospace;color:var(--accent);">0</span> / 100</span>
+        <span id="quizProgress" style="font-size:12.5px;color:var(--text-secondary);">已答 0 / 5 題</span>
+      </div>
+      <div id="quizContainer"></div>
+    </div>
+  </section>
+
+  <footer>翰林技英 Choice 第四冊 · Language Highlights 2（ESP: Marketing）· 本頁面為互動教學練習教材，僅供課堂使用。</footer>
+
+  <!-- Print-only Clean A4 Learning Portfolio Marketing Report -->
+  <div class="print-worksheet" id="printWorksheet">
+    <h1 class="pw-title">Learning Portfolio: Getting to Know a Business｜品牌行銷分析報告單</h1>
+    <div class="pw-sub">翰林技英 Choice 第四冊 · Language Highlights 2（ESP: Marketing，對應課本 p.168）</div>
+    <div class="pw-meta">
+      <span>班級：____________</span>
+      <span>座號：______</span>
+      <span>姓名：________________</span>
+      <span>報告品牌：________________</span>
+      <span>日期：____/____/____</span>
+    </div>
+    <table class="pw-table" id="pwTable">
+      <thead>
+        <tr>
+          <th class="pw-part">簡報段落</th>
+          <th class="pw-slides">Slides（投影片重點）</th>
+          <th>Speaker Notes（講者口說稿）</th>
+        </tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+    <div class="pw-box">
+      <h3>自我檢核與教師回饋（Teacher’s Feedback）</h3>
+      <div style="font-size:9pt;margin-bottom:5px;">
+        □ 已明確界定目標客群　□ 正確運用定價策略術語　□ 列舉至少兩種促銷手法　□ 簡報重點與口說稿內容一致（建議 60–90 秒）
+      </div>
+      <div class="pw-feedback">教師評語／建議修正處：</div>
+      <div class="pw-sig">
+        <span>口說稿字數：<strong id="pwWords">0</strong> words</span>
+        <span>預估簡報時間：<strong id="pwTime">0</strong> sec</span>
+        <span>教師簽章：__________________</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+"use strict";
+
+/* ===== 1. DATA: PDF P166 MARKETING STRATEGIES (EXACT 9 TERMS) ===== */
+const VOCAB_CATEGORIES = [
+  { id: "all", label: "全部（9）" },
+  { id: "channel", label: "客群與通路（2）" },
+  { id: "pricing", label: "定價策略（2）" },
+  { id: "promotion", label: "促銷手法（5）" }
+];
+
+const VOCAB_ITEMS = [
+  {
+    cat: "channel", catLabel: "客群與通路",
+    en: "sales channel", zh: "銷售通路",
+    desc: "產品送到消費者手上的管道，例如實體門市、官網或網路商城。（補充說明）",
+    ex: "Customers can buy from physical stores or online stores."
+  },
+  {
+    cat: "channel", catLabel: "客群與通路",
+    en: "target customer", zh: "目標客群",
+    desc: "品牌主要想吸引購買的族群，可依年齡、性別或家庭型態區分。（補充說明）",
+    ex: "Our target customers are teens and young adults."
+  },
+  {
+    cat: "pricing", catLabel: "定價策略",
+    en: "pricing", zh: "定價",
+    desc: "企業決定商品售價的策略，例如低價、中低價或頂級高價。（補充說明）",
+    ex: "The brand uses competitive pricing to attract shoppers."
+  },
+  {
+    cat: "pricing", catLabel: "定價策略",
+    en: "odd pricing", zh: "畸零定價",
+    desc: "把價格定在略低於整數的數字（如 NT$49、NT$99、$799），讓商品感覺更便宜。（補充說明）",
+    ex: "Selling a set at NT$99 is a classic example of odd pricing."
+  },
+  {
+    cat: "promotion", catLabel: "促銷手法",
+    en: "experiential marketing", zh: "體驗行銷",
+    desc: "讓顧客實際試用、試躺或參與活動，透過親身體驗產生好感與購買意願。（補充說明）",
+    ex: "Furniture stores often use experiential marketing so shoppers can try sofas."
+  },
+  {
+    cat: "promotion", catLabel: "促銷手法",
+    en: "product placement", zh: "置入性行銷",
+    desc: "把品牌或商品自然融入電影、戲劇、遊戲或節目畫面中曝光。（補充說明）",
+    ex: "A famous pizza box appeared in the movie as product placement."
+  },
+  {
+    cat: "promotion", catLabel: "促銷手法",
+    en: "endorsement", zh: "代言",
+    desc: "邀請名人或專家推薦商品，利用其知名度與信任感提升銷售。（補充說明）",
+    ex: "Celebrity endorsements help new brands build trust quickly."
+  },
+  {
+    cat: "promotion", catLabel: "促銷手法",
+    en: "influencer marketing", zh: "網紅行銷",
+    desc: "與 YouTuber、IG 創作者或直播主合作開箱與分享，觸及目標粉絲。（補充說明）",
+    ex: "The brand promotes its drinks through influencer marketing on social media."
+  },
+  {
+    cat: "promotion", catLabel: "促銷手法",
+    en: "bundle selling", zh: "捆綁銷售",
+    desc: "將多種商品組合成優惠套餐一起販賣（如漢堡＋薯條＋飲料），提高客單價。（補充說明）",
+    ex: "Stores offer discounts through bundle selling when items are bought together."
+  }
+];
+
+const CORE_SENTENCES = [
+  {
+    en: "This product is designed for children / teens / adults / seniors / all ages.",
+    zh: "這項產品是為兒童／青少年／成人／長輩／所有年齡層設計的。"
+  },
+  {
+    en: "Customers can buy its products from physical stores / online stores / the website or by phone.",
+    zh: "顧客可以透過實體門市／網路商店／官方網站或電話購買其產品。"
+  },
+  {
+    en: "The business or brand often promotes its products by working with influencers / offering discounts / giving free gifts.",
+    zh: "這家企業或品牌常透過與網紅合作／提供折扣／贈送免費禮品來促銷產品。"
+  },
+  {
+    en: "The business or brand uses competitive / bargain / economy / premium pricing.",
+    zh: "這家企業或品牌採用競爭型／低價／中低價／頂級高價定價。"
+  }
+];
+
+const PRICING_TIERS = [
+  { en: "competitive pricing", zh: "競爭型定價", ex: "參考對手行情彈性訂價" },
+  { en: "bargain pricing", zh: "低價策略", ex: "以超值便宜吸引大量客流" },
+  { en: "economy pricing", zh: "中低價策略", ex: "平實價格、薄利多銷" },
+  { en: "premium pricing", zh: "頂級高價策略", ex: "強調高品質與品牌形象" }
+];
+
+/* ===== 2. DATA: PDF P167 EXAMPLE (McDonald's in Taiwan) ===== */
+const SAMPLE_PARTS = [
+  {
+    id: "opening", label: "Opening", zhLabel: "開場與主題", badgeCls: "pb-opening",
+    slideTitle: "McDonald’s in Taiwan", slideItems: ["- Henry Huang"], slideMode: "title",
+    en: "Good morning. I’m Henry Huang. Today I’m going to talk about McDonald’s in Taiwan, including its target customers, pricing, and promotions.",
+    zh: "早安，我是黃亨利（Henry Huang）。今天我要介紹台灣的麥當勞，內容包含它的目標客群、定價策略與促銷方式。",
+    tip: "重點：開場先報姓名、品牌主題，並用 including ... 預告接下來三個重點。"
+  },
+  {
+    id: "target", label: "Detail 1", zhLabel: "目標客群", badgeCls: "pb-target",
+    slideTitle: "Target Customers", slideItems: ["Children", "Teens", "Young adults", "Families"], slideMode: "list",
+    en: "Although many people think that McDonald’s mostly attracts children, it’s also popular with teens and young adults. Families also enjoy its quick and convenient meals.",
+    zh: "雖然許多人以為麥當勞主要吸引兒童，但它在青少年和年輕族群間也很受歡迎。家庭客也喜歡它快速又方便的餐點。",
+    tip: "重點：善用 Although ... 轉折，打破單一客群刻板印象，展現觀察深度。"
+  },
+  {
+    id: "pricing", label: "Detail 2", zhLabel: "定價策略", badgeCls: "pb-pricing",
+    slideTitle: "Pricing", slideItems: ["Economy pricing", "Odd pricing", "Bundle selling"], slideMode: "list",
+    en: "McDonald’s often uses an economy pricing strategy. It also uses odd pricing, like selling products at NT$49 or NT$99 to make them seem cheaper. Besides, the stores offer discounts when certain items are bought together.",
+    zh: "麥當勞常採用中低價策略，也運用畸零定價，例如把商品定在 49 元或 99 元讓價格看起來更划算。此外，門市也提供套餐組合折扣。",
+    tip: "重點：投影片放關鍵術語，口說稿再舉出 NT$49、NT$99 等具體生活例子！"
+  },
+  {
+    id: "promotion", label: "Detail 3", zhLabel: "促銷手法", badgeCls: "pb-promotion",
+    slideTitle: "Promotions", slideItems: ["Product placement", "Endorsement"], slideMode: "list",
+    en: "McDonald’s uses various promotion methods, such as product placement in movies, celebrity endorsements, and working with influencers.",
+    zh: "麥當勞採用多元促銷手法，例如電影中的置入性行銷、名人代言以及與網紅合作。",
+    tip: "重點：用 such as 列舉多種促銷方式，句子層次清楚且符合簡報節奏。"
+  },
+  {
+    id: "conclusion", label: "Conclusion & Closing", zhLabel: "結論與結尾", badgeCls: "pb-conclusion",
+    slideTitle: "Conclusion", slideItems: ["Clear target", "Smart pricing", "Strong promotions"], slideMode: "list",
+    en: "In short, McDonald’s succeeds in Taiwan because of its clear targets, smart pricing, and strong promotions. Thank you for listening. If you have any questions, I’ll be happy to answer them.",
+    zh: "總而言之，麥當勞之所以在台灣成功，是因為清晰的客群定位、聰明的定價與強而有力的促銷。感謝聆聽！如果有任何問題，我很樂意回答。",
+    tip: "重點：使用 In short 呼應前面三點做總結，最後禮貌邀請觀眾提問。"
+  }
+];
+
+/* ===== 3. DATA: MODULE 4 QUIZ (5 QUESTIONS) ===== */
+const QUIZ_QUESTIONS = [
+  {
+    no: 1,
+    stem: "Setting a price at NT$99 or $799 instead of NT$100 or $800 to make a product seem cheaper is called ___.",
+    opts: ["bundle selling", "odd pricing", "product placement", "experiential marketing"],
+    ans: 1,
+    ex: "odd pricing（畸零定價）透過略低於整數的售價（如 NT$49、NT$99、$799）讓消費者產生較便宜的心理感受。"
+  },
+  {
+    no: 2,
+    stem: "When a fast-food chain sells a burger, fries, and a drink together at a lower total price, it is using ___.",
+    opts: ["endorsement", "sales channel", "bundle selling", "target customer"],
+    ans: 2,
+    ex: "bundle selling（捆綁銷售）指將數項商品組合成套裝一起優惠販售，對應課本 p.166 漢堡薯條圖示。"
+  },
+  {
+    no: 3,
+    stem: "A brand pays a popular movie studio to show its pizza box on screen during a scene. This strategy is ___.",
+    opts: ["product placement", "odd pricing", "bargain pricing", "sales channel"],
+    ans: 0,
+    ex: "product placement（置入性行銷）是將商品自然地放入電影、戲劇或節目畫面中以增加曝光度。"
+  },
+  {
+    no: 4,
+    stem: "Choose the BEST sentence to describe where customers can purchase a brand’s products.",
+    opts: [
+      "The product is designed for seniors.",
+      "The business uses premium pricing.",
+      "Customers can buy its products from physical stores or online stores.",
+      "It promotes its products by giving free gifts."
+    ],
+    ans: 2,
+    ex: "課本 p.166 句型：描述銷售通路（sales channel）應使用 Customers can buy its products from physical stores / online stores / the website or by phone."
+  },
+  {
+    no: 5,
+    stem: "In the McDonald’s presentation, which transition phrase is used at the beginning of the Conclusion?",
+    opts: ["Although", "In short", "Besides", "For example"],
+    ans: 1,
+    ex: "課本 p.167 結論段落開頭使用 In short,（總而言之）來概括前面的 target customers、pricing 與 promotions 三大重點。"
+  }
+];
+
+/* ===== HELPERS ===== */
+function esc(s) {
+  return String(s == null ? "" : s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+}
+function showToast(msg) {
+  const t = document.getElementById("toast");
+  t.textContent = msg;
+  t.classList.add("show");
+  clearTimeout(showToast._tid);
+  showToast._tid = setTimeout(() => t.classList.remove("show"), 2200);
+}
+function speakText(text) {
+  if (!window.speechSynthesis) {
+    showToast("此瀏覽器不支援語音朗讀");
+    return;
+  }
+  try {
+    window.speechSynthesis.cancel();
+    const u = new SpeechSynthesisUtterance(text);
+    u.lang = "en-US";
+    u.rate = 0.92;
+    const vs = window.speechSynthesis.getVoices ? window.speechSynthesis.getVoices() : [];
+    const pref = vs.find(v => (v.name || "").includes("Google US English")) ||
+                 vs.find(v => /^en[-_]?US/i.test(v.lang || ""));
+    if (pref) u.voice = pref;
+    window.speechSynthesis.speak(u);
+  } catch (e) {
+    showToast("無法播放語音");
+  }
+}
+
+/* ===== MODULE SWITCHING ===== */
+document.querySelectorAll(".mod-btn").forEach(btn => {
+  btn.addEventListener("click", () => {
+    const id = btn.dataset.mod;
+    document.querySelectorAll(".mod-btn").forEach(b => b.classList.toggle("active", b === btn));
+    document.querySelectorAll(".module-panel").forEach(p => p.classList.toggle("active", p.id === id));
+    if (window.speechSynthesis) window.speechSynthesis.cancel();
+  });
+});
+
+/* ===== MODULE 1 RENDER ===== */
+let curVocabCat = "all";
+function renderVocabFilters() {
+  const el = document.getElementById("vocabFilters");
+  el.innerHTML = VOCAB_CATEGORIES.map(c =>
+    `<button type="button" class="pill${c.id === curVocabCat ? " active" : ""}" data-cat="${c.id}">${esc(c.label)}</button>`
+  ).join("");
+  el.querySelectorAll(".pill").forEach(b => {
+    b.addEventListener("click", () => {
+      curVocabCat = b.dataset.cat;
+      renderVocabFilters();
+      renderVocabGrid();
+    });
+  });
+}
+
+function renderVocabGrid() {
+  const grid = document.getElementById("vocabGrid");
+  const list = curVocabCat === "all" ? VOCAB_ITEMS : VOCAB_ITEMS.filter(v => v.cat === curVocabCat);
+  grid.innerHTML = list.map(v => `
+    <div class="v-card">
+      <div>
+        <div class="v-top">
+          <div>
+            <div class="v-en">${esc(v.en)}</div>
+            <div class="v-zh">${esc(v.zh)}</div>
+          </div>
+          <button type="button" class="tts-ico" data-speak="${esc(v.en)}" title="朗讀 ${esc(v.en)}" aria-label="朗讀 ${esc(v.en)}">🔊</button>
+        </div>
+        <div class="v-desc">${esc(v.desc)}</div>
+      </div>
+      <div style="display:flex;flex-direction:column;gap:7px;">
+        <div class="v-ex">${esc(v.ex)}</div>
+        <span class="v-cat cat-${esc(v.cat)}">${esc(v.catLabel)}</span>
+      </div>
+    </div>
+  `).join("");
+  grid.querySelectorAll("[data-speak]").forEach(btn => {
+    btn.addEventListener("click", () => speakText(btn.dataset.speak));
+  });
+}
+
+function renderStarters() {
+  const el = document.getElementById("starterList");
+  el.innerHTML = CORE_SENTENCES.map(s => `
+    <div class="starter-item">
+      <div>
+        <div class="starter-en">${esc(s.en)}</div>
+        <div class="starter-zh">${esc(s.zh)}</div>
+      </div>
+      <button type="button" class="tts-ico" data-speak="${esc(s.en.replace(/\s*\/\s*/g, ", "))}" title="朗讀句型" aria-label="朗讀句型">🔊</button>
+    </div>
+  `).join("");
+  el.querySelectorAll("[data-speak]").forEach(btn => {
+    btn.addEventListener("click", () => speakText(btn.dataset.speak));
+  });
+
+  document.getElementById("tierGrid").innerHTML = PRICING_TIERS.map(t => `
+    <div class="tier-card">
+      <div class="tier-en">${esc(t.en)}</div>
+      <div class="tier-zh">${esc(t.zh)}</div>
+      <div class="tier-ex">${esc(t.ex)}</div>
+    </div>
+  `).join("");
+}
+
+/* ===== MODULE 2 RENDER ===== */
+let showAllZh = false;
+let hlEnabled = true;
+
+function renderSampleTable() {
+  const table = document.getElementById("sampleTable");
+  table.classList.toggle("hl-on", hlEnabled);
+  table.innerHTML = SAMPLE_PARTS.map(p => `
+    <div class="sample-row" data-part="${p.id}">
+      <div class="sample-label-col">
+        <div>
+          <span class="part-badge ${p.badgeCls}">${esc(p.label)}</span>
+          <div style="font-size:12px;color:var(--text-secondary);margin-top:3px;font-weight:600;">${esc(p.zhLabel)}</div>
+        </div>
+        <button type="button" class="btn btn-sm" data-part-speak="${esc(p.en)}">🔊 朗讀本段</button>
+      </div>
+      <div class="slide-mock">
+        <div class="slide-mock-label">Slide</div>
+        <h4>${esc(p.slideTitle)}</h4>
+        ${p.slideMode === "title"
+          ? `<p>${esc(p.slideItems[0])}</p>`
+          : `<ul>${p.slideItems.map(i => `<li>${esc(i)}</li>`).join("")}</ul>`}
+      </div>
+      <div class="notes-col">
+        <div class="notes-label">Speaker Notes</div>
+        <p class="sample-en">${esc(p.en)}</p>
+        <div class="sample-tip">${esc(p.tip)}</div>
+        <p class="sample-zh ${showAllZh ? "show" : ""}">${esc(p.zh)}</p>
+      </div>
+    </div>
+  `).join("");
+  table.querySelectorAll("[data-part-speak]").forEach(btn => {
+    btn.addEventListener("click", () => speakText(btn.dataset.partSpeak));
+  });
+}
+
+document.getElementById("toggleAllZhBtn").addEventListener("click", function () {
+  showAllZh = !showAllZh;
+  this.textContent = showAllZh ? "隱藏中文翻譯" : "顯示中文翻譯";
+  document.querySelectorAll("#sampleTable .sample-zh").forEach(el => el.classList.toggle("show", showAllZh));
+});
+document.getElementById("toggleHighlightBtn").addEventListener("click", function () {
+  hlEnabled = !hlEnabled;
+  this.classList.toggle("on", hlEnabled);
+  this.innerHTML = '<span class="chip-dot" style="background:#2563EB;"></span>色彩區塊標示：' + (hlEnabled ? "開" : "關");
+  document.getElementById("sampleTable").classList.toggle("hl-on", hlEnabled);
+});
+document.getElementById("playFullSampleBtn").addEventListener("click", () => {
+  speakText(SAMPLE_PARTS.map(p => p.en).join(" "));
+});
+document.getElementById("stopSampleBtn").addEventListener("click", () => {
+  if (window.speechSynthesis) window.speechSynthesis.cancel();
+});
+
+/* ===== MODULE 3: GENERATOR ===== */
+const TARGET_PRESETS = ["Children", "Teens", "Young adults", "Adults", "Seniors", "Families", "Office workers", "All ages"];
+const PROMO_OPTIONS = [
+  { id: "experiential", label: "Experiential marketing", zh: "體驗行銷" },
+  { id: "placement", label: "Product placement", zh: "置入性行銷" },
+  { id: "endorsement", label: "Endorsement", zh: "代言" },
+  { id: "influencer", label: "Influencer marketing", zh: "網紅行銷" },
+  { id: "bundle", label: "Bundle selling", zh: "捆綁銷售" }
+];
+let selTargets = [];
+let selPromos = [];
+
+function renderTargetChips() {
+  const el = document.getElementById("targetChips");
+  el.innerHTML = TARGET_PRESETS.map(t =>
+    `<button type="button" class="q-chip${selTargets.includes(t) ? " sel" : ""}" data-tgt="${esc(t)}">${esc(t)}</button>`
+  ).join("");
+  el.querySelectorAll(".q-chip").forEach(btn => {
+    btn.addEventListener("click", () => {
+      const t = btn.dataset.tgt;
+      if (selTargets.includes(t)) selTargets = selTargets.filter(x => x !== t);
+      else selTargets.push(t);
+      document.getElementById("fTargetBullets").value = selTargets.join(", ");
+      renderTargetChips();
+      updatePreview();
+    });
+  });
+}
+
+function renderPromoChecks() {
+  const el = document.getElementById("promoChecks");
+  el.innerHTML = PROMO_OPTIONS.map(p => {
+    const chk = selPromos.includes(p.id);
+    return `
+      <label class="check-item${chk ? " checked" : ""}">
+        <input type="checkbox" data-promo="${p.id}" ${chk ? "checked" : ""}>
+        <span>${esc(p.label)}<span style="display:block;font-size:11px;font-weight:500;color:var(--text-muted);">${esc(p.zh)}</span></span>
+      </label>
+    `;
+  }).join("");
+  el.querySelectorAll("input[data-promo]").forEach(inp => {
+    inp.addEventListener("change", () => {
+      const id = inp.dataset.promo;
+      if (inp.checked && !selPromos.includes(id)) selPromos.push(id);
+      if (!inp.checked) selPromos = selPromos.filter(x => x !== id);
+      renderPromoChecks();
+      updatePreview();
+    });
+  });
+}
+
+document.querySelectorAll(".ptab-btn").forEach(btn => {
+  btn.addEventListener("click", () => {
+    const tab = btn.dataset.ptab;
+    document.querySelectorAll(".ptab-btn").forEach(b => b.classList.toggle("active", b === btn));
+    document.getElementById("slidesPreviewWrap").style.display = tab === "slides" ? "grid" : "none";
+    document.getElementById("notesPreviewWrap").style.display = tab === "notes" ? "block" : "none";
+  });
+});
+
+const FIELD_IDS = ["fGreeting", "fName", "fBrand", "fTargetBullets", "fTargetNote", "fPriceTier", "fPriceOther", "fPriceNote", "fPromoOther", "fPromoExample", "fConc1", "fConc2", "fConc3", "fConcSummary"];
+FIELD_IDS.forEach(id => {
+  const el = document.getElementById(id);
+  el.addEventListener("input", updatePreview);
+  el.addEventListener("change", updatePreview);
+});
+
+function val(id, fb) {
+  const raw = document.getElementById(id).value.trim();
+  return raw || fb;
+}
+function cap(s) { return s ? s.charAt(0).toUpperCase() + s.slice(1) : ""; }
+function ensurePeriod(s) { return !s ? "" : /[.!?]$/.test(s) ? s : s + "."; }
+function joinListEn(arr) {
+  if (arr.length === 0) return "________";
+  if (arr.length === 1) return arr[0];
+  if (arr.length === 2) return arr[0] + " and " + arr[1];
+  return arr.slice(0, -1).join(", ") + ", and " + arr[arr.length - 1];
+}
+
+function buildDeckData() {
+  const greet = val("fGreeting", "Good morning.");
+  const name = val("fName", "________");
+  const brand = val("fBrand", "________");
+
+  const tRaw = document.getElementById("fTargetBullets").value.trim();
+  const tList = tRaw ? tRaw.split(/[,，、;；]+/).map(x => x.trim()).filter(Boolean) : [];
+  const tNote = document.getElementById("fTargetNote").value.trim();
+
+  const pTier = document.getElementById("fPriceTier").value;
+  const pOtherRaw = document.getElementById("fPriceOther").value.trim();
+  const pOthers = pOtherRaw ? pOtherRaw.split(/[,，、;；]+/).map(x => x.trim()).filter(Boolean) : [];
+  const pNote = document.getElementById("fPriceNote").value.trim();
+
+  const promoLabels = selPromos.map(id => PROMO_OPTIONS.find(o => o.id === id).label);
+  const pOtherPromo = document.getElementById("fPromoOther").value.trim();
+  if (pOtherPromo) promoLabels.push(pOtherPromo);
+  const pEx = document.getElementById("fPromoExample").value.trim();
+
+  const c1 = val("fConc1", "________");
+  const c2 = val("fConc2", "________");
+  const c3 = val("fConc3", "________");
+  const cSum = document.getElementById("fConcSummary").value.trim();
+
+  const openingNote = `${greet} I’m ${name}. Today I’m going to talk about ${brand}, including its target customers, pricing strategies, and promotions.`;
+  const targetNote = `${brand} attracts ${joinListEn(tList.map(x => x.toLowerCase()))}${tNote ? " " + tNote : ""}.`;
+  const article = /^[aeiou]/i.test(pTier) ? "an" : "a";
+  const priceNote = `${brand} uses ${article} ${pTier} pricing strategy.${pNote ? " " + ensurePeriod(pNote) : ""}`;
+  const promoSpeechList = promoLabels.map(x => x.toLowerCase());
+  const promoNote = `${brand} uses promotion methods such as ${joinListEn(promoSpeechList)}${pEx ? " " + pEx : ""}.`;
+  const autoConc = (c1 !== "________" || c2 !== "________" || c3 !== "________")
+    ? `${brand} succeeds because of its ${joinListEn([c1, c2, c3].map(x => x.toLowerCase()))}.`
+    : `${brand} succeeds because of its clear targets, smart pricing, and strong promotions.`;
+  const concNote = `In short, ${cSum ? ensurePeriod(cSum) : autoConc} Thank you for listening. If you have any questions, I’d be happy to answer them.`;
+
+  return [
+    { part: "Opening", title: brand === "________" ? "(Brand / Product)" : brand, bullets: [name === "________" ? "- (Your name)" : "- " + name], note: openingNote },
+    { part: "Detail 1", title: "Target Customers", bullets: tList.length ? tList : ["(Add target groups)"], note: targetNote },
+    { part: "Detail 2", title: "Pricing", bullets: [cap(pTier) + " pricing", ...pOthers], note: priceNote },
+    { part: "Detail 3", title: "Promotion", bullets: promoLabels.length ? promoLabels : ["(Check promotion methods)"], note: promoNote },
+    { part: "Conclusion & Closing", title: "Conclusion", bullets: [c1, c2, c3].map(x => x === "________" ? "(Key takeaway)" : x), note: concNote }
+  ];
+}
+
+function updatePreview() {
+  const rows = buildDeckData();
+  document.getElementById("slidesPreviewWrap").innerHTML = rows.map(r => `
+    <div class="sp-card">
+      <div class="sp-tag">${esc(r.part)}</div>
+      <div class="sp-title">${esc(r.title)}</div>
+      <ul class="sp-list">${r.bullets.map(b => `<li>${esc(b)}</li>`).join("")}</ul>
+    </div>
+  `).join("");
+
+  const notesEl = document.getElementById("notesPreviewWrap");
+  notesEl.innerHTML = rows.map(r => `<p>${esc(r.note).replace(/________/g, '<span class="script-blank">________</span>')}</p>`).join("");
+
+  const fullText = rows.map(r => r.note).join(" ");
+  const words = fullText.replace(/________/g, "").trim().split(/\s+/).filter(Boolean).length;
+  const estSec = Math.round((words / 125) * 60);
+  document.getElementById("wordCountPill").textContent = words + " words";
+  document.getElementById("timeEstPill").textContent = "≈ " + estSec + " sec";
+
+  // Sync print worksheet
+  document.querySelector("#pwTable tbody").innerHTML = rows.map(r => `
+    <tr>
+      <td class="pw-part">${esc(r.part)}</td>
+      <td class="pw-slides"><strong>${esc(r.title)}</strong><ul style="margin:3px 0 0;padding-left:15px;">${r.bullets.map(b => `<li>${esc(b)}</li>`).join("")}</ul></td>
+      <td>${esc(r.note)}</td>
+    </tr>
+  `).join("");
+  document.getElementById("pwWords").textContent = String(words);
+  document.getElementById("pwTime").textContent = String(estSec);
+}
+
+document.getElementById("loadMcdBtn").addEventListener("click", () => {
+  document.getElementById("fGreeting").value = "Good morning.";
+  document.getElementById("fName").value = "Henry Huang";
+  document.getElementById("fBrand").value = "McDonald’s in Taiwan";
+  selTargets = ["Children", "Teens", "Young adults", "Families"];
+  document.getElementById("fTargetBullets").value = selTargets.join(", ");
+  document.getElementById("fTargetNote").value = "who enjoy its quick and convenient meals";
+  document.getElementById("fPriceTier").value = "economy";
+  document.getElementById("fPriceOther").value = "Odd pricing (NT$49 / NT$99), Bundle selling";
+  document.getElementById("fPriceNote").value = "It also uses odd pricing, like selling products at NT$49 or NT$99 to make them seem cheaper. Besides, the stores offer discounts when certain items are bought together.";
+  selPromos = ["placement", "endorsement", "influencer"];
+  document.getElementById("fPromoOther").value = "";
+  document.getElementById("fPromoExample").value = "in movies and on social media";
+  document.getElementById("fConc1").value = "Clear targets";
+  document.getElementById("fConc2").value = "Smart pricing";
+  document.getElementById("fConc3").value = "Strong promotions";
+  document.getElementById("fConcSummary").value = "McDonald’s succeeds in Taiwan because of its clear targets, smart pricing, and strong promotions.";
+  renderTargetChips();
+  renderPromoChecks();
+  updatePreview();
+  showToast("已載入 McDonald’s 課本範例");
+});
+
+document.getElementById("load711Btn").addEventListener("click", () => {
+  document.getElementById("fGreeting").value = "Good morning.";
+  document.getElementById("fName").value = "Amy Chen";
+  document.getElementById("fBrand").value = "7-ELEVEN in Taiwan";
+  selTargets = ["Teens", "Young adults", "Office workers", "Families"];
+  document.getElementById("fTargetBullets").value = selTargets.join(", ");
+  document.getElementById("fTargetNote").value = "who look for convenient food and services 24 hours a day";
+  document.getElementById("fPriceTier").value = "competitive";
+  document.getElementById("fPriceOther").value = "Bundle selling (Breakfast sets), Odd pricing (NT$49 / NT$59)";
+  document.getElementById("fPriceNote").value = "It offers breakfast bundle sets at NT$49 or NT$59 to attract students and workers every morning.";
+  selPromos = ["influencer", "bundle"];
+  document.getElementById("fPromoOther").value = "limited-time co-branded gifts";
+  document.getElementById("fPromoExample").value = "to encourage repeat visits";
+  document.getElementById("fConc1").value = "Wide customer base";
+  document.getElementById("fConc2").value = "Value bundle pricing";
+  document.getElementById("fConc3").value = "Creative promotions";
+  document.getElementById("fConcSummary").value = "7-ELEVEN stays popular in Taiwan because of its wide customer base, value bundle pricing, and creative promotions.";
+  renderTargetChips();
+  renderPromoChecks();
+  updatePreview();
+  showToast("已載入 7-ELEVEN 補充參考範例");
+});
+
+document.getElementById("resetGenBtn").addEventListener("click", () => {
+  FIELD_IDS.forEach(id => {
+    const el = document.getElementById(id);
+    if (el.tagName === "SELECT") el.selectedIndex = 0;
+    else el.value = "";
+  });
+  selTargets = [];
+  selPromos = [];
+  renderTargetChips();
+  renderPromoChecks();
+  updatePreview();
+  showToast("已清空欄位");
+});
+
+document.getElementById("copyAllBtn").addEventListener("click", async () => {
+  const rows = buildDeckData();
+  const txt = rows.map(r => `[${r.part}] ${r.title}\nSlides: ${r.bullets.join(" | ")}\nSpeaker Notes: ${r.note}`).join("\n\n");
+  try {
+    await navigator.clipboard.writeText(txt);
+    showToast("已複製投影片重點與講者口說稿");
+  } catch (e) {
+    const ta = document.createElement("textarea");
+    ta.value = txt;
+    document.body.appendChild(ta);
+    ta.select();
+    document.execCommand("copy");
+    ta.remove();
+    showToast("已複製投影片重點與講者口說稿");
+  }
+});
+
+document.getElementById("speakNotesBtn").addEventListener("click", () => {
+  const text = buildDeckData().map(r => r.note.replace(/________/g, "blank")).join(" ");
+  speakText(text);
+});
+
+document.getElementById("printReportBtn").addEventListener("click", () => {
+  updatePreview();
+  window.print();
+});
+
+/* ===== MODULE 4: QUIZ ===== */
+let quizState = {};
+function renderQuiz() {
+  const el = document.getElementById("quizContainer");
+  el.innerHTML = QUIZ_QUESTIONS.map((q, qi) => {
+    const st = quizState[qi];
+    const optsHtml = q.opts.map((opt, oi) => {
+      let cls = "opt-btn";
+      if (st !== undefined) {
+        if (oi === q.ans) cls += " correct";
+        else if (oi === st && oi !== q.ans) cls += " wrong";
+      }
+      return `<button type="button" class="${cls}" data-q="${qi}" data-o="${oi}" ${st !== undefined ? "disabled" : ""}>(${String.fromCharCode(65 + oi)}) ${esc(opt)}</button>`;
+    }).join("");
+    const exShow = st !== undefined;
+    const isOk = st === q.ans;
+    return `
+      <div class="q-card">
+        <p class="q-stem"><span class="q-no">Q${q.no}.</span>${esc(q.stem)}</p>
+        <div class="opt-grid">${optsHtml}</div>
+        <div class="q-ex ${exShow ? "show " + (isOk ? "ok" : "bad") : ""}">
+          ${exShow ? (isOk ? "<strong>答對了！</strong> " : "<strong>再看一次：</strong> ") + esc(q.ex) : ""}
+        </div>
+      </div>
+    `;
+  }).join("");
+  el.querySelectorAll(".opt-btn").forEach(btn => {
+    btn.addEventListener("click", () => {
+      const qi = Number(btn.dataset.q);
+      const oi = Number(btn.dataset.o);
+      if (quizState[qi] !== undefined) return;
+      quizState[qi] = oi;
+      renderQuiz();
+    });
+  });
+  const answered = Object.keys(quizState).length;
+  const correct = Object.keys(quizState).filter(k => quizState[k] === QUIZ_QUESTIONS[k].ans).length;
+  document.getElementById("quizScore").textContent = String(correct * 20);
+  document.getElementById("quizProgress").textContent = `已答 ${answered} / ${QUIZ_QUESTIONS.length} 題`;
+}
+document.getElementById("resetQuizBtn").addEventListener("click", () => {
+  quizState = {};
+  renderQuiz();
+});
+
+/* ===== INIT ===== */
+renderVocabFilters();
+renderVocabGrid();
+renderStarters();
+renderSampleTable();
+renderTargetChips();
+renderPromoChecks();
+updatePreview();
+renderQuiz();
+</script>
+</body>
+</html>
