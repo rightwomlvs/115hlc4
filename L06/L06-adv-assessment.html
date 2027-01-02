@@ -1,0 +1,749 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>L06 My Comic-Con Adventures｜進階評量互動測驗（翰林技英 Choice 第四冊）</title>
+<link rel="stylesheet" href="../assets/exam-engine.css">
+</head>
+<body>
+<div id="exam-root"></div>
+<script>
+"use strict";
+window.EXAM_META = {
+  unit: "L06",
+  unitEn: "My Comic-Con Adventures",
+  unitZh: "進階評量卷｜完整互動挑戰：字彙、語法、綜合測驗、對話、失物招領公告平面圖閱讀與句型",
+  badge: "Lesson 6｜115下 技高英文 Choice 版（四）進階評量",
+  theme: "fuchsia",
+  mode: "standard",
+  gateKey: "assessments_adv",
+  homeUrl: "../index.html",
+  configUrl: "../config.json",
+  sourceNote: "題目來源：翰林出版 115 下技高英文 Choice 版（四）進階評量 L06。閱讀測驗「LOST and FOUND NOTICE」公告、會場平面圖與遺失物登記表依原卷第 2 頁忠實重製為無障礙 HTML/CSS＋SVG 響應式圖表。"
+};
+
+window.DATA = {
+  num: 6,
+  en: "My Comic-Con Adventures",
+  zh: "進階評量（完整 100 分）",
+  sections: [
+    {
+      id: "sec1a",
+      shortTitle: "文意字彙(填)",
+      title: "一、文意字彙（第 1～6 題：填入適當的字彙）",
+      subtitle: "每題 2 分，共 12 分（依首尾字母提示作答）",
+      type: "word",
+      points: 12,
+      questions: [
+        {
+          id: "a1", no: 1,
+          sent: "Next month’s music festival will <span class='hint'>f e</span> performances by top local singers.",
+          answer: "feature", accept: ["feature"], pts: 2,
+          ex: {
+            clue: "下個月的音樂節將「以……為特色」呈獻頂尖本地歌手的演出，will 後接原形動詞 feature。",
+            words: "feature [ˋfitʃɚ] vt. 以……為特色；performance n. 演出；local adj. 本地的",
+            grammar: "will + 原形動詞 feature + 受詞。",
+            trans: "下個月的音樂節將以頂尖在地歌手的演出為特色。"
+          }
+        },
+        {
+          id: "a2", no: 2,
+          sent: "Many sports teams have their own special gestures in <span class='hint'>c n</span> of their victories.",
+          answer: "celebration", accept: ["celebration"], pts: 2,
+          ex: {
+            clue: "許多運動隊伍都有專屬的特別手勢來「慶祝」勝利，固定片語 in celebration of。",
+            words: "celebration [͵sɛləˋbreʃən] n. [C, U] 慶祝（活動）；gesture n. 手勢；victory n. 勝利",
+            grammar: "in celebration of + N（為了慶祝……）。",
+            trans: "許多運動隊伍都有屬於自己的特別手勢來慶祝勝利。"
+          }
+        },
+        {
+          id: "a3", no: 3,
+          sent: "I fell in love with that new sci-fi（科幻小說） series after watching just one <span class='hint'>e e</span>.",
+          answer: "episode", accept: ["episode"], pts: 2,
+          ex: {
+            clue: "我才看了一「集」就愛上那部新的科幻影集了，one 後接單數可數名詞 episode。",
+            words: "episode [ˋɛpə͵sod] n. [C] （節目、影集）一集；sci-fi adj. 科幻的；series n. 系列，影集",
+            grammar: "after + V-ing + just one episode。",
+            trans: "我只看了一集就愛上了那部新的科幻影集。"
+          }
+        },
+        {
+          id: "a4", no: 4,
+          sent: "Microsoft is an <span class='hint'>i l</span> company with offices in over 100 countries.",
+          answer: "international", accept: ["international"], pts: 2,
+          ex: {
+            clue: "微軟是一間在超過 100 個國家設有辦公室的「國際」企業，an 後接母音開頭形容詞 international。",
+            words: "international [͵ɪntɚˋnæʃənḷ] adj. 國際的（SYN global）；office n. 辦公室",
+            grammar: "an + 母音開頭形容詞 international + company。",
+            trans: "微軟是一間在超過一百個國家設有辦事處的跨國公司。"
+          }
+        },
+        {
+          id: "a5", no: 5,
+          sent: "The studio（製片公司） uses advanced（先進的） computer <span class='hint'>a n</span> technology to make its characters look realistic.",
+          answer: "animation", accept: ["animation"], pts: 2,
+          ex: {
+            clue: "這家製片公司運用先進的電腦「動畫」技術讓角色看起來栩栩如生。",
+            words: "animation [͵ænəˋmeʃən] n. [C, U] 動畫（片）；realistic adj. 逼真的",
+            grammar: "computer animation technology（電腦動畫技術）作複合名詞片語。",
+            trans: "這間製片公司使用先進的電腦動畫技術，讓它的角色看起來十分逼真。"
+          }
+        },
+        {
+          id: "a6", no: 6,
+          sent: "Each snowflake（雪花） has a <span class='hint'>u e</span> pattern that sets it apart from all others.",
+          answer: "unique", accept: ["unique"], pts: 2,
+          ex: {
+            clue: "每片雪花都有「獨特的」紋路，使它與其他雪花截然不同（sets it apart from）。",
+            words: "unique [juˋnik] adj. 獨特的；pattern n. 圖案，紋路；set A apart from B 使 A 與 B 與眾不同",
+            grammar: "不定冠詞 a + 子音 [j] 開頭形容詞 unique + pattern。",
+            trans: "每一片雪花都有獨特的圖案，使它與其他所有雪花與眾不同。"
+          }
+        }
+      ]
+    },
+    {
+      id: "sec1b",
+      shortTitle: "文意字彙(選)",
+      title: "一、文意字彙（第 7～8 題：單選；第 9～10 題：同義字）",
+      subtitle: "每題 2 分，共 8 分（第 9～10 題選與畫底線字意思最接近的答案）",
+      type: "choice",
+      points: 8,
+      questions: [
+        {
+          id: "a7", no: 7,
+          stem: "Jo collects postcards from her travels around the ___ to remember every place she has visited.",
+          options: ["series", "atmosphere", "globe", "profit"],
+          ans: 2, answer: "globe", pts: 2,
+          ex: {
+            clue: "Jo 收集她在「世界各地（around the globe）」旅行的明信片，以記住她造訪過的每個地方。",
+            words: "globe n. [sing.] 地球，世界；postcard n. 明信片；collect vt. 收集",
+            grammar: "around the globe（遍及全球，世界各地）。",
+            opts_trans: ["系列", "氛圍", "地球，世界（正確）", "利潤"],
+            why: "travels around the globe 為固定搭配「環球旅行」，選 globe。",
+            trans: "Jo 收集她在世界各地旅行時寄回的明信片，以紀念她去過的每個地方。"
+          }
+        },
+        {
+          id: "a8", no: 8,
+          stem: "Dylan’s messy bedroom is a sharp ___ to his sister’s clean and tidy room.",
+          options: ["competition", "contrast", "adventure", "convention"],
+          ans: 1, answer: "contrast", pts: 2,
+          ex: {
+            clue: "Dylan 凌亂的臥室與他妹妹乾淨整潔的房間形成強烈的「對比」。",
+            words: "contrast n. [U, C] 對比，差異；messy adj. 凌亂的；tidy adj. 整潔的",
+            grammar: "a sharp contrast to + N（與……形成鮮明對比）。",
+            opts_trans: ["競爭，比賽", "對比，差異（正確）", "冒險", "大會，習俗"],
+            why: "凌亂與整潔兩相對照，固定搭配 a sharp contrast to，選 contrast。",
+            trans: "Dylan 凌亂的臥室與他妹妹乾淨整潔的房間形成鮮明對比。"
+          }
+        },
+        {
+          id: "a9", no: 9,
+          stem: "For Eden, spending the weekend camping beside a quiet lake was pure <u>paradise</u>.",
+          options: ["pressure", "failure", "heaven", "effort"],
+          ans: 2, answer: "heaven", pts: 2,
+          ex: {
+            clue: "畫底線字 paradise 意為「天堂，樂園」，同義字為 heaven。",
+            words: "paradise n. [C] 天堂，樂園（SYN heaven）；pure adj. 純粹的",
+            grammar: "For + 人, V-ing ... was pure paradise.",
+            opts_trans: ["壓力", "失敗", "天堂（正確）", "努力"],
+            why: "在寧靜湖畔露營如置身仙境，paradise 同義於 heaven。",
+            trans: "對 Eden 來說，在寧靜湖畔露營度過週末簡直是人間天堂。"
+          }
+        },
+        {
+          id: "a10", no: 10,
+          stem: "Our first trip abroad was <u>unforgettable</u> because we saw and experienced many new things.",
+          options: ["memorable", "inspiring", "challenging", "sparkling"],
+          ans: 0, answer: "memorable", pts: 2,
+          ex: {
+            clue: "畫底線字 unforgettable 意為「難忘的」，同義字為 memorable。",
+            words: "unforgettable adj. 難忘的（SYN memorable）；abroad adv. 在國外",
+            grammar: "trip abroad（出國旅行）；experience vt. 體驗，經歷。",
+            opts_trans: ["難忘的，值得紀念的（正確）", "鼓舞人心的", "具挑戰性的", "閃閃發光的"],
+            why: "見識並體驗許多新鮮事物而令人銘記在心，選 memorable。",
+            trans: "我們第一次出國旅行令人難忘，因為我們看見並體驗了許多新事物。"
+          }
+        }
+      ]
+    },
+    {
+      id: "sec2",
+      shortTitle: "語法測驗",
+      title: "二、語法測驗",
+      subtitle: "每題 2 分，共 16 分（虛受詞 it、感嘆句、對比連接詞 while 與 have difficulty V-ing）",
+      type: "choice",
+      points: 16,
+      questions: [
+        {
+          id: "g11", no: 11,
+          stem: "Many students find it difficult ___ focused when they are studying in a noisy place.",
+          options: ["stay", "to stay", "stayed", "will stay"],
+          ans: 1, answer: "to stay", pts: 2,
+          ex: {
+            clue: "觀察句子結構「S + find + it（虛受詞）+ adj. + to V」，it 代替空格真正的受詞，必須接不定詞 to stay。",
+            words: "stay focused 保持專注；noisy adj. 吵雜的",
+            grammar: "find it difficult + to stay focused。",
+            opts_trans: ["原形動詞", "不定詞（正確）", "過去式", "未來式"],
+            why: "虛受詞 it 後方的真受詞必須以不定詞 to + VR 呈現，選 to stay。",
+            trans: "許多學生發現在吵雜的地方讀書時很難保持專注。"
+          }
+        },
+        {
+          id: "g12", no: 12,
+          stem: "How ___ the little girl smiled when she saw her birthday cake!",
+          options: ["happily", "happy", "happiness", "was happy"],
+          ans: 0, answer: "happily", pts: 2,
+          ex: {
+            clue: "感嘆句「How + adj./adv. + S + V!」，空格用來修飾一般動詞 smiled（微笑），須使用副詞 happily。",
+            words: "smile vi. 微笑；birthday cake 生日蛋糕",
+            grammar: "How + adv. (happily) + S (the little girl) + V (smiled)!",
+            opts_trans: ["開心地（副詞，正確）", "開心的（形容詞）", "快樂（名詞）", "動詞片語（重複動詞）"],
+            why: "修飾動作 smiled 須選副詞 happily。",
+            trans: "當小女孩看到她的生日蛋糕時，她笑得多麼開心啊！"
+          }
+        },
+        {
+          id: "g13", no: 13,
+          stem: "The clear instructions made ___ easy for us to use the new machine.",
+          options: ["that", "how", "it", "us"],
+          ans: 2, answer: "it", pts: 2,
+          ex: {
+            clue: "句型「S + make + it（虛受詞）+ adj. + for sb. + to V」，須填入虛受詞 it 代替後方的 to use the new machine。",
+            words: "clear adj. 清楚的；instruction n. 操作說明；machine n. 機器",
+            grammar: "that、how、us 皆不可作為此結構的虛受詞。",
+            opts_trans: ["那個", "如何", "虛受詞（正確）", "我們（已有 for us）"],
+            why: "只有 it 能充當真受詞不定詞片語的虛受詞，選 it。",
+            trans: "清楚的操作說明讓我們很容易使用這台新機器。"
+          }
+        },
+        {
+          id: "g14", no: 14,
+          stem: "___ helpful suggestion George gave us in the meeting!",
+          options: ["How is", "What is", "What did", "What a"],
+          ans: 3, answer: "What a", pts: 2,
+          ex: {
+            clue: "本句為感嘆句，空格後是單數可數名詞片語 helpful suggestion（有用的建議），故須用 What 並加上不定冠詞 a。",
+            words: "suggestion n. [C] 建議；helpful adj. 有幫助的",
+            grammar: "What + a/an + adj. + 單數可數名詞 + S + V!",
+            opts_trans: ["How 後不接名詞", "缺冠詞 a 且多餘 is", "多餘助動詞 did", "What + a（正確）"],
+            why: "suggestion 在此為單數可數名詞，須配不定冠詞 a，選 What a。",
+            trans: "George 在會議中給了我們多麼有幫助的建議啊！"
+          }
+        },
+        {
+          id: "g15", no: 15,
+          stem: "Experienced hikers consider it ___ to explore these mountains alone.",
+          options: ["dangerously", "is danger", "dangerous", "be a danger"],
+          ans: 2, answer: "dangerous", pts: 2,
+          ex: {
+            clue: "句型「S + consider + it + adj. + to V」，虛受詞 it 後方須接形容詞 dangerous 作受詞補語。",
+            words: "experienced adj. 有經驗的；hiker n. 健行者；explore vt. 探索",
+            grammar: "consider it + 形容詞 (dangerous) + to explore...",
+            opts_trans: ["危險地（副詞）", "動詞＋名詞（結構錯）", "危險的（形容詞，正確）", "原形動詞＋名詞"],
+            why: "受詞補語說明這件事的性質，須用形容詞 dangerous。",
+            trans: "經驗豐富的健行者認為獨自探索這些山脈很危險。"
+          }
+        },
+        {
+          id: "g16", no: 16,
+          stem: "Ruth saves most of her money, ___ her brother spends his money on his hobbies.",
+          options: ["while", "until", "so that", "as soon as"],
+          ans: 0, answer: "while", pts: 2,
+          ex: {
+            clue: "前句「存下大部分的錢」與後句「哥哥把錢花在嗜好上」形成鮮明對比，使用連接詞 while（而，然而）。",
+            words: "save vt. 存錢；spend ... on + N 把錢花在……上；hobby n. 嗜好",
+            grammar: "S1 + V1, while S2 + V2（對比兩個截然不同的情況）。",
+            opts_trans: ["而，然而（表對比，正確）", "直到", "為了，以便", "一……就……"],
+            why: "表兄妹用錢習慣的強烈對比，選 while。",
+            trans: "Ruth 把大部分的錢存起來，而她哥哥則把錢花在自己的興趣上。"
+          }
+        },
+        {
+          id: "g17", no: 17,
+          stem: "___ heavy this suitcase（行李箱） is! I can hardly lift it off the floor.",
+          options: ["What", "Where", "How", "Why"],
+          ans: 2, answer: "How", pts: 2,
+          ex: {
+            clue: "空格後方緊接形容詞 heavy（後面是主詞與 be 動詞 this suitcase is），故使用感嘆詞 How。",
+            words: "suitcase n. 行李箱；hardly adv. 幾乎不；lift vt. 抬起，舉起",
+            grammar: "How + adj. (heavy) + S (this suitcase) + V (is)!",
+            opts_trans: ["修飾名詞片語", "哪裡", "修飾形容詞或副詞（正確）", "為什麼"],
+            why: "heavy 為形容詞，非名詞片語，選 How。",
+            trans: "這個行李箱好重啊！我幾乎抬不離地面。"
+          }
+        },
+        {
+          id: "g18", no: 18,
+          stem: "Because her neighbors were throwing a noisy party, Sophie had difficulty ___ asleep last night.",
+          options: ["fell", "to fall", "fallen", "falling"],
+          ans: 3, answer: "falling", pts: 2,
+          ex: {
+            clue: "片語 have difficulty (+ in) + V-ing 表示「做……有困難」，fall asleep（入睡）須改為動名詞 falling。",
+            words: "throw a party 舉辦派對；fall asleep 入睡；neighbor n. 鄰居",
+            grammar: "have difficulty + V-ing（falling asleep）。",
+            opts_trans: ["過去式", "不定詞", "過去分詞", "動名詞（正確）"],
+            why: "have difficulty 後方須接 V-ing，選 falling。",
+            trans: "因為鄰居昨晚辦了個吵鬧的派對，Sophie 昨晚很難入睡。"
+          }
+        }
+      ]
+    },
+    {
+      id: "sec3",
+      shortTitle: "綜合測驗",
+      title: "三、綜合測驗",
+      subtitle: "每題 2 分，共 10 分（參加動漫展結識同好的經驗）",
+      type: "cloze",
+      points: 10,
+      passages: [
+        {
+          id: "adv_c",
+          title: "Meeting Friends at a Comic Convention",
+          text: "Last Saturday, I attended a comic convention dressed as my favorite anime character. I had spent weeks making my __19__ and was excited to show it off. When I arrived, I saw huge crowds of fans and all kinds of displays. __20__ an amazing sight! I soon met another cosplayer dressed as a character from the same anime. We discovered that we __21__, including our favorite characters and hobbies. However, I felt __22__ when I noticed that part of my costume had been damaged. Luckily, my new friend fixed the problem with a few simple tools. At the convention, I found it easy __23__ friends with people who shared the same interests. By the end of the day, I was already looking forward to（期待）the next event.",
+          questions: [
+            {
+              id: "k19", no: 19,
+              options: ["costume", "exhibition", "strategy", "encouragement"],
+              ans: 0, answer: "costume", pts: 2,
+              ex: {
+                clue: "作者打扮成最愛的動漫角色，花了數週製作自己的「角色服裝（costume）」，並興奮地想展示它。",
+                words: "costume n. [C] 服裝，戲服；show off 炫耀，展示；display n. 展示品",
+                grammar: "spend + 時間 + V-ing（花費時間做某事）。",
+                opts_trans: ["服裝，戲服（正確）", "展覽", "策略", "鼓勵"],
+                why: "後文也再次提到 part of my costume，故選 costume。",
+                trans: "上週六，我打扮成我最喜歡的動畫角色參加了一場動漫展。我花了好幾個星期製作我的服裝，並且很興奮能展示它。"
+              }
+            },
+            {
+              id: "k20", no: 20,
+              options: ["How", "What", "So", "That"],
+              ans: 1, answer: "What", pts: 2,
+              ex: {
+                clue: "空格後方為單數可數名詞片語 an amazing sight（多麼驚人的景象），套用 What 感嘆句。",
+                words: "sight n. [C] 景象，景觀；amazing adj. 驚人的",
+                grammar: "What + a/an + adj. + 單數可數名詞!",
+                opts_trans: ["How（不接名詞片語）", "What（正確）", "So", "That"],
+                why: "結構為 an + adj. + N，必須使用 What。",
+                trans: "真是令人驚嘆的景象啊！"
+              }
+            },
+            {
+              id: "k21", no: 21,
+              options: [
+                "looked out for the crowds",
+                "ran out of time",
+                "spotted some movie stars",
+                "had many things in common"
+              ],
+              ans: 3, answer: "had many things in common", pts: 2,
+              ex: {
+                clue: "從後句「including our favorite characters and hobbies（包括我們最喜歡的角色與興趣）」可判斷兩人「有很多共同點」。",
+                words: "have ... in common 有……共同點；run out of time 時間用盡",
+                grammar: "discovered that we had many things in common（過去式一致）。",
+                opts_trans: ["小心人群", "時間不夠了", "看見一些電影明星", "有很多共同點（正確）"],
+                why: "後面舉出兩人相同的喜愛角色與興趣，只有 (D) 符合文意。",
+                trans: "我們發現彼此有很多共同點，包括我們最喜愛的角色和嗜好。"
+              }
+            },
+            {
+              id: "k22", no: 22,
+              options: ["disappoint", "disappointing", "disappointed", "disappointment"],
+              ans: 2, answer: "disappointed", pts: 2,
+              ex: {
+                clue: "當作者發現服裝有一部分受損時，內心感到「失望的」；連綴動詞 feel 後接形容人的 -ed 形容詞 disappointed。",
+                words: "damage vt. 損壞；disappointed adj. 感到失望的；disappointing adj. 令人失望的",
+                grammar: "人 + feel + disappointed（感到失望）。",
+                opts_trans: ["使失望（動詞）", "令人失望的（修飾事物）", "感到失望的（修飾人，正確）", "失望（名詞）"],
+                why: "主詞是人 (I)，表達內在感受須用過去分詞形容詞 disappointed。",
+                trans: "然而，當我注意到我的服裝有一部分受損時，我感到很失望。"
+              }
+            },
+            {
+              id: "k23", no: 23,
+              options: ["made", "making", "to make", "make"],
+              ans: 2, answer: "to make", pts: 2,
+              ex: {
+                clue: "句型「S + find + it（虛受詞）+ adj. + to V（真受詞）」，it 代替後方不定詞片語 to make friends with people...。",
+                words: "make friends with 與……交朋友；share the same interests 有相同興趣",
+                grammar: "found it easy + to make friends with people...",
+                opts_trans: ["過去分詞", "動名詞", "不定詞（正確）", "原形動詞"],
+                why: "虛受詞 it 後方須接不定詞作真受詞，選 to make。",
+                trans: "在動漫展上，我發現與志同道合的人交朋友非常容易。"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      id: "sec4",
+      shortTitle: "對話",
+      title: "四、對話",
+      subtitle: "每題 3 分，共 15 分",
+      type: "choice",
+      points: 15,
+      questions: [
+        {
+          id: "d24", no: 24,
+          stem: "Customer: Hi, I’d like a ticket for the 7:30 movie tonight.<br>Clerk: OK. ___<br>Customer: I’d like to sit at the back.",
+          options: [
+            "Do you have a student ID?",
+            "Would you like some popcorn or drinks?",
+            "Do you have a seating preference?",
+            "Shall I send the e-ticket to your phone?"
+          ],
+          ans: 2, answer: "Do you have a seating preference?", pts: 3,
+          ex: {
+            clue: "顧客回答「I’d like to sit at the back.（我想坐後面）」，可知店員剛詢問了「座位偏好」。",
+            words: "seating preference 座位偏好；at the back 在後排",
+            grammar: "Do you have a seating preference?（您有偏好的座位嗎？）",
+            opts_trans: ["您有學生證嗎？", "需要爆米花或飲料嗎？", "您有座位偏好嗎？（正確）", "要我把電子票寄到您手機嗎？"],
+            why: "唯有詢問座位偏好才能引出想坐後排的回答，選 (C)。",
+            trans: "好的。請問您有偏好的座位嗎？"
+          }
+        },
+        {
+          id: "d25", no: 25,
+          stem: "Customer: I’d like two adult tickets, please.<br>Clerk: Certainly. That comes to NT$640. ___<br>Customer: I’ll pay with my phone.<br>Clerk: No problem. Please hold it near the reader（讀卡機，電子識讀機）.",
+          options: [
+            "Would you like a printed receipt?",
+            "What time does the water park close?",
+            "How would you like to pay?",
+            "Is there a student discount?"
+          ],
+          ans: 2, answer: "How would you like to pay?", pts: 3,
+          ex: {
+            clue: "報完總金額 NT$640 後，顧客回答「我要用手機付款」，可知店員詢問的是付款方式。",
+            words: "adult ticket 全票／成人票；reader n. 讀卡機，感應機",
+            grammar: "How would you like to pay?（請問您要如何付款？）",
+            opts_trans: ["您需要紙本收據嗎？", "水上樂園幾點關門？", "請問您想怎麼付款？（正確）", "有學生優惠嗎？"],
+            why: "顧客直接回覆付款工具（手機），選 (C)。",
+            trans: "好的，總共是新台幣 640 元。請問您要如何付款？"
+          }
+        },
+        {
+          id: "d26", no: 26,
+          stem: "Visitor: Does the museum admission（入場費，門票費） include the dinosaur（恐龍） exhibition?<br>Clerk: No, but ___. That includes admission to the museum and the exhibition.<br>Visitor: Sounds good. I’ll take that.",
+          options: [
+            "the exhibition is closed at the moment",
+            "you can get our combo deal",
+            "the bus leaves every fifteen minutes",
+            "be sure to keep your ticket during your visit"
+          ],
+          ans: 1, answer: "you can get our combo deal", pts: 3,
+          ex: {
+            clue: "參觀者問博物館門票是否包含恐龍特展，店員說「不包含，但可以購買我們的組合套票（combo deal）」，接著說明該套票兩者皆含。",
+            words: "admission n. 入場費，門票；dinosaur n. 恐龍；combo deal 組合套票／優惠套餐",
+            grammar: "That includes A and B（那包含 A 與 B）。",
+            opts_trans: ["展覽目前關閉中", "您可以買我們的套票方案（正確）", "公車每 15 分鐘一班", "參觀期間請務必保留門票"],
+            why: "只有 combo deal 符合「同時包含博物館與特展門票」的說明，選 (B)。",
+            trans: "沒有，但您可以購買我們的套票組合。那包含博物館與特展的入場門票。"
+          }
+        },
+        {
+          id: "d27", no: 27,
+          stem: "Visitor: Excuse me, do you still have figures（公仔） of this anime character?<br>Clerk: I’m sorry, but ___.<br>Visitor: I can’t believe they sold out so quickly! Will you have more available tomorrow?<br>Clerk: Maybe. You’ll have to try your luck then.",
+          options: [
+            "you can get a discount if you buy two figures",
+            "we only accept cash payments at this booth",
+            "they sold out shortly after the convention opened",
+            "each visitor is allowed to buy only one figure"
+          ],
+          ans: 2, answer: "they sold out shortly after the convention opened", pts: 3,
+          ex: {
+            clue: "由後句參觀者驚訝說「真不敢相信它們這麼快就賣完了！（sold out so quickly）」可知店員剛剛告知已經完售。",
+            words: "figure n. 公仔，模型；shortly after 在……之後不久；try one’s luck 碰碰運氣",
+            grammar: "sold out 為過去式（已經賣完了）。",
+            opts_trans: ["買兩個公仔可以打折", "這攤位只收現金", "展覽開幕後不久就賣完了（正確）", "每位參觀者限購一個"],
+            why: "與下句「這麼快就賣完」直接呼應的是 (C)。",
+            trans: "不好意思，展覽開幕後不久就已經賣完了。"
+          }
+        },
+        {
+          id: "d28", no: 28,
+          stem: "Ian: The concert tickets are going on sale in two minutes! ___<br>Alma: Yes. I’ve got it open on both my laptop and phone, just in case.<br>Ian: Smart move! That should give us a better chance of getting tickets.",
+          options: [
+            "Should we cancel them?",
+            "Are you on the website yet?",
+            "How many tickets are you planning to buy?",
+            "Have you been to this concert hall before?"
+          ],
+          ans: 1, answer: "Are you on the website yet?", pts: 3,
+          ex: {
+            clue: "兩分鐘後演唱會門票開賣，Alma 回答「有，我筆電跟手機都開好網頁了以防萬一」，可知 Ian 問的是「你進到網站了嗎？」。",
+            words: "go on sale 開賣；just in case 以防萬一；smart move 聰明的做法",
+            grammar: "Are you on the website yet?（一般疑問句，配合 Yes 回答）。",
+            opts_trans: ["我們該取消它們嗎？", "你已經在網站上了嗎？（正確）", "你打算買幾張票？", "你以前去過這座音樂廳嗎？"],
+            why: "(C) 為特殊疑問句無法用 Yes 回答；(A)(D) 語意不合，選 (B)。",
+            trans: "演唱會門票再兩分鐘就要開賣了！你已經開好網站了嗎？"
+          }
+        }
+      ]
+    },
+    {
+      id: "sec5",
+      shortTitle: "閱讀測驗",
+      title: "五、閱讀測驗",
+      subtitle: "每題 3 分，共 18 分（A 篇為動漫展失物招領公告暨場地平面圖，B 篇為金氏紀錄巨型鋼彈 Cosplay）",
+      type: "cloze",
+      points: 18,
+      passages: [
+        {
+          id: "adv_ra",
+          title: "A. LOST and FOUND NOTICE（動漫展失物招領公告暨平面圖）",
+          text: "<p style='margin:0 0 12px'>A comic convention has posted a Lost and Found notice on its website. Read the notice and answer the questions.</p><div style='border:2px solid #334155;border-radius:10px;overflow:hidden;background:#ffffff;color:#0f172a;font-size:13.5px;line-height:1.55'><div style='padding:14px 16px;background:#ffffff'><div style='display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;align-items:start'><div><div style='font-weight:800;font-size:16px;text-align:center;letter-spacing:0.04em;margin-bottom:4px;color:#0f172a'>LOST and FOUND NOTICE</div><div style='text-align:center;font-size:13px;color:#334155;margin-bottom:10px'>Did you lose something while exploring the event?</div><div style='display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px;font-size:13px;margin-bottom:4px'><span><strong>Event Dates:</strong> July 5–20</span><span><strong>Location:</strong> &#10140;</span></div><div style='font-size:13px;margin-bottom:10px'><strong>Hours:</strong> 10:00 a.m.–6:00 p.m.</div><ul style='margin:0;padding-left:18px;display:flex;flex-direction:column;gap:8px'><li>To claim（認領）an item, you must show your photo ID and provide proof of ownership.</li><li>Items containing personal information are kept for 14 days. All other items are kept for 7 days and will be donated if unclaimed（無人認領的）. Food and drinks will be thrown away at the end of each day.</li></ul></div><div style='background:#f8fafc;border:1.5px solid #cbd5e1;border-radius:8px;padding:10px'><svg viewBox='0 0 360 225' width='100%' role='img' aria-label='Venue floor plan showing Main Stage at top center, Food Court on the left, Rest Area on the top right, Lost and Found right below the Rest Area, Information near the center bottom, and Main Entrance at the bottom.' style='display:block;max-width:380px;margin:0 auto'><rect x='14' y='16' width='332' height='186' fill='#ffffff' stroke='#0f172a' stroke-width='2'/><rect x='76' y='10' width='22' height='12' fill='#ffffff' stroke='#0f172a' stroke-width='1.5'/><path d='M78 10 L87 20 M96 10 L87 20' stroke='#0f172a' stroke-width='1.2'/><rect x='262' y='10' width='22' height='12' fill='#ffffff' stroke='#0f172a' stroke-width='1.5'/><path d='M264 10 L273 20 M282 10 L273 20' stroke='#0f172a' stroke-width='1.2'/><rect x='106' y='16' width='148' height='60' fill='#f1f5f9' stroke='#0f172a' stroke-width='1.8'/><text x='180' y='52' text-anchor='middle' font-family='Inter,sans-serif' font-size='15' font-weight='800' fill='#0f172a'>Main Stage</text><rect x='14' y='44' width='48' height='98' fill='#f8fafc' stroke='#0f172a' stroke-width='1.5'/><g transform='translate(28,54)' stroke='#0f172a' stroke-width='1.6' fill='none'><path d='M4 0 V8 M8 0 V8 M6 0 V20'/><path d='M16 0 C19 0 19 8 16 10 V20'/><line x1='16' y1='10' x2='16' y2='20'/></g><text x='38' y='96' text-anchor='middle' font-family='Inter,sans-serif' font-size='11.5' font-weight='700' fill='#0f172a'>Food</text><text x='38' y='110' text-anchor='middle' font-family='Inter,sans-serif' font-size='11.5' font-weight='700' fill='#0f172a'>Court</text><rect x='298' y='44' width='48' height='74' fill='#f8fafc' stroke='#0f172a' stroke-width='1.5'/><g transform='translate(310,54)' stroke='#0f172a' stroke-width='1.6' fill='none'><line x1='3' y1='4' x2='21' y2='4'/><line x1='3' y1='9' x2='21' y2='9'/><line x1='2' y1='14' x2='22' y2='14'/><line x1='5' y1='2' x2='5' y2='19'/><line x1='19' y1='2' x2='19' y2='19'/></g><text x='322' y='90' text-anchor='middle' font-family='Inter,sans-serif' font-size='11.5' font-weight='700' fill='#0f172a'>Rest</text><text x='322' y='104' text-anchor='middle' font-family='Inter,sans-serif' font-size='11.5' font-weight='700' fill='#0f172a'>Area</text><rect x='214' y='118' width='90' height='22' rx='3' fill='#0f172a'/><text x='259' y='133' text-anchor='middle' font-family='Inter,sans-serif' font-size='11' font-weight='800' fill='#ffffff'>Lost and Found</text><g transform='translate(309,122)' stroke='#0f172a' stroke-width='1.4' fill='none'><rect x='2' y='10' width='22' height='12' rx='1' fill='#ffffff'/><path d='M5 10 C5 5 21 5 21 10'/><circle cx='13' cy='16' r='1.5' fill='#0f172a'/><text x='28' y='18' font-family='Inter,sans-serif' font-size='12' font-weight='800' fill='#0f172a' stroke='none'>?</text></g><rect x='14' y='162' width='52' height='40' fill='#f8fafc' stroke='#0f172a' stroke-width='1.5'/><circle cx='28' cy='174' r='3' fill='#0f172a'/><path d='M24 179 H32 V190 H30 V196 H26 V190 H24 Z' fill='#0f172a'/><line x1='40' y1='171' x2='40' y2='196' stroke='#0f172a' stroke-width='1.2'/><circle cx='52' cy='174' r='3' fill='#0f172a'/><path d='M48 179 H56 L58 190 H54 V196 H50 V190 H46 Z' fill='#0f172a'/><rect x='294' y='162' width='52' height='40' fill='#f8fafc' stroke='#0f172a' stroke-width='1.5'/><circle cx='308' cy='174' r='3' fill='#0f172a'/><path d='M304 179 H312 V190 H310 V196 H306 V190 H304 Z' fill='#0f172a'/><line x1='320' y1='171' x2='320' y2='196' stroke='#0f172a' stroke-width='1.2'/><circle cx='332' cy='174' r='3' fill='#0f172a'/><path d='M328 179 H336 L338 190 H334 V196 H330 V190 H326 Z' fill='#0f172a'/><circle cx='180' cy='135' r='9' fill='#ffffff' stroke='#0f172a' stroke-width='1.8'/><text x='180' y='139' text-anchor='middle' font-family='Georgia,serif' font-size='12' font-weight='700' fill='#0f172a'>i</text><rect x='144' y='148' width='72' height='18' fill='#ffffff' stroke='#0f172a' stroke-width='1.4'/><text x='180' y='160.5' text-anchor='middle' font-family='Inter,sans-serif' font-size='10.5' font-weight='700' fill='#0f172a'>Information</text><line x1='180' y1='196' x2='180' y2='176' stroke='#0f172a' stroke-width='2.2'/><polygon points='180,171 175,180 185,180' fill='#0f172a'/><rect x='128' y='194' width='104' height='22' rx='3' fill='#ffffff' stroke='#0f172a' stroke-width='1.6'/><text x='180' y='209' text-anchor='middle' font-family='Inter,sans-serif' font-size='11' font-weight='700' fill='#0f172a'>Main Entrance</text></svg></div></div><ul style='margin:10px 0 14px;padding-left:18px'><li>Any unclaimed items will be donated after the closing ceremony. Only lost items containing personal information will be handed over to the information desk staff after the event for follow-up claims.</li></ul><div style='font-weight:800;margin-bottom:6px;color:#0f172a'>Item Log (July 6)</div><div style='overflow-x:auto'><table style='width:100%;border-collapse:collapse;min-width:460px;font-size:13px'><thead><tr style='background:#f1f5f9'><th style='border:1.5px solid #334155;padding:7px 10px;text-align:center'>Item ID</th><th style='border:1.5px solid #334155;padding:7px 10px;text-align:center'>Item Description</th><th style='border:1.5px solid #334155;padding:7px 10px;text-align:center'>Place Found</th><th style='border:1.5px solid #334155;padding:7px 10px;text-align:center'>Holding Period</th></tr></thead><tbody><tr><td style='border:1.5px solid #334155;padding:7px 10px;text-align:center;font-weight:600'>#0706-01</td><td style='border:1.5px solid #334155;padding:7px 10px'>Student ID card (with a character sticker（貼紙）)</td><td style='border:1.5px solid #334155;padding:7px 10px;text-align:center'>Rest Area</td><td style='border:1.5px solid #334155;padding:7px 10px;text-align:center'>14 days (Until July 20)</td></tr><tr><td style='border:1.5px solid #334155;padding:7px 10px;text-align:center;font-weight:600'>#0706-02</td><td style='border:1.5px solid #334155;padding:7px 10px'>Blue jacket</td><td style='border:1.5px solid #334155;padding:7px 10px;text-align:center'>Main Stage</td><td style='border:1.5px solid #334155;padding:7px 10px;text-align:center'>7 days (Until July 13)</td></tr><tr><td style='border:1.5px solid #334155;padding:7px 10px;text-align:center;font-weight:600'>#0706-03</td><td style='border:1.5px solid #334155;padding:7px 10px'>Three limited-edition keychains（鑰匙圈）</td><td style='border:1.5px solid #334155;padding:7px 10px;text-align:center'>Food Court</td><td style='border:1.5px solid #334155;padding:7px 10px;text-align:center'>7 days (Until July 13)</td></tr></tbody></table></div></div></div>",
+          questions: [
+            {
+              id: "r29", no: 29,
+              stem: "What can we learn about the Lost and Found center?",
+              speakText: "What can we learn about the Lost and Found center?",
+              options: [
+                "It’s not open until 11 a.m.",
+                "It doesn’t accept food or drinks.",
+                "It’s very close to the rest area.",
+                "It sends lost items back to their owners."
+              ],
+              ans: 2, answer: "It’s very close to the rest area.", pts: 3,
+              ex: {
+                clue: "觀察右上角會場平面圖，Lost and Found 緊鄰在右側 Rest Area 正下方；此外營業時間為 10:00 a.m.–6:00 p.m.，食物飲料會被每日清理丟棄（非不收受），且失主須親自認領（非寄回）。",
+                words: "rest area 休息區；claim vt. 認領；ownership n. 所有權",
+                grammar: "be close to + 地點（靠近……）。",
+                opts_trans: ["直到上午 11 點才開門。", "不收食物或飲料。", "非常靠近休息區。（正確）", "會把遺失物寄回給失主。"],
+                why: "依據平面圖位置關係，Lost and Found 就設在 Rest Area 旁，選 (C)。",
+                trans: "關於失物招領中心，我們可以得知什麼？→ 它非常靠近休息區。"
+              }
+            },
+            {
+              id: "r30", no: 30,
+              stem: "What must the owner do to claim a student ID card (#0706-01)?",
+              speakText: "What must the owner do to claim a student ID card?",
+              options: [
+                "Come to the information desk before the event ends.",
+                "Show his or her photo ID.",
+                "Show his or her ticket to the staff.",
+                "Wait until the holding period ends."
+              ],
+              ans: 1, answer: "Show his or her photo ID.", pts: 3,
+              ex: {
+                clue: "公告第一點明確規定：To claim an item, you must show your photo ID and provide proof of ownership.",
+                words: "photo ID 附照片的身分證件；proof of ownership 所有權證明；holding period 保留期限",
+                grammar: "must + 原形動詞 show（必須出示附照片證件）。",
+                opts_trans: ["在活動結束前去服務台（活動結束後才移交服務台）。", "出示他或她的附照片身分證件。（正確）", "向工作人員出示門票。", "等到保留期限結束。"],
+                why: "認領失物的必備條件即出示 photo ID，選 (B)。",
+                trans: "失主要做什麼才能認領學生證（#0706-01）？→ 出示他或她的附照片身分證件。"
+              }
+            },
+            {
+              id: "r31", no: 31,
+              stem: "Diana went to the event on July 6 and lost her blue jacket. If item #0706-02 belongs to her, which of the following statements is true?",
+              speakText: "Diana went to the event on July 6 and lost her blue jacket. If item 0706-02 belongs to her, which of the following statements is true?",
+              options: [
+                "Diana can pick up her jacket at the information desk.",
+                "Someone found her jacket in the food court.",
+                "Diana can still claim her jacket after the event ends.",
+                "Diana must claim her jacket by July 13."
+              ],
+              ans: 3, answer: "Diana must claim her jacket by July 13.", pts: 3,
+              ex: {
+                clue: "由登記表 #0706-02（Blue jacket）可知：拾獲地點為 Main Stage，保留期限為 7 days (Until July 13)，因不含個人資料，活動結束後也不會移交服務台，故須在 7 月 13 日前認領。",
+                words: "belong to 屬於；by + 截止日期（在……之前）",
+                grammar: "must claim ... by July 13（最遲必須在 7 月 13 日前認領）。",
+                opts_trans: ["Diana 可以去服務台領外套（活動期間應去失物招領處）。", "有人在美食區撿到她的外套（是 Main Stage）。", "活動結束後她仍能認領（7 月 20 日後僅留含個資物品）。", "Diana 必須在 7 月 13 日前認領她的外套。（正確）"],
+                why: "對照 Item Log 表格中 #0706-02 的 Holding Period，選 (D)。",
+                trans: "Diana 在 7 月 6 日去參加活動並遺失了藍色外套。如果物品 #0706-02 屬於她，下列哪項敘述正確？→ Diana 必須在 7 月 13 日前認領她的外套。"
+              }
+            }
+          ]
+        },
+        {
+          id: "adv_rb",
+          title: "B. Bringing a Giant Gundam to Life（金氏世界紀錄巨型鋼彈 Cosplay）",
+          text: "American cosplayer Thomas DePetrillo has always enjoyed building large costumes. In 2024, he and his team created a giant Gundam（鋼彈）costume that earned a Guinness World Record（金氏世界紀錄）title. The costume was not just for display. Thomas could actually wear it and walk around, allowing fans to see the character in action（在活動中）.<br><br>Building such a large costume was not easy. Thomas and his team spent hundreds of hours designing and building it. Even getting into and out of the costume required help from several people and took about five minutes. In addition, the costume was difficult to maintain and needed to be checked and repaired after every use.<br><br>Despite（儘管）all the hard work, the giant Gundam was a big hit（非常受歡迎的人或事物）with fans at comic conventions. Many fans became so excited that they jumped up and down or stopped to take photos. For Thomas, cosplay is more than simply dressing up as a favorite character. It is a way to use creativity, teamwork, and patience to bring an imaginary character into the real world.",
+          questions: [
+            {
+              id: "r32", no: 32,
+              stem: "What is the best title for this passage?",
+              speakText: "What is the best title for this passage?",
+              options: [
+                "The History of Comic Conventions in America",
+                "The Secret to Becoming a Cosplayer",
+                "How to Get a Guinness World Record",
+                "Bringing a Giant Gundam to Life"
+              ],
+              ans: 3, answer: "Bringing a Giant Gundam to Life", pts: 3,
+              ex: {
+                clue: "全文講述 Thomas 與團隊耗時打造能實際穿戴行走的金氏世界紀錄巨型鋼彈服裝，將想像中的角色帶入現實世界。",
+                words: "title n. 標題；imaginary adj. 虛構的，想像中的；creativity n. 創造力",
+                grammar: "bring ... to life（讓……活起來／化為真實），呼應最後一句 bring an imaginary character into the real world。",
+                opts_trans: ["美國動漫展的歷史", "成為 cosplayer 的祕訣", "如何獲得金氏世界紀錄", "讓巨型鋼彈栩栩如生（正確）"],
+                why: "完整緊扣巨型鋼彈服裝的創作與實踐過程，選 (D)。",
+                trans: "這篇文章最適合的標題是什麼？→ 讓巨型鋼彈栩栩如生。"
+              }
+            },
+            {
+              id: "r33", no: 33,
+              stem: "What is NOT true about the Gundam costume?",
+              speakText: "What is NOT true about the Gundam costume?",
+              options: [
+                "It was created by an American cosplayer.",
+                "A person wearing it can’t move around.",
+                "It took hundreds of hours to make.",
+                "It is not easy to take care of."
+              ],
+              ans: 1, answer: "A person wearing it can’t move around.", pts: 3,
+              ex: {
+                clue: "第一段明確指出：Thomas could actually wear it and walk around，表示穿戴者可以實際穿著四處走動，故 (B) 說無法移動是錯誤的。",
+                words: "walk around 四處走動；maintain vt. 保養，維護；repair vt. 修理",
+                grammar: "A person wearing it = A person who wears it。",
+                opts_trans: ["它是由美國 cosplayer 創作的（正確敘述）。", "穿著它的人無法移動（與原文相反）。", "它花了數百小時製作（正確敘述）。", "它不容易保養維護（正確敘述）。"],
+                why: "本題選「不正確」的敘述，(B) 與原文事實相反。",
+                trans: "關於這套鋼彈服裝，下列何者「不」正確？→ 穿著它的人無法四處移動。"
+              }
+            },
+            {
+              id: "r34", no: 34,
+              stem: "Why does the writer mention that fans “jumped up and down”?",
+              speakText: "Why does the writer mention that fans jumped up and down?",
+              options: [
+                "To show that the costume was difficult to control.",
+                "To show how strongly people reacted to the giant Gundam.",
+                "To explain why the costume needed frequent repairs.",
+                "To show that the convention was too crowded."
+              ],
+              ans: 1, answer: "To show how strongly people reacted to the giant Gundam.", pts: 3,
+              ex: {
+                clue: "第三段提到巨型鋼彈大受歡迎（a big hit），粉絲甚至興奮得「又跳又叫（jumped up and down）」或停下拍照，用來展現民眾反應有多熱烈。",
+                words: "react to 對……做出反應；frequent adj. 頻繁的；crowded adj. 擁擠的",
+                grammar: "so excited that they jumped up and down（興奮到跳上跳下）。",
+                opts_trans: ["說明服裝很難控制。", "展現大家對巨型鋼彈的反應有多熱烈。（正確）", "解釋為何服裝需要頻繁修理。", "說明動漫展過於擁擠。"],
+                why: "該句緊接在 was a big hit 之後，用以具象化粉絲的興奮反應，選 (B)。",
+                trans: "作者為何提到粉絲「又跳又叫」？→ 為了展現人們對巨型鋼彈的反應有多熱烈。"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      id: "sec6",
+      shortTitle: "填充",
+      title: "六、填充",
+      subtitle: "每格 2 分，共 8 分",
+      type: "fill",
+      points: 8,
+      questions: [
+        {
+          id: "f35", no: 35,
+          cn: "在購買這支手機之前，你可以先上網察看顧客評論。",
+          en: "Before buying this phone, you can ((0)) ((1)) customer reviews online.",
+          blanks: [
+            {label: "(c)", ans: "check", accept: ["check"]},
+            {label: "", ans: "out", accept: ["out"]}
+          ],
+          pts: 2,
+          ex: {
+            clue: "「察看、瀏覽」使用課本片語 check out，助動詞 can 後接原形動詞 check。",
+            words: "check out 察看，瀏覽；customer review 顧客評論",
+            grammar: "Before + V-ing（在……之前）；can check out + 受詞。",
+            trans: "在買這支手機之前，你可以先上網看看顧客評論。"
+          }
+        },
+        {
+          id: "f36", no: 36,
+          cn: "警方詢問了兩三名看到事故發生經過的目擊者。",
+          en: "The police questioned a ((0)) ((1)) witnesses who had seen the accident.",
+          blanks: [
+            {label: "(c)", ans: "couple", accept: ["couple"]},
+            {label: "", ans: "of", accept: ["of"]}
+          ],
+          pts: 2,
+          ex: {
+            clue: "「兩三個、幾個」使用固定片語 a couple of（題幹已提供前面的 a）。",
+            words: "a couple of 兩三個，幾個；question vt. 詢問，訊問；witness n. 目擊者；accident n. 事故",
+            grammar: "a couple of + 複數名詞 witnesses。",
+            trans: "警方訊問了幾名目擊該起事故的目擊者。"
+          }
+        }
+      ]
+    },
+    {
+      id: "sec7",
+      shortTitle: "句子重組",
+      title: "七、句子重組／改寫／翻譯",
+      subtitle: "第 37～39 題每題 3 分，第 40 題 4 分，共 13 分",
+      type: "sentence",
+      points: 13,
+      questions: [
+        {
+          id: "s37", no: 37,
+          task: "in common / have different personalities, / a lot / Although the two sisters / they have（句子重組）",
+          answer: "Although the two sisters have different personalities, they have a lot in common.",
+          accept: [
+            "Although the two sisters have different personalities, they have a lot in common."
+          ],
+          pts: 3,
+          ex: {
+            clue: "由大寫 Although 引導讓步副詞子句「雖然這對姊妹個性不同」，逗號後接主要子句「她們有很多共同點（have a lot in common）」。",
+            words: "personality n. 個性；have a lot in common 有很多共同點",
+            grammar: "Although + S + V, S + V（不可再與 but 連用）。",
+            trans: "雖然這對姊妹個性不同，但她們有很多共同點。"
+          }
+        },
+        {
+          id: "s38", no: 38,
+          task: "Emma thinks it is necessary to check information before sharing it.（以 Emma considers it … 開頭改寫）",
+          answer: "Emma considers it necessary to check information before sharing it.",
+          accept: [
+            "Emma considers it necessary to check information before sharing it."
+          ],
+          pts: 3,
+          ex: {
+            clue: "將 thinks it is necessary 替換為虛受詞結構「considers + it（虛受詞）+ necessary（受詞補語）」，後方真受詞 to check information... 照抄。",
+            words: "consider vt. 認為；necessary adj. 必要的；share vt. 分享",
+            grammar: "S + consider + it + adj. + to V（不加 is）。",
+            trans: "Emma 認為在分享資訊之前先查證是必要的。"
+          }
+        },
+        {
+          id: "s39", no: 39,
+          task: "The boy answered the difficult question. / He answered it confidently.（以 How 開頭的感嘆句合併兩句）",
+          answer: "How confidently the boy answered the difficult question!",
+          accept: [
+            "How confidently the boy answered the difficult question!"
+          ],
+          pts: 3,
+          ex: {
+            clue: "將修飾動詞的副詞 confidently 置於 How 之後，接主詞 the boy、動詞 answered 與受詞 the difficult question!。",
+            words: "confidently adv. 自信地；difficult adj. 困難的",
+            grammar: "How + adv. + S + V + O!",
+            trans: "這個男孩多麼自信地回答了那個困難的問題啊！"
+          }
+        },
+        {
+          id: "s40", no: 40,
+          task: "航空公司（airline）承諾了要盡快為乘客安排（arrange）另一架班機。（中譯英）",
+          answer: "The airline promised to arrange another flight for the passengers as soon as it could.",
+          accept: [
+            "The airline promised to arrange another flight for the passengers as soon as it could.",
+            "The airline promised to arrange another flight for the passengers as soon as possible."
+          ],
+          pts: 4,
+          ex: {
+            clue: "「承諾要做某事」用 promised to arrange，「為乘客安排另一架班機」為 another flight for the passengers，「盡快」套用本課片語 as soon as it could（因主句為過去式 promised，could 須用過去式；亦可用 as soon as possible）。",
+            words: "airline n. 航空公司；promise to + VR 承諾做……；arrange vt. 安排；passenger n. 乘客；flight n. 班機",
+            grammar: "promise to arrange + 物 + for + 人 + as soon as one could（過去時態呼應）。",
+            trans: "該航空公司承諾盡快為乘客安排另一班班機。"
+          }
+        }
+      ]
+    }
+  ]
+};
+</script>
+<script src="../assets/exam-engine.js"></script>
+</body>
+</html>
