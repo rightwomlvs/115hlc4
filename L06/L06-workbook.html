@@ -1,0 +1,669 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>L06 習作互動練習｜My Comic-Con Adventures｜翰林技英 Choice 第四冊</title>
+<link rel="stylesheet" href="../assets/exam-engine.css">
+<style>
+  .sec-head .sub.rc-wrap { flex-basis: 100%; order: 3; margin-top: 8px; }
+  .rc-card { display: block; background: #fff; border: 1.5px solid var(--accent-border); border-radius: 12px; padding: 14px 16px; color: #1e293b; font-size: 14.5px; line-height: 1.75; }
+  .rc-p { display: block; margin-bottom: 10px; }
+  .rc-p:last-child { margin-bottom: 0; }
+  .rc-note { display: block; font-size: 12.5px; color: #64748b; margin-top: 10px; border-top: 1px dashed #cbd5e1; padding-top: 6px; }
+  .rc-blank { display: inline-block; min-width: 54px; border-bottom: 2px solid #0f172a; text-align: center; font-weight: 700; color: var(--accent-dark); margin: 0 3px; }
+  /* Responsive Comic/Anime Events Table */
+  .ev-table-wrap { display: block; border: 1.5px solid #86efac; border-radius: 12px; overflow: hidden; margin: 12px 0 6px; background: #fff; }
+  .ev-row { display: grid; grid-template-columns: 1.25fr 0.85fr 0.72fr 1.85fr; border-top: 1px solid #bbf7d0; }
+  .ev-row.ev-head { border-top: 0; background: #dcfce7; font-weight: 800; color: #14532d; text-align: center; }
+  .ev-cell { display: flex; align-items: center; padding: 9px 11px; font-size: 13.5px; line-height: 1.5; border-left: 1px solid #bbf7d0; color: #1e293b; }
+  .ev-cell:first-child { border-left: 0; font-weight: 700; color: #0f172a; }
+  .ev-row.ev-head .ev-cell { justify-content: center; color: #14532d; font-weight: 800; }
+  .ev-cell.ev-center { justify-content: center; text-align: center; }
+  .ev-m-lbl { display: none; font-weight: 800; color: #166534; font-size: 12px; margin-right: 6px; }
+  @media (max-width: 680px) {
+    .ev-row.ev-head { display: none; }
+    .ev-row { grid-template-columns: 1fr; border-top: 2px solid #86efac; padding: 6px 0; }
+    .ev-row:nth-child(2) { border-top: 0; }
+    .ev-cell { border-left: 0; padding: 5px 12px; justify-content: flex-start !important; text-align: left !important; }
+    .ev-cell:first-child { background: #f0fdf4; font-size: 14px; padding: 7px 12px; }
+    .ev-m-lbl { display: inline; }
+  }
+</style>
+</head>
+<body>
+<div id="exam-root"></div>
+<script>
+"use strict";
+window.EXAM_META = {
+  unit: "L06",
+  unitEn: "My Comic-Con Adventures",
+  unitZh: "我的動漫展冒險｜習作 Workbook 完整互動練習（含日本動漫盛會對照表與四類詳解）",
+  badge: "Lesson 6｜115下 技高英文 Choice 版（四）習作 p.40–47",
+  theme: "amber",
+  mode: "standard",
+  gateKey: null,
+  homeUrl: "../index.html",
+  configUrl: "../config.json",
+  sourceNote: "題目來源：翰林出版 115 下技高英文 Choice 版（四）習作 p.40–47（解答 p.51）。本頁面為互動教學練習教材，僅供課堂使用。"
+};
+
+window.DATA = {
+  num: 6,
+  en: "My Comic-Con Adventures",
+  zh: "習作 Workbook 完整練習",
+  sections: [
+    {
+      id: "sec1a",
+      shortTitle: "字彙 1–4",
+      title: "I. 文意字彙（第 1–4 題）",
+      subtitle: "依文意與首尾字母提示填入最適當的字（每題 3 分，共 12 分；與 5–10 題合佔 30 分）",
+      type: "word",
+      points: 12,
+      questions: [
+        {
+          id: "w1", no: 1,
+          sent: "This actress became famous when she appeared in a popular TV drama <span class='hint'>s s</span>.",
+          answer: "series", accept: ["series"], pts: 3,
+          ex: {
+            clue: "這位女演員在一部熱門電視連續劇「系列（series）」演出後成名，單複數同形。",
+            words: "series [ˋsiriz] n. [C] （書、節目等）系列，單複數同形；actress n. 女演員；appear vi. 露面，演出",
+            grammar: "a popular TV drama series（單數名詞片語）。",
+            trans: "這位女演員在演出一部熱門電視連續劇後成名。"
+          }
+        },
+        {
+          id: "w2", no: 2,
+          sent: "This microwave oven <span class='hint'>f es</span> a button for cooking different foods.",
+          answer: "features", accept: ["features"], pts: 3,
+          ex: {
+            clue: "這台微波爐「以……為特色／具備」烹煮不同食物的按鈕，主詞為單數現在式，填入 features。",
+            words: "feature [ˋfitʃɚ] vt. 以……為特色；microwave oven 微波爐；button n. 按鈕",
+            grammar: "for + V-ing（for cooking 表示按鈕的用途）。",
+            trans: "這台微波爐設有烹調不同食物的按鈕特色。"
+          }
+        },
+        {
+          id: "w3", no: 3,
+          sent: "Many customers were <span class='hint'>d d</span> that all the hamburgers were sold out.",
+          answer: "disappointed", accept: ["disappointed"], pts: 3,
+          ex: {
+            clue: "許多顧客因為漢堡全部賣光而「感到失望」，修飾人的感受用過去分詞形容詞 disappointed。",
+            words: "disappointed [͵dɪsəˋpɔɪntɪd] adj. 感到失望的（SYN depressed）；sell out 賣光（被動 sold out）",
+            grammar: "人 + be + disappointed + that 子句（對……感到失望）。",
+            trans: "許多顧客對所有漢堡都賣光了感到很失望。"
+          }
+        },
+        {
+          id: "w4", no: 4,
+          sent: "Sandra treated her co-workers to lunch at a fancy restaurant in <span class='hint'>c n</span> of her promotion.",
+          answer: "celebration", accept: ["celebration"], pts: 3,
+          ex: {
+            clue: "Sandra 請同事吃高級餐廳午餐，以「慶祝」她的升遷；固定片語 in celebration of。",
+            words: "celebration [͵sɛləˋbreʃən] n. [C, U] 慶祝（活動）；in celebration of 為了慶祝……；treat sb. to sth. 請某人吃……；promotion n. 升遷",
+            grammar: "in celebration of + N（為了慶祝……）。",
+            trans: "Sandra 在一間高級餐廳請同事吃午餐，以慶祝她升遷。"
+          }
+        }
+      ]
+    },
+    {
+      id: "sec1b",
+      shortTitle: "字彙 5–10",
+      title: "I. 文意字彙（第 5–10 題）",
+      subtitle: "5–8 題選出最適當答案；9–10 題選出與底線字詞意思最接近的答案（每題 3 分，共 18 分）",
+      type: "choice",
+      points: 18,
+      questions: [
+        {
+          id: "w5", no: 5,
+          stem: "This temple has a ___ design, with a diamond-shaped ceiling inside the main hall.",
+          options: ["various", "crispy", "global", "unique"],
+          ans: 3, answer: "unique", pts: 3,
+          ex: {
+            clue: "主殿內有菱形天花板，展現出這座寺廟「獨特的」設計。",
+            words: "unique [juˋnik] adj. 獨特的（SYN one of a kind）；diamond-shaped adj. 菱形的；ceiling n. 天花板",
+            grammar: "a + unique（母音字母 u 發 /ju/ 子音開頭，故不定冠詞用 a）+ design。",
+            opts_trans: ["各式各樣的", "酥脆的", "全球的", "獨特的（正確）"],
+            why: "描述單一特殊設計（diamond-shaped ceiling）用 unique 最貼切。",
+            trans: "這座寺廟有著獨特的設計，主殿內有菱形的天花板。"
+          }
+        },
+        {
+          id: "w6", no: 6,
+          stem: "Dancers at the festival wore ___ in bright colors.",
+          options: ["conventions", "adventures", "costumes", "stereotypes"],
+          ans: 2, answer: "costumes", pts: 3,
+          ex: {
+            clue: "節慶上的舞者穿著鮮豔色彩的「（活動／表演）服裝」。",
+            words: "costume [ˋkɑstjum] n. [C] 特殊場合或活動所穿的服裝；festival n. 節慶",
+            grammar: "wear（過去式 wore）+ costumes in bright colors。",
+            opts_trans: ["大會／常規", "冒險", "服裝（正確）", "刻板印象"],
+            why: "舞者在節慶活動中穿戴的是 costumes。",
+            trans: "節慶上的舞者們穿著色彩鮮豔的服裝。"
+          }
+        },
+        {
+          id: "w7", no: 7,
+          stem: "A wealthy collector lent his valuable artworks to a museum for an ___.",
+          options: ["exhibition", "episode", "animation", "approach"],
+          ans: 0, answer: "exhibition", pts: 3,
+          ex: {
+            clue: "富有的收藏家把珍貴藝術品借給博物館舉辦「展覽」。",
+            words: "exhibition [͵ɛksəˋbɪʃən] n. [C, U] 展覽（SYN show, display）；collector n. 收藏家；valuable adj. 珍貴的；lend–lent–lent vt. 借出",
+            grammar: "lend A to B（把 A 借給 B）；for an exhibition（為了一場展覽）。",
+            opts_trans: ["展覽（正確）", "（節目）一集", "動畫", "方法，途徑"],
+            why: "博物館借展藝術品對應名詞 exhibition。",
+            trans: "一位富有的收藏家將他珍貴的藝術品借給博物館舉辦展覽。"
+          }
+        },
+        {
+          id: "w8", no: 8,
+          stem: "At college, Andy made friends with ___ students from Japan, Australia, and several other countries.",
+          options: ["physical", "international", "complete", "animated"],
+          ans: 1, answer: "international", pts: 3,
+          ex: {
+            clue: "後面列舉了來自日本、澳洲和其他幾個國家的學生，指的就是「國際（外籍）」學生。",
+            words: "international [͵ɪntɚˋnæʃənḷ] adj. 國際的；make friends with 與……交朋友",
+            grammar: "from A, B, and several other countries 補充說明 international students。",
+            opts_trans: ["身體的／實體的", "國際的（正確）", "完整的", "動畫的"],
+            why: "來自不同國家的學生即 international students。",
+            trans: "在大學時期，Andy 與來自日本、澳洲以及其他幾個國家的國際學生交朋友。"
+          }
+        },
+        {
+          id: "w9", no: 9,
+          stem: "Winning a national writing competition was <u>an unforgettable</u> experience for Jacob.",
+          options: ["a memorable", "a reliable", "a secure", "a terrible"],
+          ans: 0, answer: "a memorable", pts: 3,
+          ex: {
+            clue: "贏得全國寫作比賽是「難忘的（unforgettable）」經驗，同義字為 memorable。",
+            words: "unforgettable [͵ʌnfɚˋgɛtəbḷ] adj. 難忘的（SYN memorable, impressive）；reliable adj. 可靠的；secure adj. 安全的",
+            grammar: "動名詞片語 Winning ... 當單數主詞，搭配單數動詞 was。",
+            opts_trans: ["難忘的，值得紀念的（正確）", "可靠的", "安全的", "可怕的"],
+            why: "unforgettable 與 memorable 為本課列出的標準同義字。",
+            trans: "贏得全國寫作比賽對 Jacob 而言是一次難忘的經驗。"
+          }
+        },
+        {
+          id: "w10", no: 10,
+          stem: "Bali is a <u>paradise</u> for tourists who enjoy beaches and beautiful views.",
+          options: ["situation", "heaven", "disaster", "wave"],
+          ans: 1, answer: "heaven", pts: 3,
+          ex: {
+            clue: "峇里島對喜愛海灘與美景的遊客來說是「天堂，樂園（paradise）」，同義字為 heaven。",
+            words: "paradise [ˋpærə͵daɪs] n. [C] 天堂，樂園（SYN heaven）；disaster n. 災難；wave n. 海浪",
+            grammar: "who enjoy ... 為修飾 tourists 的關係子句。",
+            opts_trans: ["情況，處境", "天堂，樂園（正確）", "災難", "波浪"],
+            why: "paradise 的同義字為 heaven。",
+            trans: "對喜歡海灘與美景的遊客來說，峇里島是個天堂。"
+          }
+        }
+      ]
+    },
+    {
+      id: "sec2",
+      shortTitle: "語法測驗",
+      title: "II. 語法測驗",
+      subtitle: "選出一個最適當的答案（每題 2 分，共 10 分）",
+      type: "choice",
+      points: 10,
+      questions: [
+        {
+          id: "g1", no: 1,
+          stem: "___ slowly the snail moves! It seems to be getting nowhere.",
+          options: ["That", "How", "Such", "What"],
+          ans: 1, answer: "How", pts: 2,
+          ex: {
+            clue: "空格後接副詞 slowly（修飾一般動詞 moves），感嘆句須使用 How。",
+            words: "snail n. 蝸牛；get nowhere 毫無進展，到不了任何地方",
+            grammar: "How + adv. + S + V!（感嘆句）。",
+            opts_trans: ["不作感嘆詞", "How + 副詞（正確）", "不用於此感嘆句首", "What 後須接名詞"],
+            why: "slowly 為副詞，感嘆句開頭選 (B) How。",
+            trans: "這隻蝸牛移動得多麼緩慢啊！牠看起來幾乎沒有在前進。"
+          }
+        },
+        {
+          id: "g2", no: 2,
+          stem: "Liam finds ___ helpful to talk to someone when feeling down.",
+          options: ["which", "it", "is", "this"],
+          ans: 1, answer: "it", pts: 2,
+          ex: {
+            clue: "句尾有不定詞真受詞 to talk to someone，因此 finds 後面的虛受詞只能用 it。",
+            words: "helpful adj. 有幫助的；feel down 感到沮喪低落",
+            grammar: "S + find + it + adj. + to V；when feeling down（保留連接詞的分詞構句）。",
+            opts_trans: ["關係代名詞（不合句構）", "虛受詞 it（正確）", "be 動詞（雙動詞錯誤）", "指示代名詞（不能作虛受詞）"],
+            why: "虛受詞句型固定使用 it。",
+            trans: "Liam 覺得心情低落時找人談談很有幫助。"
+          }
+        },
+        {
+          id: "g3", no: 3,
+          stem: "Ann lacks confidence and often has difficulty ___ her own judgment.",
+          options: ["to trust", "trusted", "trust", "trusting"],
+          ans: 3, answer: "trusting", pts: 2,
+          ex: {
+            clue: "本課句型 4：have difficulty (in) + V-ing（做……有困難），故選動名詞 trusting。",
+            words: "lack vt. 缺乏；confidence n. [U] 自信；judgment n. 判斷力",
+            grammar: "have difficulty (in) + V-ing。",
+            opts_trans: ["不定詞", "過去式／過去分詞", "原形動詞", "動名詞（正確）"],
+            why: "have difficulty 後接動詞須改為 V-ing。",
+            trans: "Ann 缺乏自信，經常難以相信自己的判斷。"
+          }
+        },
+        {
+          id: "g4", no: 4,
+          stem: "___ tasty donuts! Are there any more?",
+          options: ["What", "How", "It’s", "Much"],
+          ans: 0, answer: "What", pts: 2,
+          ex: {
+            clue: "空格後是「形容詞＋複數名詞（tasty donuts）」，為名詞片語，感嘆句須用 What。",
+            words: "tasty adj. 美味的；donut n. 甜甜圈",
+            grammar: "What + adj. + 複數名詞!（感嘆句省略 S + V）。",
+            opts_trans: ["What + 形容詞 + 複數名詞（正確）", "How 後不可接名詞片語", "感嘆句不用 It’s", "Much 不引導感嘆句"],
+            why: "中心語為複數名詞 donuts，感嘆詞選 (A) What。",
+            trans: "真是美味的甜甜圈啊！還有嗎？"
+          }
+        },
+        {
+          id: "g5", no: 5,
+          stem: "This online platform makes it more convenient for students ___ information with others.",
+          options: ["exchange", "exchanging", "to exchange", "exchanged"],
+          ans: 2, answer: "to exchange", pts: 2,
+          ex: {
+            clue: "虛受詞 it 句型：make + it + adj. (more convenient) + for students + to V，填入不定詞 to exchange。",
+            words: "platform n. 平臺；convenient adj. 方便的；exchange vt. 交換",
+            grammar: "S + make + it + adj. + for sb. + to VR。",
+            opts_trans: ["原形動詞", "動名詞", "不定詞（正確）", "過去分詞"],
+            why: "被虛受詞 it 代替的真受詞置於句尾時須用不定詞 to exchange。",
+            trans: "這個線上平臺讓學生與他人交換資訊變得更加方便。"
+          }
+        }
+      ]
+    },
+    {
+      id: "sec3",
+      shortTitle: "綜合測驗",
+      title: "III. 綜合測驗",
+      subtitle: "根據文意，選出一個最適當的答案（每題 2 分，共 10 分）",
+      type: "cloze",
+      points: 10,
+      passages: [
+        {
+          id: "p1",
+          title: "From Comics to Animations",
+          text: "Comic books and animations tell stories in different ways. A comic uses pictures and words __1__ an animation includes movement, voices, and music. Still, they have something __2__: both can tell exciting stories that attract fans. In fact, many popular comics have been turned into animations to reach more people. However, when turning a comic into an animation, artists may find __3__ hard to keep every detail from the original. They need to decide which parts to change and tell the same story in a fresh way. A good animated adaptation<sup>※</sup> can encourage those who have never read the comic to __4__ the original. It can also help the story connect with people __5__ and from different cultural backgrounds. In this way, stories can reach more people while keeping what makes them special. <br><span style='font-size:12.5px;color:#64748b'>※ adaptation n. 改編</span>",
+          questions: [
+            {
+              id: "c1", no: 1,
+              options: ["until", "because", "since", "while"],
+              ans: 3, answer: "while", pts: 2,
+              ex: {
+                clue: "前句談漫畫（pictures and words），後句談動畫（movement, voices, and music），兩者呈現對比「然而／而」，用連接詞 while。",
+                words: "movement n. 動作；while conj. 然而，而（表對比）",
+                grammar: "A + V1 ... while + B + V2 ...（對比兩個子句）。",
+                opts_trans: ["直到", "因為", "自從／既然", "然而，而（表對比，正確）"],
+                why: "首句已點出 tell stories in different ways，此處對比漫畫與動畫的差異，選 (D) while。",
+                trans: "漫畫使用圖片與文字，而動畫則包含動作、聲音和音樂。"
+              }
+            },
+            {
+              id: "c2", no: 2,
+              options: ["in return", "on display", "in common", "to normal"],
+              ans: 2, answer: "in common", pts: 2,
+              ex: {
+                clue: "冒號後方說明兩者都能說出吸引粉絲的精彩故事，呼應前面 Still（儘管如此），它們還是「有某些共通點（have something in common）」。",
+                words: "have something in common 有某些共同點；in return 作為回報；on display 展示中；return to normal 恢復正常",
+                grammar: "have + something + in common。",
+                opts_trans: ["作為回報", "展示中", "有共同點（正確）", "恢復正常"],
+                why: "對應冒號後的共同特色，選本課片語 (C) in common。",
+                trans: "儘管如此，它們仍有共通點：兩者都能講述吸引粉絲的精彩故事。"
+              }
+            },
+            {
+              id: "c3", no: 3,
+              options: ["it", "this", "which", "that"],
+              ans: 0, answer: "it", pts: 2,
+              ex: {
+                clue: "句尾有不定詞真受詞 to keep every detail from the original，故 find 後方的虛受詞為 it。",
+                words: "detail n. 細節；the original 原作",
+                grammar: "find + it + hard + to V（虛受詞 it 句型）。",
+                opts_trans: ["虛受詞 it（正確）", "指示代名詞", "關係／疑問代名詞", "不可作虛受詞"],
+                why: "標準虛受詞 it 結構，選 (A) it。",
+                trans: "然而，將漫畫改編成動畫時，創作者可能會發現很難保留原作的每一個細節。"
+              }
+            },
+            {
+              id: "c4", no: 4,
+              options: ["move through", "check out", "turn out", "escape from"],
+              ans: 1, answer: "check out", pts: 2,
+              ex: {
+                clue: "好的動畫改編可以鼓勵從未看過漫畫的人去「察看／找來看看（check out）」原作。",
+                words: "check out 察看，去看看；move through 穿過；turn out 結果是；escape from 逃離",
+                grammar: "encourage + O + to + VR（鼓勵某人做某事）。",
+                opts_trans: ["穿過，移動通過", "察看，造訪（正確）", "結果是，原來是", "從……逃離"],
+                why: "本課核心片語 check out 符合「讓新觀眾好奇去看看原作」的語意。",
+                trans: "好的動畫改編能鼓勵從未讀過漫畫的人去看看原作。"
+              }
+            },
+            {
+              id: "c5", no: 5,
+              options: ["around the globe", "under the spotlight", "around the corner", "at the bottom"],
+              ans: 0, answer: "around the globe", pts: 2,
+              ex: {
+                clue: "與後面「來自不同文化背景（from different cultural backgrounds）」並列，表示聯繫「世界各地的（around the globe）」人。",
+                words: "around the globe 世界各地（SYN around the world）；under the spotlight 在聚光燈下；around the corner 即將來臨；at the bottom 在底部",
+                grammar: "people + around the globe + and + from different cultural backgrounds（介系詞片語後位修飾 people）。",
+                opts_trans: ["世界各地（正確）", "在聚光燈下", "即將到來／在轉角", "在底部"],
+                why: "修飾對象是 people，且與不同文化背景相呼應，選 (A) around the globe。",
+                trans: "它也能幫助故事與世界各地以及不同文化背景的人建立連結。"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      id: "sec4",
+      shortTitle: "對話測驗",
+      title: "IV. 對話",
+      subtitle: "根據對話內容，選出一個最適當的答案（每題 4 分，共 12 分）",
+      type: "choice",
+      points: 12,
+      questions: [
+        {
+          id: "d1", no: 1,
+          stem: "Clerk: Hi. Which movie would you like to see?<br>Maya: Can I get a discounted ticket for <i>Avengers: Doomsday</i> at 4 p.m.?<br>Clerk: OK. ___<br>Maya: Sure. Here it is.",
+          options: [
+            "Would you like a printed receipt?",
+            "Do you have a seating preference?",
+            "May I see your student ID?",
+            "Are group tickets available?"
+          ],
+          ans: 2, answer: "May I see your student ID?", pts: 4,
+          ex: {
+            clue: "Maya 要買優惠票（discounted ticket），店員說 OK 後請她出示某項單數物件，Maya 回答「Sure. Here it is.（當然，給你。）」，對應「請出示學生證（student ID）」。",
+            words: "discounted ticket 優惠票；printed receipt 紙本收據；seating preference 座位偏好；student ID 學生證",
+            grammar: "Here it is.（遞交單數物品時的回應）。",
+            opts_trans: ["您需要印出發票嗎？（還沒付款）", "您有座位偏好嗎？（不會回 Here it is）", "我可以看一下您的學生證嗎？（正確）", "有團體票嗎？（應為顧客問店員）"],
+            why: "唯有 (C) 符合買優惠票查驗證件及 Maya 回答 Here it is 的對話邏輯。",
+            trans: "店員：好的。我可以看一下您的學生證嗎？／Maya：當然，在這裡。"
+          }
+        },
+        {
+          id: "d2", no: 2,
+          stem: "Greg: Why don’t we buy some snacks and drinks before the movie starts?<br>Colton: Good idea. ___ It includes two hot dogs and two drinks.<br>Greg: Perfect! Let’s get one to share.",
+          options: [
+            "The snack bar is running a combo deal.",
+            "The clerk rejected my snack voucher.",
+            "There’s a theater on the tenth floor.",
+            "I received a poster at the box office."
+          ],
+          ans: 0, answer: "The snack bar is running a combo deal.", pts: 4,
+          ex: {
+            clue: "下句提到 It includes two hot dogs and two drinks.（它包含兩份熱狗和兩杯飲料），Greg 說點一份來分享，故 It 指的是「套餐組合（a combo deal）」。",
+            words: "snack bar 點心吧；combo deal 套餐組合（課本 Speaking Tips）；voucher n. 票券；box office 售票處",
+            grammar: "run a combo deal（推出套餐組合）。",
+            opts_trans: ["點心吧正在推出套餐組合。（正確）", "店員拒收我的點心券。", "十樓有一間電影院。", "我在售票處拿到一張海報。"],
+            why: "It includes two hot dogs and two drinks 與 combo deal 的內容完全吻合。",
+            trans: "Colton：好主意。點心吧正在推出套餐優惠。裡面有兩份熱狗和兩杯飲料。"
+          }
+        },
+        {
+          id: "d3", no: 3,
+          stem: "Tammy: Hey, early-bird tickets for the comic convention are now on sale online. What’s more, you have a chance to win free merchandise.<br>Vincent: Really? I hope I can win a <i>Jujutsu Kaisen</i>（《咒術迴戰》）backpack! I also want to meet some comic book artists there.<br>Tammy: Yeah. Me too. ___",
+          options: [
+            "Let’s go to the information desk.",
+            "Let’s buy our tickets as soon as we can.",
+            "Let’s take seats in the front row.",
+            "Let me show you the way to the gift shop."
+          ],
+          ans: 1, answer: "Let’s buy our tickets as soon as we can.", pts: 4,
+          ex: {
+            clue: "Tammy 剛說早鳥票已經在網路上開賣了，兩人都很期待參加並拿贈品／見漫畫家，因此最後提議「我們趕快買票吧（as soon as we can）」。",
+            words: "early-bird ticket 早鳥票；on sale 特價／開賣中；merchandise n. [U] 周邊商品；as soon as one can 盡可能快",
+            grammar: "Let’s + VR（提議一起做某事）；結合本課句型 3 as soon as we can。",
+            opts_trans: ["我們去服務台吧。", "我們盡快買票吧。（正確）", "我們坐第一排吧。", "我帶你去禮品店吧。"],
+            why: "對話背景為網路早鳥票開賣，合理行動是「盡快購票」，選 (B)。",
+            trans: "Tammy：對啊，我也是。我們盡快買票吧。"
+          }
+        }
+      ]
+    },
+    {
+      id: "sec5a",
+      shortTitle: "閱讀 (一)",
+      title: "V. 閱讀測驗（一）日本四大動漫盛會",
+      subtitle: "<span class='rc-wrap'><span class='rc-card'><span class='rc-p'>Japan is the heart of anime culture worldwide and has a huge influence across the globe. According to the Association of Japanese Animations (AJA), the global anime market has passed 4 trillion<sup>※</sup> yen (over 28 billion US dollars) a year, showing its great economic power. Behind this huge success are not just great shows on screen, but also big events held every year. Here are four famous events that offer different experiences for anime and manga lovers.</span><span class='ev-table-wrap'><span class='ev-row ev-head'><span class='ev-cell'>Event</span><span class='ev-cell'>Timing</span><span class='ev-cell'>Location</span><span class='ev-cell'>Main Highlights<sup>※</sup></span></span><span class='ev-row'><span class='ev-cell'>AnimeJapan (AJ)</span><span class='ev-cell ev-center'><span class='ev-m-lbl'>時間：</span>March</span><span class='ev-cell ev-center'><span class='ev-m-lbl'>地點：</span>Tokyo</span><span class='ev-cell'><span class='ev-m-lbl'>亮點：</span>New anime promotion, voice acting events, and official merchandise.</span></span><span class='ev-row'><span class='ev-cell'>Wonder Festival (WF)</span><span class='ev-cell ev-center'><span class='ev-m-lbl'>時間：</span>February and July</span><span class='ev-cell ev-center'><span class='ev-m-lbl'>地點：</span>Chiba（千葉）</span><span class='ev-cell'><span class='ev-m-lbl'>亮點：</span>The world’s largest event for anime figures<sup>※</sup> and plastic models.</span></span><span class='ev-row'><span class='ev-cell'>Comic Market (Comiket)</span><span class='ev-cell ev-center'><span class='ev-m-lbl'>時間：</span>August and late December</span><span class='ev-cell ev-center'><span class='ev-m-lbl'>地點：</span>Tokyo</span><span class='ev-cell'><span class='ev-m-lbl'>亮點：</span>Fan-made comics and a huge cosplay area.</span></span><span class='ev-row'><span class='ev-cell'>Kyoto International Manga Anime Fair (KYOMAF)</span><span class='ev-cell ev-center'><span class='ev-m-lbl'>時間：</span>September</span><span class='ev-cell ev-center'><span class='ev-m-lbl'>地點：</span>Kyoto（京都）</span><span class='ev-cell'><span class='ev-m-lbl'>亮點：</span>Anime and manga exhibitions, and pop culture IP with Kyoto’s traditional culture.</span></span></span><span class='rc-note'>※ trillion n. 兆　highlights n. 亮點　figure n. 公仔</span></span></span>第 1–3 題（每題 3 分，共 9 分）",
+      type: "choice",
+      points: 9,
+      questions: [
+        {
+          id: "r1", no: 1,
+          stem: "Which of the following statements is NOT true?",
+          options: [
+            "Some of the events are held more than once a year.",
+            "The four events bring in 4 trillion yen every year.",
+            "Japan’s anime industry has a strong influence beyond the country.",
+            "Tokyo is not the only city to have big anime events."
+          ],
+          ans: 1, answer: "The four events bring in 4 trillion yen every year.", pts: 3,
+          ex: {
+            clue: "原文說「the global anime market（全球動畫市場）has passed 4 trillion yen a year」，並非這四個活動每年帶來 4 兆日圓收入。",
+            words: "bring in 帶來（收入）；beyond prep. 超越……之外；economic power 經濟實力",
+            grammar: "否定細節題 What is NOT true?。",
+            opts_trans: ["部分活動一年舉辦超過一次（對，WF 和 Comiket 一年兩次）", "這四場活動每年帶來四兆日圓收入（錯，是指全球動畫市場規模）", "日本動畫產業在國內外皆具強大影響力（對）", "東京並非唯一舉辦大型動漫活動的城市（對，還有千葉與京都）"],
+            why: "(B) 將「全球動畫市場規模」張冠李戴成「這四場活動的收益」，故為錯誤敘述。",
+            trans: "下列哪一項敘述「不正確」？→ (B) 這四場活動每年帶來四兆日圓的收入。"
+          }
+        },
+        {
+          id: "r2", no: 2,
+          stem: "Which event includes elements of the city’s culture?",
+          options: ["AJ.", "WF.", "Comiket.", "KYOMAF."],
+          ans: 3, answer: "KYOMAF.", pts: 3,
+          ex: {
+            clue: "表格最後一列 KYOMAF 的亮點寫道：pop culture IP with Kyoto’s traditional culture（流行文化 IP 結合京都傳統文化）。",
+            words: "element n. 元素；traditional culture 傳統文化；promotion n. 推廣",
+            grammar: "對照表格 Main Highlights 欄位尋找關鍵詞 city’s culture。",
+            opts_trans: ["AJ（新番宣傳、聲優活動與官方周邊）", "WF（全球最大動漫公仔與塑膠模型展）", "Comiket（同人誌與大型 Cosplay 區）", "KYOMAF（結合京都傳統文化，正確）"],
+            why: "僅 KYOMAF 明確提到結合所在地京都的傳統文化。",
+            trans: "哪一個活動包含了該城市的文化元素？→ (D) KYOMAF。"
+          }
+        },
+        {
+          id: "r3", no: 3,
+          stem: "Dean wants to visit Japan during the summer vacation. He loves cosplay and wants to buy a few fan-made comics. Which event is the best choice for him?",
+          options: ["AJ.", "WF.", "Comiket.", "KYOMAF."],
+          ans: 2, answer: "Comiket.", pts: 3,
+          ex: {
+            clue: "條件檢核：① 暑假（summer vacation → 8 月）、② cosplay、③ 同人漫畫（fan-made comics）。表格中 Comiket 於 August and late December 舉辦，亮點正是 Fan-made comics and a huge cosplay area。",
+            words: "fan-made adj. 粉絲自製的（同人創作）；summer vacation 暑假",
+            grammar: "多條件表格交叉篩選題。",
+            opts_trans: ["AJ（3 月）", "WF（2 月與 7 月，主打模型公仔）", "Comiket（8 月舉辦，主打同人漫畫與 Cosplay，正確）", "KYOMAF（9 月）"],
+            why: "只有 Comiket 同時符合時間（8 月暑假）與內容（同人漫畫、Cosplay）。",
+            trans: "Dean 想在暑假去日本，他喜歡角色扮演也想買些同人漫畫，哪個活動最適合他？→ (C) Comiket。"
+          }
+        }
+      ]
+    },
+    {
+      id: "sec5b",
+      shortTitle: "閱讀 (二)",
+      title: "V. 閱讀測驗（二）Cosplay 的歷史與魅力",
+      subtitle: "<span class='rc-wrap'><span class='rc-card'><span class='rc-p'>In the early 20th century, fans in the United States began dressing up as characters from science fiction stories at special gatherings. The word “cosplay,” which combines “costume” and “play,” appeared in Japan in the 1980s. As anime, comics, and video games became popular around the world, cosplay grew into an important part of fan culture.</span><span class='rc-p'>For many cosplayers, the fun goes beyond simply wearing a costume. Some enjoy making costumes by hand while others love acting like their favorite characters. By copying a character’s movements and expressions, they can bring that character to life. Even shy people may feel more confident when they become a character they admire. At cosplay events, fans can also meet others who share their interests and enjoy being part of a group.</span><span class='rc-p'>What makes cosplay special is the freedom to become someone different while still expressing who you are. <span class='rc-blank'>6.</span></span></span></span>第 4–6 題（每題 3 分，共 9 分）",
+      type: "choice",
+      points: 9,
+      questions: [
+        {
+          id: "r4", no: 4,
+          stem: "What do we learn from the passage about the history of cosplay?",
+          options: [
+            "Video games were the first events to include cosplay.",
+            "Cosplay began at anime events in Japan.",
+            "The word “cosplay” was created in Japan in the 1980s.",
+            "American science fiction fans created the word “cosplay.”"
+          ],
+          ans: 2, answer: "The word “cosplay” was created in Japan in the 1980s.", pts: 3,
+          ex: {
+            clue: "第一段第二句：The word “cosplay,” which combines “costume” and “play,” appeared in Japan in the 1980s.。",
+            words: "combine vt. 結合；science fiction 科幻小說；gathering n. 聚會",
+            grammar: "which combines ...（非限定關係子句補充說明 “cosplay”）。",
+            opts_trans: ["電玩是最早包含 Cosplay 的活動（錯，始於美國科幻故事聚會）", "Cosplay 始於日本動漫展（錯，20 世紀初美國已有裝扮聚會）", "“cosplay” 一詞於 1980 年代在日本出現（正確）", "美國科幻迷創造了 “cosplay” 一詞（錯，該詞是在日本出現的）"],
+            why: "唯有 (C) 符合第一段對於字源與年代的描述。",
+            trans: "關於 Cosplay 的歷史，我們可以從文章中得知什麼？→ (C) “cosplay” 一詞於 1980 年代在日本誕生。"
+          }
+        },
+        {
+          id: "r5", no: 5,
+          stem: "Which of the following is NOT mentioned as a fun part of cosplay in paragraph 2?",
+          options: [
+            "Making costumes by hand.",
+            "Becoming more confident.",
+            "Meeting people with similar interests.",
+            "Winning prizes in costume contests."
+          ],
+          ans: 3, answer: "Winning prizes in costume contests.", pts: 3,
+          ex: {
+            clue: "第二段依序提到：making costumes by hand（手工製衣）、feel more confident（更有自信）、meet others who share their interests（結識同好），完全沒提到在比賽中贏得獎項。",
+            words: "mention vt. 提及；confident adj. 有自信的；bring ... to life 使……栩栩如生",
+            grammar: "not mentioned（未提及事項排查題）。",
+            opts_trans: ["親手製作服裝（有提及）", "變得更有自信（有提及）", "認識有相似興趣的人（有提及）", "在服裝比賽中贏得獎品（未提及，正確）"],
+            why: "(D) 在第二段完全沒有出現。",
+            trans: "在第二段中，下列何者「未被提及」是 Cosplay 的樂趣之一？→ (D) 在服裝比賽中得獎。"
+          }
+        },
+        {
+          id: "r6", no: 6,
+          stem: "Which of the following is the best conclusion for the passage?",
+          options: [
+            "Through cosplay, fans can show both their love for a character and their own creativity.",
+            "After all, cosplay is mainly about making costumes that look like characters.",
+            "In general, cosplay is a hobby that allows people to explore different styles of clothing.",
+            "In conclusion, cosplay focuses on helping people develop their costume-making skills."
+          ],
+          ans: 0, answer: "Through cosplay, fans can show both their love for a character and their own creativity.", pts: 3,
+          ex: {
+            clue: "第 6 格前一句寫「become someone different（成為不同的人＝喜愛的角色）while still expressing who you are（同時展現真正的自己＝個人創意與表達）」，完美呼應 (A) 兼具對角色的喜愛與自身創造力。",
+            words: "conclusion n. 結論；creativity n. 創造力；both A and B 兼具 A 與 B",
+            grammar: "段落結尾推論題：須兼顧全文「熱愛角色」與「自我展現／創意」兩大主軸。",
+            opts_trans: ["透過 Cosplay，粉絲能展現對角色的熱愛與自身的創造力（正確）", "畢竟 Cosplay 主要是製作像角色的服裝（過於狹隘）", "一般而言，Cosplay 是探索不同服飾風格的嗜好（忽略角色扮演核心）", "總結來說，Cosplay 著重於培養製衣技巧（過於偏頗）"],
+            why: "第二段已強調 the fun goes beyond simply wearing a costume，因此 (B)(C)(D) 皆過於片面，唯有 (A) 能總結全篇。",
+            trans: "下列何者是本文最適合的結論句？→ (A) 透過角色扮演，粉絲能同時展現對角色的熱愛與自身的創造力。"
+          }
+        }
+      ]
+    },
+    {
+      id: "sec6",
+      shortTitle: "填充",
+      title: "VI. 填充",
+      subtitle: "依中文與字首提示完成片語（每格 2 分，共 8 分）",
+      type: "fill",
+      points: 8,
+      questions: [
+        {
+          id: "f1", no: 1,
+          cn: "Ellen 最近收到了她在歐洲旅遊的祖母寄來的幾張明信片。",
+          en: "Ellen has recently received a ((0)) ((1)) postcards from her grandmother, who is traveling in Europe.",
+          blanks: [
+            {label: "(c)", ans: "couple", accept: ["couple"]},
+            {label: "", ans: "of", accept: ["of"]}
+          ],
+          pts: 2,
+          ex: {
+            clue: "表示「幾個，兩三個」的本課片語是 a couple of。",
+            words: "a couple of 幾個，兩三個；receive vt. 收到；postcard n. 明信片",
+            grammar: "a couple of + 複數可數名詞（postcards）；who is traveling in Europe（非限定關係子句）。",
+            trans: "Ellen 最近收到了她在歐洲旅遊的祖母寄來的幾張明信片。"
+          }
+        },
+        {
+          id: "f2", no: 2,
+          cn: "這個街區到處都是新大樓。相較之下，隔壁那區主要是舊公寓。",
+          en: "This block is full of tall new buildings. ((0)) ((1)), the next block has mainly old apartments.",
+          blanks: [
+            {label: "(B)", ans: "By", accept: ["By", "by"]},
+            {label: "(c)", ans: "contrast", accept: ["contrast"]}
+          ],
+          pts: 2,
+          ex: {
+            clue: "表示「相較之下」且首字母為大寫 B 與小寫 c 的本課片語是 By contrast。",
+            words: "by contrast 相較之下；block n. 街區；be full of 充滿；apartment n. 公寓",
+            grammar: "By contrast, + 主要子句（句首轉折副詞片語）。",
+            trans: "這個街區到處都是高大的新大樓。相較之下，隔壁街區主要是舊公寓。"
+          }
+        }
+      ]
+    },
+    {
+      id: "sec7",
+      shortTitle: "句型練習",
+      title: "VII. 句型練習",
+      subtitle: "句子重組、合併／改寫與中譯英（每題 3 分，共 12 分）",
+      type: "sentence",
+      points: 12,
+      questions: [
+        {
+          id: "s1", no: 1,
+          task: "【句子重組】is / How / this garden / beautiful",
+          answer: "How beautiful this garden is!",
+          accept: ["How beautiful this garden is!"],
+          pts: 3,
+          ex: {
+            clue: "感嘆句以 How 開頭，接形容詞 beautiful，再接主詞 this garden 與動詞 is!。",
+            words: "garden n. 花園；beautiful adj. 美麗的",
+            grammar: "How + adj. + S + be!。",
+            trans: "這座花園多麼美麗啊！"
+          }
+        },
+        {
+          id: "s2", no: 2,
+          task: "【句子重組】necessary / to check the equipment regularly / considers / it / The factory manager",
+          answer: "The factory manager considers it necessary to check the equipment regularly.",
+          accept: ["The factory manager considers it necessary to check the equipment regularly."],
+          pts: 3,
+          ex: {
+            clue: "主詞 The factory manager，動詞 considers，接虛受詞 it 與形容詞 necessary，最後放真受詞 to check the equipment regularly.。",
+            words: "factory manager 工廠經理；equipment n. [U] 設備；regularly adv. 定期地",
+            grammar: "S + consider + it + adj. + to VR。",
+            trans: "這位工廠經理認為定期檢查設備是必要的。"
+          }
+        },
+        {
+          id: "s3", no: 3,
+          task: "【合併 / 改寫】將畫底線部分用虛受詞 it 改寫句子：The bad smell makes <u>staying in the room uncomfortable</u>.",
+          answer: "The bad smell makes it uncomfortable to stay in the room.",
+          accept: ["The bad smell makes it uncomfortable to stay in the room."],
+          pts: 3,
+          ex: {
+            clue: "將虛受詞 it 放在 makes 後方取代原本的動名詞受詞，形容詞 uncomfortable 留在後面，再把 staying in the room 改成不定詞 to stay in the room 移至句尾。",
+            words: "bad smell 惡臭；uncomfortable adj. 不舒服的",
+            grammar: "S + make + it + adj. + to VR。",
+            trans: "這股惡臭讓待在房間裡變得很不舒服。"
+          }
+        },
+        {
+          id: "s4", no: 4,
+          task: "【中譯英】多麼令人放鬆的氣氛啊！（感嘆句 What a …）",
+          answer: "What a relaxing atmosphere!",
+          accept: [
+            "What a relaxing atmosphere!",
+            "What a relaxing atmosphere it is!"
+          ],
+          pts: 3,
+          ex: {
+            clue: "提示為 What a …，搭配「令人放鬆的」relaxing 與本課單字「氣氛」atmosphere（句尾省略 it is）。",
+            words: "relaxing adj. 令人放鬆的；atmosphere n. [U, sing.] 氣氛（與不定冠詞 a 連用表「一種……的氛圍」）",
+            grammar: "What + a + adj. + N (!)。",
+            trans: "多麼令人放鬆的氣氛啊！"
+          }
+        }
+      ]
+    }
+  ]
+};
+</script>
+<script src="../assets/exam-engine.js"></script>
+</body>
+</html>
